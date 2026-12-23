@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "بوسي"
+  ],
+  "biography": "بوسي مطربة شعبية ولدت عام ١٩٨١، اشتهرت بعد أدائها أغنية (آه يا دنيا) في فيلم الألماني ٢٠١٢.\n\nشاركت في عدة أفلام كمطربة وممثلة مثل فيلم عش البلبل عام ٢٠١٣ بالإضافة إلى فيلم تتح.",
+  "birthday": "1981-09-01",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2351078,
+  "imdb_id": "nm6704351",
+  "known_for_department": "Acting",
+  "name": "بوسي",
+  "place_of_birth": null,
+  "popularity": 0.232,
+  "profile_path": "/njx44Melcq0fBq4LaESw1NFICHJ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6704351",
+    "tvrage_id": null,
+    "wikidata_id": "Q15867012",
+    "facebook_id": "BosyOfficial",
+    "instagram_id": "BosyOfficial",
+    "tiktok_id": null,
+    "twitter_id": "Bosysinge",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/njx44Melcq0fBq4LaESw1NFICHJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

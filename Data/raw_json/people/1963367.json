@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "حسين المنباوي"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1963367,
+  "imdb_id": "nm3651043",
+  "known_for_department": "Directing",
+  "name": "Hussien El Menbawy",
+  "place_of_birth": "Egypt",
+  "popularity": 0.7777,
+  "profile_path": "/zgfF4PAH1gqSg83rXesAIm4TEd8.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3651043",
+    "tvrage_id": null,
+    "wikidata_id": "Q111743643",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zgfF4PAH1gqSg83rXesAIm4TEd8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

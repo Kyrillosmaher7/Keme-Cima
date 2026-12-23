@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Hanan Shawqy",
+    "سيدة أمين أحمد",
+    "Hanan Shawqi"
+  ],
+  "biography": "ممثلة مصرية اسمها الحقيقي (سيدة أمين أحمد). كانت بدايتها الفنية وهي لا تزال في الثامنة حين اشتركت في البرنامج الإذاعي الشهير (غنوة وحدوتة) من تقديم (أبلة فضيلة)، بعدها شاركت بالغناء في عدد من البرامج التلفزيونية. تخرجت في المعهد العالي للفنون المسرحية عام ١٩٩٠، وكانت قد شاركت في مسرحية (فارس وبني خيبان) وفي الجزء الثاني من مسلسل (ليالي الحلمية) وهي لا تزال طالبة في المعهد. بعدها شاركت مع المخرج صلاح أبو سيف في فيلم (المواطن مصري)، ثم مع المخرج عاطف الطيب في فيلم (دماء على الاسفلت)، و(يا تحب يا تحب) والذي يمكن اعتباره بداية الموجة الكوميدية في السينما، كما شاركت في فيلم (الإرهابي) والذي أضاف لها شعبية طاغية، لكن يظل وجودها التلفزيوني أكبر بأعمال مثل (البخيل وأنا، الناس في كفر عسكر) بالإضافة إلى (ليالي الحلمية) والذي شاركت بأجزائه منذ الجزء الثاني.",
+  "birthday": "1967-03-15",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1165333,
+  "imdb_id": "nm0790060",
+  "known_for_department": "Acting",
+  "name": "حنان شوقي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5965,
+  "profile_path": "/wh012HByEPAXUNQnB65oFQfyovJ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0790060",
+    "tvrage_id": null,
+    "wikidata_id": "Q12208963",
+    "facebook_id": "hanan.shawey",
+    "instagram_id": "shawkeyh",
+    "tiktok_id": "hananshawkey683",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wh012HByEPAXUNQnB65oFQfyovJ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6V3u85iGgoQvRhXsRxIyV72yfag.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

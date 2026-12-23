@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "داليا إبراهيم"
+  ],
+  "biography": "ممثلة مصرية من مواليد عام 1974 في مدينة القاهرة. بدأت التمثيل في سن صغيرة، وهي حاصلة على ليسانس الآداب في دراسات المسرح، واكتشفها الفنان محمد صبحي عندما انضمت لفرقة (بالعربي الفصيح)، وعملت معه في هذه المسرحية، وقدمت معه بعد ذلك مسرحية (ماما أمريكا)، وعرفها الجمهور جيدًا في مسلسل (عائلة ونيس).\n\nتوالت مشاركتها في المسلسلات بعد ذلك ومنها (الحسن البصري) و (حرس سلاح) مع عزت العلايلي، و(أبيض* أبيض) مع ممدوح عبد العليم، و (الليل وآخره) مع يحيى الفخراني، و (كناريا وشركاه) و (الدم والنار) مع فاروق الفيشاوي.\n\nلها عدة تجارب في السينما هي: (دعاء) و (قشر البندق) و (القتل اللذيذ) و (مبروك وبلبل) و (شباب رايح جاي) و (كلمني شكرًا).",
+  "birthday": "1974-05-24",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2206882,
+  "imdb_id": "nm2452477",
+  "known_for_department": "Acting",
+  "name": "داليا إبراهيم",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6335,
+  "profile_path": "/pkkS8HLTocZ145ptIYKKWtkCB5R.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm2452477",
+    "tvrage_id": null,
+    "wikidata_id": "Q83868019",
+    "facebook_id": "profile.php",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pkkS8HLTocZ145ptIYKKWtkCB5R.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sVKOUgTcmi40gqhgbmKCXnUoo59.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

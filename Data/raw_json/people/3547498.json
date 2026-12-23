@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "معتز هشام",
+    "معتز هشام عزت محمد أمين",
+    "Motaz Hicham"
+  ],
+  "biography": "ممثل مصري شاب قدم اول أدواره في الدراما في مسلسل ابو عمر المصري في دور عمر ودوره في المسلسل الرائع ممالك النار وغيرها من أعماله المختلفة",
+  "birthday": "2003-08-28",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3547498,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "معتز هشام",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8675,
+  "profile_path": "/mMawNSQ0Rf4f7b04XfStcdSldbM.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "profile.php",
+    "instagram_id": "moatazheshamm",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mMawNSQ0Rf4f7b04XfStcdSldbM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 534
+      }
+    ]
+  }
+}

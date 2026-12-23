@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد عادل"
+  ],
+  "biography": "ممثل مصري. حاصل علي بكالوريوس المعهد العالي للفنون المسرحية قسم التمثيل والإخراج عام ٢٠١١. كانت بدايته من خلال المسرح، حيث شارك في العديد من المسرحيات ثم الأفلام القصيرة، قبل أن يقتحم مجال الدراما التلفزيونية من خلال مسلسل (الجامعة) للمخرج هاني خليفة، ومسلسل (حكايات وبنعيشها: كابتن عفت) مع الفنانة ليلى علوي عام ٢٠١٠، لتتوالى أعماله بعدها والتي من أبرزها في السينما أفلام (لا مؤاخذة، الجزيرة ٢)، كما قدم في التلفزيون عدد من الأعمال منها (سجن النسا، دهشة، من الجاني، طريقي، بعد البداية، الكابوس، أستاذ ورئيس قسم، ذهاب وعودة).",
+  "birthday": "1986-04-14",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1947863,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد عادل",
+  "place_of_birth": "Egypt",
+  "popularity": 0.693,
+  "profile_path": "/vnsNynJwr9OKwbrVzHN3tZ7FmTm.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mohamed.adel.mido.Official",
+    "instagram_id": "mohamedadel_mido",
+    "tiktok_id": null,
+    "twitter_id": "mohamedadel",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1537,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vnsNynJwr9OKwbrVzHN3tZ7FmTm.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1023
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wkeFK7ZvaxhgORzjN2a3guebs8u.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 481
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7WNB7P8mR6bTR390IST2tdm18bG.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 853
+      }
+    ]
+  }
+}

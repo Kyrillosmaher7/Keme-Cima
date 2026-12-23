@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Ahmed Rizk"
+  ],
+  "biography": "ممثل مصري، بدأ حياته الفنية بمسرحية (الجميلة والوحشين) مع الفنانة ليلى علوي عام ١٩٩٦ ثم شارك بعدها في فيلم (ست الستات) عام ١٩٩٨، ومسلسل (الرجل الآخر) بالعام التالي، لكن كانت محطة إنطلاقه عام ٢٠٠٠ من خلال مشاركته في فيلمي (علشان ربنا يحبك، فيلم ثقافي)، لتتوالى أعماله بعد ذلك ما بين السينما والمسرح والتلفزيون والتي من أبرزها (مافيا، سارة، سكر هانم، العار)",
+  "birthday": "1976-03-23",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 226454,
+  "imdb_id": "nm1621762",
+  "known_for_department": "Acting",
+  "name": "أحمد رزق",
+  "place_of_birth": "Alexandria, Egypt",
+  "popularity": 0.4629,
+  "profile_path": "/st0gdwDQQ6SuVjdR6YzebQ4rmEg.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1621762",
+    "tvrage_id": null,
+    "wikidata_id": "Q12178878",
+    "facebook_id": "egyfilm.Ahmed.Rezk",
+    "instagram_id": "ahmedrezk_",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/st0gdwDQQ6SuVjdR6YzebQ4rmEg.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 300
+      }
+    ]
+  }
+}

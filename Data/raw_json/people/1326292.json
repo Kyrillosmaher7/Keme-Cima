@@ -1,0 +1,68 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "صلاح السعدني",
+    "Salah El Saadani",
+    "ٍSalah El-Saadany",
+    "ٍSalah El Saadany",
+    "Salah Alsaadany"
+  ],
+  "biography": "ممثل مصري. ولد لأسرة ذات أصول ريفية، حصل على بكالوريوس زراعة، وهو صديق الفنان عادل إمام، حيث تخرج معه وعمل معه في مسرح الكلية، وهو أيضًا شقيق الكاتب الساخر (محمود السعدني). أول أعماله كانت مسلسل (الرحيل) عام 1960، وغاب عن التمثيل أربع سنوات ليعود عام 1964 في مسلسل (الضحية)، بينما في سبعينيات القرن العشرين كان نشاطه السينمائي أكثر، فشارك في عدة أفلام منها (الأرض، الرصاصة لا تزال في جيبي، مدرستي الحسناء). تميز في الأعمال الدرامية بشكل ملحوظ، ومن أبرز المسلسلات التي قام ببطولتها (أرابيسك، حلم الجنوبي، ليالي الحلمية، عمارة يعقوبيان، رجل في زمن العولمة).",
+  "birthday": "1943-10-23",
+  "deathday": "2024-04-19",
+  "gender": 2,
+  "homepage": null,
+  "id": 1326292,
+  "imdb_id": "nm1000789",
+  "known_for_department": "Acting",
+  "name": "صلاح السعدني",
+  "place_of_birth": "Giza, Egypt",
+  "popularity": 0.8215,
+  "profile_path": "/28grVfa5TiWx8JP7MteCPR0AGND.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1000789",
+    "tvrage_id": null,
+    "wikidata_id": "Q12220175",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.672,
+        "height": 1161,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/28grVfa5TiWx8JP7MteCPR0AGND.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 780
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 796,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rweVWRGXtwMoqtaO8iNcQlNliHy.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 531
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 918,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xmxwcZrK4rIcNjlGpfePtHL3f4d.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 612
+      }
+    ]
+  }
+}

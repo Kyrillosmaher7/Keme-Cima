@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "شيماء سيف",
+    "Shaimaa Saif"
+  ],
+  "biography": "من مواليد عام 1987، تخرجت من كلية التجارة، شاركت في مجموعة متنوعة من الأعمال الفنية، ومن أبرز أفلامها (مهمة في فيلم قديم، عيال حريفة)، ومن أبرز مسلسلاتها (ولي العهد، سجن النسا، إمبراطورية مين).",
+  "birthday": "1987-08-07",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2049298,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "شيماء سيف",
+  "place_of_birth": "Egypt",
+  "popularity": 0.7091,
+  "profile_path": "/n5IyDKHdVSY4fDjqXjt5nuyOD9N.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "shimaaseif",
+    "instagram_id": "shimaaseif",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.668,
+        "height": 690,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/n5IyDKHdVSY4fDjqXjt5nuyOD9N.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 461
+      }
+    ]
+  }
+}

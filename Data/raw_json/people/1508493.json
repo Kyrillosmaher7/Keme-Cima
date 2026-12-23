@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أنسي أبو سيف",
+    "Onsi Abon Seif",
+    "Onsi Abu Seif",
+    "Onsy Abu Saif"
+  ],
+  "biography": "مهندس ديكور مصري، تخرج من المعهد العالي للسينما عام 1967، عمل في بداياته كمساعد لمهندس الديكور بفيلم (المومياء) مع شادي عبد السلام، ليشارك في العام التالي في فيلم (يوميات نائب في الأرياف) كمهندس مناظر، وتتوالى أعماله بعدها فمنها (إسكندرية كمان وكمان، عرق البلح، أيام السادات، الكيت كات، رسائل البحر)",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1508493,
+  "imdb_id": "nm0008869",
+  "known_for_department": "Art",
+  "name": "أنسي أبو سيف",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3192,
+  "profile_path": "/1eQHqOx2MsmGWNWzDwwvC4E197w.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0008869",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "onsi.seif",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1eQHqOx2MsmGWNWzDwwvC4E197w.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  }
+}

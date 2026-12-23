@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Samuel Hazeldine"
+  ],
+  "biography": "",
+  "birthday": "1972-03-29",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 563559,
+  "imdb_id": "nm1486831",
+  "known_for_department": "Acting",
+  "name": "سام هزلدين",
+  "place_of_birth": "Hammersmith, London, England, UK",
+  "popularity": 1.3168,
+  "profile_path": "/zyt5yR8hXMA9ZcwtL0yDadwvi4m.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1486831",
+    "tvrage_id": null,
+    "wikidata_id": "Q7407585",
+    "facebook_id": "sam.hazeldine.5",
+    "instagram_id": "samhazeldine",
+    "tiktok_id": null,
+    "twitter_id": "samuelhazeldine",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 622,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zyt5yR8hXMA9ZcwtL0yDadwvi4m.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 415
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lzxuRO9hkI2LWGUCXssemiIUgeX.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 300
+      }
+    ]
+  }
+}

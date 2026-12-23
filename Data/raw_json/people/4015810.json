@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عمرو عابدين",
+    "Amr Abdin",
+    "Amr Abden"
+  ],
+  "biography": "مخرج مصري، ولد بمحافظة بني سويف.\n\nذاع صيته بإخراج عدة مسلسلات نذكر منها (مبروك جالك قلق)، (عصابة بابا وماما) و(الفوريجي)، فاز بمنصب سكرتيرا عاما للنقابة السينمائين.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4015810,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "عمرو عابدين",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1743,
+  "profile_path": "/jtGdZKKLTes6A28fI90V2fbBoNP.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "Amrabdeen.11",
+    "instagram_id": "abdeentv999",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jtGdZKKLTes6A28fI90V2fbBoNP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 480
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "مروان يونس",
+    "Marwan Younis"
+  ],
+  "biography": "أحد مشاهير مواقع التواصل الاجتماعي، شارك بالتمثيل في عدد من الأعمال الفنيةـ نذكر منها، فيلم الفيل الأزرق ٢، ومسلسل في بيتنا روبوت.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2402125,
+  "imdb_id": "nm10846608",
+  "known_for_department": "Acting",
+  "name": "مروان يونس",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5671,
+  "profile_path": "/qqD7H1fgu9rLHgkgpw9qtVsjsU0.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm10846608",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "MarvUnis",
+    "instagram_id": "marvunis",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qqD7H1fgu9rLHgkgpw9qtVsjsU0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

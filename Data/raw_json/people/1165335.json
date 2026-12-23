@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عادل أمين",
+    "Adel Amein",
+    "Adel Amin"
+  ],
+  "biography": "ممثل مصري. كانت بدايته في أواخر السبعينيات من القرن الماضي، حيث شارك في عدة مسلسلات منها (طيور الصيف) و دور عليش في مسلسل (المشربية)، ليشارك بعدها في العديد من المسلسلات مثل مسلسل رحلة السيد أبو العلا البشري، رأفت الهجان، البشاير، ليالي الحلمية. من أبرز أعماله أيضاً (دهشة، بعد الفراق، سكة الهلالي، بنات أفكاري).",
+  "birthday": "1935-10-20",
+  "deathday": "2018-10-26",
+  "gender": 2,
+  "homepage": null,
+  "id": 1165335,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "عادل أمين",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8536,
+  "profile_path": "/qdb4UuNFA7dLIJKGR0kQBlwIbMe.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qdb4UuNFA7dLIJKGR0kQBlwIbMe.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

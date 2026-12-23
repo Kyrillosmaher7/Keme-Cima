@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Daniel Bensi"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://www.stenfertcharles.com",
+  "id": 1208226,
+  "imdb_id": "nm3737483",
+  "known_for_department": "Sound",
+  "name": "Danny Bensi",
+  "place_of_birth": "Aars, Denmark",
+  "popularity": 0.3651,
+  "profile_path": "/qyyiInZcq9uKI7BAUON6XKxOBim.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3737483",
+    "tvrage_id": null,
+    "wikidata_id": "Q114841468",
+    "facebook_id": null,
+    "instagram_id": "dannybensi",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 830,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qyyiInZcq9uKI7BAUON6XKxOBim.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 553
+      }
+    ]
+  }
+}

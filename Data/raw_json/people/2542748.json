@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "جواد الشكرجي",
+    "Jawad Al Shakarji"
+  ],
+  "biography": "ممثل وفنان عراقي ولد في بغداد عام 1951. تخرج من معهد الفنون الجميلة في بغداد عام 1978 وله الكثير من الأعمال الفنية داخل وخارج العراق. أول أعماله الفنية كانت مسرحية \"الغضب\" من اخراج اديب القليجي، ومن ثم شارك أعمالاً فنية كثيرة منها مسرحية \"ألف رحلة ورحلة\"، و\"لو\" والتي فاز بها كأفضل ممثل في مهرجان القاهرة الدولي للمسرح التجريبى عام 1989، وكذلك مسرحية \"حكايات العطش والأرض والإنسان\". أما في السينما العراقية مثل في \"العاشق\" من تأليف عبدالخالق الركابي، و\"الأيام الطويلة\" من تأليف عبدالأمير معلة  . تزوج من الفنانة غزوة الخالدي وانجبت له أبنه حيدر الذي سافر مع والدته إلى أمريكا بعد انفصالهما عام 1989.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2542748,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "جواد الشكرجي",
+  "place_of_birth": "Baghdad, Iraq",
+  "popularity": 0.9223,
+  "profile_path": "/icOYyxRTGLiUdvnVa86X11ebXEC.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1365,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/icOYyxRTGLiUdvnVa86X11ebXEC.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 909
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lxr4NiJTRkdILLw0vPVT1QXf2AL.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 300
+      }
+    ]
+  }
+}

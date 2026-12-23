@@ -1,0 +1,72 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1955-04-29",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 26993,
+  "imdb_id": "nm0258268",
+  "known_for_department": "Acting",
+  "name": "Richard Epcar",
+  "place_of_birth": "Denver, Colorado, USA",
+  "popularity": 0.4893,
+  "profile_path": "/pF0Op20iZhixQguaia25DSiyP6V.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0bkpg4",
+    "freebase_id": "/en/richard_epcar",
+    "imdb_id": "nm0258268",
+    "tvrage_id": 10820,
+    "wikidata_id": "Q4355517",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 660,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pF0Op20iZhixQguaia25DSiyP6V.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 440
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/m24OJXHsHNz3577uBrNURbyn7Fa.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2y7JbkXYtlDgQm6b980NHfJqdxS.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 660,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mBGaSIxPNr2eSRXxyw4NcULeVNf.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 440
+      }
+    ]
+  }
+}

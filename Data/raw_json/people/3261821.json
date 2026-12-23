@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    " حسين القلا"
+  ],
+  "biography": "منتج فلسطيني , قدم اول اعماله الفنية بصحبة يوسف شاهين في فيلم \"حدوتة مصرية \" ثم قدم بعدها العديد من الأعمال الخالدة مع كبار المخرجين , ألا أن أوقفته الأزمة المالية عن الانتاج ثم عاد بفيلم \" اوقات فراغ\" وابطال جدد وصغار ليحقق المعجزة من جديد , لكنه اعلن اعتزاله العمل الفنى واستقر في سوريا.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3261821,
+  "imdb_id": null,
+  "known_for_department": "Production",
+  "name": "حسين القلا",
+  "place_of_birth": "Palestine",
+  "popularity": 0.109,
+  "profile_path": "/wyP4BmsSF06nCJxCIPLjydX6BJ9.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wyP4BmsSF06nCJxCIPLjydX6BJ9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

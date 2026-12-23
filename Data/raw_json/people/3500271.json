@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "كمال أبو رية",
+    "عبدالرحيم كمال أبو رية"
+  ],
+  "biography": "خرج في معهد الفنون المسرحية عام 1985، لمع في التليفزيون منذ منتصف الثمانينات حيث شارك في عدة مسلسلات منها (السرايا، بين القصرين، مع مرتبة الشرف)، وشارك أيضاً في بعض الأفلام مثل (آباء وأبناء، وداعًا يا ولدي)، من أشهر أعماله (قاسم أمين، أم كلثوم، سوق العصر",
+  "birthday": "1962-10-23",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3500271,
+  "imdb_id": "nm1669632",
+  "known_for_department": "Acting",
+  "name": "كمال أبو رية",
+  "place_of_birth": "مصر",
+  "popularity": 1.0408,
+  "profile_path": "/1EktBy2LmZjKaldAjBObiISq4D8.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1669632",
+    "tvrage_id": null,
+    "wikidata_id": "Q12236197",
+    "facebook_id": "kamal.aboraya.315",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1EktBy2LmZjKaldAjBObiISq4D8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 480
+      }
+    ]
+  }
+}

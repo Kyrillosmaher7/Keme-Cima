@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "وائل حمدي",
+    "Wael Hamdy"
+  ],
+  "biography": "ولد في دمياط سنة 1974.\n\nسافر الى الامارات مع والديه وهو في سن الرابعة من عمره ثم التحق بكلية الهندسة بالإسكندرية سنة 1992.\n\nترك الهندسة ودرس بكلية آداب بالمنصورة وتخرج منها سنة 1998, عمل فى الكلية معيد ثلاث سنوات ثم قدم استقالته وتفرغ للكتابة",
+  "birthday": "1974-03-22",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1260385,
+  "imdb_id": "nm4901860",
+  "known_for_department": "Writing",
+  "name": "وائل حمدي",
+  "place_of_birth": "Damietta, Egypt",
+  "popularity": 0.7832,
+  "profile_path": "/58ghNgp69diEU1tAxA1oFMRsrQD.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0w181vr",
+    "freebase_id": null,
+    "imdb_id": "nm4901860",
+    "tvrage_id": null,
+    "wikidata_id": "Q16126143",
+    "facebook_id": "wael.hamdy.391",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": "wael_hamdy",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/58ghNgp69diEU1tAxA1oFMRsrQD.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1066
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6f5kzWlE15jMssJgMYKmcv1l3gT.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 300
+      }
+    ]
+  }
+}

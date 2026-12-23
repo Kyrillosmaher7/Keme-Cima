@@ -1,0 +1,201 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 10749,
+      "name": "رومنسية"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 80,
+      "name": "جريمة"
+    }
+  ],
+  "homepage": "",
+  "id": 532210,
+  "imdb_id": "tt1436386",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "حبك نار",
+  "overview": "معالجة معاصرة جديدة لمسرحية (روميو وجولييت)، تتركز على عائلتي الزيناتي والقصاص المتعاديان منذ سنوات، إلى أن يقع كريم الزيناتي في حب سالمة القصاص، وتنقلب كل الموازين.",
+  "popularity": 1.3268,
+  "poster_path": "/rK1f5abOMwgNPYQ881RBrUQMZuJ.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2004-06-10",
+  "revenue": 0,
+  "runtime": 110,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "حبك نار",
+  "video": false,
+  "vote_average": 3.5,
+  "vote_count": 4,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140891,
+        "known_for_department": "Acting",
+        "name": "مصطفى قمر",
+        "original_name": "Mostafa Qmar",
+        "popularity": 0.2531,
+        "profile_path": "/uZull5mK6khuL0cJR7S3YYayRq7.jpg",
+        "cast_id": 0,
+        "character": "Karim",
+        "credit_id": "5b31d4f2c3a368532c00b07c",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226912,
+        "known_for_department": "Acting",
+        "name": "نيللى كريم",
+        "original_name": "نيللى كريم",
+        "popularity": 0.9081,
+        "profile_path": "/6URqCTsDW1bPTCRGfyIKUtavDJY.jpg",
+        "cast_id": 1,
+        "character": "Salma",
+        "credit_id": "5b31d5000e0a263ff300a610",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 127784,
+        "known_for_department": "Acting",
+        "name": "مجدي كامل",
+        "original_name": "Magdy Kamel",
+        "popularity": 1.0585,
+        "profile_path": "/y149S0WfKcbYrIqekzw6qo3JWTH.jpg",
+        "cast_id": 2,
+        "character": "Emad",
+        "credit_id": "5b31d50d9251413c93009912",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1162524,
+        "known_for_department": "Acting",
+        "name": "يوسف فوزي",
+        "original_name": "يوسف فوزي",
+        "popularity": 1.2379,
+        "profile_path": "/oav43oLAMnwLplFSjt25P3Oqkqx.jpg",
+        "cast_id": 3,
+        "character": "Tayel Al Zanati",
+        "credit_id": "5b31d534c3a368532f00aae1",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1172260,
+        "known_for_department": "Acting",
+        "name": "أحمد عقل",
+        "original_name": "Ahmed Akl",
+        "popularity": 0.3518,
+        "profile_path": "/qmiZB7kUiocqGOh0IlczQUWnv43.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "5b31d5610e0a264008009cc2",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1162383,
+        "known_for_department": "Acting",
+        "name": "سعيد عبدالغني",
+        "original_name": "Saeed Abdel Ghani",
+        "popularity": 0.3861,
+        "profile_path": "/hoNSmqeI0igfjA7njBriJY9uRzj.jpg",
+        "cast_id": 7,
+        "character": "Othman",
+        "credit_id": "638b1a6015376c00b505c287",
+        "order": 5
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1892957,
+        "known_for_department": "Production",
+        "name": "Ehab Rady",
+        "original_name": "Ehab Rady",
+        "popularity": 0.2705,
+        "profile_path": null,
+        "credit_id": "5b31d5b89251413c7400a5ec",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.708,
+        "height": 800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rK1f5abOMwgNPYQ881RBrUQMZuJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 566
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j6bs2iNsX1Mffv68ZH0xju08dHy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/awbWPUONMACXGwBCIGDOHVZrDgB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt1436386",
+    "wikidata_id": "Q12207036",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

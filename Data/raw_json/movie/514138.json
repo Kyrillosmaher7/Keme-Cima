@@ -1,0 +1,473 @@
+{
+  "adult": false,
+  "backdrop_path": "/ogxrS1oGe2RpwTTAUmBhcaXvYKh.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 10751,
+      "name": "عائلي"
+    }
+  ],
+  "homepage": "",
+  "id": 514138,
+  "imdb_id": "tt6095598",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "عيال حبيبة",
+  "overview": "ثلاثة أصدقاء، عيد، ممس، بيجامة، يتم فصلهم من عملهم فى إحدى دور السينما، يعانى عيد من تدليل أبيه الزائد له، ويتمنى أن يقع فى تجربة حب، بسبب طريقة تربيته، يشاهد الصحفية نهى، حين يطاردها رجال إحدى العصابات وبعد أن تهرب منهم، يعثر عيد على الموبايل الخاص بها، يتصل بها كى يعيد إليها الموبايل، ويطلب أن يقابلها، يتواعدان كلن بسبب سرعة كل منهما، فإنها تصدمه، ويساق إلى المستشفى، أما هى فتعرض على النيابة، دون أن تعرف أنه عيد، يكشف الطبيب المعالج لعيد أن عليه أن يستعيد ذاكرته المفقودة فى الحادث، وذلك بأن يتكرر ما حدث فى يوم الحادث، يحاول الأب وصديقاه أن يفعلا ذلك مرارًا، لكنهم لا يعرفون من هى الفتاة المقصودة. تحاول نهى بعد الإفراج عنها أن تستمر فى عمل التحقيقات الصحفية التى تكشف من خلالها فساد أحد رجال الأعمال، الذى يطاردها مع رجاله للحصول على رسوم هندسية مهمة، يستعيد عيد ذاكرته، بعد أن يلتقى بنهى، وينجح فى مطاردة عصابة مروان الذى يتم القبض عليه، توافق نهى أن تقترن بحبيبها عيد، رغم كل الفوارق الاجماعية.",
+  "popularity": 0.851,
+  "poster_path": "/Avs9jalQKgmradCgdoph399TnHY.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2005-08-10",
+  "revenue": 0,
+  "runtime": 116,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "عيال حبيبة",
+  "video": false,
+  "vote_average": 5.4,
+  "vote_count": 15,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164347,
+        "known_for_department": "Acting",
+        "name": "حمادة هلال",
+        "original_name": "Hamada Helal",
+        "popularity": 0.5437,
+        "profile_path": "/pEwABSe6VolFmDvilkTuRlJM4Jo.jpg",
+        "cast_id": 0,
+        "character": "Eid",
+        "credit_id": "5b35a34b0e0a263ff302823f",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 140868,
+        "known_for_department": "Acting",
+        "name": "غادة عادل",
+        "original_name": "Ghada Adel",
+        "popularity": 1.0775,
+        "profile_path": "/z2bEbhdv3gRKPeZ9aASshDgWDEP.jpg",
+        "cast_id": 1,
+        "character": "Noha",
+        "credit_id": "5b35a359c3a368531702b3a7",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 128281,
+        "known_for_department": "Acting",
+        "name": "رامز جلال",
+        "original_name": "Ramez Galal",
+        "popularity": 0.6118,
+        "profile_path": "/AtDCtYZBTswr4OXJVwvZOhrPUbj.jpg",
+        "cast_id": 2,
+        "character": "Mems",
+        "credit_id": "5b35a36ac3a3685320024a2c",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140872,
+        "known_for_department": "Acting",
+        "name": "محمد لطفي",
+        "original_name": "محمد لطفي",
+        "popularity": 0.5899,
+        "profile_path": "/Akh0XZ1gRWeMWAmDz7kbg6xwz4V.jpg",
+        "cast_id": 3,
+        "character": "Byjama",
+        "credit_id": "5b35a3919251413c740284c5",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165454,
+        "known_for_department": "Acting",
+        "name": "سامي مغاوري",
+        "original_name": "سامي مغاوري",
+        "popularity": 0.7677,
+        "profile_path": "/675TmIEoWDqpHYF5BCe0moimtXr.jpg",
+        "cast_id": 5,
+        "character": "Doctor",
+        "credit_id": "5b35a3c99251413c740284dc",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226933,
+        "known_for_department": "Acting",
+        "name": "سليمان عيد",
+        "original_name": "سليمان عيد",
+        "popularity": 0.7813,
+        "profile_path": "/qz4Ok4BEYspiqoek6Jybu9dMO24.jpg",
+        "cast_id": 6,
+        "character": "Nasr",
+        "credit_id": "5b35a3ddc3a368532c02b54b",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165358,
+        "known_for_department": "Acting",
+        "name": "غسان مطر",
+        "original_name": "Ghassan Matar",
+        "popularity": 0.319,
+        "profile_path": "/rfUoK2bSpuhZfCKUKMHdXx1bf9M.jpg",
+        "cast_id": 7,
+        "character": "Mahran",
+        "credit_id": "5b35a3fe0e0a26400802697b",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1172260,
+        "known_for_department": "Acting",
+        "name": "أحمد عقل",
+        "original_name": "Ahmed Akl",
+        "popularity": 0.3518,
+        "profile_path": "/qmiZB7kUiocqGOh0IlczQUWnv43.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "5b35a40a0e0a263ff8025b9d",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226098,
+        "known_for_department": "Acting",
+        "name": "سعيد طرابيك",
+        "original_name": "سعيد طرابيك",
+        "popularity": 0.6153,
+        "profile_path": "/4oFrjTGPqio4pOxmEDD1RBYLfwV.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "5b35a4180e0a264016029018",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1106579,
+        "known_for_department": "Acting",
+        "name": "محمد نجاتي",
+        "original_name": "محمد نجاتي",
+        "popularity": 0.4344,
+        "profile_path": "/zxnzEhvkyOFZMJtdv4EsSBaACX7.jpg",
+        "cast_id": 12,
+        "character": "Hassan",
+        "credit_id": "5de9c7843faba00019178056",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 236349,
+        "known_for_department": "Acting",
+        "name": "أشرف زكي",
+        "original_name": "Ashraf Zaki",
+        "popularity": 0.3796,
+        "profile_path": "/AgYzxSLdHj1dEaFKih8UUzATxOZ.jpg",
+        "cast_id": 14,
+        "character": "Ashraf Mahrous (Bank Manager)",
+        "credit_id": "5de9c7f327d9cc0011e9a400",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226098,
+        "known_for_department": "Acting",
+        "name": "سعيد طرابيك",
+        "original_name": "سعيد طرابيك",
+        "popularity": 0.6153,
+        "profile_path": "/4oFrjTGPqio4pOxmEDD1RBYLfwV.jpg",
+        "cast_id": 15,
+        "character": "MEMS Father",
+        "credit_id": "5de9c82311386c0016594c1c",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165452,
+        "known_for_department": "Acting",
+        "name": "ياسر علي ماهر",
+        "original_name": "ياسر علي ماهر",
+        "popularity": 0.9705,
+        "profile_path": "/pw1xQfBznCp6Y2evajOJ6cfj8c7.jpg",
+        "cast_id": 16,
+        "character": "Editor",
+        "credit_id": "5de9c83727d9cc0017e9b002",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165358,
+        "known_for_department": "Acting",
+        "name": "غسان مطر",
+        "original_name": "Ghassan Matar",
+        "popularity": 0.319,
+        "profile_path": "/rfUoK2bSpuhZfCKUKMHdXx1bf9M.jpg",
+        "cast_id": 17,
+        "character": "Mehran",
+        "credit_id": "5de9c86011386c0016594cf5",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1162525,
+        "known_for_department": "Acting",
+        "name": "يوسف عيد",
+        "original_name": "يوسف عيد",
+        "popularity": 0.9673,
+        "profile_path": "/no3W8JMDXcQufoLrQYs2bPGNdyh.jpg",
+        "cast_id": 19,
+        "character": "",
+        "credit_id": "62b7b4a59d592c008b7cb058",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3107829,
+        "known_for_department": "Acting",
+        "name": "رضا إدريس",
+        "original_name": "رضا إدريس",
+        "popularity": 0.624,
+        "profile_path": "/6un4MDejWtRmDckQhI2IddNuTgv.jpg",
+        "cast_id": 20,
+        "character": "",
+        "credit_id": "62b7b4cc2e2b2c031eb49ddf",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 127765,
+        "known_for_department": "Acting",
+        "name": "حسن حسني",
+        "original_name": "حسن حسني",
+        "popularity": 1.1957,
+        "profile_path": "/vMG9Carh5bi18v5unk06aYvvKZw.jpg",
+        "cast_id": 21,
+        "character": "",
+        "credit_id": "62b7b4d3a61de103b568aa76",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1162795,
+        "known_for_department": "Acting",
+        "name": "رضا حامد",
+        "original_name": "Reda Hamed",
+        "popularity": 0.5957,
+        "profile_path": "/6BmqDM4VfroYw5vqSu4UaNSyCms.jpg",
+        "cast_id": 23,
+        "character": "",
+        "credit_id": "62b7b4e5956658008cdcfb15",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1534724,
+        "known_for_department": "Acting",
+        "name": "Hatem Gamil",
+        "original_name": "Hatem Gamil",
+        "popularity": 0.1772,
+        "profile_path": "/5o7BTrBwamXNNr6kQbiyLlcIcCK.jpg",
+        "cast_id": 24,
+        "character": "",
+        "credit_id": "62b7b4f0a61de103b568aa89",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1162871,
+        "known_for_department": "Acting",
+        "name": "حجاج عبدالعظيم",
+        "original_name": "حجاج عبدالعظيم",
+        "popularity": 0.7272,
+        "profile_path": "/7jCaw613wGCWGvTSJp0YDeSwVmI.jpg",
+        "cast_id": 30,
+        "character": "",
+        "credit_id": "6320d041226c56007a243a16",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 224915,
+        "known_for_department": "Acting",
+        "name": "عبدالله مشرف",
+        "original_name": "Abd Allah Meshref",
+        "popularity": 0.3733,
+        "profile_path": "/agbxF5mqQws2izKEnJz2zvaz4Rw.jpg",
+        "cast_id": 31,
+        "character": "",
+        "credit_id": "6385a6a35ed8e9007ba3b2e7",
+        "order": 20
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3022079,
+        "known_for_department": "Directing",
+        "name": "Magdy Al-Hawwary",
+        "original_name": "Magdy Al-Hawwary",
+        "popularity": 0.9342,
+        "profile_path": "/c7S6WMBUtfyvwpAWnXJnpLohbYO.jpg",
+        "credit_id": "62b7b51b3d43e0008bd2a908",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1576847,
+        "known_for_department": "Acting",
+        "name": "رامي غيط",
+        "original_name": "Ramy Gheit",
+        "popularity": 0.5729,
+        "profile_path": "/pJpTRDyl6jWtNS0Lprl9QxGYIIl.jpg",
+        "credit_id": "62b7b5353d43e0005128e83a",
+        "department": "Crew",
+        "job": "Script"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3386555,
+        "known_for_department": "Production",
+        "name": "Magdy Nour",
+        "original_name": "Magdy Nour",
+        "popularity": 0.1367,
+        "profile_path": null,
+        "credit_id": "62b7b54bcddbbc00510704b9",
+        "department": "Production",
+        "job": "Production Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1867458,
+        "known_for_department": "Sound",
+        "name": "مودي اﻹمام",
+        "original_name": "Modi El Emam",
+        "popularity": 0.2434,
+        "profile_path": "/w9RWDNHCqIUPRlNsyrZHG8biHQX.jpg",
+        "credit_id": "62b7b55f7304b50374894260",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2540507,
+        "known_for_department": "Directing",
+        "name": "شادي علي",
+        "original_name": "Shadi Ali",
+        "popularity": 0.4488,
+        "profile_path": "/oDrzkTx9LOyqL2qtXflJeE1B9fG.jpg",
+        "credit_id": "62b7b57495acf0008ae0d20b",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 127768,
+        "known_for_department": "Writing",
+        "name": "أحمد عبدالله",
+        "original_name": "Ahmed Abdallah",
+        "popularity": 0.3076,
+        "profile_path": "/3kwENbQPenJmFqE0LkXSO9GpnJN.jpg",
+        "credit_id": "5b35a44a0e0a26400d027374",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ogxrS1oGe2RpwTTAUmBhcaXvYKh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/Avs9jalQKgmradCgdoph399TnHY.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.674,
+        "height": 950,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/aTtqjO9JnR8tFOPNPdjasrQ1gyz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt6095598",
+    "wikidata_id": "Q12228852",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عمرو رجب"
+  ],
+  "biography": "ممثل مصري شارك في مسرحية \" قهوة سادة\" وشقيق الفنان محمد رجب\n\nثم شارك في مسلسل \" قضية نسب \" ومسلسل \" العار\".",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2536485,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "عمرو رجب",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3021,
+  "profile_path": "/99GzWp1N2Wu2Uurv8Q6i3A2wtrw.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "amr.ragab.716",
+    "instagram_id": "amrragab1official",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/99GzWp1N2Wu2Uurv8Q6i3A2wtrw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

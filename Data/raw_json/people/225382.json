@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد آدم"
+  ],
+  "biography": "ممثل مصري، حصل على بكالوريوس تجارة من جامعة الإسكندرية، بدايته كانت من خلال مسرح الطفل في قصر ثقافة الحرية بالإسكندرية حيث شارك في العديد من المسرحيات، قدمه الفنان (محمد صبحي) في مسرحية (إنت حر) عام ١٩٨١، ثم مسرحيات (الهمجي، المهزوز)، مما عزز من شهرته، لينتقل بعدها للعمل بالسينما، ولكن كانت نقطة إنطلاقه الحقيقية، حين قدم شخصية (القرموطي) ببرنامج (سر الأرض) عام ١٩٩٤، والتي حققت له نجاحاً كبيراً، للتوالى بعدها أعماله ما بين السينما والمسرح والتلفزيون، من أبرز أعماله (الرجل الأبيض المتوسط، معلش إحنا بنتبهدل، ربنا يخلي جمعة)، له تجربة في مجال تقديم البرامج من خلال برنامج (بني آدم شو) عام ٢٠١١.",
+  "birthday": "1958-05-15",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 225382,
+  "imdb_id": "nm1382197",
+  "known_for_department": "Acting",
+  "name": "أحمد آدم",
+  "place_of_birth": "Alexandria, Egypt",
+  "popularity": 1.2576,
+  "profile_path": "/lTA1mYQBPF42peiKKD8ArSI1sko.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1382197",
+    "tvrage_id": null,
+    "wikidata_id": "Q10948923",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lTA1mYQBPF42peiKKD8ArSI1sko.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      }
+    ]
+  }
+}

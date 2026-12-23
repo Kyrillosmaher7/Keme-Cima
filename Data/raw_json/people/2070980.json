@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "هاني شنودة"
+  ],
+  "biography": "ملحن وموزع موسيقي مصري. ولد في مدينة طنطا بمحافظة الغربية. قام بعام 1977 بتكوين فرقة المصريين، اكتشف العديد من نجوم الغناء مثل إيمان يونس (شقيقة الفنانه إسعاد يونس) ومنى عزيز و ممدوح قاسم، وكان أول من قدم الفنان محمد منير في أولى ألبوماته (علموني عنيكي)، كما إنه اكتشف الفنان عمرو دياب وجاء به من بور سعيد للقاهرة. قام بوضع الموسيقى التصويرية والألحان للعديد من الأفلام المصرية.",
+  "birthday": "1943-04-29",
+  "deathday": "2026-07-20",
+  "gender": 2,
+  "homepage": null,
+  "id": 2070980,
+  "imdb_id": "nm6345762",
+  "known_for_department": "Sound",
+  "name": "هاني شنودة",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.2023,
+  "profile_path": "/1MIp1X5JfUPcpzfbZI0hAcu0AyS.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6345762",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "hany.shenoda.5",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1MIp1X5JfUPcpzfbZI0hAcu0AyS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iuYI9x1QkLRgDFhWKYkm6xFKzeJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

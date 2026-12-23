@@ -1,0 +1,33 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Гийом де Сей"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 118675,
+  "imdb_id": "nm1168672",
+  "known_for_department": "Production",
+  "name": "Guillaume de Seille",
+  "place_of_birth": null,
+  "popularity": 0.5933,
+  "profile_path": null,
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1168672",
+    "tvrage_id": null,
+    "wikidata_id": "Q95852490",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": []
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عمر رياض",
+    "عمر محمد رياض",
+    "Omar Mohammad Reyad"
+  ],
+  "biography": "ممثل مصري. شارك بالتمثيل في مسلسل نصيبي وقسمتك ج4، ثم شارك في مسلسل (الحلم)، وهو حفيد الفنان محمود ياسين وابن الفنانيين محمد رياض ورانيا محمود ياسين.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 5217173,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "عمر رياض",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1526,
+  "profile_path": "/3GrJK40FPYL38UxnninKd2JXnkU.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "omar.m.reyad",
+    "instagram_id": "omarreyad",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3GrJK40FPYL38UxnninKd2JXnkU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 533
+      }
+    ]
+  }
+}

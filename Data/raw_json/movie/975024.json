@@ -1,0 +1,437 @@
+{
+  "adult": false,
+  "backdrop_path": "/9a1xDkLs4pTD64DcaC04XJsTz3M.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 975024,
+  "imdb_id": "tt15835132",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "الملحد",
+  "overview": "تدور الأحداث في إطار درامي، حيث يتناول العمل قضية التطرف الديني والإلحاد التي تصيب الشباب وتنتشر بينهم، وتأثير انتشار مثل هذه الظواهر على الأفراد والمجتمع.",
+  "popularity": 0.5961,
+  "poster_path": "/6SvwRRSRvObHXaDLHGDUfoR5hA5.jpg",
+  "production_companies": [
+    {
+      "id": 15203,
+      "logo_path": "/iqIpFggX40Yj7iZCeTgkcXupfrd.png",
+      "name": "Al-Sibki Film Production and Distribution",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2025-12-31",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "الملحد",
+  "video": false,
+  "vote_average": 4.0,
+  "vote_count": 2,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1186672,
+        "known_for_department": "Acting",
+        "name": "أحمد حاتم",
+        "original_name": "أحمد حاتم",
+        "popularity": 1.0045,
+        "profile_path": "/r0flzTKg5jI8JlzVqvM5m32QGkU.jpg",
+        "cast_id": 1,
+        "character": "يحيى",
+        "credit_id": "627d67c0ad59b500a6483d0d",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 213345,
+        "known_for_department": "Acting",
+        "name": "محمود حميدة",
+        "original_name": "Mahmoud Hemida",
+        "popularity": 0.623,
+        "profile_path": "/8uSJfakEstaPOBqCtn1oIzJm7VZ.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "627d67c5ad59b500654dd559",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 238568,
+        "known_for_department": "Acting",
+        "name": "حسين فهمي",
+        "original_name": "حسين فهمي",
+        "popularity": 0.9363,
+        "profile_path": "/6u4eciBbQGsq5fmTFXj7eznUQxv.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "627d67d00d11f20051aae9c5",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1843353,
+        "known_for_department": "Acting",
+        "name": "صابرين",
+        "original_name": "Sabrien",
+        "popularity": 0.4941,
+        "profile_path": "/x9BU8T80Z6se9PnE5q32HPJimhy.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "627d67ecfd4a9600a4c750b4",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1622832,
+        "known_for_department": "Acting",
+        "name": "تارا عماد",
+        "original_name": "تارا عماد",
+        "popularity": 1.4334,
+        "profile_path": "/oNS3ui8NT6VWPIDERi2igvN82Tf.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "627d67d63af929004f36902c",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226131,
+        "known_for_department": "Acting",
+        "name": "شيرين رضا",
+        "original_name": "شيرين رضا",
+        "popularity": 1.1287,
+        "profile_path": "/smzfB8fQ8M4kEA5YKpUlvIBN6tB.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "627d67e3b0cd20004fa942dc",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1605385,
+        "known_for_department": "Acting",
+        "name": "نجلاء بدر",
+        "original_name": "Naglaa Badr",
+        "popularity": 0.4841,
+        "profile_path": "/2Ke20ALk6WLyNOpqETQwBotBeId.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "627d67f9caa5080051c247bf",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2780983,
+        "known_for_department": "Acting",
+        "name": "أحمد السلكاوي",
+        "original_name": "أحمد السلكاوي",
+        "popularity": 0.4374,
+        "profile_path": "/f05OiJfArhzbL2W9hsbzVWRdsSo.jpg",
+        "cast_id": 8,
+        "character": "ابو اسحاق",
+        "credit_id": "627d67ff6d1bb2009dea6aeb",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3577377,
+        "known_for_department": "Acting",
+        "name": "هشام عاشور",
+        "original_name": "Hesham Ashour",
+        "popularity": 0.1603,
+        "profile_path": "/c49Xva947GAyhWmdcWKDuNFMiDJ.jpg",
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "661a8d0d7ecd28017c4b7449",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1032633,
+        "known_for_department": "Acting",
+        "name": "درة",
+        "original_name": "Dorra",
+        "popularity": 0.673,
+        "profile_path": "/vF4NIuKm6pKe2Sdm1L8MqntbN0z.jpg",
+        "cast_id": 16,
+        "character": "",
+        "credit_id": "6a8b91811c525510a4403e33",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1011074,
+        "known_for_department": "Acting",
+        "name": "أحمد بدير",
+        "original_name": "أحمد بدير",
+        "popularity": 0.6903,
+        "profile_path": "/czumAPB9nIYytuVEELuhnBgqc10.jpg",
+        "cast_id": 17,
+        "character": "",
+        "credit_id": "6a8b91d55997765cd3b3ea01",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2501312,
+        "known_for_department": "Acting",
+        "name": "Yasser ElZankalouni",
+        "original_name": "Yasser ElZankalouni",
+        "popularity": 0.6087,
+        "profile_path": "/8CUHAfYdn0LfgMWsNscMcVluzTu.jpg",
+        "cast_id": 18,
+        "character": "",
+        "credit_id": "6a8b920b8daac88386e22dd8",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3516047,
+        "known_for_department": "Acting",
+        "name": "عزت زين",
+        "original_name": "Ezzat Zain",
+        "popularity": 0.2337,
+        "profile_path": "/gNSDE13OC1MIi5BHA3XfYCYcI0u.jpg",
+        "cast_id": 19,
+        "character": "",
+        "credit_id": "6a8b923e11b9b9f9d9dcfb7d",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2592277,
+        "known_for_department": "Acting",
+        "name": "عيد أبو الحمد",
+        "original_name": "Eid Abu Al-Hamd",
+        "popularity": 0.2385,
+        "profile_path": "/1fgB3J9orCiU7zsq7iBL9PHA9t2.jpg",
+        "cast_id": 24,
+        "character": "",
+        "credit_id": "6a8b941446d628aa6e52f9ef",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2500818,
+        "known_for_department": "Acting",
+        "name": "عبير فاروق",
+        "original_name": "Abeer Farouq",
+        "popularity": 0.461,
+        "profile_path": "/cYjrdlWq217ELbnap6S2bY7fXRq.jpg",
+        "cast_id": 20,
+        "character": "",
+        "credit_id": "6a8b924ffbe087bc4352f966",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2447593,
+        "known_for_department": "Acting",
+        "name": "Ahmed Abdel Aziz",
+        "original_name": "Ahmed Abdel Aziz",
+        "popularity": 0.0889,
+        "profile_path": "/4lYJoP6DXl1Xn8xk2CyohaRyTu4.jpg",
+        "cast_id": 22,
+        "character": "",
+        "credit_id": "6a8b936e16a446eb67f682d2",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4718517,
+        "known_for_department": "Acting",
+        "name": "نادر جودة",
+        "original_name": "Nader Gouda",
+        "popularity": 0.3888,
+        "profile_path": "/gI1vkkt9GU2TOiP5sHFJBrMQrc6.jpg",
+        "cast_id": 21,
+        "character": "",
+        "credit_id": "6a8b926f0d24cee039c0e9bd",
+        "order": 16
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1831771,
+        "known_for_department": "Writing",
+        "name": "إبراهيم عيسى",
+        "original_name": "Ibrahim Issa",
+        "popularity": 0.821,
+        "profile_path": "/j8MYacU8pDd68fzgFoHdaWTxDjr.jpg",
+        "credit_id": "627d68135aadc41362e44b3b",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2613122,
+        "known_for_department": "Directing",
+        "name": "محمد جمال العدل",
+        "original_name": "Mohamed Gamal Al Adl",
+        "popularity": 0.3959,
+        "profile_path": "/v1NprlkyWEedbCZJzG8lUZQlXSY.jpg",
+        "credit_id": "627d6853dfe31d0050725595",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1863343,
+        "known_for_department": "Sound",
+        "name": "راجح داوود",
+        "original_name": "Rageh Daoud",
+        "popularity": 0.1927,
+        "profile_path": "/2awBUCn3cKhBughlKLV2N0067Kv.jpg",
+        "credit_id": "661a8d245ff34e017c598392",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2124041,
+        "known_for_department": "Production",
+        "name": "أحمد السبكي",
+        "original_name": "أحمد السبكي",
+        "popularity": 0.2492,
+        "profile_path": "/zzgHhqeDI9K2KyAUhXNitHqVFvv.jpg",
+        "credit_id": "661a8d2e69eb900163b7d781",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3071178,
+        "known_for_department": "Camera",
+        "name": "نزار شاكر",
+        "original_name": "Nezar Shaker",
+        "popularity": 0.1204,
+        "profile_path": "/f2EellxmchUO1e8RoPkoPwq1wbh.jpg",
+        "credit_id": "661a8d6c976a23017b29a268",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 810,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9a1xDkLs4pTD64DcaC04XJsTz3M.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1440
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/6SvwRRSRvObHXaDLHGDUfoR5hA5.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 838,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/t6rq0QgfVUhWNwaJ0Wa0CaQxfeO.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 559
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1186,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/oiIP4jombY8bHjtPbi4SbnCpCKA.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 791
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/8IW3J7dB3ap1HwKaaXRkhQToiE9.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/uR2E0StKbzoiPSLfQlTdxIBUhXK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt15835132",
+    "wikidata_id": "Q128832655",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

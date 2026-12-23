@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد حفظي"
+  ],
+  "biography": "سيناريست ومنتج. درس الهندسة في لندن (جامعة برنيل) وبعد ذلك عاد إلى مصر ليبدأ عمله ككاتب سيناريو. وبعد سنتين بدأ يستخدم مهاراته العملية وساهم في شركات موسيقى و إدارة مواهب. لم تمر سنتين حتى أصبح يمتلك شركته الخاصة لإنتاج الأفلام (فيلم كلينيك) ومشارك في شركة إنتاج تليفزيوني (ميديا كلينيك).",
+  "birthday": "1975-03-13",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1115945,
+  "imdb_id": "nm1650324",
+  "known_for_department": "Production",
+  "name": "محمد حفظي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2682,
+  "profile_path": "/lHIeWkPanABjWpE7dXHMWCx6gQJ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1650324",
+    "tvrage_id": null,
+    "wikidata_id": "Q12240415",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 770,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lHIeWkPanABjWpE7dXHMWCx6gQJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 513
+      }
+    ]
+  }
+}

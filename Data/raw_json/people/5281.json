@@ -1,0 +1,114 @@
+{
+  "adult": false,
+  "also_known_as": [
+    " Shelton Jackson Lee"
+  ],
+  "biography": "",
+  "birthday": "1957-03-20",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 5281,
+  "imdb_id": "nm0000490",
+  "known_for_department": "Directing",
+  "name": "سبايك لي",
+  "place_of_birth": "Atlanta, Georgia, USA",
+  "popularity": 2.1995,
+  "profile_path": "/2KOHXgk2uoRXl6u7V9xpAIo3uay.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/06pjs",
+    "freebase_id": "/en/spike_lee",
+    "imdb_id": "nm0000490",
+    "tvrage_id": 59618,
+    "wikidata_id": "Q51566",
+    "facebook_id": null,
+    "instagram_id": "officialspikelee",
+    "tiktok_id": null,
+    "twitter_id": "SpikeLee",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2KOHXgk2uoRXl6u7V9xpAIo3uay.jpg",
+        "vote_average": 5.25,
+        "vote_count": 12,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1119,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nDSbZJvELEI6Pp2wuDfecQQkfu6.jpg",
+        "vote_average": 3.954,
+        "vote_count": 11,
+        "width": 746
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 563,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zORv9h8KeIPbADulq682DQuVKx0.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 375
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zTsaE7GrLnOV62NmSrr6hll1G5Y.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 666
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1489,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yhGXJwZZhfHtB8tLIv4dd2Iz8I6.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 992
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 809,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yVBmRhvqlvHOC43GDgQJ4aBmiaV.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 540
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 563,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/q25YFuuVlL2T7tyjgmwzS8PCS3O.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 375
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/k0fFQSz4Dwu04OijkGrHiGjIHrD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 800
+      }
+    ]
+  }
+}

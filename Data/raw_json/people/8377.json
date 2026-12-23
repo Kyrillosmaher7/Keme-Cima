@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1954-02-05",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 8377,
+  "imdb_id": "nm0553498",
+  "known_for_department": "Sound",
+  "name": "Cliff Martinez",
+  "place_of_birth": "The Bronx, New York, USA",
+  "popularity": 0.4893,
+  "profile_path": "/enudxtWAhqpSwdlfmKY5fLJ1Tod.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0553498",
+    "tvrage_id": null,
+    "wikidata_id": "Q455964",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 2086,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/enudxtWAhqpSwdlfmKY5fLJ1Tod.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1390
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1521,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/osOVzesGvLSx6LiJpui6BuseZQQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1014
+      }
+    ]
+  }
+}

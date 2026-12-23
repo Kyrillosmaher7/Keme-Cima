@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "حمادة هلال"
+  ],
+  "biography": "مغني وممثل مصري، ولد في محافظة الشرقية، ثم انتقل للعيش في القاهرة، اضطرته ظروفه الصعبة إلى النزول إلى سوق العمل بسن مبكرة فعمل بالنجارة وفي المقاهي ودهّان وهو لم يكمل الخامسة من عمره، ثم لاحظ أقاربه جمال صوته فبدأ الغناء بالأفراح والموالد، واستمر بهذا العمل منفردًا ويساعده شقيقه إلى أن تعرف على حسن اش اش الذي دعمه كثيرًا وعرفه على حميد الشاعري الذي كان له الفضل في ظهور هلال على الساحة الغنائية، فظهر حمادة بألبومات كوكتيل مع عدد من المطربين حتى صدور أول ألبوم له في 1996، وكان عمره لا يتجاوز السابعة عشرة، كما اشترك في عدد كبير من الأفلام السينمائية والبرامج المسلسلات التلفزيونية و الإذاعية.",
+  "birthday": "1980-03-20",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1164347,
+  "imdb_id": "nm3990936",
+  "known_for_department": "Acting",
+  "name": "حمادة هلال",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5437,
+  "profile_path": "/pEwABSe6VolFmDvilkTuRlJM4Jo.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/027w35z",
+    "freebase_id": null,
+    "imdb_id": "nm3990936",
+    "tvrage_id": null,
+    "wikidata_id": "Q8721413",
+    "facebook_id": "HamadaHelal",
+    "instagram_id": "hamadahelaleg",
+    "tiktok_id": "hamadahelal",
+    "twitter_id": "hamadahelal",
+    "youtube_id": "hamadahelalofficial"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pEwABSe6VolFmDvilkTuRlJM4Jo.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 667
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/s0buZ8wB6lJdMSDLMyphYWpdwpP.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      }
+    ]
+  }
+}

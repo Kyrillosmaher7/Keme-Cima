@@ -1,0 +1,142 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 10749,
+      "name": "رومنسية"
+    }
+  ],
+  "homepage": "",
+  "id": 1287217,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "باقة زهور",
+  "overview": "",
+  "popularity": 0.9394,
+  "poster_path": "/4Dli5p3rdufMjo6nwnpX33Ri3E4.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2009-06-23",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "باقة زهور",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260383,
+        "known_for_department": "Acting",
+        "name": "Omar Khorsheid",
+        "original_name": "Omar Khorsheid",
+        "popularity": 0.4706,
+        "profile_path": null,
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "663bb2645ac8a8ab1eecb90e",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4701628,
+        "known_for_department": "Acting",
+        "name": "Mostafa Hamad",
+        "original_name": "Mostafa Hamad",
+        "popularity": 0.1842,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "663bb26d7e49dbb735d7f033",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4701630,
+        "known_for_department": "Acting",
+        "name": "Angela",
+        "original_name": "Angela",
+        "popularity": 0.1878,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "663bb2765ac8a8ab1eecb91a",
+        "order": 2
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260362,
+        "known_for_department": "Writing",
+        "name": "إحسان عبدالقدوس",
+        "original_name": "Ihsan Abdel Quddous",
+        "popularity": 0.7441,
+        "profile_path": "/2CFNr7EPYBUzS0pPpT4A7SamVw0.jpg",
+        "credit_id": "663bb2889a2e190decbd867a",
+        "department": "Writing",
+        "job": "Novel"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4701633,
+        "known_for_department": "Directing",
+        "name": "Mohamed El Mazen",
+        "original_name": "Mohamed El Mazen",
+        "popularity": 0.3154,
+        "profile_path": null,
+        "credit_id": "663bb297d024c29da5d7e4c4",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2880,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4Dli5p3rdufMjo6nwnpX33Ri3E4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

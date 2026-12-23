@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 0,
+  "homepage": null,
+  "id": 1897250,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "Mahmoud Lotfy",
+  "place_of_birth": null,
+  "popularity": 0.2288,
+  "profile_path": "/ruy6SVtZeMmzYAdXgpiFbzMPTqd.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1397,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ruy6SVtZeMmzYAdXgpiFbzMPTqd.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 931
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 916,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hGWNslWeXKEt6UNueJpHL6KDtBg.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 611
+      }
+    ]
+  }
+}

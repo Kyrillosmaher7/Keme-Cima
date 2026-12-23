@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "A.B. Shawky",
+    "أبو بكر شوقى"
+  ],
+  "biography": "صانع أفلام مصري نمساوي، درس الاقتصاد والعلوم السياسية في القاهرة، التحق بالمعهد العالي للسينما، عرف بعمله في الأفلام الوثائقية القصيرة، ومنها: فيلم (The Road to Atalia) عام 2010، وفيلم (Martyr Friday) عام 2011، وفيلم (Things I Heard on Wednesdays) عام 2012، اشتهر بعمله في فيلم (يوم الدين) عام 2018، والذي عرض في الكثير من المهرجانات حول العالم، وكان قد أسس شركة \"DESERT HIGHWAY PICTURES\" وهي شركة إنتاج أسسها مع شريكته وزوجته (دينا إمام) عام 2014.",
+  "birthday": "1985-11-06",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://www.abshawky.com",
+  "id": 2020127,
+  "imdb_id": "nm3821378",
+  "known_for_department": "Directing",
+  "name": "أبو بكر شوقي",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.3307,
+  "profile_path": "/4YYjD17aqCPIDIHiXfTBAo1YWmH.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3821378",
+    "tvrage_id": null,
+    "wikidata_id": "Q52083815",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4YYjD17aqCPIDIHiXfTBAo1YWmH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

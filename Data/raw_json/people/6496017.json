@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سامح مجدى"
+  ],
+  "biography": "مؤلف اغانى وملحن",
+  "birthday": "1987-07-07",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 6496017,
+  "imdb_id": "nm15383432",
+  "known_for_department": "Writing",
+  "name": "سامح الكومى",
+  "place_of_birth": "Egypt",
+  "popularity": 0.211,
+  "profile_path": "/fgK2LTvh00f8lJrMUBirpXEEQTY.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm15383432",
+    "tvrage_id": null,
+    "wikidata_id": "Q141532253",
+    "facebook_id": "sameh.alkomi",
+    "instagram_id": null,
+    "tiktok_id": "samehelkomi",
+    "twitter_id": null,
+    "youtube_id": "@SamehElkomi"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1611,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fgK2LTvh00f8lJrMUBirpXEEQTY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1074
+      }
+    ]
+  }
+}

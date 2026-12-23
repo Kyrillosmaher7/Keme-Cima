@@ -1,0 +1,62 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "ممثلة وعارضة لبنانية، بدأت مسيرتها في مجال التمثيل منذ أن كانت في السادسة من عمرها، كما عملت عارضة منذ سن الخامسة عشر وشاركت في العمل في عدد كبير من الإعلانات، ثم نالت فرصة كبيرة من مشاركتها من خلال المسلسل التليفزيوني القصير (Carlos)، كما شاركت في الدراما التليفزيونية المصرية من خلال مسلسل (امبراطورية مين؟).",
+  "birthday": "1987-08-07",
+  "deathday": null,
+  "gender": 1,
+  "homepage": "https://www.razanejammal.com/",
+  "id": 1075789,
+  "imdb_id": "nm3943919",
+  "known_for_department": "Acting",
+  "name": "رزان جمال",
+  "place_of_birth": "Beirut, Lebanon",
+  "popularity": 1.342,
+  "profile_path": "/nFFZGLhGera8UHImoKNMU63tSDP.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0nd8vnb",
+    "freebase_id": null,
+    "imdb_id": "nm3943919",
+    "tvrage_id": null,
+    "wikidata_id": "Q17581466",
+    "facebook_id": "RazaneJammal",
+    "instagram_id": "razanejammal",
+    "tiktok_id": "razanejammal",
+    "twitter_id": "Razanejammal",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nFFZGLhGera8UHImoKNMU63tSDP.jpg",
+        "vote_average": 10.0,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dynnO5LN3D6NJATJQwrGxYNlvSx.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2lwyp3YE6v6ry7S0DcYCLqm7pDw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      }
+    ]
+  }
+}

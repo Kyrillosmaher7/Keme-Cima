@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Sebastian Brichler",
+    "Sébastien Birchler"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1031991,
+  "imdb_id": "nm1021197",
+  "known_for_department": "Art",
+  "name": "Sébastian Birchler",
+  "place_of_birth": null,
+  "popularity": 0.3232,
+  "profile_path": "/bAf1JJoM4RVLkUwYkIweqPuKPIQ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1021197",
+    "tvrage_id": null,
+    "wikidata_id": "Q55599974",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 540,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bAf1JJoM4RVLkUwYkIweqPuKPIQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 360
+      }
+    ]
+  }
+}

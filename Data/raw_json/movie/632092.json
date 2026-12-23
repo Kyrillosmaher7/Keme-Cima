@@ -1,0 +1,131 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 632092,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "على واحدة ونص",
+  "overview": "دورالأحداث حول الفتاة حورية (سما المصري) التي يحاول زوج خالتها (فايق عزب) الاعتداء عليها ، فتضطر للهرب من المنزل ، وتلجأ إلى صديقتها التي تساعدها في الالتحاق بإحدى الجرائد ، وتعمل كصحافية تحت إشراف الصحافي أكرم شاكر (رضا إدريس) ، الذي يحاول إجبارها على ممارسة الرذيلة بمساعدة رئيس التحرير (مروان) فترفض ، ولكن (أكرم) يخبرها أن توقيعها على عقد العمل في الجريدة الوهمية ما هو إلا توقيع على عقد زواج عرفي منه ، فتجد نفسها مضطرة للعمل كراقصة في ملهى ليلي ، ومع توالي الأحداث تكتشف (حورية) عصابة كبيرة لتهريب الآثار ، تحاول المساعدة في إلقاء القبض عليها .",
+  "popularity": 0.4779,
+  "poster_path": "/t65Fqpe9plVpHf0Q7l1r1V8ir3w.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2012-03-14",
+  "revenue": 0,
+  "runtime": 80,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "على واحدة ونص",
+  "video": false,
+  "vote_average": 4.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2413523,
+        "known_for_department": "Acting",
+        "name": "Badriya Tolba",
+        "original_name": "Badriya Tolba",
+        "popularity": 0.2194,
+        "profile_path": null,
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "5d81dcd6869e7500150ba303",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2413524,
+        "known_for_department": "Acting",
+        "name": "سما المصري",
+        "original_name": "سما المصري",
+        "popularity": 0.2953,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "5d81dce7f6787a002e9da55d",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164726,
+        "known_for_department": "Acting",
+        "name": "محسن منصور",
+        "original_name": "محسن منصور",
+        "popularity": 0.822,
+        "profile_path": "/rjixT1y8JtRJHfp4i9bUIN5SPKy.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "5d81dd06cabfe4002c8a77e6",
+        "order": 2
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2413525,
+        "known_for_department": "Directing",
+        "name": "Gomaa Badran",
+        "original_name": "Gomaa Badran",
+        "popularity": 0.2544,
+        "profile_path": null,
+        "credit_id": "5d81dd31cabfe4002c8a7818",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 751,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/t65Fqpe9plVpHf0Q7l1r1V8ir3w.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

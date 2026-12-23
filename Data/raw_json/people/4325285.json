@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمود عبدالتواب"
+  ],
+  "biography": "مخرج مصري، عمل مخرجا مساعدا في عدد من الأعمال الفنية، ومنها: مسلسل جبل الحلال عام 2014، وفيلم ولاد رزق 2: عودة أسود الأرض عام 2019، وشارك بالتمثيل في فيلم مولانا عام 2017.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4325285,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "محمود عبدالتواب",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1841,
+  "profile_path": "/5iojWKEEQ1SQLC9kZ8e0sqi78Lw.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mahmoud.abdeltawab.16",
+    "instagram_id": "mahmoudtouba_",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5iojWKEEQ1SQLC9kZ8e0sqi78Lw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

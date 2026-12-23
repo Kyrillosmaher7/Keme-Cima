@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "مرقس عادل",
+    "Morcos Adel"
+  ],
+  "biography": "مخرج مصري تخرج من كلية الصيدلة، جامعة القاهرة، وبدأ مسيرته الفنية عام 2010 بإخراج العديد من الإعلانات، ثم أتجه لإخراج الأفلام مثل فيلم (بث مباشر) بطولة سامح حسين عام 2017 و الدراما مثل حواديت الشانزلزيه.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": "http://morcousadel.com",
+  "id": 2458219,
+  "imdb_id": "nm11096903",
+  "known_for_department": "Directing",
+  "name": "مرقس عادل",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3723,
+  "profile_path": "/2gEMnzve0mI3jr5K1ZklOrX3L7l.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm11096903",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "morcous.adel",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 640,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2gEMnzve0mI3jr5K1ZklOrX3L7l.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 427
+      }
+    ]
+  }
+}

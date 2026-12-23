@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "رشيدة عبد السلام"
+  ],
+  "biography": "مونتيرة مصرية راحلة، بدأت مشوارها الفني بالمشاركة والتمثيل في بعض الأعمال الفنية، لكنها لم تكمل في مجال التمثيل ولجأت إلى المونتاج، لتنطلق بعدها وتشارك في العديد من الأعمال الفنية مع كوكبة من كبار المخرجين مثل المخرج المصري الراحل (يوسف شاهين)، ومن أبرز أفلامها (ابن حميدو، بين القصرين، معبودة الجماهير).",
+  "birthday": "1932-06-18",
+  "deathday": "2008-10-06",
+  "gender": 1,
+  "homepage": null,
+  "id": 1300034,
+  "imdb_id": "nm0008099",
+  "known_for_department": "Editing",
+  "name": "رشيدة عبدالسلام",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2191,
+  "profile_path": "/g4kKI6ghZXQEYlfcffZducf9SPr.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0008099",
+    "tvrage_id": null,
+    "wikidata_id": "Q84801560",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/g4kKI6ghZXQEYlfcffZducf9SPr.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 506,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4zwSbQ4u9AcI7S6o4ZvI3Dk4ABx.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 337
+      }
+    ]
+  }
+}

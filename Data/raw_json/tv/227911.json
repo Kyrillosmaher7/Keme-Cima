@@ -1,0 +1,299 @@
+{
+  "adult": false,
+  "backdrop_path": "/9QaLzFoYjgpWbKc9XUPKRh8BmHz.jpg",
+  "created_by": [],
+  "episode_run_time": [],
+  "first_air_date": "2018-04-03",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 227911,
+  "in_production": true,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2025-12-08",
+  "last_episode_to_air": {
+    "id": 6471258,
+    "name": "الحلقة 19",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2025-12-08",
+    "episode_number": 19,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 3,
+    "show_id": 227911,
+    "still_path": "/2d9C9Mgbe3HUk4JHlQ0x8oJYVOv.jpg"
+  },
+  "name": "أفراح إبليس",
+  "next_episode_to_air": null,
+  "networks": [],
+  "number_of_episodes": 92,
+  "number_of_seasons": 3,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "أفراح إبليس",
+  "overview": "تدور أحداث المسلسل حول (همام) رجل الأعمال الصعيدي، وزوجته (جملات) التي تجلب خادمة بغرض العطف عليها، إلا أن (همام) يقع في حب هذه الخادمة، وعلى جانب آخر يحاول الاتصال بشخصيات ذات نفوذ من أجل السيطرة على تجارة الحديد.",
+  "popularity": 3.4276,
+  "poster_path": "/gmy2VzlI9KzmNg3m5ie2MjEC8Wb.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2018-04-03",
+      "episode_count": 32,
+      "id": 386821,
+      "name": "الموسم 1",
+      "overview": "تدور أحداث المسلسل حول همام رجل الأعمال الصعيدي، الذي يقع فى غرام الخادمة دهب بعدما أحضرتها زوجته كمالات لتعطف عليها، وفي نفس الوقت يحاول السيطرة على تجارة الحديد من خلال علاقاته بشخصيات مهمة في القاهرة، فهل سينجح؟",
+      "poster_path": null,
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2019-06-01",
+      "episode_count": 30,
+      "id": 343783,
+      "name": "الموسم 2",
+      "overview": "توظف زوجة رجل أعمال صعيدي مدبرة منزل، ولكن سرعان ما تخرج الأمور عن السيطرة حين يقع زوجها في حب الموظفة الجديدة.",
+      "poster_path": null,
+      "season_number": 2,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2025-08-04",
+      "episode_count": 30,
+      "id": 468248,
+      "name": "الموسم 3",
+      "overview": "يعود همام لتجارة السلاح بعد أن خسر ثروته في الحريق الذي كاد أن يودي بحياته. يكتشف زين أسرارا صادمة عن جابر. أما عابد، فيسعى للانتقام من نعمان بأي وسيلة.",
+      "poster_path": null,
+      "season_number": 3,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Returning Series",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1724956,
+        "known_for_department": "Acting",
+        "name": "جمال سليمان",
+        "original_name": "جمال سليمان",
+        "popularity": 0.9692,
+        "profile_path": "/lc7zKY4FrYR652UkIuZTYXqesMG.jpg",
+        "character": "",
+        "credit_id": "647cdc04e323f3014817418a",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2502186,
+        "known_for_department": "Acting",
+        "name": "هنادي مهنا",
+        "original_name": "Hanady Mhana",
+        "popularity": 0.4345,
+        "profile_path": "/42bF9WJX77hPFCkj4GS35YwHggu.jpg",
+        "character": "",
+        "credit_id": "6a3df12b67729fc0c44e8829",
+        "order": 6
+      }
+    ],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9QaLzFoYjgpWbKc9XUPKRh8BmHz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9N184srjPkfnJ601SEvMsTOLjlf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/biNZBNju1ogTt7v8dQOZJSGKwS3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wWLawF2TdNGyAUactu7RiViDfBl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cdBAK7qYfgMV0vgiH2BgqLymzQC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mOwRpUZ2mnmXHJXvFnd8r2q2wIV.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fkvGQbVFFqF1II2WEKcb647Sg0u.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1kaFftcOAEiE8PTCRvchYiYN9cH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ajks6rtl8f8ogNHR4zUpARhsYxN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bi3T3ZMjpJChB0kwczB2s16hfJY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/evNqCPv2iQGMdvpDAINWPs20Skv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1350,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4i5HnoMrg6jVBCLjkjZ0ctkluwy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 900
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1350,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/k8JhKcr7wd9SkPCyK5giv3TL7i9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 900
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/gmy2VzlI9KzmNg3m5ie2MjEC8Wb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/aDPBeJxsj7TIwSaj7h82vl28WNV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

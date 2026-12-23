@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد طه"
+  ],
+  "biography": "ممثل مصري، اشتهر بعمله في فيلم (القرد بيتكلم) عام 2017، ومن بين اعماله: فيلم (خطة بديلة) عام 2015، ومسلسل (الأب الروحي) عام 2017، وغيرها من الاعمال.\n\nوهو أيضا مغني، وله بعض التجارب الغنائية كأغاني وفيديو كليبات، أبرزها أغنية \"سهر الليالي\"، واشتهر باسم \"طه\".",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2501282,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد طه",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1853,
+  "profile_path": "/9hdM140HBA5ucfRlF5a2HvyS0mM.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9hdM140HBA5ucfRlF5a2HvyS0mM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Hani Ramzi",
+    "هاني رمزى",
+    "هاني رمزي",
+    "هاني عادل رمزي حنا"
+  ],
+  "biography": "ممثل مصري، ولد عام 1964، تخرج من كلية التجارة وحصل على درجة البكالوريوس، ثم التحق بالمعهد العالي للفنون المسرحية وتخرج منه في عام 1991، عمل مع الفنان المسرحي محمد صبحي في فرقته وقدم معه مسرحيات (تخاريف) و (وجهة نظر). إتجه هاني رمزي للسينما في أواخر التسعينيات وقدم عدة أدوار مساعدة في أفلام (صعيدي في الجامعة الأمريكية وناصر 56 و الحب الأول)، ومنذ عام 2001 بدأ هاني رمزي الحصول على أدوار البطولة في السينما والتليفزيون، من أشهر أفلامه: (جواز بقرار جمهوري، غبي منه فيه، عايز حقي).",
+  "birthday": "1964-10-26",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 236344,
+  "imdb_id": "nm1649909",
+  "known_for_department": "Acting",
+  "name": "هاني رمزي",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.7736,
+  "profile_path": "/r0RMbUmnBuRbwLLFat60eBFq4B4.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1649909",
+    "tvrage_id": null,
+    "wikidata_id": "Q12249717",
+    "facebook_id": "egyfilm.Hany.Ramzy",
+    "instagram_id": "hanyramzy",
+    "tiktok_id": null,
+    "twitter_id": "HanyRamzy",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/r0RMbUmnBuRbwLLFat60eBFq4B4.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      }
+    ]
+  }
+}

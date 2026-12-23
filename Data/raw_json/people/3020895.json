@@ -1,0 +1,75 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Esam Al Saqqa",
+    "Essam Al Saqqa"
+  ],
+  "biography": "ممثل ، مونتير مصري ولد 26 ديسمبر 1983 في مدينة القاهرة ، شارك في العديد من المسلسلات بدأ مشواره الفني عام 2009 عمل مساعد مونتير في فيلم ولاد العم (فيلم) ، الديلر (فيلم) ، بلبل حيران ثم شارك الفنان أحمد السقا في فيلم الجزيرة (فيلم) الذي قدم من خلاله دور مذيع ، في موسم رمضان 2015 شارك مره اخري الفنان أحمد السقا في مسلسل ذهاب وعودة",
+  "birthday": "1983-12-26",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3020895,
+  "imdb_id": "nm11506534",
+  "known_for_department": "Acting",
+  "name": "عصام السقا",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.7364,
+  "profile_path": "/rd2XDEe7ti42thwL17Xrb8Fw3pp.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm11506534",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "essam.elsakka.353",
+    "instagram_id": "essamelsakkaa",
+    "tiktok_id": null,
+    "twitter_id": "essamsakka",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rd2XDEe7ti42thwL17Xrb8Fw3pp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/d7YlwfPUYRAoatsYe58sDC4LYck.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sQDnsu39LBytaBBXJTrh1Cs5nTe.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4OQuasctoefmmUcemOktrEIG4UO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

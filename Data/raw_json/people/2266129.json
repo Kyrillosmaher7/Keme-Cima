@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Somaya Reda",
+    "سمية رضا"
+  ],
+  "biography": "",
+  "birthday": "1988-10-11",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2266129,
+  "imdb_id": "nm10266988",
+  "known_for_department": "Acting",
+  "name": "سمية رضا",
+  "place_of_birth": "Saudi Arabia",
+  "popularity": 0.2026,
+  "profile_path": "/y9gKgYneUz08sju6vU3HzLIiKMA.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm10266988",
+    "tvrage_id": null,
+    "wikidata_id": "Q116989843",
+    "facebook_id": null,
+    "instagram_id": "sumayarida",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.671,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/y9gKgYneUz08sju6vU3HzLIiKMA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 302
+      }
+    ]
+  }
+}

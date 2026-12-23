@@ -1,0 +1,148 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "created_by": [],
+  "episode_run_time": [],
+  "first_air_date": "2009-08-22",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 118849,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2009-08-22",
+  "last_episode_to_air": {
+    "id": 2733364,
+    "name": "الحلقة 1",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2009-08-22",
+    "episode_number": 1,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 1,
+    "show_id": 118849,
+    "still_path": null
+  },
+  "name": "قانون المراغي",
+  "next_episode_to_air": null,
+  "networks": [],
+  "number_of_episodes": 30,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "قانون المراغي",
+  "overview": "",
+  "popularity": 3.2638,
+  "poster_path": null,
+  "production_companies": [],
+  "production_countries": [],
+  "seasons": [
+    {
+      "air_date": "2009-08-22",
+      "episode_count": 30,
+      "id": 181669,
+      "name": "الموسم 1",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 230708,
+        "known_for_department": "Acting",
+        "name": "خالد الصاوي",
+        "original_name": "خالد الصاوي",
+        "popularity": 0.9779,
+        "profile_path": "/t4Z5PVsbFgN6RsN1bksjDwZlkhc.jpg",
+        "character": "",
+        "credit_id": "602ae056d6d64d0042c7802c",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226081,
+        "known_for_department": "Acting",
+        "name": "غادة عبدالرازق",
+        "original_name": "Ghada Abdel Razek",
+        "popularity": 1.6095,
+        "profile_path": "/57KpAr5jKo8updReZSqig12LycM.jpg",
+        "character": "",
+        "credit_id": "602ae060c04429003dd9bd90",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 225381,
+        "known_for_department": "Acting",
+        "name": "ميمي جمال",
+        "original_name": "Mimi Gamal",
+        "popularity": 0.8332,
+        "profile_path": "/rNq9dKyqhojF0K4xPRzBjihRmSU.jpg",
+        "character": "",
+        "credit_id": "602ae094e295b4003ed31ac1",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140836,
+        "known_for_department": "Acting",
+        "name": "سامي العدل",
+        "original_name": "Samy ElAdl",
+        "popularity": 0.7126,
+        "profile_path": "/3a866qPfEYhTa4ragVkg1lYnA5e.jpg",
+        "character": "",
+        "credit_id": "602ae09c90dde0003ed125e9",
+        "order": 3
+      }
+    ],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

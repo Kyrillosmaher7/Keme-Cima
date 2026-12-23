@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "رياض الخولي"
+  ],
+  "biography": "ممثل مصري، من مواليد 29 يناير عام 1953، وتخرج في معهد العالي للفنون المسرحية، قسم تمثيل وإخراج في عام 1976. وتزوج من الفنانة راوية سعيد. ​وكان مديراً للمسرح الكوميدى من عام 2001 -2007. ومن أشهر أعماله، فيلم طيور الظلام في عام 1995، ومسلسل حدائق الشيطان في عام 2006، ومسلسل صاحب السعادة في عام 2014، ومسلسل الفتوة في عام 2020، ومسلسل الاختيار 2: رجال الظل في عام 2021.",
+  "birthday": "1953-01-29",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2309937,
+  "imdb_id": "nm1727198",
+  "known_for_department": "Acting",
+  "name": "رياض الخولي",
+  "place_of_birth": "Egypt",
+  "popularity": 1.2442,
+  "profile_path": "/wLxEujKCEvcACU1Vsc2Wa1vPC3Q.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1727198",
+    "tvrage_id": null,
+    "wikidata_id": "Q12214000",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wLxEujKCEvcACU1Vsc2Wa1vPC3Q.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      }
+    ]
+  }
+}

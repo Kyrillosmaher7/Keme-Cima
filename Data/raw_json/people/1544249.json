@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "منذر رياحنة"
+  ],
+  "biography": "ممثل أردني. بدأ التمثيل خلال فترة دراسته في جامعة اليرموك، حيث كان يدرس اﻹخراج المسرحي والتلفزيوني. تخرج من الجامعة في عام 2004، وبعدها عمل في العديد من الأعمال التلفزيونية، منها (آخر الفرسان، خالد بن الوليد، الاجتياح). شارك كذلك في الدراما المصرية من خلال مسلسلات (خطوط حمراء، العقرب)، كما مثل في السينما من خلال أفلام (مملكة النمل، المصلحة)، لكنه نال البطولة السينمائية لأول مرة في مصر من خلال فيلم (جرسونيرة).",
+  "birthday": "1979-04-08",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1544249,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "منذر رياحنة",
+  "place_of_birth": "Amman, Jordan",
+  "popularity": 0.4393,
+  "profile_path": "/gFcuGTwyqcGegvm7UGiqmty7kIc.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "montherryahnah",
+    "instagram_id": "montherrayahnah",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gFcuGTwyqcGegvm7UGiqmty7kIc.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/q1xmfR17m3MdYXcoD1kIkW6Nx2Z.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 300
+      }
+    ]
+  }
+}

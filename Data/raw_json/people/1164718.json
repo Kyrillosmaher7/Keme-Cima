@@ -1,0 +1,77 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "مادلين طبر",
+    "Madlen Tabar",
+    "Taber Madlin",
+    "Madeleine Tabar"
+  ],
+  "biography": "ممثلة لبنانية، ولدت في العاصمة اللبنانية بيروت، وتخرجت من كلية الإعلام عام 1982 وعملت بعدها كصحفية في مجلة الشبكة اللبنانية ومذيعة تليفزيونية، ثم بدأت مسيرتها التمثيلية من خلال السينما حيث شاركت بالعديد من الأفلام في أوائل التسعينيات من أبرزها فيلم (كفرون) الذي شاركت بطولته مع الفنان السوري دريد لحام، لتسافر بعدها إلى مصر، حيث شاركت في عشرات الأعمال ما بين السينما والتلفزيون، من أبرز أعمالها (الطريق إلى إيلات، وجه القمر، ريش نعام).",
+  "birthday": "1956-02-26",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1164718,
+  "imdb_id": "nm1760564",
+  "known_for_department": "Acting",
+  "name": "مادلين طبر",
+  "place_of_birth": "Beirut, Lebanon",
+  "popularity": 0.5926,
+  "profile_path": "/yE9kasjptvwYMZ3iXu3jhNBPdHr.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0gv2h0t",
+    "freebase_id": null,
+    "imdb_id": "nm1760564",
+    "tvrage_id": null,
+    "wikidata_id": "Q12238168",
+    "facebook_id": "madline.tabar1",
+    "instagram_id": "madlen_tabar",
+    "tiktok_id": null,
+    "twitter_id": "madlinetabar",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yE9kasjptvwYMZ3iXu3jhNBPdHr.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3ADkX3PL3xZc7klMiexEF2HPtwn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nQPDhHeh3X3al6i9TucTrFcYm9W.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rAcA8V53A7PGsE4GBV6MeC6hi10.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      }
+    ]
+  }
+}

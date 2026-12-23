@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد كرارة",
+    "أحمد كراره",
+    "احمد كرارة",
+    "احمد كراره"
+  ],
+  "biography": "أحمد كرارة ممثل شاب ينتمي إلى عائلة فنية عريقة فهو الحفيد المباشر للفنان محمود شكوكو، كانت بدايته الفنية من خلال المسلسل اللبناني فرصة ثانية عام 2014، ثم شارك في الفيلم السينمائي نعمة عام 2016، وتوالت عليه الأعمال الفنية، من ضمنها كلبش 2 ، وجمال الحريم",
+  "birthday": "1975-07-20",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2049299,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد كرارة",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1972,
+  "profile_path": "/57kbu9xtmIX2ALxv8g64uguMQQP.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ahmed.karara",
+    "instagram_id": "ahmedkarara",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/57kbu9xtmIX2ALxv8g64uguMQQP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

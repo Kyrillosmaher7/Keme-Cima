@@ -1,0 +1,62 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "مثل مصري ولد عام 1973. شارك في أكثر من 40 عمل مختلف معظمها أدوار الرجل الشرير حيث أتقنها للغاية. في عام 2000 شارك في مسلسل رجل طموح أمام خالد النبوي وبعدها شارك في فيلم ابن عز أمام علاء ولي الدين. كان دوره عام 2004 في فيلم تيتو أمام أحمد السقا يعد من أشهر أدواره السينمائية التي تركت بصمة في عقل الجمهور. تنقل بين الأعمال التليفزيونية والسينمائية وفي عام 2013 شارك في فيلم القشاش.",
+  "birthday": "1973-03-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1164726,
+  "imdb_id": "nm5032501",
+  "known_for_department": "Acting",
+  "name": "محسن منصور",
+  "place_of_birth": "مصر",
+  "popularity": 0.822,
+  "profile_path": "/rjixT1y8JtRJHfp4i9bUIN5SPKy.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm5032501",
+    "tvrage_id": null,
+    "wikidata_id": "Q12239365",
+    "facebook_id": "mohsen.mansour.off",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rjixT1y8JtRJHfp4i9bUIN5SPKy.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/z0PVihAZ1WAQwCctMYF77W8Lz0w.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 513,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jOkpuNMXgbnb2IwAB1zgUpHiTwm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 342
+      }
+    ]
+  }
+}

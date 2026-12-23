@@ -1,0 +1,161 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [],
+  "homepage": "",
+  "id": 1085059,
+  "imdb_id": "tt26437806",
+  "origin_country": [
+    "EG",
+    "GB"
+  ],
+  "original_language": "ar",
+  "original_title": "Objects Are Closer Than They Appear",
+  "overview": "",
+  "popularity": 0.7992,
+  "poster_path": null,
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    },
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    }
+  ],
+  "release_date": "2023-01-27",
+  "revenue": 0,
+  "runtime": 18,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Objects Are Closer Than They Appear",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3915072,
+        "known_for_department": "Directing",
+        "name": "Ahmed Sobhy",
+        "original_name": "Ahmed Sobhy",
+        "popularity": 0.3019,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "63e6dc816f43ec00e99a0260",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3915075,
+        "known_for_department": "Acting",
+        "name": "Mahmoud El-Wakil",
+        "original_name": "Mahmoud El-Wakil",
+        "popularity": 0.3041,
+        "profile_path": null,
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "63e6dc957e348300b44556e1",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3915077,
+        "known_for_department": "Acting",
+        "name": "Nada ElKamel",
+        "original_name": "Nada ElKamel",
+        "popularity": 0.2667,
+        "profile_path": null,
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "63e6dca13ff2df009b9a4fbf",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3915078,
+        "known_for_department": "Acting",
+        "name": "Youstina Hany",
+        "original_name": "Youstina Hany",
+        "popularity": 0.144,
+        "profile_path": null,
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "63e6dcb23ff2df00b7a33fc3",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3694443,
+        "known_for_department": "Acting",
+        "name": "Mona Ragab",
+        "original_name": "Mona Ragab",
+        "popularity": 0.3725,
+        "profile_path": null,
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "63e6dcc272d855009c3108e3",
+        "order": 4
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3915072,
+        "known_for_department": "Directing",
+        "name": "Ahmed Sobhy",
+        "original_name": "Ahmed Sobhy",
+        "popularity": 0.3019,
+        "profile_path": null,
+        "credit_id": "63e6dc18142ef100a004844a",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3915072,
+        "known_for_department": "Directing",
+        "name": "Ahmed Sobhy",
+        "original_name": "Ahmed Sobhy",
+        "popularity": 0.3019,
+        "profile_path": null,
+        "credit_id": "63e6dc28142ef10088d2452c",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": "tt26437806",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

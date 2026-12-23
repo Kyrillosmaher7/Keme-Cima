@@ -1,0 +1,222 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 10749,
+      "name": "رومنسية"
+    }
+  ],
+  "homepage": "",
+  "id": 1202015,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "استغماية",
+  "overview": "",
+  "popularity": 0.7258,
+  "poster_path": "/febWlmw9U2tNUk4C7KwNSpJURzT.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2006-04-11",
+  "revenue": 0,
+  "runtime": 95,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "استغماية",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1926546,
+        "known_for_department": "Acting",
+        "name": "هيدي كرم",
+        "original_name": "Haidy Karam",
+        "popularity": 0.4696,
+        "profile_path": "/oAKSE5MRo0SwWmgoHbn0t3UnSzE.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "654a935efd4f80011ed2cc99",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1163424,
+        "known_for_department": "Camera",
+        "name": "Tarek El Tilmisany",
+        "original_name": "Tarek El Tilmisany",
+        "popularity": 0.5869,
+        "profile_path": "/p5p5IdLFmdTCZiHkO0JBXP0klkp.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "654a9364391b9c013ba2f65f",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4362828,
+        "known_for_department": "Acting",
+        "name": "Sarah Bassam",
+        "original_name": "Sarah Bassam",
+        "popularity": 0.2451,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "654a936f67b61300e5dc1354",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1259265,
+        "known_for_department": "Acting",
+        "name": "Ahmed Yehia",
+        "original_name": "Ahmed Yehia",
+        "popularity": 0.4734,
+        "profile_path": "/lhhqvHBQu110H6IfLmOyNr25FVn.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "654a939b1ac2927b2ebda69b",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1950170,
+        "known_for_department": "Acting",
+        "name": "نبيل عيسى",
+        "original_name": "Nabil Issa",
+        "popularity": 0.7111,
+        "profile_path": "/rZTGdfjmDBWs7iw68JvWTulHBl4.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "654a93bf6beaea00c9fe0e36",
+        "order": 4
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3017815,
+        "known_for_department": "Camera",
+        "name": "Kamal Abdelaziz",
+        "original_name": "Kamal Abdelaziz",
+        "popularity": 0.1075,
+        "profile_path": "/fUoDwiSMypCk4virJHnm9x2XaUL.jpg",
+        "credit_id": "654a94354d0e8d00aca394d1",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1684192,
+        "known_for_department": "Directing",
+        "name": "أمير رمسيس",
+        "original_name": "Amir Ramses",
+        "popularity": 0.2565,
+        "profile_path": "/qnWlEZTl0H0UoXkbcrojbLzQ38U.jpg",
+        "credit_id": "654a93ec391b9c00e3db7160",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2543113,
+        "known_for_department": "Directing",
+        "name": "Emad Al Bahhat",
+        "original_name": "Emad Al Bahhat",
+        "popularity": 0.5236,
+        "profile_path": null,
+        "credit_id": "654a941e391b9c00e3db716a",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 931867,
+        "known_for_department": "Directing",
+        "name": "أحمد عبدالله",
+        "original_name": "Ahmed Abdullah",
+        "popularity": 0.2574,
+        "profile_path": "/ri1JuxuR5hSlAZjRdn4sswPZQwt.jpg",
+        "credit_id": "654a94171ac2927b2ebda6d0",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2543113,
+        "known_for_department": "Directing",
+        "name": "Emad Al Bahhat",
+        "original_name": "Emad Al Bahhat",
+        "popularity": 0.5236,
+        "profile_path": null,
+        "credit_id": "654a93d21ac2927b3029464c",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3577659,
+        "known_for_department": "Sound",
+        "name": "Hesham Gabr",
+        "original_name": "Hesham Gabr",
+        "popularity": 0.1108,
+        "profile_path": null,
+        "credit_id": "654a959141a561336b797505",
+        "department": "Sound",
+        "job": "Music"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/febWlmw9U2tNUk4C7KwNSpJURzT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

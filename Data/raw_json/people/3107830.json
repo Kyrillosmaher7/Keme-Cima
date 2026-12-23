@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Enaam Al-Gritly",
+    "Enaam Al Gritly"
+  ],
+  "biography": "ممثلة مصرية مولودة عام 1944. تخرجت من المعهد السينمائي عام 1966 ، قسم التمثيل ، عملت في البداية بالمسرح في أعمال البرجوازي النبيل، المتوحشة، ورجل مجنون، عملت مخرجة في مسلسلات الأطفال، ولمعت في مسلسلات منها العائلة، حادثة شرف.",
+  "birthday": "1944-11-08",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3107830,
+  "imdb_id": "nm4898683",
+  "known_for_department": "Acting",
+  "name": "إنعام الجريتلي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6792,
+  "profile_path": "/ohyv9HtlZNQAAnW69rGLyOZBArc.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4898683",
+    "tvrage_id": null,
+    "wikidata_id": "Q12182595",
+    "facebook_id": "geretly.enaam",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ohyv9HtlZNQAAnW69rGLyOZBArc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

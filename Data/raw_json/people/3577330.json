@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "مها سليم"
+  ],
+  "biography": "منتجة مصرية، تخصصت بشكل كبير في إنتاج المسلسلات التلفزيونية، وقد قامت بإنتاج مسلسلات: (امرأة في ورطة، مع سبق اﻹصرار، الوالدة باشا، حكاية حياة).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3577330,
+  "imdb_id": null,
+  "known_for_department": "Production",
+  "name": "مها سليم",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1128,
+  "profile_path": "/oWn3x4DbF8mvQy249YgIEBVjsHP.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "maha.selim.10",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 641,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oWn3x4DbF8mvQy249YgIEBVjsHP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 427
+      }
+    ]
+  }
+}

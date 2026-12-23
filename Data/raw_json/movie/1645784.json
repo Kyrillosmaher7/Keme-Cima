@@ -1,0 +1,108 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1645784,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "مفتاح العودة",
+  "overview": "",
+  "popularity": 0.7029,
+  "poster_path": "/gWDSy0au5pfxsIaHvoocYQ8Dh3K.jpg",
+  "production_companies": [
+    {
+      "id": 231175,
+      "logo_path": "/xq4F4RAVa4AUsR8YQifk73GDHLj.png",
+      "name": "UNITED",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2026-03-04",
+  "revenue": 0,
+  "runtime": 30,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "مفتاح العودة",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1869427,
+        "known_for_department": "Directing",
+        "name": "كريم الشناوي",
+        "original_name": "كريم الشناوي",
+        "popularity": 0.5364,
+        "profile_path": "/2VlNOCynkRKOlaAZssmKONTzAbx.jpg",
+        "credit_id": "69a7236a0bec127091662c55",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3758843,
+        "known_for_department": "Directing",
+        "name": "Amir El-Shenawy",
+        "original_name": "Amir El-Shenawy",
+        "popularity": 0.3807,
+        "profile_path": "/rq0yy0SVptNOeUdWsUY7snaNp8Y.jpg",
+        "credit_id": "69a723786ab3ba491f080334",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/gWDSy0au5pfxsIaHvoocYQ8Dh3K.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 800
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

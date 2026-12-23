@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ياسمين سمير"
+  ],
+  "biography": "حاصلة على ليسانس اثار جامعه القاهره\n\nدرست بالمعهد العالي للفنون المسرحيه قسم (تمثيل واخراج)\n\nشاركت في مسلسل عايزة اتجوز وقضية صفية وفيلم توأم روحي",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3213175,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "ياسمين سمير",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2865,
+  "profile_path": "/rfDupo5FZMiIGhlKLx1Kn32Nbho.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "profile.php",
+    "instagram_id": "yasmensamir1",
+    "tiktok_id": null,
+    "twitter_id": "Yasmensamir111",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rfDupo5FZMiIGhlKLx1Kn32Nbho.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

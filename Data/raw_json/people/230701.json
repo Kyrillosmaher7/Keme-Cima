@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد صالح"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 230701,
+  "imdb_id": "nm1834233",
+  "known_for_department": "Directing",
+  "name": "Ahmed Saleh",
+  "place_of_birth": "القاهرة, مصر",
+  "popularity": 0.1925,
+  "profile_path": "/k6nAMZYkq3mQBLHMpckDZg3dQ0l.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1834233",
+    "tvrage_id": null,
+    "wikidata_id": "Q12178949",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/k6nAMZYkq3mQBLHMpckDZg3dQ0l.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eynHXZ3iWNSB6fjQZYgDiZ1cMha.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

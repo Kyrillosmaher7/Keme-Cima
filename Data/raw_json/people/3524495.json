@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ياسمين الخطيب"
+  ],
+  "biography": "إعلامية وكاتبة وفنانة تشكيلية مصرية.ولدت عام 1981 وهي ابنة الكاتب عبداللطيف الخطيب. بدأت مسيرتها المهنية ككاتبة مقال في العديد من الصحف المصرية، منها \"صحيفة الوطن\"، وجريدة الأخبار\"، وصحيفة الأحرار\"، و\"صحيفة الدستور\".كما كانت رئيس تحرير القسم الاجتماعي في \"جريدة صوت الأمة\".من مؤلفاتها: \"التاريخ الدموي\"، \"ولاد المرة\"، و\"كنت في رابعة\"، و\"ست الحسن\".في المجال الإعلامي عملت كمقدمة للفقرة الثقافية على \"قناة روتانا مصرية\"، ثم شاركت في تقديم برنامج \"من الآخر\" مع الإعلامي تامر أمين، لتتجه إلى العمل في \"قناة النهار\" وقدمت برنامج \"من الآخر",
+  "birthday": "1981-01-01",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3524495,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "ياسمين الخطيب",
+  "place_of_birth": "Egypt",
+  "popularity": 0.7829,
+  "profile_path": "/2QxQL6ouFs8JRvlYoK2QCHvPRB3.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "Yasminelkhateib",
+    "instagram_id": "yasmine.el.khateib",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2QxQL6ouFs8JRvlYoK2QCHvPRB3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3jyBm4QxhqtOdbpkWTVy2xWxzJE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zzOg0PyA7dwCjhocagk2bPdmpri.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

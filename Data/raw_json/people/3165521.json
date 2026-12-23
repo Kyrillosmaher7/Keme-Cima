@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "داليا شوقي"
+  ],
+  "biography": "ممثلة مصرية من أسرة فنية فهي ابنة الفنانة منال الفطاطري وشقيقة الفنانة الشابة بسنت شوقي.تخرجت في الجامعة الأمريكية حيث درست تخصص التسويق والمسرح. اشتركت في عدة أعمال مسرحية، على المسرح الكبير بالجامعة الأمريكية منها مسرحية (دقة بدقة)، كما شاركت أيضًا بعدة أعمال مسرحية على مسارح الهناجر والهوسابير.",
+  "birthday": "1994-01-13",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3165521,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "داليا شوقي",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.3185,
+  "profile_path": "/rryZ7zatc5WUhuwk10JwoxEPZmJ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "itsdaliashawky",
+    "instagram_id": "itsdaliashawky",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rryZ7zatc5WUhuwk10JwoxEPZmJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1350,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6Y9apRKmonOCnTfvI9WrLl0ux3t.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 900
+      }
+    ]
+  }
+}

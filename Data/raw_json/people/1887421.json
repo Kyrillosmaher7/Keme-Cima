@@ -1,0 +1,54 @@
+{
+  "adult": true,
+  "also_known_as": [
+    "عماد غنيم"
+  ],
+  "biography": "ممثل مصري، شارك بالتمثيل في عدد من الأعمال الفنية، نذكر منها، فيلم الحفلة عام 2013، ومسلسل لدينا أقوال أخرى عام 2018.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1887421,
+  "imdb_id": "nm5977401",
+  "known_for_department": "Acting",
+  "name": "عماد غنيم",
+  "place_of_birth": "Egypt",
+  "popularity": 0.0,
+  "profile_path": "/zBPrEVfDlVcMykBuz1WLLXsScMH.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm5977401",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "emad.ghoniem",
+    "instagram_id": "emad_ghoniem",
+    "tiktok_id": null,
+    "twitter_id": "GhoniemEmad",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zBPrEVfDlVcMykBuz1WLLXsScMH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6shl9ZZW30XKr4fZ2AW11hkTu79.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  }
+}

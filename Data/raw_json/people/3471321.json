@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "كاتبة كويتية، ولدت في عام 1978، حصلت على درجة الماجستير في الأدب والنقد، واتجهت بعد ذلك لكتابة الدراما التلفزيونية منذ مطلع الألفية الثالثة، ومن أعمالها (أبلة نورة، أميمة في دار الأيتام، زوارة خميس، أحبك أمس وفضة قلبها ابيض).",
+  "birthday": "1978-02-02",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3471321,
+  "imdb_id": "nm9767105",
+  "known_for_department": "Writing",
+  "name": "هبة مشاري حمادة",
+  "place_of_birth": "Kuwait",
+  "popularity": 0.5217,
+  "profile_path": "/sUQR3u9fQkJwLT6bp6GnFJVnmpr.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm9767105",
+    "tvrage_id": null,
+    "wikidata_id": "Q12249762",
+    "facebook_id": null,
+    "instagram_id": "hebahamada",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sUQR3u9fQkJwLT6bp6GnFJVnmpr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 400
+      }
+    ]
+  }
+}

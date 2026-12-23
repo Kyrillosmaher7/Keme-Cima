@@ -1,0 +1,433 @@
+{
+  "adult": false,
+  "backdrop_path": "/vwJr0Pgt15eGmCeyqHsZWSCh41D.jpg",
+  "created_by": [
+    {
+      "id": 1606810,
+      "credit_id": "64377e7e4a52f800f4f71598",
+      "name": "خالد دياب",
+      "original_name": "Khaled Diab",
+      "gender": 2,
+      "profile_path": "/1DHqrFrHj2ba7KjoFRO0j7AFIwB.jpg"
+    },
+    {
+      "id": 130204,
+      "credit_id": "64377f06e8d0b40077e0d4f6",
+      "name": "محمد دياب",
+      "original_name": "محمد دياب",
+      "gender": 2,
+      "profile_path": "/mJ8USiA1sNnexWtDxcDbjTyiNDe.jpg"
+    },
+    {
+      "id": 2856123,
+      "credit_id": "64377e894a52f800d5e31de2",
+      "name": "شيرين دياب",
+      "original_name": "Sherine Diab",
+      "gender": 1,
+      "profile_path": "/wbgQ0BTw1OuGWWOvHg8X4WEfUU9.jpg"
+    }
+  ],
+  "episode_run_time": [
+    40
+  ],
+  "first_air_date": "2018-05-17",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 10768,
+      "name": "حرب وسياسة"
+    }
+  ],
+  "homepage": "",
+  "id": 84289,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2018-06-15",
+  "last_episode_to_air": {
+    "id": 4361983,
+    "name": "الحلقة 30",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2018-06-15",
+    "episode_number": 30,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 52,
+    "season_number": 1,
+    "show_id": 84289,
+    "still_path": null
+  },
+  "name": "السهام المارقة",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 988,
+      "logo_path": "/9SouwdWGrGBEOPTa35pzDRjV4UG.png",
+      "name": "ADtv",
+      "origin_country": "AE"
+    },
+    {
+      "id": 1948,
+      "logo_path": "/sJwKdmChunUfVweZHYRqmAcCRrL.png",
+      "name": "Al-Nahar Drama",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 30,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG",
+    "AE"
+  ],
+  "original_language": "ar",
+  "original_name": "السهام المارقة",
+  "overview": "يتناول المسلسل مجموعة من القضايا الساخنة، الخاصة بالمجتمع العربي، وخاصًة المجتمع المصري، والتي من أهمها مشكلة الإرهاب، وكيف يتم مناقشة هذه القضية.",
+  "popularity": 3.2792,
+  "poster_path": "/iCv4MwadA1DFz9e4gUKsBp3hyV1.jpg",
+  "production_companies": [
+    {
+      "id": 197717,
+      "logo_path": "/nqaxicXduaNOnKVRAT5lqPfpof5.png",
+      "name": "Abu Dhabi Media Company",
+      "origin_country": "AE"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2018-05-17",
+      "episode_count": 30,
+      "id": 113072,
+      "name": "Season 1",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Miniseries",
+  "vote_average": 8.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226924,
+        "known_for_department": "Acting",
+        "name": "شريف سلامة",
+        "original_name": "شريف سلامة",
+        "popularity": 0.7319,
+        "profile_path": "/1KK2HlLD8m7B0qhOb7OJmvUzGCl.jpg",
+        "character": "عمار",
+        "credit_id": "5dbb285b12970c001838eb35",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226440,
+        "known_for_department": "Acting",
+        "name": "هاني عادل",
+        "original_name": "هاني عادل",
+        "popularity": 0.6899,
+        "profile_path": "/zXqqM0ZbK5fcWD9d1VpqLtkx4sZ.jpg",
+        "character": "شريف النجار / أبو حذيفة",
+        "credit_id": "5dbb28e212970c001338c42f",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1950169,
+        "known_for_department": "Acting",
+        "name": "شيري عادل",
+        "original_name": "Sherry Adel",
+        "popularity": 0.8572,
+        "profile_path": "/vGogy94OyREdTtQe6NEEETB5mMc.jpg",
+        "character": "مريم",
+        "credit_id": "6166e70fcee4810043bbfcd3",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 225885,
+        "known_for_department": "Acting",
+        "name": "دياموند بو عبود",
+        "original_name": "Diamand Abou Abboud",
+        "popularity": 0.3075,
+        "profile_path": "/iLHD5hzoagihN8iMJWG7b13NyTE.jpg",
+        "character": "",
+        "credit_id": "64379379ab684900bd00aa3e",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2380715,
+        "known_for_department": "Acting",
+        "name": "عائشة بن أحمد",
+        "original_name": "Aïcha Ben Ahmed",
+        "popularity": 0.9595,
+        "profile_path": "/jrViFEKQsMSELJd3yoqW6wbL9rB.jpg",
+        "character": "",
+        "credit_id": "6437959c4a52f800b6faff69",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3315570,
+        "known_for_department": "Acting",
+        "name": "Kamel Ibrahim",
+        "original_name": "Kamel Ibrahim",
+        "popularity": 0.2659,
+        "profile_path": null,
+        "character": "",
+        "credit_id": "677306714111599e3812935d",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2217436,
+        "known_for_department": "Acting",
+        "name": "وليد فواز",
+        "original_name": "وليد فواز",
+        "popularity": 0.9008,
+        "profile_path": "/gnBcsx6udsgTzJf3zEyoNIBxeC4.jpg",
+        "character": "",
+        "credit_id": "6773069443a21982da12c20d",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5048675,
+        "known_for_department": "Acting",
+        "name": "Madiha Qassem",
+        "original_name": "Madiha Qassem",
+        "popularity": 0.7893,
+        "profile_path": null,
+        "character": "",
+        "credit_id": "677306b0fbe3722a98616fbb",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3516047,
+        "known_for_department": "Acting",
+        "name": "عزت زين",
+        "original_name": "Ezzat Zain",
+        "popularity": 0.2337,
+        "profile_path": "/gNSDE13OC1MIi5BHA3XfYCYcI0u.jpg",
+        "character": "",
+        "credit_id": "677306cabf10ff198461f853",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1947863,
+        "known_for_department": "Acting",
+        "name": "محمد عادل",
+        "original_name": "محمد عادل",
+        "popularity": 0.693,
+        "profile_path": "/vnsNynJwr9OKwbrVzHN3tZ7FmTm.jpg",
+        "character": "",
+        "credit_id": "677306f743a21982da12c23e",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3542897,
+        "known_for_department": "Acting",
+        "name": "أحمد ماجد",
+        "original_name": "Ahmed Maged‎",
+        "popularity": 0.3939,
+        "profile_path": "/5gyyXeaAybTfO9pDQgV5clqqgIS.jpg",
+        "character": "",
+        "credit_id": "67730704fbe3722a98616fd2",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1585765,
+        "known_for_department": "Acting",
+        "name": "كامل الباشا",
+        "original_name": "Kamel El Basha",
+        "popularity": 0.6408,
+        "profile_path": "/k1U16QD78Kn0JsvPsPKJn4dP18S.jpg",
+        "character": "",
+        "credit_id": "67730720fbe3722a98616fd5",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3156376,
+        "known_for_department": "Acting",
+        "name": "أحمد طلعت",
+        "original_name": "أحمد طلعت",
+        "popularity": 0.5671,
+        "profile_path": "/pmt33At4hHa4rD4BqY0I8FMOQad.jpg",
+        "character": "",
+        "credit_id": "6773072743a21982da12c271",
+        "order": 12
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1537255,
+        "known_for_department": "Directing",
+        "name": "محمود كامل",
+        "original_name": "Mahmoud Kamel",
+        "popularity": 0.5985,
+        "profile_path": "/d7NyauFsItvQsl7wuSgQyWjgQKd.jpg",
+        "credit_id": "5dbb27e9dbf14400135266f3",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1606810,
+        "known_for_department": "Writing",
+        "name": "خالد دياب",
+        "original_name": "Khaled Diab",
+        "popularity": 0.3133,
+        "profile_path": "/1DHqrFrHj2ba7KjoFRO0j7AFIwB.jpg",
+        "credit_id": "643780eb37b3a900d4fd86f8",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2856123,
+        "known_for_department": "Writing",
+        "name": "شيرين دياب",
+        "original_name": "Sherine Diab",
+        "popularity": 0.2633,
+        "profile_path": "/wbgQ0BTw1OuGWWOvHg8X4WEfUU9.jpg",
+        "credit_id": "643780ffab6849012619707d",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 130204,
+        "known_for_department": "Writing",
+        "name": "محمد دياب",
+        "original_name": "محمد دياب",
+        "popularity": 0.5647,
+        "profile_path": "/mJ8USiA1sNnexWtDxcDbjTyiNDe.jpg",
+        "credit_id": "643780d137b3a9007844cd15",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1869414,
+        "known_for_department": "Production",
+        "name": "Moez Masoud",
+        "original_name": "Moez Masoud",
+        "popularity": 0.121,
+        "profile_path": null,
+        "credit_id": "6773074f77e2b6d47892af5b",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1115945,
+        "known_for_department": "Production",
+        "name": "محمد حفظي",
+        "original_name": "Mohamed Hefzy",
+        "popularity": 0.2682,
+        "profile_path": "/lHIeWkPanABjWpE7dXHMWCx6gQJ.jpg",
+        "credit_id": "6773075b77e2b6d47892af68",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 740,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vwJr0Pgt15eGmCeyqHsZWSCh41D.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1316
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/iCv4MwadA1DFz9e4gUKsBp3hyV1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ogkY5ZStkYmOXlEao55y0o1S8Cd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt8795912",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 405689,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

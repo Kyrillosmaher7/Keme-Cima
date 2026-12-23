@@ -1,0 +1,88 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Hend Sabri",
+    "Hind Sabri",
+    "Hind Sabry",
+    "هند محمد المولدي الصابري",
+    "هند صبری"
+  ],
+  "biography": "ولدت (هند محمد المولدي الصابري) في ولاية قبلي بتونس، حاصلة على درجة ماجستير في حقوق الملكية الفكرية، عرفت منذ مشاركتها في فيلمين سينمائيين هما (موسم الرجال)، و(صمت القصور) للمخرجة مفيدة التلاتلي. لفتت نظر المخرجة إيناس الدغيدي فدعتها إلى القاهرة وأسندت إليها دور البطولة في فيلم (مذكرات مراهقة) عام ٢٠٠١، من أشهر الأعمال التي شاركت فيها (مواطن ومخبر وحرامي) للمخرج داوود عبد السيد، ومن بينها فيلم (عايز حقي)، (إزاي البنات تحبك) و(فيلم أحلى الأوقات)، لتنطلق بعد ذلك في المسلسلات الدرامية مثل مسلسل (عايزة أتجوز)، ومسلسل (إمبراطورية مين).",
+  "birthday": "1979-11-20",
+  "deathday": null,
+  "gender": 1,
+  "homepage": "http://hendsabry.com",
+  "id": 226438,
+  "imdb_id": "nm0754906",
+  "known_for_department": "Acting",
+  "name": "هند صبري",
+  "place_of_birth": "Tunisia",
+  "popularity": 1.3645,
+  "profile_path": "/o8Cn0nzoUpsA6d8dORsZJWGVTCB.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0k6zp4",
+    "freebase_id": "/en/hend_sabri",
+    "imdb_id": "nm0754906",
+    "tvrage_id": null,
+    "wikidata_id": "Q432780",
+    "facebook_id": "Hend.Sabry.page",
+    "instagram_id": "hendsabri",
+    "tiktok_id": null,
+    "twitter_id": "HendSabry",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 568,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/o8Cn0nzoUpsA6d8dORsZJWGVTCB.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 379
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vvo28eXsVV0DaO4bHJPk3dphMnU.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 2500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3WYkYwRA16Tr2o9aDH15gOcJigx.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1666
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nOBooxCoGmAxgRjEbAVCzWcdAC4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 666
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1612,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9xKmi3i6ri3ORZuWMrPC8xuGSON.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1076
+      }
+    ]
+  }
+}

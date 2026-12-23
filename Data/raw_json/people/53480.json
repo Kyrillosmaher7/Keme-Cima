@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1981-10-26",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://www.visible-justice.org/biographies",
+  "id": 53480,
+  "imdb_id": "nm2043234",
+  "known_for_department": "Acting",
+  "name": "Khalid Abdalla",
+  "place_of_birth": "Glasgow, Scotland, UK",
+  "popularity": 0.9816,
+  "profile_path": "/iYRhheaol1T19Qy8a8pTIPk9COK.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm2043234",
+    "tvrage_id": null,
+    "wikidata_id": "Q981897",
+    "facebook_id": null,
+    "instagram_id": "khalid3bdalla",
+    "tiktok_id": null,
+    "twitter_id": "khalidabdalla",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1068,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iYRhheaol1T19Qy8a8pTIPk9COK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 712
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 780,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kWLbSGhmiQz3BajcfVgEHE2CDMT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 520
+      }
+    ]
+  }
+}

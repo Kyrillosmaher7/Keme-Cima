@@ -1,0 +1,275 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 53,
+      "name": "إثارة"
+    },
+    {
+      "id": 10749,
+      "name": "رومنسية"
+    }
+  ],
+  "homepage": "",
+  "id": 204233,
+  "imdb_id": "tt3587480",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "برتيتا",
+  "overview": "تدور أحداث الفيلم حول بنت تعاني من مشكلة نفسية بسبب مشاكل أسرية حدثت لها منذ صغرها ترافقها لسنوات طويلة، وتتعرف على عدد من الشخصيات التي تؤثر وتغير في حياتها.",
+  "popularity": 0.5978,
+  "poster_path": "/gfENX0CjtWT6K7OpAQPohtcewON.jpg",
+  "production_companies": [
+    {
+      "id": 149764,
+      "logo_path": "/A7xJa9KFykyusQKn3jyQ0yJ4Vws.png",
+      "name": "Oscar Pictures",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2012-10-16",
+  "revenue": 182562,
+  "runtime": 82,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "برتيتا",
+  "video": false,
+  "vote_average": 6.6,
+  "vote_count": 8,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1033788,
+        "known_for_department": "Acting",
+        "name": "كندة علوش",
+        "original_name": "Kinda Alloush",
+        "popularity": 0.69,
+        "profile_path": "/lhjTsn5rfL7yAs31PuWRMHrOytu.jpg",
+        "cast_id": 5,
+        "character": "منى",
+        "credit_id": "52fe4cefc3a368484e1cdb37",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226929,
+        "known_for_department": "Acting",
+        "name": "أحمد السعدني",
+        "original_name": "أحمد صلاح السعدني",
+        "popularity": 0.6245,
+        "profile_path": "/bWNJ21irKIjy4aT0GB3EEAZAri8.jpg",
+        "cast_id": 6,
+        "character": "طارق",
+        "credit_id": "52fe4cefc3a368484e1cdb3b",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 233476,
+        "known_for_department": "Acting",
+        "name": "دينا فؤاد",
+        "original_name": "دينا فؤاد",
+        "popularity": 0.7364,
+        "profile_path": "/AiVFEKxpKa3iJs26O5Q1ASnOpx0.jpg",
+        "cast_id": 7,
+        "character": "وسام",
+        "credit_id": "52fe4cefc3a368484e1cdb3f",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1186535,
+        "known_for_department": "Acting",
+        "name": "أحمد صفوت",
+        "original_name": "Ahmed Safwat",
+        "popularity": 0.5288,
+        "profile_path": "/bN6K3WqEP5wQkSEBUbGK7wkztzP.jpg",
+        "cast_id": 9,
+        "character": "ماجد",
+        "credit_id": "52fe4cefc3a368484e1cdb47",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164724,
+        "known_for_department": "Acting",
+        "name": "أحمد زاهر",
+        "original_name": "أحمد زاهر",
+        "popularity": 0.6659,
+        "profile_path": "/hbhHnt2G2FBFS3HNfwjGc0klL5O.jpg",
+        "cast_id": 10,
+        "character": "د / روؤف",
+        "credit_id": "52fe4cefc3a368484e1cdb4b",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164718,
+        "known_for_department": "Acting",
+        "name": "مادلين طبر",
+        "original_name": "Madline Tabar",
+        "popularity": 0.5926,
+        "profile_path": "/yE9kasjptvwYMZ3iXu3jhNBPdHr.jpg",
+        "cast_id": 11,
+        "character": "ام منى",
+        "credit_id": "52fe4cefc3a368484e1cdb4f",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165452,
+        "known_for_department": "Acting",
+        "name": "ياسر علي ماهر",
+        "original_name": "ياسر علي ماهر",
+        "popularity": 0.9705,
+        "profile_path": "/pw1xQfBznCp6Y2evajOJ6cfj8c7.jpg",
+        "cast_id": 12,
+        "character": "المحامي",
+        "credit_id": "52fe4cefc3a368484e1cdb53",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226927,
+        "known_for_department": "Acting",
+        "name": "عمرو يوسف",
+        "original_name": "عمرو يوسف",
+        "popularity": 0.7928,
+        "profile_path": "/vYyvP5NHlVUNdKmUgX3e7X5sAW.jpg",
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "598d46c492514178b1009daa",
+        "order": 7
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164296,
+        "known_for_department": "Directing",
+        "name": "شريف مندور",
+        "original_name": "Sherif Mandour",
+        "popularity": 0.1591,
+        "profile_path": "/2djgqIy5w5leH3wOtKWz1b4C5m6.jpg",
+        "credit_id": "52fe4cefc3a368484e1cdb21",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226922,
+        "known_for_department": "Writing",
+        "name": "وائل عبدالله",
+        "original_name": "Wael Abdallah",
+        "popularity": 0.25,
+        "profile_path": "/6tWquC9imYMFb8lPR8Stx5ofs9I.jpg",
+        "credit_id": "52fe4cefc3a368484e1cdb2d",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226923,
+        "known_for_department": "Writing",
+        "name": "Khaled Galal",
+        "original_name": "Khaled Galal",
+        "popularity": 0.2379,
+        "profile_path": "/wtYqQnv7xVrQ1zqe1FH2zuxeKEv.jpg",
+        "credit_id": "52fe4cefc3a368484e1cdb33",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1534747,
+        "known_for_department": "Sound",
+        "name": "خالد حماد",
+        "original_name": "Khaled Hammad",
+        "popularity": 0.2302,
+        "profile_path": "/4xY5gfIFI21GCr4PodWcVSVjMo2.jpg",
+        "credit_id": "5b3b2dd50e0a266ad000cae4",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2526767,
+        "known_for_department": "Directing",
+        "name": "مصطفى أبو سيف",
+        "original_name": "Mostafa Abou Seif",
+        "popularity": 0.22,
+        "profile_path": "/aNaSSHeQ4hWwFIofx2YM2BWXbgx.jpg",
+        "credit_id": "671c65181ea33928297d4679",
+        "department": "Directing",
+        "job": "Script Coordinator"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [
+      {
+        "aspect_ratio": 4.435,
+        "height": 115,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/nsXUQWkZIH9G87I1rkvWEF3WbJc.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 510
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.697,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gfENX0CjtWT6K7OpAQPohtcewON.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 627
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt3587480",
+    "wikidata_id": "Q12197853",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

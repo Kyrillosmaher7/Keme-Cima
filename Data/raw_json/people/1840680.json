@@ -1,0 +1,67 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد ثروت",
+    "Mohammed Tharwat",
+    "מוחמד ת'רוואט",
+    "ثروت سعيد"
+  ],
+  "biography": "ممثل مصري شارك في العديد من الأفلام\n\nشارك في فيلم ولاد العم مع كريم عبد العزيز و شريف منير وأيضاً حلم عزيز و18 يوم كما له العديد من المسرحيات التي اشترك فيها كمسرحية قهوة ساده ومسرحية علي عليوه .ايضأ شارك فى العديد من الست كوم منها تامر وشوقية و بدر وبدرية",
+  "birthday": "1979-10-07",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1840680,
+  "imdb_id": "nm8329218",
+  "known_for_department": "Acting",
+  "name": "محمد ثروت",
+  "place_of_birth": "Egypt",
+  "popularity": 1.5613,
+  "profile_path": "/3uqttDmL1KH7811E3plwINeGtUs.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm8329218",
+    "tvrage_id": null,
+    "wikidata_id": "Q25463770",
+    "facebook_id": "Mohamedtharwatofficia1",
+    "instagram_id": "mohammedtharwatofficia1",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3uqttDmL1KH7811E3plwINeGtUs.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/umQTgkFuV9j0dTrN62H3kPlTWV4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1290,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5wujqP9wPwmlifkZKSMN7gP22tJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 860
+      }
+    ]
+  }
+}

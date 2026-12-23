@@ -1,0 +1,62 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1912-08-10",
+  "deathday": "2001-08-06",
+  "gender": 2,
+  "homepage": null,
+  "id": 240585,
+  "imdb_id": "nm0023764",
+  "known_for_department": "Writing",
+  "name": "Jorge Amado",
+  "place_of_birth": "Itabuna, Bahia, Brazil",
+  "popularity": 0.4997,
+  "profile_path": "/dwEfzXRwxjflGfd7w82N2JDT45j.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/026h9r",
+    "freebase_id": "/en/jorge_amado",
+    "imdb_id": "nm0023764",
+    "tvrage_id": null,
+    "wikidata_id": "Q184440",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dwEfzXRwxjflGfd7w82N2JDT45j.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/o4lDllFkojBXhmheU2NbJy1HZEI.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 522,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hs4nykRFBmGt2J5iImkoZeuaynw.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 348
+      }
+    ]
+  }
+}

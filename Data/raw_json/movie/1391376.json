@@ -1,0 +1,108 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1391376,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "ستيك ابلة مارجو",
+  "overview": "",
+  "popularity": 0.6193,
+  "poster_path": "/9OQINB5XjPASP5Za77LgGm8qxlv.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2015-06-17",
+  "revenue": 0,
+  "runtime": 11,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "ستيك ابلة مارجو",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1898470,
+        "known_for_department": "Directing",
+        "name": "سامح علاء",
+        "original_name": "Sameh Alaa",
+        "popularity": 0.5484,
+        "profile_path": "/eBmuN6SRFQtZV3624cjqJOnVwoh.jpg",
+        "credit_id": "673fb19bae12bafff5754482",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5073615,
+        "known_for_department": "Camera",
+        "name": "Karim Abou Sleiman",
+        "original_name": "Karim Abou Sleiman",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "673fb24bae12bafff57544c6",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5073616,
+        "known_for_department": "Editing",
+        "name": "Khaled Othman",
+        "original_name": "Khaled Othman",
+        "popularity": 0.2019,
+        "profile_path": null,
+        "credit_id": "673fb264d7bee5585c559494",
+        "department": "Editing",
+        "job": "Editor"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9OQINB5XjPASP5Za77LgGm8qxlv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد شاهين"
+  ],
+  "biography": "ممثل مصري، شارك بالتمثيل في مسلسل جمال الحريم: المكتوب عام 2020، ومسلسل نصيبي وقسمتك ج3.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 5273969,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد شاهين",
+  "place_of_birth": "Egypt",
+  "popularity": 0.0913,
+  "profile_path": "/dbbVUvKw30NP7B9xNn2fjLDrXAF.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ahmed.shahiin",
+    "instagram_id": "ahmedshahinofficiall",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dbbVUvKw30NP7B9xNn2fjLDrXAF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

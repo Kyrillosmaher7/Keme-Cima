@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "نرمين كمال"
+  ],
+  "biography": "ممثلة مصرية متخرجة من المعهد العالي للفنون المسرحية، وهي من أبناء المسرح القومي، شاركت بالتمثيل في العديد من الأعمال، ومنها: مسرحية خالتي صفية والدير عام 2010، ومسلسل مصر الجديدة عام 2004 في دور نبوية موسى.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4829086,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "نرمين كمال",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1207,
+  "profile_path": "/Aei30GGidxVfQwLg9u917yomYb3.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "profile.php",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/Aei30GGidxVfQwLg9u917yomYb3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xDS6A1cOEZwWgGAj5pENc5NWbhx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

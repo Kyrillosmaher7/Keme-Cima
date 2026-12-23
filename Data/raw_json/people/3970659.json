@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "يسري الإبياري"
+  ],
+  "biography": "مؤلف ومنتج مصري. وهو ابن الكاتب السينمائي والمسرحي الكبير الراحل أبو السعود الإبياري,قدم العديد من الاعمال المسرحيه التي لاقت نجاح باهر في الوطن العربي ,وعلى مقدمة اعماله الفنيه,مسرحية عش المجانين ,للفنان محمد نجم.",
+  "birthday": "1949-03-14",
+  "deathday": "2016-01-10",
+  "gender": 2,
+  "homepage": null,
+  "id": 3970659,
+  "imdb_id": null,
+  "known_for_department": "Writing",
+  "name": "يسري الإبياري",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8145,
+  "profile_path": "/vGQNQy5kU6Mjf1bT53UtIHroGeX.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vGQNQy5kU6Mjf1bT53UtIHroGeX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "بهاء ثروت"
+  ],
+  "biography": "ممثل مصري، من مواليد عام 1970، بدأ حياته الفنية في أوائل التسعينات من خلال التلفزيون حيث شارك في العديد من المسلسلات منها (هالة والدراويش) عام 1993، لتتوالى بعدها أعماله ما بين السينما والتلفزيون، من أبرز أعماله (فتاة من إسرائيل، كيد النسا، حائط البطولات).",
+  "birthday": "1970-02-23",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2812389,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "بهاء ثروت",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2332,
+  "profile_path": "/6qdtQ5eBcx32B63PvUhY32EOB9O.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": "bahaatharwatofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6qdtQ5eBcx32B63PvUhY32EOB9O.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

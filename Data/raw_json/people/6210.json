@@ -1,0 +1,87 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "William Shakespare",
+    "William 'Budd' Shakespeare",
+    "Will Shakespeare",
+    "W. Shakespeare"
+  ],
+  "biography": "",
+  "birthday": "1564-04-23",
+  "deathday": "1616-04-23",
+  "gender": 2,
+  "homepage": null,
+  "id": 6210,
+  "imdb_id": "nm0000636",
+  "known_for_department": "Writing",
+  "name": "وليم شكسبير",
+  "place_of_birth": "Stratford-upon-Avon, Warwickshire, Kingdom of England [now England, UK]",
+  "popularity": 0.8856,
+  "profile_path": "/60ZqefTZIgfGtklgihIjXmi4ClH.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/081k8",
+    "freebase_id": null,
+    "imdb_id": "nm0000636",
+    "tvrage_id": null,
+    "wikidata_id": "Q692",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1903,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/60ZqefTZIgfGtklgihIjXmi4ClH.jpg",
+        "vote_average": 3.334,
+        "vote_count": 3,
+        "width": 1269
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cjESxPwUq0tZrKUQgHcXRvhv65m.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 960
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 2181,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6dzPn7PLH1Myt3kcxDjYD4q5SBi.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1453
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1180,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fQOe1nk7hx3ziZkwC3HcqIOUIvq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 787
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 2638,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/IOeBFZbi3lMTdJUJetmuxXJ5ig.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 1758
+      }
+    ]
+  }
+}

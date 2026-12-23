@@ -1,0 +1,223 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1578485,
+  "imdb_id": "tt38933379",
+  "origin_country": [
+    "EG",
+    "PS"
+  ],
+  "original_language": "ar",
+  "original_title": "ضايل عِنا عرض",
+  "overview": "يتتبع الفيلم أعضاء فرقة سيرك غزة الحر خلال فترة الإبادة، موثقًا عروضهم التي يقدمونها للأطفال في الشوارع ومدارس النزوح، وجهودهم في التمسك بالحياة وصناعة الأمل وسط الدمار الذي خلفته الحرب الإسرائيلية على قطاع غزة.",
+  "popularity": 0.7323,
+  "poster_path": "/quu96ArqAMb7GNXkUO5eTmuQZc0.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    },
+    {
+      "iso_3166_1": "PS",
+      "name": "Palestinian Territory"
+    }
+  ],
+  "release_date": "2025-11-13",
+  "revenue": 0,
+  "runtime": 72,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "ضايل عِنا عرض",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5811968,
+        "known_for_department": "Directing",
+        "name": "Mai Saad",
+        "original_name": "Mai Saad",
+        "popularity": 0.3109,
+        "profile_path": null,
+        "credit_id": "691432abd60b32fd17c06b6b",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4872617,
+        "known_for_department": "Directing",
+        "name": "Ahmed Al Danaf",
+        "original_name": "Ahmed Al Danaf",
+        "popularity": 0.2507,
+        "profile_path": null,
+        "credit_id": "691432bbce9c1f48f79ace87",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5811968,
+        "known_for_department": "Directing",
+        "name": "Mai Saad",
+        "original_name": "Mai Saad",
+        "popularity": 0.3109,
+        "profile_path": null,
+        "credit_id": "691432d02075737f024c8f45",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4872617,
+        "known_for_department": "Directing",
+        "name": "Ahmed Al Danaf",
+        "original_name": "Ahmed Al Danaf",
+        "popularity": 0.2507,
+        "profile_path": null,
+        "credit_id": "691432dd34eec9d9e7dd2c6f",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2768314,
+        "known_for_department": "Production",
+        "name": "Baho Bakhsh",
+        "original_name": "Baho Bakhsh",
+        "popularity": 0.1066,
+        "profile_path": null,
+        "credit_id": "691432ea12ca476d5add2b08",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2768313,
+        "known_for_department": "Production",
+        "name": "صفي الدين محمود",
+        "original_name": "Safei ElDin Mahmoud",
+        "popularity": 0.1642,
+        "profile_path": "/5ho07HT3rUGeZsWRUnVqllK3ebj.jpg",
+        "credit_id": "691432f4a896a8bb22a0d5c9",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1115945,
+        "known_for_department": "Production",
+        "name": "محمد حفظي",
+        "original_name": "Mohamed Hefzy",
+        "popularity": 0.2682,
+        "profile_path": "/lHIeWkPanABjWpE7dXHMWCx6gQJ.jpg",
+        "credit_id": "691432fc104a5c0a2ddd2c91",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2712723,
+        "known_for_department": "Editing",
+        "name": "Sara Abdallah",
+        "original_name": "Sara Abdallah",
+        "popularity": 0.1161,
+        "profile_path": null,
+        "credit_id": "69143331bf95473d1aa0d661",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4872617,
+        "known_for_department": "Directing",
+        "name": "Ahmed Al Danaf",
+        "original_name": "Ahmed Al Danaf",
+        "popularity": 0.2507,
+        "profile_path": null,
+        "credit_id": "6914333dbf95473d1aa0d665",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5435662,
+        "known_for_department": "Camera",
+        "name": "Yousef Al Mashharawi",
+        "original_name": "Yousef Al Mashharawi",
+        "popularity": 0.085,
+        "profile_path": null,
+        "credit_id": "691433473cd80ce17f3a3b1d",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5811970,
+        "known_for_department": "Camera",
+        "name": "Mahmoud Mashharawi",
+        "original_name": "Mahmoud Mashharawi",
+        "popularity": 0.0826,
+        "profile_path": null,
+        "credit_id": "69143350d282b6e6929c4806",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/quu96ArqAMb7GNXkUO5eTmuQZc0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt38933379",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

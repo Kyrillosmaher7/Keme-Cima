@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سيرين عبدالنور",
+    "Serene Abdel Nour",
+    "Cyrine Abdelnour"
+  ],
+  "biography": "",
+  "birthday": "1977-02-21",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 230739,
+  "imdb_id": "nm3334165",
+  "known_for_department": "Acting",
+  "name": "سيرين عبدالنور",
+  "place_of_birth": "Lebanon",
+  "popularity": 0.3824,
+  "profile_path": "/9xLCxBuTMkf84SFYr5f1jT3BEVC.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3334165",
+    "tvrage_id": null,
+    "wikidata_id": "Q2642090",
+    "facebook_id": "CyrineOfficialPage",
+    "instagram_id": "cyrineanour",
+    "tiktok_id": null,
+    "twitter_id": "CyrineAbdlNour",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9xLCxBuTMkf84SFYr5f1jT3BEVC.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.67,
+        "height": 955,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rMQ0l8rRKBgLsys4oPymgZT4qj4.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 640
+      }
+    ]
+  }
+}

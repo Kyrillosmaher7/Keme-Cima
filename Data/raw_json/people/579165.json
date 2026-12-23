@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Khaled Hadj Ibrahim",
+    "Khaled",
+    "خالد حاج ابراهيم"
+  ],
+  "biography": "",
+  "birthday": "1960-02-29",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://www.discogs.com/fr/artist/62919-Khaled",
+  "id": 579165,
+  "imdb_id": "nm0451062",
+  "known_for_department": "Acting",
+  "name": "Cheb Khaled",
+  "place_of_birth": "Oran, Algérie",
+  "popularity": 0.6454,
+  "profile_path": "/b7CA8lbZqHIAnVmnrCqlSSElxLy.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0451062",
+    "tvrage_id": null,
+    "wikidata_id": "Q312609",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 510,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/b7CA8lbZqHIAnVmnrCqlSSElxLy.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 340
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vCpKDgYig6WDi59V27XriYLMvcW.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 300
+      }
+    ]
+  }
+}

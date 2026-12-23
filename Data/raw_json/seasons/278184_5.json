@@ -1,0 +1,82 @@
+{
+  "id": 554176,
+  "_id": "6ae4aa1a0aa71617973d2c25",
+  "air_date": null,
+  "episodes": [
+    {
+      "air_date": null,
+      "episode_number": 1,
+      "episode_type": "standard",
+      "id": 8034518,
+      "name": "الحلقة 1",
+      "overview": "",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 5,
+      "show_id": 278184,
+      "still_path": null,
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "crew": [],
+      "guest_stars": []
+    },
+    {
+      "air_date": null,
+      "episode_number": 2,
+      "episode_type": "standard",
+      "id": 8034520,
+      "name": "الحلقة 2",
+      "overview": "",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 5,
+      "show_id": 278184,
+      "still_path": null,
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "crew": [],
+      "guest_stars": []
+    },
+    {
+      "air_date": null,
+      "episode_number": 3,
+      "episode_type": "standard",
+      "id": 8034521,
+      "name": "الحلقة 3",
+      "overview": "",
+      "production_code": "",
+      "runtime": null,
+      "season_number": 5,
+      "show_id": 278184,
+      "still_path": null,
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "crew": [],
+      "guest_stars": []
+    }
+  ],
+  "name": "الموسم 5",
+  "networks": [],
+  "overview": "",
+  "poster_path": "/pJ0oAax6ZHORH13d7GjYVNjfhpy.jpg",
+  "season_number": 5,
+  "vote_average": 0.0,
+  "images": {
+    "posters": [
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/pJ0oAax6ZHORH13d7GjYVNjfhpy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      }
+    ]
+  },
+  "credits": {
+    "cast": [],
+    "crew": []
+  }
+}

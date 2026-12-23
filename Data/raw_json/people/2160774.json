@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Ibrahim Al-Hasawi",
+    "إبراهيم الحساوي"
+  ],
+  "biography": "إبراهيم الحساوي ممثل ومنتج وشاعر سعودي، وُلد عام 1964، عمل في المسرح والسينما والتلفزيون، واشتهر بأدواره المركّبة والصعبة. من أبرز الشخصيات التي جسّدها شخصية الشيخ عبد الملك في مسلسل \"أكون أو لا\". بدأت مسيرته الفنية من المسرح عام 1980 من خلال نادي العدالة المسرحي في السعودية.\n\nيكتب الشعر الشعبي والغنائي، وقد غنّى له عدد من فناني الخليج، منهم الفنانة الكويتية نوال في أغنية \"وعدتني الفرح\"، والفنان السعودي عادل الخميس. حقق مؤخراً حضوراً لافتاً في السينما، ونالت معظم مشاركاته جوائز محلية وعربية ودولية، ليُصبح أيقونة سينمائية ألهمت المهتمين والنقاد والجمهور على حد سواء.",
+  "birthday": "1964-11-06",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2160774,
+  "imdb_id": "nm3941285",
+  "known_for_department": "Acting",
+  "name": "إبراهيم الحساوي",
+  "place_of_birth": "Al Ahsa, Saudi Arabia",
+  "popularity": 0.7239,
+  "profile_path": "/xnJwa46Wmohw6bk39j0yHQUr1OB.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3941285",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xnJwa46Wmohw6bk39j0yHQUr1OB.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 652,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tX3HZJN6fY2Yo5KrtXw4aSZ8qVB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 440
+      }
+    ]
+  }
+}

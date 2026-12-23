@@ -1,0 +1,586 @@
+{
+  "adult": false,
+  "backdrop_path": "/fLR8NQ7ubfWYyhTFIeasY8LJz1i.jpg",
+  "created_by": [
+    {
+      "id": 1606810,
+      "credit_id": "6613380fac617c017db061b0",
+      "name": "خالد دياب",
+      "original_name": "Khaled Diab",
+      "gender": 2,
+      "profile_path": "/1DHqrFrHj2ba7KjoFRO0j7AFIwB.jpg"
+    },
+    {
+      "id": 2856123,
+      "credit_id": "6613381bd7f465014968a926",
+      "name": "شيرين دياب",
+      "original_name": "Sherine Diab",
+      "gender": 1,
+      "profile_path": "/wbgQ0BTw1OuGWWOvHg8X4WEfUU9.jpg"
+    }
+  ],
+  "episode_run_time": [
+    41
+  ],
+  "first_air_date": "2024-03-11",
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "https://shahid.mbc.net/ar/series/%D8%A3%D8%B4%D8%BA%D8%A7%D9%84-%D8%B4%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-1/season-1014561-1014564",
+  "id": 246244,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2025-03-13",
+  "last_episode_to_air": {
+    "id": 6014037,
+    "name": "الحلقة 15",
+    "overview": "الحلقة الأخيرة: تواجه ياسمين مشاهد تمثيل ما قد يكون فيلمها الأخير. يستعد حمدي للسفر الى المالديف.",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2025-03-13",
+    "episode_number": 15,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 45,
+    "season_number": 2,
+    "show_id": 246244,
+    "still_path": "/zhWJ3kXHeFBp1wwKayIKFGaTSKo.jpg"
+  },
+  "name": "أشغال شقة",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 1054,
+      "logo_path": "/32tQMhkKVygMWt5C7WhW8c5fywN.png",
+      "name": "MBC MASR",
+      "origin_country": "EG"
+    },
+    {
+      "id": 1887,
+      "logo_path": "/flwsZsMjK3z94qpTL29HzFBdLiE.png",
+      "name": "MBC Drama",
+      "origin_country": "SA"
+    },
+    {
+      "id": 3626,
+      "logo_path": "/fPku7XI2slnF3LDaL5Tmiajjmke.png",
+      "name": "MBC Shahid",
+      "origin_country": "SA"
+    }
+  ],
+  "number_of_episodes": 30,
+  "number_of_seasons": 2,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "أشغال شقة",
+  "overview": "عندما يرزق الطبيب الشرعي حمدي والمقدمة التلفزيونية ياسمين بتوأم، يقرران الاستعانة بعاملة منزلية. ولكن، سرعان ما يتسبب هذا القرار بمشاكل هما بغنى عنها.",
+  "popularity": 4.3777,
+  "poster_path": "/ewgeO7vKQomEg7CZNIziY0jtLDq.jpg",
+  "production_companies": [
+    {
+      "id": 91407,
+      "logo_path": "/txMg1KrBWebQNJZGQcQPCtSboaa.png",
+      "name": "E producers",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2024-03-11",
+      "episode_count": 15,
+      "id": 378781,
+      "name": "أشغال شقة",
+      "overview": "عندما يرزق الطبيب الشرعي حمدي والمقدمة التلفزيونية ياسمين بتوأم، يقرران الاستعانة بعاملة منزلية. ولكن، سرعان ما يتسبب هذا القرار بمشاكل هما بغنى عنها.",
+      "poster_path": "/kPpunBZ0IVfkXq1eyQi3w1df0ME.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2025-02-28",
+      "episode_count": 15,
+      "id": 405338,
+      "name": "أشغال شقة جدا",
+      "overview": "والآن بعد أن أصبحا والدين لأربعة أطفال، تنقلب حياة حمدي وياسمين رأسا على عقب عندما يواجه هو مشاكل في العمل وتقرر هي العودة إلى حياتها المهنية.",
+      "poster_path": "/caO5yB44KrLKJCCxtqfwzUf2j7V.jpg",
+      "season_number": 2,
+      "vote_average": 7.7
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 8.1,
+  "vote_count": 21,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 564920,
+        "known_for_department": "Acting",
+        "name": "هشام ماجد",
+        "original_name": "هشام ماجد",
+        "popularity": 1.2076,
+        "profile_path": "/p8jemmilRFz892wz4KBPNWuxhAN.jpg",
+        "character": "Hamdy Abdel Rahim",
+        "credit_id": "65ca91218c0a48017cb6f2dc",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2059012,
+        "known_for_department": "Acting",
+        "name": "أسماء جلال",
+        "original_name": "Asmaa Galal",
+        "popularity": 0.8996,
+        "profile_path": "/7693taWWq3QkNjImgoZtt0idO1h.jpg",
+        "character": "Yasmine",
+        "credit_id": "65ca911112970c0162c554a9",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3533810,
+        "known_for_department": "Acting",
+        "name": "مصطفى غريب",
+        "original_name": "مصطفى غريب",
+        "popularity": 1.1284,
+        "profile_path": "/glzcFTExMpbS6Jnfwtmkv4x2hDR.jpg",
+        "character": "Araby",
+        "credit_id": "65d4ffc34bfa54018503382b",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1169317,
+        "known_for_department": "Acting",
+        "name": "شيرين",
+        "original_name": "Sherine",
+        "popularity": 0.7145,
+        "profile_path": "/cWrLR7cg9ldnoGo0pDtPfD0em59.jpg",
+        "character": "Durria",
+        "credit_id": "65d4ffd756b9f7017cb29cba",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164340,
+        "known_for_department": "Acting",
+        "name": "سلوى محمد علي",
+        "original_name": "سلوى محمد علي",
+        "popularity": 0.8988,
+        "profile_path": "/mIgBQ3gZeP4EX83zlN8f8ISs6Co.jpg",
+        "character": "Sawsan",
+        "credit_id": "65d4ffce498bc2017a728568",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1666468,
+        "known_for_department": "Acting",
+        "name": "محمد عبدالعظيم",
+        "original_name": "محمد عبدالعظيم",
+        "popularity": 0.5918,
+        "profile_path": "/p2IFBCAyvCeR4B0S7UXjgq2huo8.jpg",
+        "character": "Essam",
+        "credit_id": "65ee2678e267de01304c6676",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2537153,
+        "known_for_department": "Acting",
+        "name": "حازم إيهاب",
+        "original_name": "Hazem Ehab",
+        "popularity": 0.5293,
+        "profile_path": "/pQerOJHnJeaDklPJgerpWiSAnl1.jpg",
+        "character": "Karim, Deputy Prosecutor",
+        "credit_id": "65ee26a750733c016339b871",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3552454,
+        "known_for_department": "Acting",
+        "name": "أحمد عبدالوهاب",
+        "original_name": "أحمد عبدالوهاب",
+        "popularity": 0.8862,
+        "profile_path": "/sX232SEv0Q0l4Qt8il5x4BsmhjJ.jpg",
+        "character": "Fadi",
+        "credit_id": "65f86111e194b00163bf2d5f",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1714493,
+        "known_for_department": "Acting",
+        "name": "محمد محمود",
+        "original_name": "Mohamed Mahmoud",
+        "popularity": 0.9474,
+        "profile_path": "/9UIBmYQDSX8N0XZjOdRD5PpQMtl.jpg",
+        "character": "Dr Ghandour",
+        "credit_id": "65ee266fb3316b01631f848a",
+        "order": 8
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1606810,
+        "known_for_department": "Writing",
+        "name": "خالد دياب",
+        "original_name": "Khaled Diab",
+        "popularity": 0.3133,
+        "profile_path": "/1DHqrFrHj2ba7KjoFRO0j7AFIwB.jpg",
+        "credit_id": "65ee26ef2ceb530186ccd370",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1606810,
+        "known_for_department": "Writing",
+        "name": "خالد دياب",
+        "original_name": "Khaled Diab",
+        "popularity": 0.3133,
+        "profile_path": "/1DHqrFrHj2ba7KjoFRO0j7AFIwB.jpg",
+        "credit_id": "65eee9d813af5f017c5ae898",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2856123,
+        "known_for_department": "Writing",
+        "name": "شيرين دياب",
+        "original_name": "Sherine Diab",
+        "popularity": 0.2633,
+        "profile_path": "/wbgQ0BTw1OuGWWOvHg8X4WEfUU9.jpg",
+        "credit_id": "65eee9e61b722c014ad47020",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fLR8NQ7ubfWYyhTFIeasY8LJz1i.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j3FbFEzLDidnpVaeM9GymkHiBwI.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/7o7SIyQT5fAUexfPVpqlC9MeuhL.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/r0jA2vztKG6X9Q2EOyOhhExhakx.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/x32JMm2jpVjS9u3p0AKYkiZYwVO.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/74gxaqIZBlpDBKJ05uyHCSVCbyw.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/j80ZIHn7mTb3afd5Lt5k00NNf8y.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4q62OzIA24NLhkWMSsnSYAwtDCj.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gP3zhFXqB8iszPFG1E8vpN7N5zB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/oLgZpEh3W23nea2QIwLLOZgxXYs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/irQTMEaybxV5V5uFV4q52JyxO2g.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5n2hyfyASZ8LHKLWWeJE9xW1Sn6.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oRaPQfUtpBmKEDBCxAyE5JzLorl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6tbaWq0QKu3Bi4axqxb6ez856mK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2TnFD5iNpHD67VU5QIIXIgIXdRP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7z8zZHa5tyuYEYXb4UQQpW6ob02.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.826,
+        "height": 270,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/lAAW2xebdZFcP3stev4ETMhyBqk.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 763
+      },
+      {
+        "aspect_ratio": 2.768,
+        "height": 298,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/zqC92W40rq7AM3kxbBciTgfkh3b.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 825
+      },
+      {
+        "aspect_ratio": 3.975,
+        "height": 318,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/ilvbSPhllqvFGnzirbdj21PRjOR.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1264
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/ewgeO7vKQomEg7CZNIziY0jtLDq.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/caO5yB44KrLKJCCxtqfwzUf2j7V.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/keDip7TRze9IFFOqv1Bovw5XiFH.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/fiFdAyIjvgkoKH57LmOWZo3wg8m.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/cwYTdEjmPZuQqoGQzVEmWAmpHfn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bJbeiX1Dn83DlvGdKlCDy5v856.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pEdeHJ2cTB8CztiiOw2gUSdDRFV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/hV4S1cfbiWiRaHmkwNQFRKUwpfq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt31956656",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 445409,
+    "tvrage_id": null,
+    "wikidata_id": "Q124959032",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سارة عبدالرحمن",
+    "Sara Abdulrahman"
+  ],
+  "biography": "ممثلة مصرية.\n\nشاركت في عدد من المسرحيات بالجامعة الأميركية في القاهرة حيث درست المسرح والإعلام.\n\nحققت ظهورها الأول أمام النجم أحمد حلمي في فيلم 1000 مبروك في 2009،\n\nوشاركت في عدد من المسلسلات التليفزيونية الكوميدية مثل جوز ماما (2010) وحسن التنين (2012)، أو الدراما الاجتماعية تحت السيطرة (2015) للمخرج تامر محسن، ولا تطفئ الشمس (2017) للمخرج محمد شاكر خضير،\n\nكما حققت سارة شهرة على الإنترنت بمدونتها عالم سارة، وشاركت في كتابة وتقديم برنامج ساليزون الذي عُرض على منصة Viu، إضافة إلى مشاركتها في 3 مواسم من برنامج البلاتوه (2017-2016) الذي قدمه أحمد أمين.\n\nثم شاركت في مسلسل سابع جار (2017)، كما شاركت من خلال الدراما السينمائية بفيلم الكنز 2: الحب والمصير (2019) للمخرج شريف عرفة، وفيلم سواح (2019)، وهو أول إنتاج مشترك بين مصر ولوكسمبورج.",
+  "birthday": "1989-01-01",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1163341,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "سارة عبدالرحمن",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.6061,
+  "profile_path": "/g3WA4dZNJHYlhlTMHnCFUQwPPIN.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "sarrahsworld",
+    "instagram_id": "sarrahsworld",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/g3WA4dZNJHYlhlTMHnCFUQwPPIN.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 933
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vDQ5CyPOv1LagTxI4k7cY4qPWbE.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2048,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cjzO7kN12mmM3zlK5XNWXVrEz4J.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1367
+      }
+    ]
+  }
+}

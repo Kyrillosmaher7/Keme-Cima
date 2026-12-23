@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 107300,
+  "imdb_id": "nm1270819",
+  "known_for_department": "Writing",
+  "name": "Brian Nissen",
+  "place_of_birth": "  United States",
+  "popularity": 0.3927,
+  "profile_path": "/6rd1FCUeW12tuGwf9P82NKcGeXn.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1270819",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6rd1FCUeW12tuGwf9P82NKcGeXn.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/y3GyjTXhPjrBGDtayjrQzJE41kn.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 300
+      }
+    ]
+  }
+}

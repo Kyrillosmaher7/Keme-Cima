@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "穆罕默德·迪亚卜",
+    "Mohammed Diab"
+  ],
+  "biography": "محمد دياب هو كاتب سيناريو ومخرج مصري، وُلد عام 1978. تركز أعماله على القضايا الاجتماعية في مصر، وخاصة تلك المتعلقة بالتغيرات السياسية والاجتماعية في البلاد. بدأ دياب مسيرته الإخراجية بفيلم 678 (المعروف دوليًا باسم Cairo 678)، الذي صدر في ديسمبر 2010، ويتناول ظاهرة التحرش الجنسي من خلال ثلاث شخصيات نسائية في القاهرة. حقق الفيلم انتشارًا دوليًا، خاصة في فرنسا، حيث باع أكثر من 265,000 تذكرة، ونال جائزة الجمهور من مجلة ÉcranTotal. في عام 2016، أخرج فيلم اشتباك وتم اختياره رسميًا في قسم \"نظرة ما\" بمهرجان كان السينمائي لعام 2016. في عام 2020، تم اختياره لإخراج حلقات من مسلسل Moon Knight من إنتاج Marvel لصالح منصة Disney+. رغم عدم تصوير المسلسل في مصر، حرص دياب على تضمين عناصر بصرية وموسيقية تعكس الثقافة المصرية، بمشاركة زوجته الكاتبة والمنتجة سارة جوهر، حيث اختارا موسيقى مصرية مثل \"بحلم معاك\"، و\"الملوك\"، و\"بتونس بيك\" لإبراز الطابع المحلي في المسلسل.",
+  "birthday": "1978-06-13",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 130204,
+  "imdb_id": "nm2559996",
+  "known_for_department": "Writing",
+  "name": "محمد دياب",
+  "place_of_birth": "Ismailia, Egypt",
+  "popularity": 0.5647,
+  "profile_path": "/mJ8USiA1sNnexWtDxcDbjTyiNDe.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm2559996",
+    "tvrage_id": null,
+    "wikidata_id": "Q12240468",
+    "facebook_id": "mdiab",
+    "instagram_id": "diabmohamed10",
+    "tiktok_id": null,
+    "twitter_id": "MohamedDiab678",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1439,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mJ8USiA1sNnexWtDxcDbjTyiNDe.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 960
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 833,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/d1uX8KfqCVicJwSHP4ljSILczsl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 555
+      }
+    ]
+  }
+}

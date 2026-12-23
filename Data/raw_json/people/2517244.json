@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أشرف طلبة",
+    "اشرف طلبة",
+    "أشرف طلبه",
+    "اشرف طلبه"
+  ],
+  "biography": "ممثل مصري، بدأ على المسرح المدرسي مع المخرج احمد رأفت حيث قام بدور ميفستو فليس فى مسرحية فاوست، ثم انتقل من المدرسة إلى مركز شباب الساحل مع الفنان أحمد ماهر حيث قام بالعديد من البطولات المسرحية ومنه إلى المعهد العالي للفنون المسرحية، ومنه قام بالعديد من الاعمال التلفزيونية والسينمائية والمسرحية.",
+  "birthday": "1958-02-12",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2517244,
+  "imdb_id": "nm6851298",
+  "known_for_department": "Acting",
+  "name": "أشرف طلبة",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3792,
+  "profile_path": "/pnpvza2ZZx4WVqATs8Ti8CfuOUn.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6851298",
+    "tvrage_id": null,
+    "wikidata_id": "Q22684223",
+    "facebook_id": "ashraf.tolba.146",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.668,
+        "height": 647,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pnpvza2ZZx4WVqATs8Ti8CfuOUn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 432
+      }
+    ]
+  }
+}

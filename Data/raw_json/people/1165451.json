@@ -1,0 +1,57 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "كريم قاسم",
+    "Karim Ahmed Kassem",
+    "Karim Qassem",
+    "كريم أحمد قاسم"
+  ],
+  "biography": "ممثل مصري، ولد في عام 1986 بمدينة القاهرة، وتخرج من الجامعة الأمريكية. درس كريم التمثيل في عدة ورش تمثيلية في لندن وباريس، كما التحق بستوديو الممثل تحت إشراف الفنان أحمد كمال. اختاره المنتج حسين القلا ليكون أحد أبطال فيلمه (أوقات فراغ) الذي احتفت به الصحافة المصرية وقت صدوره، وقدم بعدها عدة أفلام أخرى، منها: (الماجيك، بالألوان الطبيعية، إي يو سي، مصور قتيل).",
+  "birthday": "1986-10-08",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "http://karimkassem.net/",
+  "id": 1165451,
+  "imdb_id": "nm2669159",
+  "known_for_department": "Acting",
+  "name": "كريم قاسم",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.508,
+  "profile_path": "/nB52EaGeMPCmcoVJoWEZrO3gckX.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0pxbnzn",
+    "freebase_id": null,
+    "imdb_id": "nm2669159",
+    "tvrage_id": null,
+    "wikidata_id": "Q10943455",
+    "facebook_id": "karimkassem86",
+    "instagram_id": "karimkassem86",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nB52EaGeMPCmcoVJoWEZrO3gckX.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ckTYAwp2xSxwbRr1kt8U6vkS0JN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 933
+      }
+    ]
+  }
+}

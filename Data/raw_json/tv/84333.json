@@ -1,0 +1,341 @@
+{
+  "adult": false,
+  "backdrop_path": "/r6VC8hGQVagnJply1nchqV0ukux.jpg",
+  "created_by": [
+    {
+      "id": 2421234,
+      "credit_id": "5d907f52109cd00021445a46",
+      "name": "عمرو محمود ياسين",
+      "original_name": "Amr Mahmoud Yassin",
+      "gender": 2,
+      "profile_path": "/hvaaM1fQYkozmsOBZHUlx43ZKvx.jpg"
+    }
+  ],
+  "episode_run_time": [
+    45
+  ],
+  "first_air_date": "2016-01-23",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "https://shahid.mbc.net/en/series/Nasibi-Wa-Qesmetek-season-4/season-135444-921792",
+  "id": 84333,
+  "in_production": true,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2022-01-20",
+  "last_episode_to_air": {
+    "id": 3453918,
+    "name": "الحلقة 40",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2022-01-20",
+    "episode_number": 40,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 45,
+    "season_number": 4,
+    "show_id": 84333,
+    "still_path": null
+  },
+  "name": "نصيبي وقسمتك",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 2556,
+      "logo_path": "/j6RmGEhE1V9MktLAgBilxUPVfAa.png",
+      "name": "MBC 4",
+      "origin_country": "AE"
+    },
+    {
+      "id": 1928,
+      "logo_path": "/bMjDKMox1AgY8byELQIgrMdw4r9.png",
+      "name": "ON",
+      "origin_country": "EG"
+    },
+    {
+      "id": 3626,
+      "logo_path": "/fPku7XI2slnF3LDaL5Tmiajjmke.png",
+      "name": "MBC Shahid",
+      "origin_country": "SA"
+    }
+  ],
+  "number_of_episodes": 179,
+  "number_of_seasons": 4,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "نصيبي وقسمتك",
+  "overview": "حلقات منفصلة متصلة تتناول أحداثها 15 موضوعا مختلفا مقسمة على 3 حلقات لكل موضوع، وتناقش علاقة الرجل بالمرأة ،والمشاكل التي تحدث بينهما، وكيف يمكن التغلب عليها لإنجاح علاقتهما.",
+  "popularity": 8.0272,
+  "poster_path": "/hyiPdPfPPqpZxesUaJeCuFtvBqr.jpg",
+  "production_companies": [
+    {
+      "id": 150718,
+      "logo_path": "/9WNCdYfkJYs4Yjv2i4ElcoazDly.png",
+      "name": "MBC Shahid",
+      "origin_country": "SA"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2016-01-23",
+      "episode_count": 45,
+      "id": 113146,
+      "name": "Season 1",
+      "overview": "",
+      "poster_path": "/xkWfqMp1MVSRBtcPsnkc6BjB7wt.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2017-12-03",
+      "episode_count": 45,
+      "id": 133153,
+      "name": "الموسم 2",
+      "overview": "",
+      "poster_path": "/n6jO2MGjsoW5evwvvmZua05ZFo8.jpg",
+      "season_number": 2,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2019-09-01",
+      "episode_count": 50,
+      "id": 133152,
+      "name": "الموسم 3",
+      "overview": "",
+      "poster_path": "/dGvC90bysRp0DrIISHUD0m5gir1.jpg",
+      "season_number": 3,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2021-11-28",
+      "episode_count": 40,
+      "id": 237963,
+      "name": "Season 4",
+      "overview": "حلقات منفصلة تناقش علاقة الرجل بالمرأة، والمشاكل التي تحدث بينهما، وكيف يمكن التغلب عليها لإنجاح العلاقة.",
+      "poster_path": "/v0Hheod6JTgSolnzs6djTfodl9I.jpg",
+      "season_number": 4,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Returning Series",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 8.3,
+  "vote_count": 3,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3766264,
+        "known_for_department": "Acting",
+        "name": "Lobna Ezzat",
+        "original_name": "Lobna Ezzat",
+        "popularity": 0.1997,
+        "profile_path": "/ShkksCf8PgcJcvH4OHNgi4xmhl.jpg",
+        "character": "",
+        "credit_id": "63610b941b72940083142b1a",
+        "order": 42
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2421234,
+        "known_for_department": "Writing",
+        "name": "عمرو محمود ياسين",
+        "original_name": "Amr Mahmoud Yassin",
+        "popularity": 0.8846,
+        "profile_path": "/hvaaM1fQYkozmsOBZHUlx43ZKvx.jpg",
+        "credit_id": "5d90811e79b3d400278e7969",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5901802,
+        "known_for_department": "Camera",
+        "name": "Mohab Elbagoury",
+        "original_name": "Mohab Elbagoury",
+        "popularity": 0.1612,
+        "profile_path": "/wTQZZnHsjwzKGI1JGuWT7zoEeCQ.jpg",
+        "credit_id": "69503b3e70cc74ff920733e4",
+        "department": "Camera",
+        "job": "Focus Puller"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/v6hi4RSy9dMvkEZOa7HE27jMfRZ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/r6VC8hGQVagnJply1nchqV0ukux.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 2048
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 1.604,
+        "height": 207,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/b5YCieG1SpQcK2eEJovdISMCocV.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 332
+      },
+      {
+        "aspect_ratio": 1.664,
+        "height": 250,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4e4fe8wREZbiShbdExIM59tgJDc.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 416
+      },
+      {
+        "aspect_ratio": 1.671,
+        "height": 243,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hJokVP9ZcAaFog1TIGFbjEbz19N.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 406
+      },
+      {
+        "aspect_ratio": 2.05,
+        "height": 239,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j0O69jLlqAZe5yjgOyFeh5hXp4P.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 490
+      },
+      {
+        "aspect_ratio": 1.748,
+        "height": 250,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/Atrh6XlkfefudqmgdkYJ0knVuMf.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 437
+      },
+      {
+        "aspect_ratio": 1.064,
+        "height": 250,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fEyrh4XwbYUeI1wqF6cGyl5t5OB.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 266
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/hyiPdPfPPqpZxesUaJeCuFtvBqr.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/efrQqjTlM6dw4ZzkOn72EWPxqZr.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/xkWfqMp1MVSRBtcPsnkc6BjB7wt.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.673,
+        "height": 1920,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/sYABL69hx5Z8HScB9wIumvSmyPM.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1292
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7gfWh366pHChOcJsde9VGBD9GCX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt12487526",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

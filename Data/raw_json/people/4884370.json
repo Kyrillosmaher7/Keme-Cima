@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "حمدي الرملي",
+    "حمدي سيد محمود"
+  ],
+  "biography": "ممثل مصري، ولد في 27 مارس من عام 1960. شارك في العديد من الأعمال السينمائية و التليفزيونية و المسرحية، منها مسلسلات (نيللي و شريهان، إزي الصحة، شقة فيصل).",
+  "birthday": "1960-03-27",
+  "deathday": "2024-11-10",
+  "gender": 2,
+  "homepage": null,
+  "id": 4884370,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "حمدي الرملي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6592,
+  "profile_path": "/kQWk1Grj6QH7eGkPIvPzmKA36uD.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ehabandhamdyelramly",
+    "instagram_id": "hamdyelramly",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kQWk1Grj6QH7eGkPIvPzmKA36uD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ziobr27lknhJ6IDmxDGNOD59kje.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/geerbdyYmHBSNyaTvrF0SXEKAek.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

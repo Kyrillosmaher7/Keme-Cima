@@ -1,0 +1,78 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ميرڤت أمين",
+    "Mirvat Amen",
+    "Mervat Mustafa Amin",
+    "ميرفت أمين",
+    "ميرفت امين"
+  ],
+  "biography": "ممثلة مصرية. حاصلة على ليسانس آداب من جامعة عين شمس قسم لغة إنجليزية. بدأت حياتها الفنية من خلال الجامعة حيث اشتركت في فريق الجامعة وقدمت مسرحية (يا طالع الشجرة) لتوفيق الحكيم، وبعد التخرج احترفت التمثيل حيث قدمت مسرحية (مطار الحب) مع الفنان عبدالمنعم مدبولي. اكتشفها وقدمها للسينما الفنان أحمد مظهر عام 1968، حيث اشتركت معه بفيلم (نفوس حائرة)، ومن هنا انطلقت إلى عالم النجومية.",
+  "birthday": "1948-11-24",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1166642,
+  "imdb_id": "nm0024910",
+  "known_for_department": "Acting",
+  "name": "ميرفت أمين",
+  "place_of_birth": "Minya, Egypt",
+  "popularity": 0.8266,
+  "profile_path": "/wJnpt9qKrUL3ac0zCpUaYm0t7Zq.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0024910",
+    "tvrage_id": null,
+    "wikidata_id": "Q4165854",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.665,
+        "height": 1623,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wJnpt9qKrUL3ac0zCpUaYm0t7Zq.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8Frd7Dzf6bCReo313pgUutrSSad.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 857,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/e18yIX68ToKp778EQ2ymoyeKwE4.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 572
+      },
+      {
+        "aspect_ratio": 0.665,
+        "height": 1623,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7F8ZKmyK3peSwLmTsC4QOMYYGdc.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1080
+      }
+    ]
+  }
+}

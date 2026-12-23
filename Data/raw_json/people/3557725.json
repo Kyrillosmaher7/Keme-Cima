@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "حمد فتحي أبو الريش",
+    "Hamad Fathi Abul-Rish"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3557725,
+  "imdb_id": "nm13901514",
+  "known_for_department": "Acting",
+  "name": "Hamad Fathy Abu El Reesh",
+  "place_of_birth": "مصر",
+  "popularity": 0.3416,
+  "profile_path": "/3LOZhlW6syTkzxSce1tQHKrpab0.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm13901514",
+    "tvrage_id": null,
+    "wikidata_id": "Q125202571",
+    "facebook_id": "100004820414488",
+    "instagram_id": "hamadfathy39",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3LOZhlW6syTkzxSce1tQHKrpab0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

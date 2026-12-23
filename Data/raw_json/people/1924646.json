@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Mohamed Ali Rezk"
+  ],
+  "biography": "ممثل مصري، ولد في ١٥ ديسمبر ١٩٨٦، خريج كلية الآداب، كان أول أعماله مسلسل (المغامرون) عام ٢٠٠٣ من إنتاج قطاع الأطفال، ثم مسلسل (مؤسسة شهر العسل) عام ٢٠٠٣، ومسلسل (هيمة - أيام الضحك والدموع) عام ٢٠٠٨، ومن أبرز أعماله فيلم (الحرب العالمية الثالثة) عام ٢٠١٤، ومسلسل (لمعي القط) عام ٢٠١٧، وغيرها من الأعمال.",
+  "birthday": "1986-12-15",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1924646,
+  "imdb_id": "nm6704348",
+  "known_for_department": "Acting",
+  "name": "محمد علي رزق",
+  "place_of_birth": "Egypt",
+  "popularity": 0.721,
+  "profile_path": "/fFdLkjvliMtKqMnZmcvx3cNEb0L.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6704348",
+    "tvrage_id": null,
+    "wikidata_id": "Q39523875",
+    "facebook_id": "mohamed.alyrezk.1",
+    "instagram_id": "mohammedalirezk",
+    "tiktok_id": null,
+    "twitter_id": "mohammedalirezk",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fFdLkjvliMtKqMnZmcvx3cNEb0L.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

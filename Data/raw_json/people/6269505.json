@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "يمنى مجدي",
+    "جولي سليم"
+  ],
+  "biography": "ممثلة مصرية، ولدت في 13 أكتوبر عام 1997، حصلت على بكالوريوس تجارة إنجليزي، من جامعة عين شمس، اتجهت لدراسة التمثيل عام ٢٠١٧ في نيويورك فيلم أكاديمي، وحصلت على عدد من الدورات من مصر والإمارات العربية المتحدة، شاركت بالتمثيل في عدد من الأعمال منها: مسلسل بنات الملاكمة عام 2019 وفيلم بيت الروبي عام 2023، وعدد من الأفلام القصيرة مثل: فيلم (مع الوقت)، وفيلم (عفاف) إنتاج نيويورك فيلم أكاديمي، وفيلم إماراتي بعنوان (كاتب الرسائل)، وحصلت على دبلومة صناعة الأفلام من عرب فيلم سكول، وقامت بتأليف وإخراج فيلم قصير (مقدرش I Cannot) بطولة : هالة مرزوق ونرمين أبو الوفا.",
+  "birthday": "1997-10-13",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 6269505,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "جولي سليم",
+  "place_of_birth": "Egypt",
+  "popularity": 0.0848,
+  "profile_path": "/ehX31IkvmtinEdMrjXundeStnpC.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": "joliesalimofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ehX31IkvmtinEdMrjXundeStnpC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7AjcThsIvsYVCCchdl5RJLHi2ex.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8LViNfH7VmzQeMUi4Kd9gMi8r0T.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

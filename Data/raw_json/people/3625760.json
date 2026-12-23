@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "الاء شاكر"
+  ],
+  "biography": "",
+  "birthday": "1977-09-29",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3625760,
+  "imdb_id": "nm5775984",
+  "known_for_department": "Acting",
+  "name": "آلاء شاكر",
+  "place_of_birth": "Iraq",
+  "popularity": 0.4729,
+  "profile_path": "/lf5rvW2Yz86siDpjsuovkNWApwr.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm5775984",
+    "tvrage_id": null,
+    "wikidata_id": "Q6535013",
+    "facebook_id": null,
+    "instagram_id": "alaa__shaker",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lf5rvW2Yz86siDpjsuovkNWApwr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1998
+      }
+    ]
+  }
+}

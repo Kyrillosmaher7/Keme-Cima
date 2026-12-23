@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد جمال سعيد",
+    "احمد جمال سعيد",
+    "أحمد جمال محمد سعيد الأشروبي"
+  ],
+  "biography": "ممثل مصري. ولد في 21 يناير 1989، بدأ مسيرته في التمثيل سنة 1997. وهو حفيد الفنان فريد شوقي والفنانة هدى سلطان من ابنتهما مها، شارك في عدد من الأعمال الفنية ومنها: مسلسل لقاء على الهواء عام 2004، وفيلم مسجون ترانزيت عام 2008، ومسلسل مسيو رمضان مبروك أبو العلمين حمودة عام 2011، ومسلسل إلا أنا ج2 عام 2021.",
+  "birthday": "1989-01-21",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2510632,
+  "imdb_id": "nm4318324",
+  "known_for_department": "Acting",
+  "name": "أحمد جمال سعيد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4565,
+  "profile_path": "/2ozlmPOkClZI1F2PdbPbCdViPD5.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4318324",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ahmedgamalsaidofficial",
+    "instagram_id": "ahmedgamalsaiid",
+    "tiktok_id": null,
+    "twitter_id": "AhmedGSaid",
+    "youtube_id": "c"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2ozlmPOkClZI1F2PdbPbCdViPD5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

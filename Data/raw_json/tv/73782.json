@@ -1,0 +1,377 @@
+{
+  "adult": false,
+  "backdrop_path": "/mMTpuNSFKLMn2LZM0G3jjBtIZYg.jpg",
+  "created_by": [
+    {
+      "id": 223720,
+      "credit_id": "59b1951d9251410723088df8",
+      "name": "عمرو سمير عاطف",
+      "original_name": "Amro Samir Atef",
+      "gender": 2,
+      "profile_path": "/vsMvqjKDZShFMxucNtsfUDrWQeO.jpg"
+    },
+    {
+      "id": 223719,
+      "credit_id": "6482f8eee2726000e8bfe8c3",
+      "name": "شريف عرفة",
+      "original_name": "Sherif Arafa",
+      "gender": 2,
+      "profile_path": "/9Ug0ScGmFeSe9LO4OHgIn2GoHwc.jpg"
+    }
+  ],
+  "episode_run_time": [
+    20
+  ],
+  "first_air_date": "2006-09-23",
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 10751,
+      "name": "عائلي"
+    }
+  ],
+  "homepage": "",
+  "id": 73782,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2015-07-18",
+  "last_episode_to_air": {
+    "id": 5532892,
+    "name": "الحلقة 30",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2015-07-18",
+    "episode_number": 30,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 5,
+    "show_id": 73782,
+    "still_path": null
+  },
+  "name": "تامر وشوقية",
+  "next_episode_to_air": null,
+  "networks": [],
+  "number_of_episodes": 150,
+  "number_of_seasons": 5,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "تامر وشوقية",
+  "overview": "عندما يقرر المحامي الأرستقراطي تامر والمعلمة البسيطة شوقية الزواج، تتحول حياتهما إلى مغامرة حافلة بالمواقف المضحكة والناتجة عن خلفياتهما الاجتماعية والاقتصادية المتفاوتة.",
+  "popularity": 9.1481,
+  "poster_path": "/dfA7OQQioXXjvFOk6rKEQIs4Gk5.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2006-09-23",
+      "episode_count": 30,
+      "id": 92476,
+      "name": "الموسم 1",
+      "overview": "عندما يقرر المحامي الأرستقراطي تامر والمعلمة البسيطة شوقية الزواج، تتحول حياتهما إلى مغامرة حافلة بالمواقف المضحكة والناتجة عن خلفياتهما الاجتماعية والاقتصادية المتفاوتة.",
+      "poster_path": "/q60ovukbs6XdRYCrZt9tRNzUZDm.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2007-09-12",
+      "episode_count": 30,
+      "id": 92621,
+      "name": "الموسم 2",
+      "overview": "عندما يقرر المحامي الأرستقراطي تامر والمعلمة البسيطة شوقية الزواج، تتحول حياتهما إلى مغامرة حافلة بالمواقف المضحكة والناتجة عن خلفياتهما الاجتماعية والاقتصادية المتفاوتة.",
+      "poster_path": "/3JMjqjf9XDW8RNNEEeO6vqlHecR.jpg",
+      "season_number": 2,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2008-09-01",
+      "episode_count": 30,
+      "id": 344420,
+      "name": "الموسم 3",
+      "overview": "عندما يقرر المحامي الأرستقراطي تامر والمعلمة البسيطة شوقية الزواج، تتحول حياتهما إلى مغامرة حافلة بالمواقف المضحكة والناتجة عن خلفياتهما الاجتماعية والاقتصادية المتفاوتة.",
+      "poster_path": null,
+      "season_number": 3,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2009-08-21",
+      "episode_count": 30,
+      "id": 344518,
+      "name": "الموسم 4",
+      "overview": "عندما يقرر المحامي الأرستقراطي تامر والمعلمة البسيطة شوقية الزواج، تتحول حياتهما إلى مغامرة حافلة بالمواقف المضحكة والناتجة عن خلفياتهما الاجتماعية والاقتصادية المتفاوتة.",
+      "poster_path": null,
+      "season_number": 4,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2015-06-19",
+      "episode_count": 30,
+      "id": 406601,
+      "name": "الموسم 5 (لما تامر ساب شوقية)",
+      "overview": "عندما يقرر المحامي الأرستقراطي تامر والمعلمة البسيطة شوقية الزواج، تتحول حياتهما إلى مغامرة حافلة بالمواقف المضحكة والناتجة عن خلفياتهما الاجتماعية والاقتصادية المتفاوتة.",
+      "poster_path": null,
+      "season_number": 5,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 8.2,
+  "vote_count": 6,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226080,
+        "known_for_department": "Acting",
+        "name": "أحمد الفيشاوي",
+        "original_name": "Ahmed Al Fishawy",
+        "popularity": 1.0128,
+        "profile_path": "/4bmLaXHBRZi6Sn6XE1eCAM6KDs0.jpg",
+        "character": "تامر عبد الرحمن الشعراوي",
+        "credit_id": "59b18a4c9251410707089a92",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226350,
+        "known_for_department": "Acting",
+        "name": "مي كساب",
+        "original_name": "Mai Kassab",
+        "popularity": 0.5657,
+        "profile_path": "/n8CUAduiVrIKHAlCmyFKCpVwTwE.jpg",
+        "character": "شوقية مرسى عويس",
+        "credit_id": "59b18a6bc3a3682d87036de9",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 129497,
+        "known_for_department": "Acting",
+        "name": "لطفي لبيب",
+        "original_name": "لطفي لبيب",
+        "popularity": 1.127,
+        "profile_path": "/guGZ0Xv4csBj10ipPlQAgf0yq6o.jpg",
+        "character": "عبد الرحمن سعيد الشعراوي",
+        "credit_id": "59b18afb925141076508df05",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1033755,
+        "known_for_department": "Acting",
+        "name": "محمد شاهين",
+        "original_name": "محمد شاهين",
+        "popularity": 1.1942,
+        "profile_path": "/6Qg3CvAQzWkANgz3gunfa1U9xta.jpg",
+        "character": "ياسر شوقي",
+        "credit_id": "59b18ba59251410707089c27",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164342,
+        "known_for_department": "Acting",
+        "name": "نضال الشافعي",
+        "original_name": "Nedal Al Shafey",
+        "popularity": 1.4458,
+        "profile_path": "/8p85jHxtltLqMrerHvP1nHxJfZS.jpg",
+        "character": "سيد مرسى عويس",
+        "credit_id": "59b18ab7c3a3681fcc033b83",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226424,
+        "known_for_department": "Acting",
+        "name": "إنجي وجدان",
+        "original_name": "إنجي وجدان",
+        "popularity": 0.6569,
+        "profile_path": "/jWGPiskxpVHcJrtoV9tLha8niu7.jpg",
+        "character": "داليا عبد الرحمن",
+        "credit_id": "59b18adc925141078a08e37d",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 571641,
+        "known_for_department": "Acting",
+        "name": "رجاء الجداوي",
+        "original_name": "Ragaa Al-Giddawy",
+        "popularity": 1.6762,
+        "profile_path": "/mgZFyKbzxEbT0PZbDSZ2Ue0rAXo.jpg",
+        "character": "رقية حافظ",
+        "credit_id": "59b18a99c3a3681fcc033b62",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226096,
+        "known_for_department": "Acting",
+        "name": "إنعام سالوسة",
+        "original_name": "Inam Salusah",
+        "popularity": 0.4591,
+        "profile_path": "/bbvYQgJBUXDOUkkoZ609kgFD9wD.jpg",
+        "character": "محاسن - والدة شوقية",
+        "credit_id": "59b18b1d9251410723088368",
+        "order": 7
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223719,
+        "known_for_department": "Directing",
+        "name": "شريف عرفة",
+        "original_name": "Sherif Arafa",
+        "popularity": 0.5835,
+        "profile_path": "/9Ug0ScGmFeSe9LO4OHgIn2GoHwc.jpg",
+        "credit_id": "6482f16ce272600128790fae",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226113,
+        "known_for_department": "Sound",
+        "name": "نبيل علي ماهر",
+        "original_name": "نبيل علي ماهر",
+        "popularity": 0.5473,
+        "profile_path": "/dKA4ledyf9ffjfs3HH7sYGQZHcS.jpg",
+        "credit_id": "6482f12fe2726000e8bfe46f",
+        "department": "Sound",
+        "job": "Music"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mMTpuNSFKLMn2LZM0G3jjBtIZYg.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mgcCRAjBGbZnvZT1Tf28BiMKob7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/cbm6xcWKWzF3JvvfmCBITy84Rb4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/dfA7OQQioXXjvFOk6rKEQIs4Gk5.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/df2UmB74eaBqx4qZTl36dqaGYsj.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eyJG1wbruw2rWINn4c50kjOzZgK.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/31GWUEnxxWJtNb6bx8Wq9VWnR5j.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/vS8xE9yIFdRcjPqOfVJHNd06bJx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt8106012",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

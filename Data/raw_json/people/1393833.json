@@ -1,0 +1,62 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1980-08-01",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1393833,
+  "imdb_id": "nm1145920",
+  "known_for_department": "Directing",
+  "name": "Crystal Moselle",
+  "place_of_birth": "San Francisco, California, USA",
+  "popularity": 0.412,
+  "profile_path": "/a7ia6V4OKtkad1lu4q2f1J7W9ao.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1145920",
+    "tvrage_id": null,
+    "wikidata_id": "Q26923645",
+    "facebook_id": null,
+    "instagram_id": "crystalmoselle",
+    "tiktok_id": null,
+    "twitter_id": "crystalmoselle",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 991,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/a7ia6V4OKtkad1lu4q2f1J7W9ao.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 661
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bC8MDrTqWhZVR69Bx5mHtGXtap1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1894,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eWuIbgsJffrbYbkRmUcXjcvTHzw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1262
+      }
+    ]
+  }
+}

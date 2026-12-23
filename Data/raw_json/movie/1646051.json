@@ -1,0 +1,147 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1646051,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "Doaa .. Aziza",
+  "overview": "",
+  "popularity": 2.2908,
+  "poster_path": "/8h53CJwvE3o2qj8R0jGYVKt5uHQ.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2013-12-01",
+  "revenue": 0,
+  "runtime": 88,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "Doaa .. Aziza",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1035335,
+        "known_for_department": "Directing",
+        "name": "سعد هنداوي",
+        "original_name": "Saad Hendawi",
+        "popularity": 0.6008,
+        "profile_path": "/4tSmChhbMQenct6i8i9kYOfNPuX.jpg",
+        "credit_id": "69a7bb882c5e84a063964a15",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1035335,
+        "known_for_department": "Directing",
+        "name": "سعد هنداوي",
+        "original_name": "Saad Hendawi",
+        "popularity": 0.6008,
+        "profile_path": "/4tSmChhbMQenct6i8i9kYOfNPuX.jpg",
+        "credit_id": "69a7bb91fc5844358774ffd4",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1035335,
+        "known_for_department": "Directing",
+        "name": "سعد هنداوي",
+        "original_name": "Saad Hendawi",
+        "popularity": 0.6008,
+        "profile_path": "/4tSmChhbMQenct6i8i9kYOfNPuX.jpg",
+        "credit_id": "69a7bb9a1f3d9b542509776f",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1035335,
+        "known_for_department": "Directing",
+        "name": "سعد هنداوي",
+        "original_name": "Saad Hendawi",
+        "popularity": 0.6008,
+        "profile_path": "/4tSmChhbMQenct6i8i9kYOfNPuX.jpg",
+        "credit_id": "69a7bba33f44177c800978ed",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 213354,
+        "known_for_department": "Sound",
+        "name": "تامر كروان",
+        "original_name": "Tamer Karawan",
+        "popularity": 0.2095,
+        "profile_path": "/6qPAXitsSWkSaLPWLJLjuFY0WZ9.jpg",
+        "credit_id": "69a7bbcc68a49830f7c6cb67",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2902869,
+        "known_for_department": "Editing",
+        "name": "Rabab Abdel Latif",
+        "original_name": "Rabab Abdel Latif",
+        "popularity": 0.1258,
+        "profile_path": null,
+        "credit_id": "69a7bbe3a9b2dfe9a3b6d2a2",
+        "department": "Editing",
+        "job": "Editor"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2048,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/8h53CJwvE3o2qj8R0jGYVKt5uHQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1365
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

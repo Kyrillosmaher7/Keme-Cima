@@ -1,0 +1,7 @@
+# Optional: build the image ON the VM instead of pulling it from Docker Hub.
+#   docker compose -f docker-compose.yml -f docker-compose.build.yml up -d --build
+# Needs the project source on the VM (git clone / scp) and at least 2 GB RAM (or a swap file).
+services:
+  web:
+    build:
+      context: ../..

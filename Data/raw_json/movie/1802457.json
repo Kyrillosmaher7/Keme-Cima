@@ -1,0 +1,176 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 14,
+      "name": "فانتازيا"
+    }
+  ],
+  "homepage": "",
+  "id": 1802457,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "Alban Wady Elneel - ألبان وادي النيل",
+  "overview": "",
+  "popularity": 1.1297,
+  "poster_path": "/niLLYXQ75rlt4RloQAACf5XPyRX.jpg",
+  "production_companies": [
+    {
+      "id": 138043,
+      "logo_path": null,
+      "name": "Rufy's Films",
+      "origin_country": "EG"
+    },
+    {
+      "id": 73500,
+      "logo_path": "/b1Pe7NTyySln1vCT2iW6fJIrFQR.png",
+      "name": "Fig Leaf Studios",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2013-10-11",
+  "revenue": 0,
+  "runtime": 16,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "Alban Wady Elneel - ألبان وادي النيل",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6562743,
+        "known_for_department": "Acting",
+        "name": "Hassan Ragab",
+        "original_name": "Hassan Ragab",
+        "popularity": 0.422,
+        "profile_path": null,
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "6ad73f606fe1ee2bd9b9d3ee",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2540041,
+        "known_for_department": "Acting",
+        "name": "Sara Elhawary",
+        "original_name": "Sara Elhawary",
+        "popularity": 0.0954,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "6ad73f9ec9acdc04f8cec891",
+        "order": 1
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1912720,
+        "known_for_department": "Production",
+        "name": "Mohamad El-Hadidi﻿﻿",
+        "original_name": "Mohamad El-Hadidi﻿﻿",
+        "popularity": 0.9522,
+        "profile_path": null,
+        "credit_id": "6ad73fb50bfcc7cb177a517b",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1912720,
+        "known_for_department": "Production",
+        "name": "Mohamad El-Hadidi﻿﻿",
+        "original_name": "Mohamad El-Hadidi﻿﻿",
+        "popularity": 0.9522,
+        "profile_path": null,
+        "credit_id": "6ad73fc187213a4b70090af4",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2046878,
+        "known_for_department": "Editing",
+        "name": "Ahmed Magdy Morsy",
+        "original_name": "Ahmed Magdy Morsy",
+        "popularity": 0.2173,
+        "profile_path": null,
+        "credit_id": "6ad73fd17c9d87338d7a53ab",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3960350,
+        "known_for_department": "Directing",
+        "name": "Islam Kamal",
+        "original_name": "Islam Kamal",
+        "popularity": 0.0972,
+        "profile_path": null,
+        "credit_id": "6ad73fe6ed31c7bcff0908a8",
+        "department": "Crew",
+        "job": "Cinematography"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3072277,
+        "known_for_department": "Acting",
+        "name": "نسرين طلعت",
+        "original_name": "Nesrine Talaat",
+        "popularity": 0.5166,
+        "profile_path": "/7ZaqPcuvRJppst9OOikw8wzDiC3.jpg",
+        "credit_id": "6ad73ff42e0c937ffc7a5319",
+        "department": "Production",
+        "job": "Production Manager"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/niLLYXQ75rlt4RloQAACf5XPyRX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

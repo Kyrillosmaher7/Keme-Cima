@@ -1,0 +1,202 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 643487,
+  "imdb_id": "tt11162714",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "حبيب",
+  "overview": "حبيب، حلاق في أواخر الستينات يعمل بصالون الحلاقة الخاص به داخل شقته، تدور الأحداث حول يوم يُكسر فيه الروتين الطبيعي له حيث يقوم بمغامرة لإسعاد زوجته، يظهر على حبيب أنه يتألم نفسيًا ويعاني كثيرًا، ولكنه يصر على الحياة إصرارًا بالغًا.",
+  "popularity": 1.3613,
+  "poster_path": "/iDEGZA30tbEVNJrxgRWZv7capXG.jpg",
+  "production_companies": [
+    {
+      "id": 124666,
+      "logo_path": "/jpf9WuvF1SBZ9SMFAQiAnQVa9wv.png",
+      "name": "Red Star Films",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2019-10-29",
+  "revenue": 0,
+  "runtime": 23,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "حبيب",
+  "video": false,
+  "vote_average": 8.0,
+  "vote_count": 4,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1186525,
+        "known_for_department": "Acting",
+        "name": "سيد رجب",
+        "original_name": "Sayed Ragab",
+        "popularity": 0.6666,
+        "profile_path": "/r6zPbQX4Rj4Y1ynk5Ym4kfdYBpq.jpg",
+        "cast_id": 2,
+        "character": "Habib",
+        "credit_id": "5fc3c68f0328b9003d69ba59",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164340,
+        "known_for_department": "Acting",
+        "name": "سلوى محمد علي",
+        "original_name": "سلوى محمد علي",
+        "popularity": 0.8988,
+        "profile_path": "/mIgBQ3gZeP4EX83zlN8f8ISs6Co.jpg",
+        "cast_id": 3,
+        "character": "Habib's wife",
+        "credit_id": "5fc3c6a9420228003dc2209d",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1574798,
+        "known_for_department": "Acting",
+        "name": "علي صبحي",
+        "original_name": "Aly Sobhy",
+        "popularity": 0.7223,
+        "profile_path": "/rdfCcZOwbfA1tgOilGfzfelBtHv.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "5fc3c6f30328b9003e6984b7",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3017054,
+        "known_for_department": "Acting",
+        "name": "Mina Nader",
+        "original_name": "Mina Nader",
+        "popularity": 0.3654,
+        "profile_path": "/jNouMggK2wdyyT1lCVq5uHDFMnW.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "60557d382ac499003ff3d570",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3017062,
+        "known_for_department": "Acting",
+        "name": "Magdy ElBasousi",
+        "original_name": "Magdy ElBasousi",
+        "popularity": 0.3084,
+        "profile_path": "/rz1epTJ30UCo7Jh94gysNEGnkp8.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "60557e4b9f1be7002858ac2f",
+        "order": 4
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2443807,
+        "known_for_department": "Directing",
+        "name": "Shady Fouad",
+        "original_name": "Shady Fouad",
+        "popularity": 0.2044,
+        "profile_path": "/hZtRVWbvZbh1dNr1R82jjMurGmg.jpg",
+        "credit_id": "60557f1299c9640028467fcc",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2654068,
+        "known_for_department": "Sound",
+        "name": "Ahmed El Sawy",
+        "original_name": "Ahmed El Sawy",
+        "popularity": 0.1193,
+        "profile_path": "/vOcR6h45AEcPMQ6Pf4R9oeqfkXa.jpg",
+        "credit_id": "6055865999c964003d970031",
+        "department": "Sound",
+        "job": "Sound"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2443807,
+        "known_for_department": "Directing",
+        "name": "Shady Fouad",
+        "original_name": "Shady Fouad",
+        "popularity": 0.2044,
+        "profile_path": "/hZtRVWbvZbh1dNr1R82jjMurGmg.jpg",
+        "credit_id": "5db824423faba0001639becb",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/iDEGZA30tbEVNJrxgRWZv7capXG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 915,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vPzeURaNZXnRFDpKO2XLyWqmi8Z.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 610
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt11162714",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

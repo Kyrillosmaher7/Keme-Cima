@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Anthony Mozdy",
+    "Tony Mozdy"
+  ],
+  "biography": "",
+  "birthday": "1947-03-22",
+  "deathday": "2004-02-11",
+  "gender": 2,
+  "homepage": null,
+  "id": 1212833,
+  "imdb_id": "nm0610573",
+  "known_for_department": "Acting",
+  "name": "Tony Pope",
+  "place_of_birth": "Cleveland, Ohio, USA",
+  "popularity": 0.356,
+  "profile_path": "/3f1c5T87TgxsAlTtjj2nTEzi3hG.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0btph8",
+    "freebase_id": "/en/tony_pope",
+    "imdb_id": "nm0610573",
+    "tvrage_id": 5924,
+    "wikidata_id": "Q928559",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3f1c5T87TgxsAlTtjj2nTEzi3hG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

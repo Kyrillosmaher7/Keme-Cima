@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "غادة الشمعة",
+    "Ghada El Shamaa",
+    "Ghada ElShamaa"
+  ],
+  "biography": "",
+  "birthday": "1959-12-31",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2659520,
+  "imdb_id": "nm4443927",
+  "known_for_department": "Acting",
+  "name": "Ghada ElShamaa",
+  "place_of_birth": "Syria",
+  "popularity": 0.4102,
+  "profile_path": "/na2NXxdNbAqpl1qTbhEmyk7t5qa.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4443927",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/na2NXxdNbAqpl1qTbhEmyk7t5qa.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

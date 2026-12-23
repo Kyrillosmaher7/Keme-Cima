@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "ممثلة مصرية. بدأت مسيرتها التمثيلية منذ بدايات التسعينيات من القرن العشرين، حيث شاركت في عدة مسلسلات منها (الآنسة كاف، حصاد الحب، لن أعيش في جلباب أبي)، لتتوالى أعمالها بعد ذلك والتي من أبرزها (رجل غنى فقير جداً، زيزينيا).",
+  "birthday": "1970-06-04",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2701500,
+  "imdb_id": "nm4987178",
+  "known_for_department": "Acting",
+  "name": "وفاء صادق",
+  "place_of_birth": "Egypt",
+  "popularity": 0.7035,
+  "profile_path": "/bqkQOwNK6WpJN94GBykv0OAjv4I.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4987178",
+    "tvrage_id": null,
+    "wikidata_id": "Q12251124",
+    "facebook_id": "wafaa.sadek.94",
+    "instagram_id": "wafaasadek__",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.672,
+        "height": 512,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bqkQOwNK6WpJN94GBykv0OAjv4I.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 344
+      }
+    ]
+  }
+}

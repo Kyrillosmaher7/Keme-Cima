@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عبدالمحسن النمر",
+    "Abdulmohsen Alnemr"
+  ],
+  "biography": "ممثل سعودي، ولد في مدينة الاحساء. بدأ العمل الفني في عام 1981 من خلال المسلسل التليفزيوني (الشاطر حسن) وبرنامج (سلامتك)، ومن بعدها انطلق في عمله الفني، ومن أبرز المسلسلات التي قدمها منذ ذلك الحين: (طعم الأيام، دمعة عمر، الدنيا لحظة، مجاديف الأمل، رسائل من صدف).",
+  "birthday": "1965-11-17",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1915683,
+  "imdb_id": "nm6868357",
+  "known_for_department": "Acting",
+  "name": "عبدالمحسن النمر",
+  "place_of_birth": "Al Ihsa, Saudi Arabia",
+  "popularity": 0.6952,
+  "profile_path": "/vfHsm67Ow2p86IPhPe5P8hhYdzw.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6868357",
+    "tvrage_id": null,
+    "wikidata_id": "Q12223788",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 628,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vfHsm67Ow2p86IPhPe5P8hhYdzw.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 419
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ZLnoxABlZXjVEioLVe4lVky6zW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

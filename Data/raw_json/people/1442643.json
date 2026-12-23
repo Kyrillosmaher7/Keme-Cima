@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "إبراهيم نصر"
+  ],
+  "biography": "ممثل كوميدي مصري. ولد في حي شبرا بمدينة القاهرة، وحاز على على درجة الليسانس من كلية الآداب في عام 1972، وحصل على عدد من الكؤوس والميداليات بفضل مشاركاته في فريق التمثيل بالجامعة. بدأ حياته بتقليد النجوم، وعمل بعدها خلال مشواره في عدد كبير من الأدوار المساعدة بين المسرح والسينما والتليفزيون، لكن شهرته الكبرى كانت من خلال برنامج (الكاميرا الخفية) الذي اعتاد تقديمه في شهر رمضان لعدة سنوات، خاصة مع شخصية زكية زكريا التي حققت نجاحًا مدويًا.",
+  "birthday": "1950-08-18",
+  "deathday": "2020-05-12",
+  "gender": 2,
+  "homepage": null,
+  "id": 1442643,
+  "imdb_id": "nm1422640",
+  "known_for_department": "Acting",
+  "name": "إبراهيم نصر",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.7717,
+  "profile_path": "/cU71Nm9c9QkIrmw7ayUJryCFqvg.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1422640",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cU71Nm9c9QkIrmw7ayUJryCFqvg.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7kgz0ETk14sz8pxpFPCIclXKJp3.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 600
+      }
+    ]
+  }
+}

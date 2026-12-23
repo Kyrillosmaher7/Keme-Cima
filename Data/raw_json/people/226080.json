@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Ahmed El-Fishawy",
+    "أحمد الفيشاوي",
+    "Ahmed El Feshawy "
+  ],
+  "biography": "ممثل مصري، كانت بدايته عندما شارك بعدة أعمال وهو طفل، وكان أول ظهور له كطفل مع والده الفنان فاروق الفيشاوي في فيلم (المرشد) عام 1989 وهو في عمر التاسعة، ولكنه بدأ مشواره التمثيلي فعليًا عام 2000 في مسلسل (وجه القمر) مع الفنانة (فاتن حمامة)، وفي عام 2001 شارك في مسلسل (حديث الصباح والمساء) عن قصة الكاتب (نجيب محفوظ)، وفي العام التالي شارك بفيلم (شباب على الهواء) لتتوالى بعدها أعماله ما بين السينما والتلفزيون، كذلك له تجارب في مجال الغناء وتقديم البرامج، من أبرز أعماله (الحاسة السابعة، تامر وشوقية، هاتولي راجل).",
+  "birthday": "1980-02-16",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 226080,
+  "imdb_id": "nm0252640",
+  "known_for_department": "Acting",
+  "name": "أحمد الفيشاوي",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 1.0128,
+  "profile_path": "/4bmLaXHBRZi6Sn6XE1eCAM6KDs0.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0252640",
+    "tvrage_id": null,
+    "wikidata_id": "Q12178651",
+    "facebook_id": "fishawyofficial",
+    "instagram_id": "fishawyofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4bmLaXHBRZi6Sn6XE1eCAM6KDs0.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iE0nGIEEJE0BR4zIaj7S7ag9JGq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

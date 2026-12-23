@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سعيد حامد",
+    "Sa'eed Hamed",
+    "Said Hamed"
+  ],
+  "biography": "مخرج سوداني، ولد عام 1958 بالخرطوم، ثم درس بالقاهرة وتخرج من المعهد العالي للسينما قسم مونتاج عام 1982، ثم بدأ مسيرته الفنية بالعمل كمساعد مخرج بفيلمي (البرنس، صديقي الوفي) عام 1984، قبل أن يخوض تجربة اﻹخراج منفرداً من خلال فيلم (الحب في الثلاجة) عام 1992، لتتوالى بعدها أعماله والتي من أبرزها (شورت وفانلة وكاب، طباخ الريس، هانم بنت باشا).",
+  "birthday": "1959-02-05",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1166606,
+  "imdb_id": "nm1564780",
+  "known_for_department": "Directing",
+  "name": "سعيد حامد",
+  "place_of_birth": "Khartoum, Sudan",
+  "popularity": 0.2602,
+  "profile_path": "/7EfLwNu65AV4l6CNCuUA7gtxrRy.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1564780",
+    "tvrage_id": null,
+    "wikidata_id": "Q6799396",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7EfLwNu65AV4l6CNCuUA7gtxrRy.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iy3RPwZM0HD8ZIHgL02zmwfr6mK.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 300
+      }
+    ]
+  }
+}

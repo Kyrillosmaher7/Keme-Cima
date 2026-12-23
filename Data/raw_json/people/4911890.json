@@ -1,0 +1,57 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Said Abdel Monem",
+    "سعيد العسال",
+    "سعيد عبد المنعم العسال",
+    "سعيد عبدالمنعم عبدالجواد مرسى"
+  ],
+  "biography": "",
+  "birthday": "1962-09-16",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4911890,
+  "imdb_id": "nm16588704",
+  "known_for_department": "Acting",
+  "name": "Said Elassal",
+  "place_of_birth": "Cairo Egypt",
+  "popularity": 0.4748,
+  "profile_path": "/bawgLtj2NSkzvWiIOlImWGsZ28P.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm16588704",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "SaidAElasal",
+    "instagram_id": "SaidAElasal",
+    "tiktok_id": null,
+    "twitter_id": "SaidAElasal",
+    "youtube_id": "SaidAElasal"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bawgLtj2NSkzvWiIOlImWGsZ28P.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8PGPwjtnYTSrwatuuraQtlT8nAi.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

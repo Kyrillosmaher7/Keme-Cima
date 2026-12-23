@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1954-08-21",
+  "deathday": "2005-02-10",
+  "gender": 2,
+  "homepage": null,
+  "id": 35524,
+  "imdb_id": "nm0051116",
+  "known_for_department": "Production",
+  "name": "Humbert Balsan",
+  "place_of_birth": "Arcachon, Gironde, France",
+  "popularity": 0.2448,
+  "profile_path": "/a4MdpZJ8drWOuDGGtJyaJQ1TtVH.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0051116",
+    "tvrage_id": null,
+    "wikidata_id": "Q321395",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/a4MdpZJ8drWOuDGGtJyaJQ1TtVH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

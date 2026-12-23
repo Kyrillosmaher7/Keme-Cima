@@ -1,0 +1,106 @@
+{
+  "adult": false,
+  "backdrop_path": "/l5k0i1Y6kJaX0zXt2NboKJKrQag.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1809464,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "آخر رقصة في كيبور",
+  "overview": "",
+  "popularity": 0.3172,
+  "poster_path": "/v3jFDi7EwguvCrRd3xqoo52Qc0o.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2026-10-22",
+  "revenue": 0,
+  "runtime": 35,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "آخر رقصة في كيبور",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5958827,
+        "known_for_department": "Sound",
+        "name": "Kareem Abdelwahab",
+        "original_name": "Kareem Abdelwahab",
+        "popularity": 0.1385,
+        "profile_path": null,
+        "credit_id": "6ae0aa6aff85163586ceaf2d",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5958827,
+        "known_for_department": "Sound",
+        "name": "Kareem Abdelwahab",
+        "original_name": "Kareem Abdelwahab",
+        "popularity": 0.1385,
+        "profile_path": null,
+        "credit_id": "6ae0aaa3c61cc95d0eeeb8d2",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/l5k0i1Y6kJaX0zXt2NboKJKrQag.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1536,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/v3jFDi7EwguvCrRd3xqoo52Qc0o.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1024
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

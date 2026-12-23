@@ -1,0 +1,75 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Alejandro Innaritu",
+    "アレハンドロ・ゴンサレス・イニャリトゥ"
+  ],
+  "biography": "",
+  "birthday": "1963-08-15",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 223,
+  "imdb_id": "nm0327944",
+  "known_for_department": "Directing",
+  "name": "أليخاندرو غونزاليز إيناريتو",
+  "place_of_birth": "Mexico City, Mexico",
+  "popularity": 2.0225,
+  "profile_path": "/opRQx3XlOoXH5EFlm0v8Q3O1ccn.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/03k59x",
+    "freebase_id": "/en/alejandro_gonzalez_inarritu",
+    "imdb_id": "nm0327944",
+    "tvrage_id": null,
+    "wikidata_id": "Q55215",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/opRQx3XlOoXH5EFlm0v8Q3O1ccn.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 879,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5Mx0RilUcVjXzmeKYAZJJ0WXZMQ.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 586
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 678,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/Av0jewh8wltCl1CB8MfEIrvgfMZ.jpg",
+        "vote_average": 1.75,
+        "vote_count": 5,
+        "width": 452
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1024,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4SG9faTgiKSWoRqWatmoHWWY0by.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 682
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ندى نادر"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4488804,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "Nada Nader",
+  "place_of_birth": null,
+  "popularity": 0.3002,
+  "profile_path": "/xfgMOTDyFnmJSh569y9kmX00yZO.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "nada.nader.5815",
+    "instagram_id": "nada_nader_ig",
+    "tiktok_id": "nadanader",
+    "twitter_id": null,
+    "youtube_id": "@nadanaderr"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xfgMOTDyFnmJSh569y9kmX00yZO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1318,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9vuOR5YNXXwJJvWz4YYkCaSPC2x.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 878
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1327,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8A17nkn82IHTRV3D9xYV8PDVZkI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 884
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1207,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ltzINnn4S2ZJ4s3peQ2VIygAs7T.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 804
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1321,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dpyMpr6SZ4hM1y6IzFMfSu482gz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 880
+      }
+    ]
+  }
+}

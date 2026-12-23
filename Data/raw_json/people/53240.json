@@ -1,0 +1,135 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Riz MC",
+    "Rizwan Ahmed"
+  ],
+  "biography": "",
+  "birthday": "1982-12-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 53240,
+  "imdb_id": "nm1981893",
+  "known_for_department": "Acting",
+  "name": "ريز أحمد",
+  "place_of_birth": "Wembley, London, England, UK",
+  "popularity": 2.5601,
+  "profile_path": "/1uP9RaX7BGVx7XGTEmwObBJJzsC.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0dmrvt",
+    "freebase_id": "/en/riz_ahmed",
+    "imdb_id": "nm1981893",
+    "tvrage_id": 242841,
+    "wikidata_id": "Q1861917",
+    "facebook_id": "rizmc",
+    "instagram_id": "rizahmed",
+    "tiktok_id": "rizahmedofficial",
+    "twitter_id": "rizahmed",
+    "youtube_id": "RizAhmed"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 749,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1uP9RaX7BGVx7XGTEmwObBJJzsC.jpg",
+        "vote_average": 5.928,
+        "vote_count": 21,
+        "width": 499
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iA0Nstny5ZUeYQ5dkKS1bonDuyj.jpg",
+        "vote_average": 5.786,
+        "vote_count": 7,
+        "width": 1066
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2564,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4kYQC3K8KC6uvYsKJfH1P6bBUuB.jpg",
+        "vote_average": 4.412,
+        "vote_count": 17,
+        "width": 1709
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1076,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dbxGDsShZaNUtN9v7Ivjc2tBzmV.jpg",
+        "vote_average": 4.412,
+        "vote_count": 18,
+        "width": 717
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1438,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ctzvoIBaV2OBIK7xl6gx2wM3lPi.jpg",
+        "vote_average": 3.35,
+        "vote_count": 20,
+        "width": 959
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1242,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/35bRIkiDpUr2VyLU9AdY3wFtpZZ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 828
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2024,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2BaohzQveQRwLnsPTrGu9yn22uZ.jpg",
+        "vote_average": 2.542,
+        "vote_count": 4,
+        "width": 1349
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pJ0OsAAWjb5vMCyqfmSmeblvIbi.jpg",
+        "vote_average": 1.562,
+        "vote_count": 8,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1447,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/l0n9yZe9hWTVyEJcR7YQDWAd7gT.jpg",
+        "vote_average": 1.444,
+        "vote_count": 6,
+        "width": 964
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 916,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4XrOfihndUPyYq7DFQ6ApjvdjmO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 611
+      }
+    ]
+  }
+}

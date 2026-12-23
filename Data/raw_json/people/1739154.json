@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ممدوح شاهين"
+  ],
+  "biography": "منتج مصري، من مواليد 6 ديسمبر 1965 في حي (قصر النيل) بالقاهرة، واسمه بالكامل ممدوح محمد محمد حسن شاهين.\n\nتخرج في كلية الآثار، جامعة القاهرة، لكنه اتجه للعمل في مجال الإنتاج التلفزيوني، حيث أسس شركة (الريادة) للإنتاج الإعلامي والتوزيع.\n\nمن أشهر أعماله: مسلسل (مملكة الجبل) عام 2010، ومسلسل (منتهى العشق) عام 2010، ومسلسل (الزوجة الرابعة) عام 2012، ومسلسل (ألف سلامة) عام 2013، ومسلسل (الزوجة الثانية) عام 2013، ومسلسل (قلوب) عام 2014.",
+  "birthday": "1965-12-06",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1739154,
+  "imdb_id": null,
+  "known_for_department": "Production",
+  "name": "ممدوح شاهين",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1703,
+  "profile_path": "/rnW58GRgeKlk14VFs4LNRJpoUOG.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rnW58GRgeKlk14VFs4LNRJpoUOG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

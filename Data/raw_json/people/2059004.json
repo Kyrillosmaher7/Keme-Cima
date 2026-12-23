@@ -1,0 +1,76 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Ahmed Amin",
+    "أحمد أمين",
+    "أحمد سعيد أمين"
+  ],
+  "biography": "مؤلف وممثل مصري، قدم العديد من الأعمال الفنية وخاصة في مجال الرسوم المتحركة، ومن أشهر مسلسلات الرسوم المتحركة التي قام بتأليفها (بسنت ودياسطي، القبطان عزوز، كوكب كراكيب).",
+  "birthday": "1980-07-11",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2059004,
+  "imdb_id": "nm9562738",
+  "known_for_department": "Acting",
+  "name": "أحمد أمين",
+  "place_of_birth": "Kuwait",
+  "popularity": 0.4772,
+  "profile_path": "/b22RdCDUrUEmD1g8X1gkHqF9q1U.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm9562738",
+    "tvrage_id": null,
+    "wikidata_id": "Q28717466",
+    "facebook_id": "AhmedSaiedAmin",
+    "instagram_id": "ahmedsayedamin",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1864,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/b22RdCDUrUEmD1g8X1gkHqF9q1U.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1244
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8d7p0HeSlJg3jxpNyBAmPLOz56A.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qrSOMClVwDycfVUGx3n78vedNgq.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qK1cCWDcGc3EihWCBnBT5AwR3vw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

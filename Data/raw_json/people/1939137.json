@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "كوثر يونس"
+  ],
+  "biography": "مخرجة مصرية من مواليد عام 1993. طالبة بالمعهد العالي للسينما في مصر. حصل فيلمها القصير \"قصة كل يوم\" على الجائزة الأولى في مسابقة المشاركة المدنية التي تنظمها الجامعة الأمريكية بالقاهرة.\n\n\"هدية من الماضى\" هو مشروع تخرجها من معهد السينما وأول أفلامها الطويلة",
+  "birthday": "1993-11-10",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1939137,
+  "imdb_id": "nm8499334",
+  "known_for_department": "Directing",
+  "name": "كوثر يونس",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1606,
+  "profile_path": "/6akjxVYyCiV3xe1mPqYCNbNEsoi.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm8499334",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": "kawthar_younis",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 942,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6akjxVYyCiV3xe1mPqYCNbNEsoi.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 628
+      }
+    ]
+  }
+}

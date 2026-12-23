@@ -1,0 +1,236 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 314625,
+  "imdb_id": "tt4151144",
+  "origin_country": [
+    "EG",
+    "FR"
+  ],
+  "original_language": "ar",
+  "original_title": "Je suis le peuple",
+  "overview": "",
+  "popularity": 0.7909,
+  "poster_path": "/nlCCY0lxn7fJOSvf6GdqQxE8mZT.jpg",
+  "production_companies": [
+    {
+      "id": 118122,
+      "logo_path": null,
+      "name": "Hautlesmains",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2016-01-13",
+  "revenue": 0,
+  "runtime": 111,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Je suis le peuple",
+  "video": false,
+  "vote_average": 6.4,
+  "vote_count": 5,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1406417,
+        "known_for_department": "Directing",
+        "name": "Anna Roussillon",
+        "original_name": "Anna Roussillon",
+        "popularity": 0.2484,
+        "profile_path": null,
+        "credit_id": "54a2d419925141198b003e8d",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2214135,
+        "known_for_department": "Editing",
+        "name": "Alexandre Sadowsky",
+        "original_name": "Alexandre Sadowsky",
+        "popularity": 0.2603,
+        "profile_path": null,
+        "credit_id": "6965990d808629e8dacc94ce",
+        "department": "Editing",
+        "job": "Color Grading"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1362608,
+        "known_for_department": "Editing",
+        "name": "Saskia Berthod",
+        "original_name": "Saskia Berthod",
+        "popularity": 0.2239,
+        "profile_path": null,
+        "credit_id": "69659918ef2612634919284e",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2132000,
+        "known_for_department": "Production",
+        "name": "Karim Aitouna",
+        "original_name": "Karim Aitouna",
+        "popularity": 0.2096,
+        "profile_path": null,
+        "credit_id": "69659952acbea841f398c02b",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1406417,
+        "known_for_department": "Directing",
+        "name": "Anna Roussillon",
+        "original_name": "Anna Roussillon",
+        "popularity": 0.2484,
+        "profile_path": null,
+        "credit_id": "69659967f465a5753b7cc55a",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5935510,
+        "known_for_department": "Production",
+        "name": "Malik Menaï",
+        "original_name": "Malik Menaï",
+        "popularity": 0.1762,
+        "profile_path": null,
+        "credit_id": "69659973b3efbf42f6192871",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2132001,
+        "known_for_department": "Production",
+        "name": "Thomas Micoulet",
+        "original_name": "Thomas Micoulet",
+        "popularity": 0.1758,
+        "profile_path": null,
+        "credit_id": "6965997d6fc2bdd4b7a42de1",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1406417,
+        "known_for_department": "Directing",
+        "name": "Anna Roussillon",
+        "original_name": "Anna Roussillon",
+        "popularity": 0.2484,
+        "profile_path": null,
+        "credit_id": "69659988f7b07980a0a42df1",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1798781,
+        "known_for_department": "Editing",
+        "name": "Chantal Piquet",
+        "original_name": "Chantal Piquet",
+        "popularity": 0.1828,
+        "profile_path": null,
+        "credit_id": "6965999790e24a0a9a98c03e",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1886901,
+        "known_for_department": "Sound",
+        "name": "Jean-Charles Bastion",
+        "original_name": "Jean-Charles Bastion",
+        "popularity": 0.2712,
+        "profile_path": null,
+        "credit_id": "696599ac76d18935a27cc56e",
+        "department": "Sound",
+        "job": "Sound"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2229564,
+        "known_for_department": "Sound",
+        "name": "Térence Meunier",
+        "original_name": "Térence Meunier",
+        "popularity": 0.2737,
+        "profile_path": null,
+        "credit_id": "696599b7915b19b4467cc563",
+        "department": "Sound",
+        "job": "Sound"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nlCCY0lxn7fJOSvf6GdqQxE8mZT.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.751,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rmPbwHyTHKHoTd5E5UB96oYDrNI.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 811
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt4151144",
+    "wikidata_id": "Q61726934",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Passant Shawky",
+    "Passant Shawqi",
+    "بسنت شوقي"
+  ],
+  "biography": "ممثلة مصرية شابة، من مواليد شهر ديسمبر بمنطقة المهندسين، القاهرة. درست إدارة الأعمال في الجامعة الأمريكية. سافرت بسنت في عام 2009 إلى الأرجنتين للمشاركة في برنامج Fear Factor Xtreme. بدأت بسنت شوقي مسيرتها في مجال التمثيل في عام 2011 من خلال العرض المسرحي (حكاوي التحرير) مع المخرجة سندس شبايك، والتحقت في نفس العام بورش تدريبية في التمثيل مع أحمد كمال ومروة جبريل، كما التحقت في العام التالي بدورة تدريبية في ستوديو ماجي فلانيجان في مدينة نيويورك. اتجهت بسنت للتمثيل في السينما والتليفزيون في عام 2013، حيث شاركت خلال هذا العام في بطولة مسلسل (اسم مؤقت)، ونالت في نفس العام أول بطولة سينمائية لها من خلال فيلم (أسرار عائلية) بعد اكتشاف المخرج هاني فوزي لها.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1832148,
+  "imdb_id": "nm7592546",
+  "known_for_department": "Acting",
+  "name": "بسنت شوقي",
+  "place_of_birth": "Egypt",
+  "popularity": 1.0192,
+  "profile_path": "/vEtZuVBEQllyLyb4p3ZgVlAAqRv.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7592546",
+    "tvrage_id": null,
+    "wikidata_id": "Q28717469",
+    "facebook_id": "passant.shawky",
+    "instagram_id": "passantshawky",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1631,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vEtZuVBEQllyLyb4p3ZgVlAAqRv.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1088
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dvKo1e0rMPSaso2q7MpAMt6kaK1.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1205,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ePe1ZsUAShOjZr9zhVoDu39LLUo.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 803
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 1116,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/A2pY1lC2TnmDHmfDO9IVyKtTpw6.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 745
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 581,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gSMjvhpq7QbsrWG5RgH4sxp0A2i.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 388
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 824,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/m7SpbClurf2pjbTfV9WN008FNRA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 549
+      }
+    ]
+  }
+}

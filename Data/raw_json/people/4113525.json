@@ -1,0 +1,66 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "لبنى عبدالعزيز",
+    "لبنى عبد العزيز الخالدي",
+    "Lubna Abdulaziz Al Khaledi"
+  ],
+  "biography": "مذيعة وممثلة سعودية من مواليد مصر، لأب سعودي من المنطقة الشرقية وأم مصرية.\n\nبدأت مذيعةً لبرنامج (سيدتي) على قناة روتانا خليجية، ثم اتجهت للتمثيل بأدوار مثل دور (نورة) في مسلسل (بيت العنكبوت)، وشخصية (فرح) في مسلسل (خريف القلب).",
+  "birthday": "1985-02-22",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4113525,
+  "imdb_id": "nm14883180",
+  "known_for_department": "Acting",
+  "name": "لبنى عبدالعزيز",
+  "place_of_birth": "Egypt",
+  "popularity": 1.1076,
+  "profile_path": "/khio3GlGNpHGG0eg8x4Em49ukss.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm14883180",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "Lubnazofficial",
+    "instagram_id": "lubnazofficial",
+    "tiktok_id": null,
+    "twitter_id": "lubnazofficial",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1031,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/khio3GlGNpHGG0eg8x4Em49ukss.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 687
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/FeBZ5uoYpfNIvsBQso2J31UyjZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1268,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cu3StZl9aC0dFmFuQHpszJg26Wo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 845
+      }
+    ]
+  }
+}

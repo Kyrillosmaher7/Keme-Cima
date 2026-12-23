@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Nidal Debs"
+  ],
+  "biography": "مخرج سينمائي سوري، درس الهندسة المعمارية في جامعة دمشق قبل أن يتجه إلى موسكو ليدرس السينما في معهد الفكيج و يتخرج منه، عمل منذ ذلك الوقت في المؤسسة العامة للسينما بدمشق.",
+  "birthday": "1960-01-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1733896,
+  "imdb_id": "nm1096156",
+  "known_for_department": "Directing",
+  "name": "Nidal Al-Dibs",
+  "place_of_birth": "Syria",
+  "popularity": 0.6017,
+  "profile_path": "/mHupjfMFurt8jAdm6xbfry2xIRy.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1096156",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mHupjfMFurt8jAdm6xbfry2xIRy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

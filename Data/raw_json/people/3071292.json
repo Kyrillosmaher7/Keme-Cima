@@ -1,0 +1,72 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "ممثلة مصرية. تخرجت من جامعة مصر للعلوم والتكنولوجيا، وشاركت في بطولة فيلم (الليله الكبيرة)و عدد من المسلسلات التلفزيونية، منها (حنان وحنين، هاي سكول، ما تخافوش، نابليون والمحروسة، عرفة البحر).",
+  "birthday": "1994-09-12",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3071292,
+  "imdb_id": "nm4281631",
+  "known_for_department": "Acting",
+  "name": "ياسمين رحمي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6388,
+  "profile_path": "/dwCsAGyEhjWBvJTVHfqB9NdwJsj.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4281631",
+    "tvrage_id": null,
+    "wikidata_id": "Q65232601",
+    "facebook_id": "yasmin.rahmy.94",
+    "instagram_id": "yasminrahmy",
+    "tiktok_id": null,
+    "twitter_id": "Yasmin_Rahmy",
+    "youtube_id": "Yasminrahmy"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1020,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dwCsAGyEhjWBvJTVHfqB9NdwJsj.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 680
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/flxZkYGxut9XpPsWINh9x8rq5Tn.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/93fQt8LEmjhdkFQUFGOj5AmeOgG.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 1340,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hAPes5WA8qIhwXckgBb5vWLXkoB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 895
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عبد الرحمن حسن",
+    "Abdelrahman Hassan",
+    "ظاظا",
+    "Zaza"
+  ],
+  "biography": "ممثل مصري، ولد في محافظة القاهرة عام 1992 .خريج كلية التجارة جامعة القاهرة . اختاره المخرج أحمد الجندي للمشاركة في مسلسل “رجالة البيت” عام 2020 ثم فيلم \"وقفة رجالة \" عام 2021 ثم مسلسل “ الكبير أوي” الجزء السادس عام 2022 .",
+  "birthday": "1992-04-10",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4587630,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "عبد الرحمن حسن",
+  "place_of_birth": "Egypt",
+  "popularity": 0.573,
+  "profile_path": "/c6Gore56u6SY09wGq3BjfSPtUol.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "abdelrahman.hassan.963434",
+    "instagram_id": "abdelrahman.zaza",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 540,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/c6Gore56u6SY09wGq3BjfSPtUol.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 360
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/83WvS0OBzHTEOiilo9qFPwt0b5L.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  }
+}

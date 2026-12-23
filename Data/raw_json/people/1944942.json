@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Mohamed Fouad",
+    "محمد فؤاد"
+  ],
+  "biography": "",
+  "birthday": "1961-12-20",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1944942,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "Mohamed Fouad",
+  "place_of_birth": "Ismailia, Egypt",
+  "popularity": 0.283,
+  "profile_path": "/sE1XHbqCGX0VSf5ffN5H79LnqLH.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "MohamedFouadWS",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sE1XHbqCGX0VSf5ffN5H79LnqLH.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3wkj89CAvOXOS0CDSNHbJeaBFF6.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nGFf9rpPTk4CPwT9hCvd9MXegRu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

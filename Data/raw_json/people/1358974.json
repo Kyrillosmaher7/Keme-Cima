@@ -1,0 +1,57 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Maximilian Huang Widjaja",
+    "Max Huang You-Liang",
+    "Julian Maximilian Widjaja",
+    "黃又亮"
+  ],
+  "biography": "",
+  "birthday": "1988-09-22",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1358974,
+  "imdb_id": "nm4089208",
+  "known_for_department": "Acting",
+  "name": "Max Huang",
+  "place_of_birth": "Nuremberg, Germany",
+  "popularity": 1.4802,
+  "profile_path": "/pHntB82hNVVKZtTAUgUKr2KE1Zt.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4089208",
+    "tvrage_id": null,
+    "wikidata_id": "Q106596508",
+    "facebook_id": null,
+    "instagram_id": "maxhuangofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pHntB82hNVVKZtTAUgUKr2KE1Zt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 666
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1169,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oBSx0Cx82JlXQRiA2zDkynUtd8w.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 779
+      }
+    ]
+  }
+}

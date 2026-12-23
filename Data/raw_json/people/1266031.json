@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1266031,
+  "imdb_id": "nm5858827",
+  "known_for_department": "Acting",
+  "name": "Dina Amer",
+  "place_of_birth": null,
+  "popularity": 0.198,
+  "profile_path": "/fhaPOf3NdQErmNw9ISEZqme7mIh.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm5858827",
+    "tvrage_id": null,
+    "wikidata_id": "Q111633208",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.665,
+        "height": 1024,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fhaPOf3NdQErmNw9ISEZqme7mIh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 681
+      }
+    ]
+  }
+}

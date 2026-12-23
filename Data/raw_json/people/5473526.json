@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "شهد الشاطر",
+    "Shahd El Shater"
+  ],
+  "biography": "ممثلة مصرية ولدت في القاهرة، في 31 ديسمبر 1996، درست في المدرسة المصرية للغات وظهرت في أدوار ثانوية في العديد من الأفلام والأعمال المسرحية شاركت في فيلم بحبك بطولة تامر حسني و هنا الزاهد.",
+  "birthday": "1996-12-31",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 5473526,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "شهد الشاطر",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.5404,
+  "profile_path": "/xk9legvTWBQJwYvmXNAVSlRAFfq.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "shahd.elshater.3",
+    "instagram_id": "shahdelshater",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xk9legvTWBQJwYvmXNAVSlRAFfq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tWQQ3CNTDlMtq2wOZVhablKtvjP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

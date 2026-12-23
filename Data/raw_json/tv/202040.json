@@ -1,0 +1,461 @@
+{
+  "adult": false,
+  "backdrop_path": "/8V5epBN4R1iVVTFcqizzQA57xhG.jpg",
+  "created_by": [
+    {
+      "id": 3552454,
+      "credit_id": "62826b11dcf875334cbb6ccf",
+      "name": "أحمد عبدالوهاب",
+      "original_name": "أحمد عبدالوهاب",
+      "gender": 2,
+      "profile_path": "/sX232SEv0Q0l4Qt8il5x4BsmhjJ.jpg"
+    },
+    {
+      "id": 2808891,
+      "credit_id": "62826b0bc92c5d71e8555050",
+      "name": "كريم سامي",
+      "original_name": "Karim Samy",
+      "gender": 2,
+      "profile_path": "/tNqB7NkTFbbm9jMt0I9duNuObi0.jpg"
+    }
+  ],
+  "episode_run_time": [
+    35
+  ],
+  "first_air_date": "2022-05-26",
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 10765,
+      "name": "خيال علمي وفانتازيا"
+    },
+    {
+      "id": 9648,
+      "name": "غموض"
+    }
+  ],
+  "homepage": "https://shahid.mbc.net/ar/series/%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D8%A8%D9%8A%D8%AA%D9%8A/series-940559?mbcComp=%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9&mbcCompType=contentComponent",
+  "id": 202040,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2024-05-23",
+  "last_episode_to_air": {
+    "id": 5320390,
+    "name": "الحلقة 10",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2024-05-23",
+    "episode_number": 10,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 2,
+    "show_id": 202040,
+    "still_path": "/il5jKr5YXdvOM0vlfS2D3P6b2bS.jpg"
+  },
+  "name": "البيت بيتي",
+  "next_episode_to_air": null,
+  "networks": [],
+  "number_of_episodes": 20,
+  "number_of_seasons": 2,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "البيت بيتي",
+  "overview": "يدور المسلسل حول \"بينو\" (مصطفى خاطر) وكراكيري (كريم محمود عبد العزيز) اللذان يواجهان مواقف مرعبة وكوميدية في نفس الوقت بعد أن يرث \"بينو\" ميراث عائلي غامض",
+  "popularity": 3.7339,
+  "poster_path": "/wk1FEv9Zyxi9VHV74U3YskwMSKt.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2022-05-26",
+      "episode_count": 10,
+      "id": 293840,
+      "name": "الموسم 1",
+      "overview": "في إطار من الكوميديا والرعب، يُجبر بينو على العودة إلى القاهرة من أجل تسوية ميراثه، ولكن سرعان ما يصاب بالصدمة عند معرفته بأن ما يرثه سيعرضه للمغامرات المرعبة.",
+      "poster_path": "/Ak2E2Ei6kq8xMcgEBP1gQka37Po.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2024-04-25",
+      "episode_count": 10,
+      "id": 388593,
+      "name": "الموسم 2",
+      "overview": "بعد أن اكتشفا سر القصر وأنهم أبناء عمومة ينطلق بينو وكراكيري في رحلة رعب جديدة بعد قبولهما دعوة إلى أحد الفنادق، مليئة بالمواجهات الخارقة للطبيعة التي لا تشبه شيئا مما واجهاه سابقا.",
+      "poster_path": "/hBNsmxHh1MH3p3cRpZyLkV5tloz.jpg",
+      "season_number": 2,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 7.6,
+  "vote_count": 9,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1197253,
+        "known_for_department": "Acting",
+        "name": "كريم محمود عبدالعزيز",
+        "original_name": "Karim Mahmoud Abdel Aziz",
+        "popularity": 0.7651,
+        "profile_path": "/lIIiYr9DUWFoBIMVwX10gM7XpuV.jpg",
+        "character": "",
+        "credit_id": "6280e8f7c92c5d51d264a7ac",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1834072,
+        "known_for_department": "Acting",
+        "name": "مصطفى خاطر",
+        "original_name": "مصطفى خاطر",
+        "popularity": 0.668,
+        "profile_path": "/pj5b1XP1iM8BaCKb6QOdZpAD8xW.jpg",
+        "character": "",
+        "credit_id": "6280e93e873f004e7f88a168",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2536481,
+        "known_for_department": "Acting",
+        "name": "ميرنا جميل",
+        "original_name": "Merna Gamel",
+        "popularity": 0.4904,
+        "profile_path": "/ZN5cXOyNrHq0oR7FmXnxNWdfBy.jpg",
+        "character": "",
+        "credit_id": "6280e909c92c5d51d4b62119",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226933,
+        "known_for_department": "Acting",
+        "name": "سليمان عيد",
+        "original_name": "سليمان عيد",
+        "popularity": 0.7813,
+        "profile_path": "/qz4Ok4BEYspiqoek6Jybu9dMO24.jpg",
+        "character": "",
+        "credit_id": "628a3f8f5cea182dcfb9bef4",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165454,
+        "known_for_department": "Acting",
+        "name": "سامي مغاوري",
+        "original_name": "سامي مغاوري",
+        "popularity": 0.7677,
+        "profile_path": "/675TmIEoWDqpHYF5BCe0moimtXr.jpg",
+        "character": "",
+        "credit_id": "6280e954873f004e7f88a1e3",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3003455,
+        "known_for_department": "Acting",
+        "name": "عابد عناني",
+        "original_name": "Abed Anany",
+        "popularity": 0.8632,
+        "profile_path": "/tfNEcxykNBJEMqJoXuQUPtPh7Hj.jpg",
+        "character": "",
+        "credit_id": "628a3fd1209f1812c633df78",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165452,
+        "known_for_department": "Acting",
+        "name": "ياسر علي ماهر",
+        "original_name": "ياسر علي ماهر",
+        "popularity": 0.9705,
+        "profile_path": "/pw1xQfBznCp6Y2evajOJ6cfj8c7.jpg",
+        "character": "",
+        "credit_id": "628a3feaed2ac2005412b7ad",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2856574,
+        "known_for_department": "Acting",
+        "name": "محمد أوتاكا",
+        "original_name": "محمد أوتاكا",
+        "popularity": 0.837,
+        "profile_path": "/XyVpD2tp4x8wGlMjePtg5dhyGZ.jpg",
+        "character": "",
+        "credit_id": "629c90fcdc1cb40e48e9188e",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1011074,
+        "known_for_department": "Acting",
+        "name": "أحمد بدير",
+        "original_name": "أحمد بدير",
+        "popularity": 0.6903,
+        "profile_path": "/czumAPB9nIYytuVEELuhnBgqc10.jpg",
+        "character": "",
+        "credit_id": "6650bbcc001afb13e985d49f",
+        "order": 21
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 224916,
+        "known_for_department": "Directing",
+        "name": "خالد مرعي",
+        "original_name": "Khaled Marei",
+        "popularity": 0.3394,
+        "profile_path": "/3OXP1SOtC97fZwIrEgGRXzfXcBl.jpg",
+        "credit_id": "6280e9be873f004e7f88a2cc",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2808891,
+        "known_for_department": "Writing",
+        "name": "كريم سامي",
+        "original_name": "Karim Samy",
+        "popularity": 0.36,
+        "profile_path": "/tNqB7NkTFbbm9jMt0I9duNuObi0.jpg",
+        "credit_id": "6280e9b1dcf875334e45c910",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3552454,
+        "known_for_department": "Acting",
+        "name": "أحمد عبدالوهاب",
+        "original_name": "أحمد عبدالوهاب",
+        "popularity": 0.8862,
+        "profile_path": "/sX232SEv0Q0l4Qt8il5x4BsmhjJ.jpg",
+        "credit_id": "62b3acd0245dbe06b45b63c3",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3090238,
+        "known_for_department": "Production",
+        "name": "أمير شوقي",
+        "original_name": "Amir Shawky",
+        "popularity": 0.1342,
+        "profile_path": null,
+        "credit_id": "69eeaf31fe5482ded0029899",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/1BNsYvsN9xqaJsd35otnIXDbPKH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8V5epBN4R1iVVTFcqizzQA57xhG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/paTtJYzwdjnWfrerILyfo1XzOt3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tBrGyU8JxBHm5yWJnMAU1Ru1nE5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/fKpbn2ZY2I4PSN0kasip3Yse0Lz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/d8QJPHCGE5qpztrImtqXGhofHu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/m1zkEBfDN3uFXwF8GXnBukaiR8a.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.854,
+        "height": 212,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/eSswy4JRoxdrYoFW8de05IQeE3U.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 605
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/wk1FEv9Zyxi9VHV74U3YskwMSKt.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/mp06pdDwnLEQEPJi950LK5OScnU.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/1VRgWWnc7yfQ5tGYRIgvpX8srzv.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.714,
+        "height": 1280,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/yavZJr3qw7XyQyR3DdoBxvX6T7B.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 914
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/zEdRFefD30B4j7j1xpO1fb9Qurm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 667
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1024,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/6LUsgfvydQBZuJBY1LUAevNTPiy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 691
+      },
+      {
+        "aspect_ratio": 0.68,
+        "height": 1588,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/2xdKXfM2Z8qOgKwVIjOWyVVFk1O.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt20419474",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 420584,
+    "tvrage_id": null,
+    "wikidata_id": "Q125491544",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

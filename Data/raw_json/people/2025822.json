@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عصام فارس",
+    "Essam Ferris"
+  ],
+  "biography": "ممثل مصري أمريكي، وُلد في مدينة الإسكندرية، ويقيم ما بين لوس أنجلوس والقاهرة، وشارك في أكثر من ٥٠ عملًا سينمائيًا وتلفزيونيًا، ومن أبرز أعماله الفنية: مسلسل (WeCrashed) عام ٢٠٢٢، وثلاثية أفلام (Rogue Warfare)، ومسلسل (The Terminal List: Dark Wolf) بشخصية العقيد رحيم، وفي مصر شارك في مسلسلي (أولاد الراعي)، و(إثبات نسب).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2025822,
+  "imdb_id": "nm6149631",
+  "known_for_department": "Acting",
+  "name": "عصام فارس",
+  "place_of_birth": "Alexandria, Egypt",
+  "popularity": 0.385,
+  "profile_path": "/kKbJXJWUgsycBhnpWJvvblcO1vS.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6149631",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "1BgV2Z2W3B",
+    "instagram_id": "essam_ferris",
+    "tiktok_id": "essam_ferris",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 599,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kKbJXJWUgsycBhnpWJvvblcO1vS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 399
+      }
+    ]
+  }
+}

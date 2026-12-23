@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد الزغبي"
+  ],
+  "biography": "مؤلف ومخرج مصري. من أشهر أعماله إخراج وتأليف فيلم (قفلة) عام 2025 الذي عرض في الكثير من المهرجانات من بينها مهرجان القاهرة السينمائي الدولي عام 2025 ومهرجان تامبيري.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 5220462,
+  "imdb_id": null,
+  "known_for_department": "Writing",
+  "name": "أحمد الزغبي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.19,
+  "profile_path": "/8OnRoJyx3POBENMrfMr5vLuCbo0.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": "zoghbyyy",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 937,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8OnRoJyx3POBENMrfMr5vLuCbo0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 625
+      }
+    ]
+  }
+}

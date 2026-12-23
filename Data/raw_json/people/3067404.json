@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "إبراهيم السمان",
+    "Ibrahim El Samman"
+  ],
+  "biography": "ممثل ومخرج مسرحي مصري. درس بأكاديمية المعهد العالي للفنون المسرحية ويقوم بالتحضير للدراسات العليا. أخرج عددًا من المسرحيات مثل (مسافر ليل) عن قصة (صلاح عبد الصبور) و(اللوحة) التي حصدت عددًا كبيرًا من جوائز (المسرح الجامعى‮ ‬العرب‮) بالعراق ونالت جائزة أفضل عرض ونال عنها جائزة أفضل إخراج من نفس المهرجان. كما شارك كممثل في عدة مسلسلات منها (أهل كايرو)، (بالشمع الأحمر) و(خرم إبرة) وقدم أول أدواره السينمائية في فيلم (اللعنة).",
+  "birthday": "1985-09-10",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3067404,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "إبراهيم السمان",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6777,
+  "profile_path": "/jrD9qURf9J3SDq4MuOnKS2yzPXL.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ibrahim.elsamman.1",
+    "instagram_id": "ibrahimelsaman",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jrD9qURf9J3SDq4MuOnKS2yzPXL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

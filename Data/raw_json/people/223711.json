@@ -1,0 +1,75 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "رشا مهدى",
+    "رشا مهدي"
+  ],
+  "biography": "ممثلة مصرية، ولدت في مدينة القاهرة، ودرست الدراما والنقد في المعهد العالي للفنون المسرحية، وبدأت التمثيل منذ مطلع الألفية الجديدة من خلال الفيلم القصير (مربع داير)، وعملت بعدها في أفلام (فيلم هندي، واحد من الناس، ميكانو، بدل فاقد)، لكنها اهتمت أكثر بالتواجد في الدراما التليفزيونية، من أبرز مسلسلاتها: (أميرة في عابدين، نزار قباني، لحظات حرجة، بالشمع الأحمر، أستاذ ورئيس قسم).",
+  "birthday": "1982-08-12",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 223711,
+  "imdb_id": "nm1626133",
+  "known_for_department": "Acting",
+  "name": "رشا مهدي",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.5013,
+  "profile_path": "/vW8406dXmroguoJDP51keIVSWS3.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1626133",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "rashamahdii",
+    "instagram_id": "rashamahdi",
+    "tiktok_id": null,
+    "twitter_id": "RashaMahdi",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1622,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vW8406dXmroguoJDP51keIVSWS3.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1622,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/okuZumLgFFPXeMaje6ZDiJ1K8VS.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1622,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hZkRxswYvoeJssc4CMwSd9xVgXM.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ie11cYOmeZdj2R0lMlYslANttXC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

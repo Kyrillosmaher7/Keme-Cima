@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Haifa Wahby",
+    "هيفاء وهبي",
+    "Haifa Wehbe "
+  ],
+  "biography": "",
+  "birthday": "1976-03-10",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1434285,
+  "imdb_id": "nm4285378",
+  "known_for_department": "Acting",
+  "name": "Haifa Wehbe",
+  "place_of_birth": "Beirut, Lebanon",
+  "popularity": 1.6699,
+  "profile_path": "/ht9N2jOcT9EChL7JWWYQLl93s1w.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4285378",
+    "tvrage_id": null,
+    "wikidata_id": "Q651785",
+    "facebook_id": "HaifaWehbe",
+    "instagram_id": "haifawehbe",
+    "tiktok_id": null,
+    "twitter_id": "HaifaWehbe",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1518,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ht9N2jOcT9EChL7JWWYQLl93s1w.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1012
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2FaWnwuj2Q5ncpsXQk7PgE1ZewS.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 600
+      }
+    ]
+  }
+}

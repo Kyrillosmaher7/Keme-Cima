@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Salif Keïta"
+  ],
+  "biography": "",
+  "birthday": "1949-08-25",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://www.discogs.com/fr/artist/10377-Salif-Keita",
+  "id": 545036,
+  "imdb_id": "nm0445190",
+  "known_for_department": "Acting",
+  "name": "Salif Keita",
+  "place_of_birth": "Djoliba, Mali",
+  "popularity": 0.5456,
+  "profile_path": "/cOLkrbXr19HUZDlAHosHffTM3bY.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0445190",
+    "tvrage_id": null,
+    "wikidata_id": "Q313318",
+    "facebook_id": "TheRealSalifKeita",
+    "instagram_id": "SalifKeita",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": "salifkeita2772"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1920,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cOLkrbXr19HUZDlAHosHffTM3bY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ]
+  }
+}

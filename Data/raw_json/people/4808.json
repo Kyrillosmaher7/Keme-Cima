@@ -1,0 +1,124 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Giancarlo Giuseppe Alessandro Esposito"
+  ],
+  "biography": "",
+  "birthday": "1958-04-26",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4808,
+  "imdb_id": "nm0002064",
+  "known_for_department": "Acting",
+  "name": "جيانكارلو اسبوزيتو",
+  "place_of_birth": "Copenhagen, Denmark",
+  "popularity": 4.5614,
+  "profile_path": "/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0807ml",
+    "freebase_id": "/en/giancarlo_esposito",
+    "imdb_id": "nm0002064",
+    "tvrage_id": 53362,
+    "wikidata_id": "Q726142",
+    "facebook_id": "OfficialGiancarloEsposito",
+    "instagram_id": "thegiancarloesposito",
+    "tiktok_id": null,
+    "twitter_id": "quiethandfilms",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg",
+        "vote_average": 6.312,
+        "vote_count": 8,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 884,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gvPVjZRelOcbRryhsHQD7Vew35x.jpg",
+        "vote_average": 5.778,
+        "vote_count": 9,
+        "width": 590
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2700,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rcXnr82TwDzU4ZGdBeNXfG0ZQnZ.jpg",
+        "vote_average": 5.778,
+        "vote_count": 9,
+        "width": 1800
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 742,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lBvDQZjxhIGMbH61iHnqerpbqHc.jpg",
+        "vote_average": 4.458,
+        "vote_count": 11,
+        "width": 496
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1629,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9TnBZoJchBufSi0WaooA3ZuhrGp.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 1086
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 662,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/t8hlrcfKDI8Kl5yyiXoh6VWGlIg.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 442
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oGGRq8yfWkCeRqgvwv403KyRgJF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1440
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 716,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eBVaQZ5z95vWt84sLftGqImMz9K.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 477
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2999,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fSRG0OP3XzwFspws30Tpx5QhOUF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

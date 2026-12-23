@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Mamdouh Al Laithy",
+    "ممدوح فؤاد الليثي\t",
+    "Mamdouh El-Leyti"
+  ],
+  "biography": "",
+  "birthday": "1937-12-01",
+  "deathday": "2014-01-01",
+  "gender": 2,
+  "homepage": null,
+  "id": 1260315,
+  "imdb_id": "nm2207042",
+  "known_for_department": "Writing",
+  "name": "ممدوح الليثي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3269,
+  "profile_path": "/mSRRpy0ZFSubKz5LGrOeQxx0EWl.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/07yw0qz",
+    "freebase_id": "/en/mamdouh_el_leithy",
+    "imdb_id": "nm2207042",
+    "tvrage_id": null,
+    "wikidata_id": "Q12245049",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 841,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mSRRpy0ZFSubKz5LGrOeQxx0EWl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 561
+      }
+    ]
+  }
+}

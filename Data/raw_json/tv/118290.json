@@ -1,0 +1,352 @@
+{
+  "adult": false,
+  "backdrop_path": "/60WrpOBO0TheoetoJEWFH3xgyCI.jpg",
+  "created_by": [
+    {
+      "id": 2990020,
+      "credit_id": "6037049c97eab4003fd48353",
+      "name": "مصطفى جمال هاشم",
+      "original_name": "مصطفى جمال هاشم",
+      "gender": 0,
+      "profile_path": null
+    }
+  ],
+  "episode_run_time": [
+    40
+  ],
+  "first_air_date": "2021-02-21",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 118290,
+  "in_production": true,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2021-04-08",
+  "last_episode_to_air": {
+    "id": 2864514,
+    "name": "الأخيرة",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2021-04-08",
+    "episode_number": 35,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 40,
+    "season_number": 1,
+    "show_id": 118290,
+    "still_path": null
+  },
+  "name": "في يوم وليلة",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 1928,
+      "logo_path": "/bMjDKMox1AgY8byELQIgrMdw4r9.png",
+      "name": "ON",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 35,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "في يوم وليلة",
+  "overview": "تتدهور حياة خالد الاقتصادية وتزداد صعوبة بعد تعثرات في عمله ومرض والده وإجرائه جراحة بالقلب وذلك بالتزامن مع رؤيته لكابوس يراوده بأنه سيتورط في حادث سيقلب حياته رأسا على عقب.",
+  "popularity": 3.2757,
+  "poster_path": "/up3oSUSCbBsOstTOUHqEuoCyLeI.jpg",
+  "production_companies": [
+    {
+      "id": 127387,
+      "logo_path": "/iAjxfCikzFbEYqnaxAoe9n6XmXV.png",
+      "name": "Synergy",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2021-02-21",
+      "episode_count": 35,
+      "id": 180238,
+      "name": "الموسم 1",
+      "overview": "تتدهور حياة خالد الاقتصادية وتزداد صعوبة بعد تعثرات في عمله ومرض والده وإجرائه جراحة بالقلب وذلك بالتزامن مع رؤيته لكابوس يراوده بأنه سيتورط في حادث سيقلب حياته رأسا على عقب.",
+      "poster_path": "/up3oSUSCbBsOstTOUHqEuoCyLeI.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Returning Series",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 8.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226454,
+        "known_for_department": "Acting",
+        "name": "أحمد رزق",
+        "original_name": "أحمد رزق",
+        "popularity": 0.4629,
+        "profile_path": "/st0gdwDQQ6SuVjdR6YzebQ4rmEg.jpg",
+        "character": "خالد",
+        "credit_id": "601faba9458199003fa5bc02",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226876,
+        "known_for_department": "Acting",
+        "name": "أيتن عامر",
+        "original_name": "أيتن عامر",
+        "popularity": 0.8606,
+        "profile_path": "/vVANxXVcWOSC6r3O3HTJGR39Zve.jpg",
+        "character": "سارة",
+        "credit_id": "601fadac9979d2003ddf77d4",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2339378,
+        "known_for_department": "Acting",
+        "name": "داليا مصطفى",
+        "original_name": "Dalia Mostafa",
+        "popularity": 0.6226,
+        "profile_path": "/ceCw6VQVFTyFDjqlvkZnvix84E6.jpg",
+        "character": "",
+        "credit_id": "601fabefdd2589003eb516b7",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164342,
+        "known_for_department": "Acting",
+        "name": "نضال الشافعي",
+        "original_name": "Nedal Al Shafey",
+        "popularity": 1.4458,
+        "profile_path": "/8p85jHxtltLqMrerHvP1nHxJfZS.jpg",
+        "character": "يحيي",
+        "credit_id": "601fabd13ff2df003fb9bce9",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140839,
+        "known_for_department": "Acting",
+        "name": "صلاح عبدالله",
+        "original_name": "صلاح عبدالله",
+        "popularity": 1.2277,
+        "profile_path": "/dlpv6csuikKoRAhOQQEdkvmZwUX.jpg",
+        "character": "والد خالد",
+        "credit_id": "601fadb657176f003d9a6a46",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1845044,
+        "known_for_department": "Acting",
+        "name": "حسني شتا",
+        "original_name": "حسني شتا",
+        "popularity": 0.4955,
+        "profile_path": "/7YzThzxZP8iFZm93g7xf0VnlMIa.jpg",
+        "character": "",
+        "credit_id": "601fad8e458199003da538d7",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1832145,
+        "known_for_department": "Acting",
+        "name": "محمد مهران",
+        "original_name": "Mohamed Mahran",
+        "popularity": 0.3885,
+        "profile_path": "/8lukPBGHaF6ulF2TMthd6av2tXG.jpg",
+        "character": "محمود",
+        "credit_id": "601faddce1ad790041c5a79c",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 936401,
+        "known_for_department": "Acting",
+        "name": "ولاء الشريف",
+        "original_name": "Walaa ElSherif",
+        "popularity": 0.6413,
+        "profile_path": "/SNnR03kmmGLDSK3Az2NOeKPGQA.jpg",
+        "character": "تيسير",
+        "credit_id": "6037040015959f004086b994",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2495064,
+        "known_for_department": "Acting",
+        "name": "محمد عز",
+        "original_name": "Mohamed Ezz",
+        "popularity": 0.4012,
+        "profile_path": "/1KyoyP5anz3nFG9temOiypg2dB2.jpg",
+        "character": "",
+        "credit_id": "6037042d4fd141003fae9703",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4884366,
+        "known_for_department": "Acting",
+        "name": "ناني سعد الدين",
+        "original_name": "Nani Saad El Din",
+        "popularity": 0.8429,
+        "profile_path": "/3Com5CFgEVF9ZLZxNqcfvwhgfDq.jpg",
+        "character": "",
+        "credit_id": "68d29d8b363ebc1fc197e438",
+        "order": 9
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2674493,
+        "known_for_department": "Directing",
+        "name": "شيرين عادل",
+        "original_name": "Shereen Adel",
+        "popularity": 0.4665,
+        "profile_path": "/olcg3OrRGXTqLZ688UvJv9WCutA.jpg",
+        "credit_id": "601fab016dc5070040bc91b2",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/60WrpOBO0TheoetoJEWFH3xgyCI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/11Iysy03BnY4BulhxILdFWBjw4J.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ttfnXC1LOYCJ7mYyYix6nsHB9dr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/q7sdWdCT83lydVnT4etB5dOo0AQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/o9jTqA3Qa8xNzJRfCxOdTzxlOjq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yaM42Hf3OhJqK6mOMsd1iKJXjYS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xBQZNAiFRZxM49l1pKOmQvyNr7t.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/up3oSUSCbBsOstTOUHqEuoCyLeI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt15043106",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "fi.youm.w.lela",
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

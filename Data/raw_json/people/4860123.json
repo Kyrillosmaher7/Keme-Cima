@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "خالد صلاح"
+  ],
+  "biography": "إعلامي ومقدم برامج مصري، ولد في 10 مايو 1969، شارك بالتمثيل في عدد من الأعمال الفنية، ومنها، مسلسل في أيد أمينة عام 2008، ومسلسل أريد رجلًا عام 2015، ومسلسل زلزال عام 2019، ومسلسل حكايتي عام 2019، كما قدم برنامج على هوى مصر عام 2016.",
+  "birthday": "1969-06-10",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4860123,
+  "imdb_id": null,
+  "known_for_department": "Creator",
+  "name": "خالد صلاح",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3621,
+  "profile_path": "/74UaJi6xFrp8T1aDzOG3uvIeyAi.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ksalah",
+    "instagram_id": "ksalah",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/74UaJi6xFrp8T1aDzOG3uvIeyAi.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

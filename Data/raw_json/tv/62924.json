@@ -1,0 +1,218 @@
+{
+  "adult": false,
+  "backdrop_path": "/g5hZ9sCiiu1ciyXz2KLtoyv5Hxq.jpg",
+  "created_by": [],
+  "episode_run_time": [],
+  "first_air_date": "2014-04-19",
+  "genres": [
+    {
+      "id": 10751,
+      "name": "عائلي"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "",
+  "id": 62924,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2016-06-04",
+  "last_episode_to_air": {
+    "id": 6706380,
+    "name": "الحلقة 116",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2016-06-04",
+    "episode_number": 116,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 1,
+    "show_id": 62924,
+    "still_path": null
+  },
+  "name": "الإخوة",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 988,
+      "logo_path": "/9SouwdWGrGBEOPTa35pzDRjV4UG.png",
+      "name": "ADtv",
+      "origin_country": "AE"
+    }
+  ],
+  "number_of_episodes": 116,
+  "number_of_seasons": 2,
+  "origin_country": [
+    "DZ",
+    "BG",
+    "EG",
+    "LB",
+    "SY"
+  ],
+  "original_language": "ar",
+  "original_name": "الإخوة",
+  "overview": "يظن الإخوة الخمسة أن حياتهم أصبحت هادئة بعد أن ورث كل منهم عن والدهم (فريد نوح) تركة ليست بقليلة ، لكن تأتي الرياح بما لا تشتهي السفن ، حيث تظهر الابنة الغير شرعية ميرا (أمل بشوشة) ، آتية للاستحواذ على تركة والدها (نوح) ، ومستندة على ذلك الفيديو المصور الذي يوصي فيه (فريد نوح) في أيامة الأخيرة بالنصيب الأكبر من ثروته لتلك الابنة ، وتتوالى الأحداث بين صراعات ، ومؤامرات تهز منزل العائلة ، وتلقي بين جدرانها بلوعة الحب ، والخيانة ، والانتقام .",
+  "popularity": 3.2907,
+  "poster_path": "/wxuPEpKb49hxnFBbPEoVyru4VJA.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "AE",
+      "name": "United Arab Emirates"
+    },
+    {
+      "iso_3166_1": "BG",
+      "name": "Bulgaria"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2014-04-19",
+      "episode_count": 116,
+      "id": 67618,
+      "name": "الموسم 1",
+      "overview": "يظن الإخوة الخمسة أن حياتهم أصبحت هادئة بعد أن ورث كل منهم عن والدهم (فريد نوح) تركة ليست بقليلة ، لكن تأتي الرياح بما لا تشتهي السفن ، حيث تظهر الابنة الغير شرعية ميرا (أمل بشوشة) ، آتية للاستحواذ على تركة والدها (نوح) ، ومستندة على ذلك الفيديو المصور الذي يوصي فيه (فريد نوح) في أيامة الأخيرة بالنصيب الأكبر من ثروته لتلك الابنة ، وتتوالى الأحداث بين صراعات ، ومؤامرات تهز منزل العائلة ، وتلقي بين جدرانها بلوعة الحب ، والخيانة ، والانتقام .",
+      "poster_path": null,
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": null,
+      "episode_count": 0,
+      "id": 145648,
+      "name": "الموسم 2",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 2,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1259102,
+        "known_for_department": "Acting",
+        "name": "تيم حسن",
+        "original_name": "Tim Hassan",
+        "popularity": 0.701,
+        "profile_path": "/kevv0iiLWYDCXkB9KKH3liuOaQL.jpg",
+        "character": "Nour",
+        "credit_id": "60581f8aa294f000699e046d",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 129500,
+        "known_for_department": "Acting",
+        "name": "أحمد فهمي",
+        "original_name": "Ahmed Fahmy",
+        "popularity": 0.6853,
+        "profile_path": "/aEHKI3KscJB3c5wUK9nIY7IntZ0.jpg",
+        "character": "Hany",
+        "credit_id": "60581fa147c9fb003e752ac9",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1808074,
+        "known_for_department": "Acting",
+        "name": "باسل خياط",
+        "original_name": "باسل خياط",
+        "popularity": 1.2109,
+        "profile_path": "/3e5iMDJTQdzy4tyCyRulPEAY0Ml.jpg",
+        "character": "Ameer",
+        "credit_id": "60581fd522931a003d80fa1f",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2728523,
+        "known_for_department": "Acting",
+        "name": "قيس شيخ نجيب",
+        "original_name": "قيس شيخ نجيب",
+        "popularity": 0.5833,
+        "profile_path": "/77syKmZLxvcJJFGfaXPNJ6gOm1k.jpg",
+        "character": "Fadi",
+        "credit_id": "60582047ab1bc7003da8657f",
+        "order": 3
+      }
+    ],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/g5hZ9sCiiu1ciyXz2KLtoyv5Hxq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/wxuPEpKb49hxnFBbPEoVyru4VJA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/kN6okN8OWWivAnSGvlu0qVnHwzC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt7879650",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 313097,
+    "tvrage_id": null,
+    "wikidata_id": "Q7720369",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

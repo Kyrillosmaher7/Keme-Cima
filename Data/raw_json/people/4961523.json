@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "إسراء رخا",
+    "Esraa Rakha"
+  ],
+  "biography": "ممثلة مصرية، ولدت في الإسكندرية ثم انتقلت إلى حي المعادي بالقاهرة. درست بالمعهد العالي للفنون المسرحية منذ عام 2018. شاركت في عدة أعمال منها (جمال الحريم: المكتوب، شاهد عيان، الآنسة فرح ج1 ، نصيبي و قسمتك 3).",
+  "birthday": "1999-06-06",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4961523,
+  "imdb_id": "nm12676515",
+  "known_for_department": "Acting",
+  "name": "إسراء رخا",
+  "place_of_birth": "Alexandria, Egypt",
+  "popularity": 0.1319,
+  "profile_path": "/2QmboVZG1zyxkdoWHkFtjtuYly3.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm12676515",
+    "tvrage_id": null,
+    "wikidata_id": "Q116272049",
+    "facebook_id": "profile.php",
+    "instagram_id": "esraa_rakha",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2QmboVZG1zyxkdoWHkFtjtuYly3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "زينب وهبي"
+  ],
+  "biography": "ممثلة مصرية. ظهرت في مسلسل \"ملك اليناصيب\" عام 1973 ثم توالت أعمالها\n\nلتنضم إلى فريق الفنان \"محمد صبحي\" في المسرح والتليفزيون وأدت دور \"حريصة \" في مسلسل \"يوميات ونيس\" بأجزائه. زوجه المخرج الراحل حمادة عبد الوهاب الذى كانت وفاته عام 1986",
+  "birthday": "1952-06-12",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1187999,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "زينب وهبي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2095,
+  "profile_path": "/zyJQRQ06ENr6AJrD8reGjXQKEt3.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "zeinab.wahby",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zyJQRQ06ENr6AJrD8reGjXQKEt3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/v9HiEmcDAKOVP6jp5DYOnbM1bo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد عتريس"
+  ],
+  "biography": "ممثل مصري، ولد في إحدى قرى مركز فاقوس التابع لمحافظة الشرقية في عام 1945، قدم العشرات من الأدوار القصيرة في السينما والتليفزيون، وخاصة في الفترة التي ازدهرت فيها صناعة أفلام المقاولات، منها: (الحقونا، اقتل مراتي ولك تحياتي، مسجل خطر، الحب والرعب). توفى في عام 2008 عن عمر يناهز 63 عامًا.",
+  "birthday": "1945-11-17",
+  "deathday": "2008-05-01",
+  "gender": 2,
+  "homepage": null,
+  "id": 4108917,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد عتريس",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1761,
+  "profile_path": "/4bXjg5GHPJFxobTjYyOP8ONBq1W.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.669,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4bXjg5GHPJFxobTjYyOP8ONBq1W.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 301
+      }
+    ]
+  }
+}

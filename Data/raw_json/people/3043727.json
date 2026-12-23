@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1959-07-14",
+  "deathday": "2016-08-03",
+  "gender": 2,
+  "homepage": null,
+  "id": 3043727,
+  "imdb_id": "nm10393907",
+  "known_for_department": "Acting",
+  "name": "مدحت قاسم",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2411,
+  "profile_path": "/A1UgWQo92i1gt1SZST7U0uhmKWu.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm10393907",
+    "tvrage_id": null,
+    "wikidata_id": "Q28354487",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.668,
+        "height": 632,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/A1UgWQo92i1gt1SZST7U0uhmKWu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 422
+      }
+    ]
+  }
+}

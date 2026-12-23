@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أسامة الهادي"
+  ],
+  "biography": "مغني وممثل مصرى اشتهر بغناء إعلان دايما مع بعض وألبوم يوما ما هطير\n\nبدأ رحلته مع التمثيل من خلال مسلسل الأب الروحي بعد عدة ورش تمثيل\n\nمن أعماله مسلسل كلبش 3",
+  "birthday": "1989-07-04",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3548250,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أسامة الهادي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5025,
+  "profile_path": "/5D465cAshACC649EO9bGzgqte8Q.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "osamaelhady",
+    "instagram_id": "osamaelhady",
+    "tiktok_id": null,
+    "twitter_id": "osamaelhady",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5D465cAshACC649EO9bGzgqte8Q.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

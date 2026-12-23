@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1974-05-17",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 115892,
+  "imdb_id": "nm0636675",
+  "known_for_department": "Directing",
+  "name": "جيهان نجيم",
+  "place_of_birth": "Washington, D.C., USA",
+  "popularity": 0.6696,
+  "profile_path": "/vhpzW9NXce0uAq8hbq79gM0A5Xn.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/03np3j",
+    "freebase_id": null,
+    "imdb_id": "nm0636675",
+    "tvrage_id": null,
+    "wikidata_id": "Q2264148",
+    "facebook_id": null,
+    "instagram_id": "jehane11",
+    "tiktok_id": null,
+    "twitter_id": "JehaneNoujaim",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vhpzW9NXce0uAq8hbq79gM0A5Xn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 960
+      }
+    ]
+  }
+}

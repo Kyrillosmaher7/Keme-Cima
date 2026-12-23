@@ -1,0 +1,301 @@
+{
+  "adult": false,
+  "backdrop_path": "/j3clEuPqDkEmH6ksYA9FKfUkRli.jpg",
+  "created_by": [
+    {
+      "id": 5931035,
+      "credit_id": "6962f4a2b12b3cff613d7007",
+      "name": "Abdel Rahman Abdel Rahman El Khamissi",
+      "original_name": "Abdel Rahman Abdel Rahman El Khamissi",
+      "gender": 0,
+      "profile_path": null
+    },
+    {
+      "id": 5931068,
+      "credit_id": "6962f789c592b96dcc5968db",
+      "name": "Khaled Al Khamissi",
+      "original_name": "Khaled Al Khamissi",
+      "gender": 0,
+      "profile_path": null
+    }
+  ],
+  "episode_run_time": [],
+  "first_air_date": "2008-09-01",
+  "genres": [
+    {
+      "id": 10762,
+      "name": "أطفال"
+    }
+  ],
+  "homepage": "",
+  "id": 253320,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2013-08-16",
+  "last_episode_to_air": {
+    "id": 6838152,
+    "name": "الحلقة 40",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2013-08-16",
+    "episode_number": 40,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": 10,
+    "season_number": 6,
+    "show_id": 253320,
+    "still_path": null
+  },
+  "name": "ظاظا وجرجير",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 7834,
+      "logo_path": "/bo3WZcz2fzMe5D9g9ufboJDNkIs.png",
+      "name": "Egyptian Channel 1",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 190,
+  "number_of_seasons": 6,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "ظاظا وجرجير",
+  "overview": "يخوض (ظاظا) و(جرجير) عددا كبيرا من المغامرات الشيقة والمضحكة، والتي يتعرضان خلالها للعديد من المواقف الكوميدية التي تتطلب منهما حسن التصرف في كل مرة، وعليهما دومًا التصرف بإيجابية نحو كل ما يقابلانه.",
+  "popularity": 4.4546,
+  "poster_path": "/pIh2v1a2m3ZNLrXknOVTijZZ0eL.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2008-09-01",
+      "episode_count": 30,
+      "id": 391851,
+      "name": "Season 1",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2009-08-21",
+      "episode_count": 30,
+      "id": 391852,
+      "name": "Season 2",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 2,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2010-08-10",
+      "episode_count": 30,
+      "id": 391853,
+      "name": "Season 3",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 3,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2011-07-31",
+      "episode_count": 30,
+      "id": 391854,
+      "name": "Season 4",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 4,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2012-07-19",
+      "episode_count": 30,
+      "id": 391855,
+      "name": "Season 5",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 5,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2013-07-08",
+      "episode_count": 40,
+      "id": 494179,
+      "name": "الموسم 6",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 6,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165444,
+        "known_for_department": "Acting",
+        "name": "معوض إسماعيل",
+        "original_name": "Moawad Ismail",
+        "popularity": 0.4957,
+        "profile_path": "/41HhtEJEtZuIwopxnmdFfx3qfFZ.jpg",
+        "character": "Zaza",
+        "credit_id": "6632844b6611b4012d65f25d",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4687539,
+        "known_for_department": "Acting",
+        "name": "طارق إسماعيل",
+        "original_name": "طارق إسماعيل",
+        "popularity": 0.2767,
+        "profile_path": "/2lavKe18wNkb3emqj4OjuDQjcjJ.jpg",
+        "character": "Gargeer",
+        "credit_id": "66328457dd258901222e07af",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2046623,
+        "known_for_department": "Acting",
+        "name": "شهاب إبراهيم",
+        "original_name": "Shehab Ibrahim",
+        "popularity": 0.2783,
+        "profile_path": "/1BkZ25Q25BRmOzzaej5NeDArEzW.jpg",
+        "character": "Miftah",
+        "credit_id": "66328467c616ac012a18a487",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4687545,
+        "known_for_department": "Acting",
+        "name": "إبراهيم غريب",
+        "original_name": "إبراهيم غريب",
+        "popularity": 0.3163,
+        "profile_path": "/sGmWhpLlw1OKkrbYTNf2p98gTBn.jpg",
+        "character": "Taraqik",
+        "credit_id": "663284712a09bc01235846b1",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2954857,
+        "known_for_department": "Acting",
+        "name": "عهدي صادق",
+        "original_name": "Ahdy Sadek",
+        "popularity": 0.2456,
+        "profile_path": "/mH3Wysi2EsVxiAzeML89tks0cfp.jpg",
+        "character": "Tambola",
+        "credit_id": "6632847c470ead0122108456",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165437,
+        "known_for_department": "Acting",
+        "name": "سيد الرومي",
+        "original_name": "Sayed El Romy",
+        "popularity": 0.8575,
+        "profile_path": "/7JwMnPhCDYG5pewMvNSPQCZg0Q5.jpg",
+        "character": "Za'atar",
+        "credit_id": "66328486e92d83012ad1b60e",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4585462,
+        "known_for_department": "Acting",
+        "name": "عادل خلف",
+        "original_name": "عادل خلف",
+        "popularity": 0.3741,
+        "profile_path": null,
+        "character": "Jido",
+        "credit_id": "66328491dd2589012b2e01da",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4687550,
+        "known_for_department": "Acting",
+        "name": "سامح عيسى",
+        "original_name": "سامح عيسى",
+        "popularity": 0.1747,
+        "profile_path": null,
+        "character": "Makhmoukh",
+        "credit_id": "6632849c358da7012d5442ae",
+        "order": 7
+      }
+    ],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j3clEuPqDkEmH6ksYA9FKfUkRli.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pIh2v1a2m3ZNLrXknOVTijZZ0eL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 533
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

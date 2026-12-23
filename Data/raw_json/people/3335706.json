@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "شريف حافظ",
+    "شريف صابر حافظ"
+  ],
+  "biography": "ممثل مصرى ولد بالقاهره كان اول ظهوره بمسلسل لا تطفىء الشمس عام 2017 و بعدها ليالى اوجينى 2018 ثم مسلسل خيانة عهد 2020",
+  "birthday": "1994-05-06",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3335706,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "شريف حافظ",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1408,
+  "profile_path": "/dHYdZmysjGUEgQnmv4LMQqERvlv.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "profile.php",
+    "instagram_id": "cheriffhafez",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 718,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dHYdZmysjGUEgQnmv4LMQqERvlv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 479
+      }
+    ]
+  }
+}

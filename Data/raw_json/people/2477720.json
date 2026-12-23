@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "زهرة رامي"
+  ],
+  "biography": "اعلامية ممثلة مصرية بدايتها في المشوار الإعلامي كان ببرنامج \"ابدأ يومك\"، فضلا عن العديد من البرامج\n\nلم تقتصر رامي، على التقديم الإذاعي فقط إنما قدمت أيضا عروضا مع فرقة \"أيامنا الحلوة\"، وفي مجال التمثيل قدمت \"ست كوم\" لما تامر ساب شوقية",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2477720,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "زهرة رامي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1871,
+  "profile_path": "/nYL339M30Ik7qGnL0wKVshj9gFm.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "zahra.zahra.16",
+    "instagram_id": "zahraramy",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nYL339M30Ik7qGnL0wKVshj9gFm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

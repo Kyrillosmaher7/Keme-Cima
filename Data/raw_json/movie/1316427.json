@@ -1,0 +1,727 @@
+{
+  "adult": false,
+  "backdrop_path": "/7cHPvy3aF1mDMX1zqmZRt8YE7Vr.jpg",
+  "belongs_to_collection": null,
+  "budget": 40000000,
+  "genres": [
+    {
+      "id": 28,
+      "name": "حركة"
+    },
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "",
+  "id": 1316427,
+  "imdb_id": "tt35512499",
+  "origin_country": [
+    "EG",
+    "SA"
+  ],
+  "original_language": "ar",
+  "original_title": "7 كلاب",
+  "overview": "تتمحور الأحداث حول (خالد العزازي)، عميل الإنتربول، الذي يجد نفسه مضطرًا للتعاون مع (غالي أبو داود)، أحد أعضاء عصابة (الكلاب السبعة)، في مهمة مشتركة لمكافحة تجارة المخدرات، مما يضعهما في مواجهة سلسلة من الأزمات المعقدة.",
+  "popularity": 4.1277,
+  "poster_path": "/sqtFKaktHBb52pR3jygsjDAPJ1o.jpg",
+  "production_companies": [
+    {
+      "id": 225637,
+      "logo_path": "/zCy669TdzbCXopP0PUvyieb9Veo.png",
+      "name": "General Entertainment Authority",
+      "origin_country": "SA"
+    },
+    {
+      "id": 233234,
+      "logo_path": "/4wM8aUHgnTTsonuozmohTgNP5i7.png",
+      "name": "Riyadh Season",
+      "origin_country": "SA"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "SA",
+      "name": "Saudi Arabia"
+    },
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2026-05-27",
+  "revenue": 0,
+  "runtime": 123,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    },
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "الكلاب السبعة",
+  "video": false,
+  "vote_average": 6.1,
+  "vote_count": 14,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 232318,
+        "known_for_department": "Acting",
+        "name": "أحمد عز",
+        "original_name": "Ahmed Ezz",
+        "popularity": 0.8447,
+        "profile_path": "/mgQhox7AbzVsQ8xeTZvkK5Gvkd4.jpg",
+        "cast_id": 2,
+        "character": "Khaled Al-Azzazi",
+        "credit_id": "669287f8aa5c17d928f1cfdc",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140869,
+        "known_for_department": "Acting",
+        "name": "كريم عبدالعزيز",
+        "original_name": "Karim Abdel Aziz",
+        "popularity": 1.2331,
+        "profile_path": "/2BOyYiFfU1nCPjehs2RCCTmXIxu.jpg",
+        "cast_id": 1,
+        "character": "Ghali Abu Daoud",
+        "credit_id": "669287f03d99faca080df596",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 28782,
+        "known_for_department": "Acting",
+        "name": "مونيكا بيلوتشي",
+        "original_name": "Monica Bellucci",
+        "popularity": 6.8507,
+        "profile_path": "/7g3k3u2gZpE7XU8GRYwHDuN1jlM.jpg",
+        "cast_id": 25,
+        "character": "Giulia",
+        "credit_id": "684318daa28725d4ae1b05fc",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1674946,
+        "known_for_department": "Acting",
+        "name": "ناصر القصبي",
+        "original_name": "ناصر القصبي",
+        "popularity": 0.9224,
+        "profile_path": "/hNo0lzvLp323QjomlcS3Dw6rSbA.jpg",
+        "cast_id": 15,
+        "character": "General Nasser",
+        "credit_id": "67ac98f64ec593aea5bb272a",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1186525,
+        "known_for_department": "Acting",
+        "name": "سيد رجب",
+        "original_name": "Sayed Ragab",
+        "popularity": 0.6666,
+        "profile_path": "/r6zPbQX4Rj4Y1ynk5Ym4kfdYBpq.jpg",
+        "cast_id": 16,
+        "character": "General Sabri",
+        "credit_id": "67ac990121d0a92d4b9bada1",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1622832,
+        "known_for_department": "Acting",
+        "name": "تارا عماد",
+        "original_name": "تارا عماد",
+        "popularity": 1.4334,
+        "profile_path": "/oNS3ui8NT6VWPIDERi2igvN82Tf.jpg",
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "67ac98ea47051c54beb0dc1f",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4808,
+        "known_for_department": "Acting",
+        "name": "جيانكارلو اسبوزيتو",
+        "original_name": "Giancarlo Esposito",
+        "popularity": 4.5614,
+        "profile_path": "/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg",
+        "cast_id": 39,
+        "character": "Roman Marks",
+        "credit_id": "69e77c82a912454f3e3ff50f",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1358974,
+        "known_for_department": "Acting",
+        "name": "Max Huang",
+        "original_name": "Max Huang",
+        "popularity": 1.4802,
+        "profile_path": "/pHntB82hNVVKZtTAUgUKr2KE1Zt.jpg",
+        "cast_id": 26,
+        "character": "",
+        "credit_id": "684318e79d3c83255528a551",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 42802,
+        "known_for_department": "Acting",
+        "name": "Salman Khan",
+        "original_name": "Salman Khan",
+        "popularity": 3.2718,
+        "profile_path": "/gxKwCCcs777HzsXRpdGsBV87pXn.jpg",
+        "cast_id": 17,
+        "character": "Johar",
+        "credit_id": "67b9e2d4b7c35459adbeb5f3",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85881,
+        "known_for_department": "Acting",
+        "name": "سانجاي دوت",
+        "original_name": "संजय दत्त",
+        "popularity": 2.8545,
+        "profile_path": "/70viNBvKHpX1kMZcfIwULqWnfdM.jpg",
+        "cast_id": 18,
+        "character": "Ranjeet",
+        "credit_id": "67b9e357b7c35459adbeb653",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 129501,
+        "known_for_department": "Acting",
+        "name": "منة شلبي",
+        "original_name": "Menna Shalabi",
+        "popularity": 0.6584,
+        "profile_path": "/oxX093z8VFpDUTDTR0T0WFaMIos.jpg",
+        "cast_id": 19,
+        "character": "Sarah",
+        "credit_id": "67f3e835ddf9194387d988d4",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2043813,
+        "known_for_department": "Acting",
+        "name": "هنا الزاهد",
+        "original_name": "Hana Al Zahed",
+        "popularity": 1.3372,
+        "profile_path": "/kOP7v2gKtf13Go5JitGE19ypick.jpg",
+        "cast_id": 13,
+        "character": "Rabab",
+        "credit_id": "679b84f5125798ad4bbd8437",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1603313,
+        "known_for_department": "Acting",
+        "name": "Francis Ngannou",
+        "original_name": "Francis Ngannou",
+        "popularity": 0.6989,
+        "profile_path": "/bqsMNyt9XDEGpfxEVHNN1zKyNch.jpg",
+        "cast_id": 37,
+        "character": "",
+        "credit_id": "69e77bfb714ca84843c0a033",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 78029,
+        "known_for_department": "Acting",
+        "name": "مارتن لورنس",
+        "original_name": "Martin Lawrence",
+        "popularity": 4.2745,
+        "profile_path": "/y3SQzIPUPJpdueb1DkbTYph68nk.jpg",
+        "cast_id": 36,
+        "character": "",
+        "credit_id": "69e77bd9fbba973f83196174",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4346713,
+        "known_for_department": "Acting",
+        "name": "Maya Aboul Hosn",
+        "original_name": "Maya Aboul Hosn",
+        "popularity": 0.0978,
+        "profile_path": null,
+        "cast_id": 38,
+        "character": "",
+        "credit_id": "69e77c6323206785e0c0a0e7",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1160201,
+        "known_for_department": "Acting",
+        "name": "هالة صدقي",
+        "original_name": "Hala Sedki",
+        "popularity": 0.8554,
+        "profile_path": "/ymiqUiUibhbed7L1i5pNxTcTwBQ.jpg",
+        "cast_id": 29,
+        "character": "",
+        "credit_id": "68bff39c88213c5ba71bd263",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5672539,
+        "known_for_department": "Acting",
+        "name": "Shadhiboo",
+        "original_name": "Shadhiboo",
+        "popularity": 0.1054,
+        "profile_path": "/oF3kT42V7ZZka7U9B1792eI2oBU.jpg",
+        "cast_id": 28,
+        "character": "Gangster",
+        "credit_id": "68bb19e8577236088a1bbc95",
+        "order": 16
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3303194,
+        "known_for_department": "Writing",
+        "name": "تركي الشيخ",
+        "original_name": "تركي الشيخ",
+        "popularity": 0.2554,
+        "profile_path": "/fJPo3Gjamvy1OkqanPuHOQrZ3v8.jpg",
+        "credit_id": "6790942bbe9a9aa782775113",
+        "department": "Writing",
+        "job": "Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3451291,
+        "known_for_department": "Writing",
+        "name": "محمد الدباح",
+        "original_name": "Mohamed El Dabbah",
+        "popularity": 0.598,
+        "profile_path": "/kpgTqW7O5JpNjtFkLL61MDsAYwu.jpg",
+        "credit_id": "6790944dbe9a9aa782775142",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1399841,
+        "known_for_department": "Directing",
+        "name": "عادل العربي",
+        "original_name": "Adil El Arbi",
+        "popularity": 0.6086,
+        "profile_path": "/hpl12TXFDUjzomftx7zST3M2aLg.jpg",
+        "credit_id": "67909463fb609d926828ab6a",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1399842,
+        "known_for_department": "Directing",
+        "name": "بلال فلاح",
+        "original_name": "Bilall Fallah",
+        "popularity": 0.4746,
+        "profile_path": "/thwiN6FPRkCtzrP7PrmrwaEIFtv.jpg",
+        "credit_id": "6790947c6c38059979774e0c",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 943313,
+        "known_for_department": "Art",
+        "name": "Paul Kirby",
+        "original_name": "Paul Kirby",
+        "popularity": 0.3455,
+        "profile_path": null,
+        "credit_id": "679294742b4848fb7b9cd2e3",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2457764,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Beatrice Giannini",
+        "original_name": "Beatrice Giannini",
+        "popularity": 0.1743,
+        "profile_path": null,
+        "credit_id": "679294bfb439163e579cd2f1",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2728419,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Jacqueline Russon",
+        "original_name": "Jacqueline Russon",
+        "popularity": 0.1399,
+        "profile_path": null,
+        "credit_id": "679294d3b439163e579cd304",
+        "department": "Costume & Make-Up",
+        "job": "Makeup & Hair"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1836082,
+        "known_for_department": "Visual Effects",
+        "name": "Duncan Capp",
+        "original_name": "Duncan Capp",
+        "popularity": 0.1371,
+        "profile_path": null,
+        "credit_id": "679294f9ca72c99b664c8e2f",
+        "department": "Visual Effects",
+        "job": "Special Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1492293,
+        "known_for_department": "Acting",
+        "name": "Stephen Dunlevy",
+        "original_name": "Stephen Dunlevy",
+        "popularity": 0.557,
+        "profile_path": "/e0HDyS2xosZ7ByWFBfRoaw07tE5.jpg",
+        "credit_id": "67929508b439163e579cd322",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2037427,
+        "known_for_department": "Writing",
+        "name": "إيفان أتكينسون",
+        "original_name": "Ivan Atkinson",
+        "popularity": 0.5891,
+        "profile_path": "/1s67aojq4gdlUTQHN0NPBxe6bNM.jpg",
+        "credit_id": "6835dec8d8ca74a9dab6bd28",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3303194,
+        "known_for_department": "Writing",
+        "name": "تركي الشيخ",
+        "original_name": "تركي الشيخ",
+        "popularity": 0.2554,
+        "profile_path": "/fJPo3Gjamvy1OkqanPuHOQrZ3v8.jpg",
+        "credit_id": "6840cf3a9fe1f55b3b68ac7f",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5483967,
+        "known_for_department": "Production",
+        "name": "Adnan Kayal",
+        "original_name": "Adnan Kayal",
+        "popularity": 0.0784,
+        "profile_path": "/8GgeyMWrix6SmqaslGzjtx0dhLm.jpg",
+        "credit_id": "6840cffd2f614e68ece05aff",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2266139,
+        "known_for_department": "Directing",
+        "name": "Abdulelah Alqurashi",
+        "original_name": "Abdulelah Alqurashi",
+        "popularity": 0.1846,
+        "profile_path": "/3gama3vxKrbsRLnsbbdcC43jtye.jpg",
+        "credit_id": "6840d27b3b60bce91d5392e4",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1458448,
+        "known_for_department": "Camera",
+        "name": "Andrew Banwell",
+        "original_name": "Andrew Banwell",
+        "popularity": 0.3967,
+        "profile_path": null,
+        "credit_id": "696d40135b00c16523aaaa7a",
+        "department": "Camera",
+        "job": "Second Unit Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1500497,
+        "known_for_department": "Camera",
+        "name": "Robrecht Heyvaert",
+        "original_name": "Robrecht Heyvaert",
+        "popularity": 0.4501,
+        "profile_path": "/jHZZpTCyJZilDow7bBDvNx8DFW9.jpg",
+        "credit_id": "696d402d0e3b8c398cf94bc9",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 929145,
+        "known_for_department": "Sound",
+        "name": "لورن بالف",
+        "original_name": "Lorne Balfe",
+        "popularity": 1.3217,
+        "profile_path": "/ryV3HjdAiFH2VQGQY6yXy4z9Xbk.jpg",
+        "credit_id": "6985f33b053b20a2a448dcc4",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 75117,
+        "known_for_department": "Lighting",
+        "name": "Julian White",
+        "original_name": "Julian White",
+        "popularity": 0.8198,
+        "profile_path": null,
+        "credit_id": "69a190b9d9d312fec0cfa04c",
+        "department": "Lighting",
+        "job": "Chief Lighting Technician"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2090975,
+        "known_for_department": "Crew",
+        "name": "Daniel Rogers",
+        "original_name": "Daniel Rogers",
+        "popularity": 0.2563,
+        "profile_path": null,
+        "credit_id": "69d694cbe460a0797e6aece2",
+        "department": "Crew",
+        "job": "Health and Safety"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.78,
+        "height": 2157,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7cHPvy3aF1mDMX1zqmZRt8YE7Vr.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1XYdZN0Csjew78E50JWUrob5dv2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/snzhaeHvjRSQkZd1BeeYvPFu7Ek.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.78,
+        "height": 2157,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9ImpKjBWBwtMazGQLuzVoC5Iz1D.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.56,
+        "height": 536,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vUP2j5czwucOwalv0iSlJsUoHit.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1372
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.665,
+        "height": 1623,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qK0l8mzBwiMV6N2lHTFccRVddLN.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dIzQNTfPdS8vRjhzXnqr2Xbh5AV.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/66n5bB6iYTWsWMz0mh3Qv7qmzIJ.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nILuxqZiOroQSqFP7yQTJzCesqK.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/gUOVFXMlfvwcrEunR4ErAyA7Omd.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/cx2OAslDkl5paa4DOlk2vDgrC5a.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nd6xpJI8mZNm3xEhxb04iLDJ2xK.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/8Iy19koh8LeUZcuuKo0RQ44c0eL.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/sqtFKaktHBb52pR3jygsjDAPJ1o.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vnFJAeLnCXWPO93OgnWOUDAMgXN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt35512499",
+    "wikidata_id": "Q136006050",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,780 @@
+{
+  "adult": false,
+  "backdrop_path": "/bMjSLynLefcVZ8vPsVHyQDdAvZF.jpg",
+  "belongs_to_collection": {
+    "id": 629064,
+    "name": "سلسلة أفلام ولاد رزق",
+    "poster_path": "/d5cUjSA9dFnaY5mRmKmNZ2LvwQS.jpg",
+    "backdrop_path": "/6jgGPx6XZaIg1KuMfYWhVABPDbO.jpg"
+  },
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "حركة"
+    },
+    {
+      "id": 80,
+      "name": "جريمة"
+    },
+    {
+      "id": 53,
+      "name": "إثارة"
+    }
+  ],
+  "homepage": "",
+  "id": 629040,
+  "imdb_id": "tt20877986",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "ولاد رزق 3: القاضية",
+  "overview": "تنهار محاولة الإخوة الأربعة للعيش حياة شريفة عندما يدمر عدواهم معرض سياراتهم. تعدهم مهمة محفوفة بالمخاطر في الرياض بالخلاص، لكنها تضعهم في مواجهة أشرس خصومهم – على الإطلاق.",
+  "popularity": 0.9767,
+  "poster_path": "/xtiOHF99XgaCIKGkDu4uinHCl0y.jpg",
+  "production_companies": [
+    {
+      "id": 227906,
+      "logo_path": "/vsnxI1CTYrwh8hfcws6AQwCxVCs.png",
+      "name": "Big Time! Fund",
+      "origin_country": "SA"
+    },
+    {
+      "id": 101955,
+      "logo_path": "/AfJhjhf0ph8PhZLES3pj01RO7ZO.png",
+      "name": "RAW Entertainment",
+      "origin_country": "EG"
+    },
+    {
+      "id": 225637,
+      "logo_path": "/zCy669TdzbCXopP0PUvyieb9Veo.png",
+      "name": "General Entertainment Authority",
+      "origin_country": "SA"
+    },
+    {
+      "id": 233234,
+      "logo_path": "/4wM8aUHgnTTsonuozmohTgNP5i7.png",
+      "name": "Riyadh Season",
+      "origin_country": "SA"
+    },
+    {
+      "id": 127387,
+      "logo_path": "/iAjxfCikzFbEYqnaxAoe9n6XmXV.png",
+      "name": "Synergy",
+      "origin_country": "EG"
+    },
+    {
+      "id": 233237,
+      "logo_path": "/z2oii1nYdMBWoINRUDNCeLTBYlT.png",
+      "name": "Film Square",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    },
+    {
+      "iso_3166_1": "SA",
+      "name": "Saudi Arabia"
+    }
+  ],
+  "release_date": "2024-06-12",
+  "revenue": 2065293,
+  "runtime": 125,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "ولاد رزق 3: القاضية",
+  "video": false,
+  "vote_average": 6.4,
+  "vote_count": 19,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 232318,
+        "known_for_department": "Acting",
+        "name": "أحمد عز",
+        "original_name": "Ahmed Ezz",
+        "popularity": 0.8447,
+        "profile_path": "/mgQhox7AbzVsQ8xeTZvkK5Gvkd4.jpg",
+        "cast_id": 1,
+        "character": "Reda",
+        "credit_id": "5d722c11fa78cd000edde06e",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226927,
+        "known_for_department": "Acting",
+        "name": "عمرو يوسف",
+        "original_name": "عمرو يوسف",
+        "popularity": 0.7928,
+        "profile_path": "/vYyvP5NHlVUNdKmUgX3e7X5sAW.jpg",
+        "cast_id": 2,
+        "character": "Rabia",
+        "credit_id": "5d752886d19a33001212470e",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1033756,
+        "known_for_department": "Acting",
+        "name": "آسر ياسين",
+        "original_name": "آسر ياسين",
+        "popularity": 1.2891,
+        "profile_path": "/olUkZr3b6wcKCiU7Kmdoxd9CZiw.jpg",
+        "cast_id": 5,
+        "character": "El-Shayeb",
+        "credit_id": "5d7528dcd19a336fcd11c242",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165451,
+        "known_for_department": "Acting",
+        "name": "كريم قاسم",
+        "original_name": "Karim Kassem",
+        "popularity": 0.508,
+        "profile_path": "/nB52EaGeMPCmcoVJoWEZrO3gckX.jpg",
+        "cast_id": 7,
+        "character": "Ramadan",
+        "credit_id": "5d84e59f1f748b02238c195d",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1574798,
+        "known_for_department": "Acting",
+        "name": "علي صبحي",
+        "original_name": "Aly Sobhy",
+        "popularity": 0.7223,
+        "profile_path": "/rdfCcZOwbfA1tgOilGfzfelBtHv.jpg",
+        "cast_id": 43,
+        "character": "Korey",
+        "credit_id": "6697253b1ad90da480c1109e",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1200160,
+        "known_for_department": "Acting",
+        "name": "محمد ممدوح",
+        "original_name": "محمد ممدوح",
+        "popularity": 0.8096,
+        "profile_path": "/wH6JHGej3ISZr1vQZxOGmlHHErH.jpg",
+        "cast_id": 10,
+        "character": "Officer Raoof Hamzawy",
+        "credit_id": "627d49c520e6a513bd8fe131",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1186525,
+        "known_for_department": "Acting",
+        "name": "سيد رجب",
+        "original_name": "Sayed Ragab",
+        "popularity": 0.6666,
+        "profile_path": "/r6zPbQX4Rj4Y1ynk5Ym4kfdYBpq.jpg",
+        "cast_id": 6,
+        "character": "Boss Sakr",
+        "credit_id": "5d7529365294e7000ff40a1a",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3548013,
+        "known_for_department": "Acting",
+        "name": "أحمد الرافعي",
+        "original_name": "Ahmed Al Rafeay",
+        "popularity": 0.4712,
+        "profile_path": null,
+        "cast_id": 38,
+        "character": "Sultan Al Ghoul",
+        "credit_id": "6680cd754d7075180acfd372",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1723887,
+        "known_for_department": "Acting",
+        "name": "نسرين أمين",
+        "original_name": "Nesreen Amin",
+        "popularity": 0.5967,
+        "profile_path": "/xOqnEsfAEgZrAXS3MzgKDVGmywS.jpg",
+        "cast_id": 9,
+        "character": "Hanan",
+        "credit_id": "627d49b3fd140b00acbf0f0f",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140872,
+        "known_for_department": "Acting",
+        "name": "محمد لطفي",
+        "original_name": "محمد لطفي",
+        "popularity": 0.5899,
+        "profile_path": "/Akh0XZ1gRWeMWAmDz7kbg6xwz4V.jpg",
+        "cast_id": 8,
+        "character": "El Sherbeeny",
+        "credit_id": "627d49ad168ea30050950f1d",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2187214,
+        "known_for_department": "Acting",
+        "name": "Tyson Fury",
+        "original_name": "Tyson Fury",
+        "popularity": 0.5029,
+        "profile_path": "/qSJKOeIe3ZKGkEdeIGXPxx2M88x.jpg",
+        "cast_id": 39,
+        "character": "Himself",
+        "credit_id": "6680cd848a3fc190f7ff1090",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140869,
+        "known_for_department": "Acting",
+        "name": "كريم عبدالعزيز",
+        "original_name": "Karim Abdel Aziz",
+        "popularity": 1.2331,
+        "profile_path": "/2BOyYiFfU1nCPjehs2RCCTmXIxu.jpg",
+        "cast_id": 40,
+        "character": "The Real Sultan Al Ghoul - Guest of Honor",
+        "credit_id": "6680cd9c9d29de4e47dc062f",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2059012,
+        "known_for_department": "Acting",
+        "name": "أسماء جلال",
+        "original_name": "Asmaa Galal",
+        "popularity": 0.8996,
+        "profile_path": "/7693taWWq3QkNjImgoZtt0idO1h.jpg",
+        "cast_id": 44,
+        "character": "Samar",
+        "credit_id": "6714cd8ad5b7926e94700e73",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164334,
+        "known_for_department": "Acting",
+        "name": "إياد نصار",
+        "original_name": "إياد نصار",
+        "popularity": 0.9581,
+        "profile_path": "/1rMMqeDTEWIpEVIEfBYbOTow6kA.jpg",
+        "cast_id": 41,
+        "character": "Fouad El Sakr",
+        "credit_id": "66864aaec8ce0fb5de014f57",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1163728,
+        "known_for_department": "Acting",
+        "name": "أحمد فهمي",
+        "original_name": "Ahmad Fahmy",
+        "popularity": 1.1958,
+        "profile_path": "/amY80XOZGwcZ8W1qUrTOxNSJy4V.jpg",
+        "cast_id": 42,
+        "character": "El Nono",
+        "credit_id": "668851cc8b90aaf73d57a4d7",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1165691,
+        "known_for_department": "Acting",
+        "name": "Mona Mamdouh",
+        "original_name": "Mona Mamdouh",
+        "popularity": 0.5803,
+        "profile_path": "/sb7YfcHVimTOzD8vKBk5wOvAVXW.jpg",
+        "cast_id": 45,
+        "character": "Shahd",
+        "credit_id": "6714cde6c6e30409619630f2",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1516428,
+        "known_for_department": "Acting",
+        "name": "Farah",
+        "original_name": "Farah",
+        "popularity": 0.3694,
+        "profile_path": "/uaCu8eSn8WDN3Dreo3jH9bkw8ap.jpg",
+        "cast_id": 46,
+        "character": "Guest star",
+        "credit_id": "6714ce0fd5b7926e94700ea4",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4793496,
+        "known_for_department": "Acting",
+        "name": "Mohamed Nasser Hamza",
+        "original_name": "Mohamed Nasser Hamza",
+        "popularity": 0.1218,
+        "profile_path": null,
+        "cast_id": 35,
+        "character": "Worker",
+        "credit_id": "667a39d52458a69d20906e98",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4793500,
+        "known_for_department": "Acting",
+        "name": "Ali Jaber",
+        "original_name": "Ali Jaber",
+        "popularity": 0.085,
+        "profile_path": null,
+        "cast_id": 36,
+        "character": "",
+        "credit_id": "667a3a81ddf3fce3aa573ff5",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1698998,
+        "known_for_department": "Acting",
+        "name": "Constantin Viscreanu",
+        "original_name": "Constantin Viscreanu",
+        "popularity": 0.179,
+        "profile_path": null,
+        "cast_id": 37,
+        "character": "Kiral",
+        "credit_id": "667a3adf8c4df3f9b34cb76b",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4548213,
+        "known_for_department": "Acting",
+        "name": "نوران ماجد",
+        "original_name": "Nouran Maged",
+        "popularity": 0.2126,
+        "profile_path": "/pnhKN6zBQUXegJjf3d4EsUASAZ7.jpg",
+        "cast_id": 50,
+        "character": "Raghda",
+        "credit_id": "6adcfae25b8f8249ff9a8aeb",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2583872,
+        "known_for_department": "Acting",
+        "name": "رزان مغربي",
+        "original_name": "Razan Maghrabi",
+        "popularity": 0.3475,
+        "profile_path": "/j9NOWGapMNwcc2SXucBCrooaZtd.jpg",
+        "cast_id": 51,
+        "character": "",
+        "credit_id": "6adcfb02f0c93089ad51ba8e",
+        "order": 21
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1115944,
+        "known_for_department": "Directing",
+        "name": "طارق العريان",
+        "original_name": "طارق العريان",
+        "popularity": 0.6457,
+        "profile_path": "/gpAgVPqAIFGFr6usRzWlU5zrY0v.jpg",
+        "credit_id": "6570eec1e4c9eb00abd08757",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1397785,
+        "known_for_department": "Writing",
+        "name": "Salah El Geheiny",
+        "original_name": "Salah El Geheiny",
+        "popularity": 0.3936,
+        "profile_path": "/oVImOkoMPIXuv0kyvacoFlWeC2v.jpg",
+        "credit_id": "6570eecfa22d3e00acce9cb3",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1115944,
+        "known_for_department": "Directing",
+        "name": "طارق العريان",
+        "original_name": "طارق العريان",
+        "popularity": 0.6457,
+        "profile_path": "/gpAgVPqAIFGFr6usRzWlU5zrY0v.jpg",
+        "credit_id": "666c641c22c29c5df53867b9",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4775019,
+        "known_for_department": "Production",
+        "name": "Moussa Eissa",
+        "original_name": "Moussa Eissa",
+        "popularity": 0.1535,
+        "profile_path": "/fxRRjcKdqHQzNogrvIr3PIgQeBT.jpg",
+        "credit_id": "666c64999a8045e9c770e497",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1723897,
+        "known_for_department": "Camera",
+        "name": "Mazen Al Motagawel",
+        "original_name": "Mazen Al Motagawel",
+        "popularity": 0.0959,
+        "profile_path": null,
+        "credit_id": "666c64f29a91da3d2a70e8cd",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3533485,
+        "known_for_department": "Editing",
+        "name": "أحمد حمدي",
+        "original_name": "Ahmed Hamdy",
+        "popularity": 0.3473,
+        "profile_path": "/dplG5xQNzNtcSZFhuLoH3UrnAdE.jpg",
+        "credit_id": "666c651aa58de1348d2e8c7e",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2351078,
+        "known_for_department": "Acting",
+        "name": "بوسي",
+        "original_name": "بوسي",
+        "popularity": 0.232,
+        "profile_path": "/njx44Melcq0fBq4LaESw1NFICHJ.jpg",
+        "credit_id": "666f0d29d8a975e145c4c9b0",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 997327,
+        "known_for_department": "Art",
+        "name": "محمد عطية",
+        "original_name": "محمد عطية",
+        "popularity": 0.1437,
+        "profile_path": null,
+        "credit_id": "67867910bd3955b2467aee48",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4619952,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Marwa Abdel Samie",
+        "original_name": "Marwa Abdel Samie",
+        "popularity": 0.1192,
+        "profile_path": "/iKpdIsPWMrgAooh4cPliT2RQIrx.jpg",
+        "credit_id": "68e18ef12a5a41ed2f6171ef",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1716274,
+        "known_for_department": "Sound",
+        "name": "هشام نزيه",
+        "original_name": "هشام نزيه",
+        "popularity": 0.4336,
+        "profile_path": "/y5kE1JD0skTzXUvmV90SaINUFd9.jpg",
+        "credit_id": "68e18ef2953d5a78f525ac63",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/2DM7j6gqU6EM54qkDzXsAUNU0uK.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bMjSLynLefcVZ8vPsVHyQDdAvZF.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/l4VaI4JMtDT7ElDCHwRUWEOLkCe.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.779,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4ZfPXJo3r1m2tkzNyUAkCO4SBjz.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1334
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j9m9kNyibbpGwm61zZt7KoPRdxg.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 974,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qdW76b2LkBxMLuSCLVnjehwH5dY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1732
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1002,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3cHVmvyWu1ULzNO69ElHhca6TtV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1781
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 1.844,
+        "height": 358,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/ld0mSL3dXhwYAjC6L9yFZZfxjE1.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 660
+      },
+      {
+        "aspect_ratio": 5.282,
+        "height": 213,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/tYTVPtpbPGjAto2A09pqTIZKRRH.png",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1125
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/xtiOHF99XgaCIKGkDu4uinHCl0y.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/yJkNPNzDuAgAADFTcTs95zKslQW.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1920,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/3IbAGwicI28bvwHAFEuCHdwDWlh.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/ldmv6U3RgJg16cAEgWndfc2gLjS.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/eqv0cWvihgOLZl5gdrJXgF7CabP.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/ejmGiCLxAoyzHkXd36hQua1GHo2.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/nu4Bjqh8u3zM6A2IK5mLd6bextu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/bbNG09Y6yaTt4B92uzMZS1z9w2Q.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/w1zYZMQKXJ9qXcAiQrsjkJU9FxD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/rTvtH5JJZNBFyYNTSJephEqfcjZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/oYwTsy5sNz3TvIeYBWyDRYnTzdu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/nJ3XfknF7yM2LphnL5e0E7BJq7W.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lhZyS6upaEwKzuiNL9LR2IPl4CN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt20877986",
+    "wikidata_id": "Q126489322",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

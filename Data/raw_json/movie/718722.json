@@ -1,0 +1,162 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "",
+  "id": 718722,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "خيبتنا",
+  "overview": "تتعرَّض مسرحية \"خيبتنا\" لتجربة الهندسة الوراثية، بسعي الدول المتقدمة علمياً للسيطرة على باقي الشعوب، بالوصول إلى جينات تؤثر في طريقة تفكيرها، ويتم إطلاق مواد كيميائية تحمل جينات العرب في أمريكا، فيتحول حكامها إلى قادة على الطريقة العربية.  cima-family.com",
+  "popularity": 0.8582,
+  "poster_path": "/7hxoIyWQkZe5ejGKgHblWN0XaRX.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2018-09-23",
+  "revenue": 0,
+  "runtime": 165,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "خيبتنا",
+  "video": false,
+  "vote_average": 7.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260743,
+        "known_for_department": "Acting",
+        "name": "محمد صبحي",
+        "original_name": "محمد صبحي",
+        "popularity": 0.9123,
+        "profile_path": "/elWUufkz6FsANx773tzAo7dKUmD.jpg",
+        "cast_id": 1,
+        "character": "بائس",
+        "credit_id": "5ef3e0080d417e003622d670",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226913,
+        "known_for_department": "Acting",
+        "name": "سميرة عبدالعزيز",
+        "original_name": "Samira Abdulaziz",
+        "popularity": 0.2902,
+        "profile_path": "/cmEucxcuYVZAdmYNgHlUxT3rhXT.jpg",
+        "cast_id": 2,
+        "character": "الأم إجلال",
+        "credit_id": "5ef3e01666469a003699f77d",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2500818,
+        "known_for_department": "Acting",
+        "name": "عبير فاروق",
+        "original_name": "Abeer Farouq",
+        "popularity": 0.461,
+        "profile_path": "/cYjrdlWq217ELbnap6S2bY7fXRq.jpg",
+        "cast_id": 5,
+        "character": "ابتسام",
+        "credit_id": "5ef3e044489d000035f159e6",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 224915,
+        "known_for_department": "Acting",
+        "name": "عبدالله مشرف",
+        "original_name": "Abd Allah Meshref",
+        "popularity": 0.3733,
+        "profile_path": "/agbxF5mqQws2izKEnJz2zvaz4Rw.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "5ef3e078f6fd180034c3f2ae",
+        "order": 3
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260743,
+        "known_for_department": "Acting",
+        "name": "محمد صبحي",
+        "original_name": "محمد صبحي",
+        "popularity": 0.9123,
+        "profile_path": "/elWUufkz6FsANx773tzAo7dKUmD.jpg",
+        "credit_id": "6585d68dea7b0e1dc38f331f",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260743,
+        "known_for_department": "Acting",
+        "name": "محمد صبحي",
+        "original_name": "محمد صبحي",
+        "popularity": 0.9123,
+        "profile_path": "/elWUufkz6FsANx773tzAo7dKUmD.jpg",
+        "credit_id": "5ef3e0c6a9b9a40038cf5534",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7hxoIyWQkZe5ejGKgHblWN0XaRX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "adult": false,
+  "backdrop_path": "/rVJsV1klc9IHzUQXIgVkAeaxERV.jpg",
+  "created_by": [
+    {
+      "id": 3022079,
+      "credit_id": "67462abda9106e84f16fb3e0",
+      "name": "Magdy Al-Hawwary",
+      "original_name": "Magdy Al-Hawwary",
+      "gender": 0,
+      "profile_path": "/c7S6WMBUtfyvwpAWnXJnpLohbYO.jpg"
+    }
+  ],
+  "episode_run_time": [
+    40
+  ],
+  "first_air_date": "2026-08-28",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 80,
+      "name": "جريمة"
+    },
+    {
+      "id": 9648,
+      "name": "غموض"
+    }
+  ],
+  "homepage": "",
+  "id": 278184,
+  "in_production": true,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2026-10-30",
+  "last_episode_to_air": {
+    "id": 5792580,
+    "name": "الحلقة 9",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2026-10-30",
+    "episode_number": 9,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 50,
+    "season_number": 1,
+    "show_id": 278184,
+    "still_path": "/7ivaZkECeaK2T6NmcOdqS5SpK4m.jpg"
+  },
+  "name": "القصة الكاملة",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 3626,
+      "logo_path": "/fPku7XI2slnF3LDaL5Tmiajjmke.png",
+      "name": "MBC Shahid",
+      "origin_country": "SA"
+    }
+  ],
+  "number_of_episodes": 22,
+  "number_of_seasons": 5,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "القصة الكاملة",
+  "overview": "في إطار درامي تشويقي يعتمد على أحداث واقعية. تتناول الأحداث مجموعة من قصص منفصلة، تكشف تفاصيل وأسرار قضايا شهيرة. ويتناول العمل حكايات بارزة مثل \"لعبة جهنم\" و\"ما لم يُحكَ عن بني مزار\" و\"سفاح المرج\" و\"ريا وسكينة\" برؤية جديدة.",
+  "popularity": 5.1084,
+  "poster_path": "/A8eRW5kNsIcGuj7ZTiOovijuokl.jpg",
+  "production_companies": [
+    {
+      "id": 150718,
+      "logo_path": "/9WNCdYfkJYs4Yjv2i4ElcoazDly.png",
+      "name": "MBC Shahid",
+      "origin_country": "SA"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2026-08-28",
+      "episode_count": 10,
+      "id": 430572,
+      "name": "الموسم 1",
+      "overview": "في إطار درامي تشويقي يعتمد على أحداث واقعية. تتناول الأحداث مجموعة من قصص منفصلة، تكشف تفاصيل وأسرار قضايا شهيرة. ويتناول العمل حكايات بارزة مثل \"لعبة جهنم\" و\"ما لم يُحكَ عن بني مزار\" و\"سفاح المرج\" و\"ريا وسكينة\" برؤية جديدة.",
+      "poster_path": "/iEjAaeY1soglVV7hr30GRE8xCvr.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2026-09-25",
+      "episode_count": 3,
+      "id": 539174,
+      "name": "الموسم 2",
+      "overview": "",
+      "poster_path": "/wWlzngKUpCAAc9f9ZhgyJFRQenQ.jpg",
+      "season_number": 2,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2026-10-30",
+      "episode_count": 3,
+      "id": 554174,
+      "name": "الموسم 3",
+      "overview": "",
+      "poster_path": "/vyrEcNe73FseNqSZtfSAPT2dqH7.jpg",
+      "season_number": 3,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": null,
+      "episode_count": 3,
+      "id": 554175,
+      "name": "الموسم 4",
+      "overview": "",
+      "poster_path": "/AsVVCcyrJfQCOtaWInIprw5P2yF.jpg",
+      "season_number": 4,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": null,
+      "episode_count": 3,
+      "id": 554176,
+      "name": "الموسم 5",
+      "overview": "",
+      "poster_path": "/pJ0oAax6ZHORH13d7GjYVNjfhpy.jpg",
+      "season_number": 5,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Returning Series",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 7.0,
+  "vote_count": 4,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3022079,
+        "known_for_department": "Directing",
+        "name": "Magdy Al-Hawwary",
+        "original_name": "Magdy Al-Hawwary",
+        "popularity": 0.9342,
+        "profile_path": "/c7S6WMBUtfyvwpAWnXJnpLohbYO.jpg",
+        "credit_id": "67462adca9106e84f16fb3e3",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5084256,
+        "known_for_department": "Writing",
+        "name": "Sameh Sanad",
+        "original_name": "Sameh Sanad",
+        "popularity": 0.085,
+        "profile_path": "/gkH05mE2rBq5j2EBQd85bRSjtix.jpg",
+        "credit_id": "67462b7967b1f4b48aee25c8",
+        "department": "Writing",
+        "job": "Original Series Creator"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rVJsV1klc9IHzUQXIgVkAeaxERV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nIiq719PkyTicFdNtIhXcj0bI4a.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aSHy0QTUplzozUt10omUtV5RkIC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/FotTpHbz5BUi3niAJAhmiIaAXY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 927,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rfgREBkNmFbHxps36R2FhNxkH6N.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1648
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lTWNwTjFfS2EHhdmfFcpWsj7EPb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yOCnjzqkPSvDjTfInnj934SOk4D.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/e2MjJk1sOd6KEOTph0pooNNQHI2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nYXCAPOzOVY1YdkhOtRpvhOKnhc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.381,
+        "height": 189,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xlWnBiiz5P6zKz8xfZfzSl93UDu.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 450
+      },
+      {
+        "aspect_ratio": 2.406,
+        "height": 187,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kwEwiR4JI16XVRk2ytT9nEuzFrt.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 450
+      },
+      {
+        "aspect_ratio": 2.41,
+        "height": 1001,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vsiYkAYZKgP9wwkRZ8Tz0cUOvH3.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2412
+      },
+      {
+        "aspect_ratio": 3.568,
+        "height": 676,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5FlhmCUI4GZ8GqMZbv9moqIL0PA.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2412
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/A8eRW5kNsIcGuj7ZTiOovijuokl.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.66,
+        "height": 800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6XAB0qsfnUkdU08AH4sqZsBb2Ci.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 528
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dYeS332RtYlyP4tbLopKd86VAKF.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 533
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/3b6egeN0UEZwVDytS3SdrGi7uQo.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/3QVtcrYonh0hWkiCgETCIshX0Wf.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 729
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt44899966",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 481636,
+    "tvrage_id": null,
+    "wikidata_id": "Q141378996",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "ممثلة مسرحية مواليد بور سعيد حصلت على ليسانس الآداب والتربية، كلية التربية ببورسعيد (فرع جامعة قناة السويس وقتها)، وهي طالبة بالماجستير، بقسم المسرح، بكلية الآداب جامعة حلوان (شعبة التمثيل والإخراج)، وخريجة مركز الإبداع الفني بدار الأوبرا، تحت إشراف الفنان والمخرج (خالد جلال). ولقد شاركت في مسلسلات: ظِل الرئيس، لمعي القط، الحِربَاية، الحالة ج ، كلبش، و وكلينها والعة.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 5942869,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "دينا هريدي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2223,
+  "profile_path": "/bjQ7f5vEPluQwwdX0GzBbYpCZ0S.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1350,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bjQ7f5vEPluQwwdX0GzBbYpCZ0S.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 900
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1350,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ilaE8KuhyB9QRWizlgW8At2CcaE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 900
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1350,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rNsIwWjvGCrSlK3h4rKqD8EZ7pt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 900
+      }
+    ]
+  }
+}

@@ -1,0 +1,522 @@
+{
+  "adult": false,
+  "backdrop_path": "/vnKp3QAxt6JAo7Epj3aFKD1cm9P.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "",
+  "id": 349590,
+  "imdb_id": "tt4385858",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "بلطية العايمة",
+  "overview": "المعلمة بلطية تواجه مستثمرين يحاولون السيطرة علي شاطيء خاص في منطقة المكس باﻹسكندرية، والذي تعيش فيه مع ابنتها، وتقع مواجهة عاتية بين المعلمة والمستثمرين.",
+  "popularity": 1.4774,
+  "poster_path": "/wQJZMiOkTLNnLJf86OWeI9wHI9Z.jpg",
+  "production_companies": [
+    {
+      "id": 15203,
+      "logo_path": "/iqIpFggX40Yj7iZCeTgkcXupfrd.png",
+      "name": "Al-Sibki Film Production and Distribution",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2008-12-02",
+  "revenue": 0,
+  "runtime": 96,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "بلطية العايمة",
+  "video": false,
+  "vote_average": 4.3,
+  "vote_count": 3,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 127764,
+        "known_for_department": "Acting",
+        "name": "عبلة كامل",
+        "original_name": "Abla Kamel",
+        "popularity": 0.6358,
+        "profile_path": "/wVFfL9ZEQx4LZ4AfVvx2K8ab80b.jpg",
+        "cast_id": 1,
+        "character": "سيدة عبدالسلام (بلطية)",
+        "credit_id": "591f9c08c3a368774e03e148",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226350,
+        "known_for_department": "Acting",
+        "name": "مي كساب",
+        "original_name": "Mai Kassab",
+        "popularity": 0.5657,
+        "profile_path": "/n8CUAduiVrIKHAlCmyFKCpVwTwE.jpg",
+        "cast_id": 3,
+        "character": "موجه",
+        "credit_id": "62c2ce2522e4802ab4edcec6",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141000,
+        "known_for_department": "Acting",
+        "name": "إدوارد",
+        "original_name": "Edward",
+        "popularity": 1.0493,
+        "profile_path": "/4zMVIGh9IQoDiTWvEy9i2lGYCZA.jpg",
+        "cast_id": 4,
+        "character": "قاهر",
+        "credit_id": "62c2ce60af6e942c97faec92",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 213363,
+        "known_for_department": "Acting",
+        "name": "علاء مرسي",
+        "original_name": "علاء مرسي",
+        "popularity": 0.7787,
+        "profile_path": "/wE5NLHpCy3iJa77wDbZmFKhoHsR.jpg",
+        "cast_id": 7,
+        "character": "سلامه - صبي بلطية",
+        "credit_id": "62c2eb476a300b00599e69c6",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140836,
+        "known_for_department": "Acting",
+        "name": "سامي العدل",
+        "original_name": "Samy ElAdl",
+        "popularity": 0.7126,
+        "profile_path": "/3a866qPfEYhTa4ragVkg1lYnA5e.jpg",
+        "cast_id": 8,
+        "character": "عز - المستثمر",
+        "credit_id": "62c2eb6aa313b8004c496a14",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1186784,
+        "known_for_department": "Acting",
+        "name": "ضياء عبدالخالق",
+        "original_name": "Diaa Abdel Khaleq",
+        "popularity": 1.0516,
+        "profile_path": "/u9fJZgzoGujVj28YO9RqG5na7ju.jpg",
+        "cast_id": 9,
+        "character": "عادل - مساعد المستثمر عز",
+        "credit_id": "62c2eb96f1b5711fe5ec801d",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226098,
+        "known_for_department": "Acting",
+        "name": "سعيد طرابيك",
+        "original_name": "سعيد طرابيك",
+        "popularity": 0.6153,
+        "profile_path": "/4oFrjTGPqio4pOxmEDD1RBYLfwV.jpg",
+        "cast_id": 10,
+        "character": "عم قنديل - سائق القاضي",
+        "credit_id": "62c2ebbc22e4802ab5ae8630",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 571641,
+        "known_for_department": "Acting",
+        "name": "رجاء الجداوي",
+        "original_name": "Ragaa Al-Giddawy",
+        "popularity": 1.6762,
+        "profile_path": "/mgZFyKbzxEbT0PZbDSZ2Ue0rAXo.jpg",
+        "cast_id": 11,
+        "character": "زوجة القاضي",
+        "credit_id": "62c2ebdff1b5711fe43fb9a3",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 145454,
+        "known_for_department": "Acting",
+        "name": "شوقي شامخ",
+        "original_name": "Shawqi Shamekh",
+        "popularity": 0.908,
+        "profile_path": "/W7Cy694BFpYY0YwQMsQCBlbqPr.jpg",
+        "cast_id": 12,
+        "character": "القاضي",
+        "credit_id": "62c2ec060443c9004d041bd0",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2540507,
+        "known_for_department": "Directing",
+        "name": "شادي علي",
+        "original_name": "Shadi Ali",
+        "popularity": 0.4488,
+        "profile_path": "/oDrzkTx9LOyqL2qtXflJeE1B9fG.jpg",
+        "cast_id": 13,
+        "character": "المصور الفوتوغرافي",
+        "credit_id": "62c2ec2d3a48c50059c48061",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2081853,
+        "known_for_department": "Acting",
+        "name": "نادية عزت",
+        "original_name": "Nadia Ezzat",
+        "popularity": 0.4026,
+        "profile_path": "/zgd4Cd3PuHrm0DaQiVnDeVWZYIZ.jpg",
+        "cast_id": 14,
+        "character": "والدة بلطية",
+        "credit_id": "62c2ec536a300b007c2896b8",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1162532,
+        "known_for_department": "Acting",
+        "name": "ضياء الميرغني",
+        "original_name": "ضياء الميرغنى",
+        "popularity": 0.6163,
+        "profile_path": "/5Ddo3UpnTLhDuDU4KMzhchc6zbk.jpg",
+        "cast_id": 15,
+        "character": "جوده - ماحب محل البليله",
+        "credit_id": "636df083f14dad008399e6fd",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3548253,
+        "known_for_department": "Acting",
+        "name": "مجدي السباعي",
+        "original_name": "Magdy Al Sebaei",
+        "popularity": 0.6167,
+        "profile_path": "/dB9IuL2ZUFP4L62PUBeStYw16dP.jpg",
+        "cast_id": 17,
+        "character": "سكرتير المحافظ",
+        "credit_id": "63e40a887304b500b4010004",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1167782,
+        "known_for_department": "Acting",
+        "name": "إسماعيل فرغلي",
+        "original_name": "إسماعيل فرغلي",
+        "popularity": 0.731,
+        "profile_path": "/hfmGFbC0j7opRY4PFDrVlEKbAzk.jpg",
+        "cast_id": 18,
+        "character": "رئيس مباحث أمن الدولة",
+        "credit_id": "63e40a97fac50200aa53f24b",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3156851,
+        "known_for_department": "Acting",
+        "name": "فاطمة كشري",
+        "original_name": "Fatma Koshari",
+        "popularity": 0.3474,
+        "profile_path": "/5YHMPLEM6CaE9pvzTMshuWGzRJm.jpg",
+        "cast_id": 20,
+        "character": "دادة المدرسة",
+        "credit_id": "69e6b310598c021e3fc70ea9",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1186678,
+        "known_for_department": "Acting",
+        "name": "جلال عبدالقادر",
+        "original_name": "Jalal Abdulqader",
+        "popularity": 0.2339,
+        "profile_path": "/2F2y254bX93gwQdyeFaSiQPRmhk.jpg",
+        "cast_id": 21,
+        "character": "المحافظ",
+        "credit_id": "69e6b321d4290112ebc70c49",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5751127,
+        "known_for_department": "Writing",
+        "name": "محمد الشربيني",
+        "original_name": "Mohammad Al Sherbeny",
+        "popularity": 0.0875,
+        "profile_path": "/tJeWJt3SDguf1swBYhgkwJf8PtU.jpg",
+        "cast_id": 22,
+        "character": "المحامي",
+        "credit_id": "69e6b32f15acf5835afb9e29",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5088951,
+        "known_for_department": "Acting",
+        "name": "مجدي صبحي",
+        "original_name": "مجدي صبحي",
+        "popularity": 0.1561,
+        "profile_path": null,
+        "cast_id": 23,
+        "character": "ضابط القسم",
+        "credit_id": "69e6b34d7db1c133fc25c414",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3116200,
+        "known_for_department": "Acting",
+        "name": "عبدالرحيم التنير",
+        "original_name": "Abdel Rahim Altanneer",
+        "popularity": 0.1882,
+        "profile_path": "/tDqJY3wf3VlHibhe5qCL5OPSYai.jpg",
+        "cast_id": 24,
+        "character": "نائب دائرة رأس التين",
+        "credit_id": "69e6b35ea5d7d3dd11802eb6",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4893021,
+        "known_for_department": "Acting",
+        "name": "Ashraf Ghazal",
+        "original_name": "Ashraf Ghazal",
+        "popularity": 0.1606,
+        "profile_path": "/s6ca5OvpH2raAe2txy2sseT8Ct.jpg",
+        "cast_id": 25,
+        "character": "مطرب",
+        "credit_id": "69e6b36c2f49f9a8e380304b",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3599137,
+        "known_for_department": "Acting",
+        "name": "عبدالحميد المنير",
+        "original_name": "عبدالحميد المنير",
+        "popularity": 0.5038,
+        "profile_path": "/pA48HxZFntaXK0srSUEzLJzrTuy.jpg",
+        "cast_id": 26,
+        "character": "",
+        "credit_id": "69e6b37468e19c7e1525c32b",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4103104,
+        "known_for_department": "Acting",
+        "name": "حسان العربي",
+        "original_name": "حسان العربي",
+        "popularity": 0.4994,
+        "profile_path": null,
+        "cast_id": 27,
+        "character": "سرسأ - مساعد جوده",
+        "credit_id": "69e6b3870e8c11f103c70d4a",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1163897,
+        "known_for_department": "Acting",
+        "name": "عاطف عمار",
+        "original_name": "Atef Ammar",
+        "popularity": 0.2091,
+        "profile_path": "/7OruJEAADqsPtLy2SELOMDKEz3x.jpg",
+        "cast_id": 28,
+        "character": "وكيل النيابة",
+        "credit_id": "69e6b394f51853703725c2a6",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1753085,
+        "known_for_department": "Acting",
+        "name": "ياسمين جمال",
+        "original_name": "Yasmine Gamal",
+        "popularity": 0.2825,
+        "profile_path": "/soWf59SuzPkUaZcL04fKzP5392w.jpg",
+        "cast_id": 29,
+        "character": "النقيب غاده",
+        "credit_id": "69e6b3a77ce5c58010c70e56",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4678494,
+        "known_for_department": "Acting",
+        "name": "كمال الألفي",
+        "original_name": "Kamal El Alfy",
+        "popularity": 0.156,
+        "profile_path": "/uM6NGS5qK02oBtv0HIzJDDuGFN2.jpg",
+        "cast_id": 30,
+        "character": "رئيس الحي",
+        "credit_id": "69e6b3d174c6f05599fb9ef2",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4088990,
+        "known_for_department": "Acting",
+        "name": "عاطف طنطاوي",
+        "original_name": "atef tantawy",
+        "popularity": 0.1712,
+        "profile_path": "/r4OBTrxVLLVPgFXSKtoN269qmVy.jpg",
+        "cast_id": 31,
+        "character": "مدير الأمن",
+        "credit_id": "69e6b3dd6a4c66b0db54a663",
+        "order": 25
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140867,
+        "known_for_department": "Writing",
+        "name": "بلال فضل",
+        "original_name": "Belal Fadl",
+        "popularity": 0.2386,
+        "profile_path": "/gcvl4OggZEVvDjEe755AGak5px3.jpg",
+        "credit_id": "62c2ce972a210c06ca11c790",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223940,
+        "known_for_department": "Directing",
+        "name": "علي رجب",
+        "original_name": "Ali Ragab",
+        "popularity": 0.2784,
+        "profile_path": "/vMOHnKRk09IAcb314OGx5T2gnqT.jpg",
+        "credit_id": "61e505590cd32a006ad6c7bc",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2124041,
+        "known_for_department": "Production",
+        "name": "أحمد السبكي",
+        "original_name": "أحمد السبكي",
+        "popularity": 0.2492,
+        "profile_path": "/zzgHhqeDI9K2KyAUhXNitHqVFvv.jpg",
+        "credit_id": "63e40ab422e48000817bc261",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vnKp3QAxt6JAo7Epj3aFKD1cm9P.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2048
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 3.355,
+        "height": 152,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/coPp3B3rixzCC9wFCKwyP3h2rtr.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 510
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 872,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yYDvqmV2donoExvHUk0v080YAAx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 581
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/wQJZMiOkTLNnLJf86OWeI9wHI9Z.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt4385858",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

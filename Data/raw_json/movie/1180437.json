@@ -1,0 +1,249 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1180437,
+  "imdb_id": "tt6916634",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "إيه العبارة",
+  "overview": "",
+  "popularity": 0.9108,
+  "poster_path": "/itGBDixDYesqz7ysyVsoLYi1jwK.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2012-10-03",
+  "revenue": 0,
+  "runtime": 15,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "إيه العبارة",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226122,
+        "known_for_department": "Acting",
+        "name": "فتحي عبدالوهاب",
+        "original_name": "فتحي عبدالوهاب",
+        "popularity": 0.5606,
+        "profile_path": "/kYIlzvwURNRxrQED5OtkqYCUN8Z.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "6508b21efa27f400eb188c51",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2976505,
+        "known_for_department": "Acting",
+        "name": "Sondos Shabayek",
+        "original_name": "Sondos Shabayek",
+        "popularity": 0.1322,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "6508b2d6373ac200c5333e83",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2059006,
+        "known_for_department": "Acting",
+        "name": "عارفة عبدالرسول",
+        "original_name": "عارفة عبدالرسول",
+        "popularity": 0.8187,
+        "profile_path": "/3RZjDahSEjVwIOVJwhcvtSfxkLf.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "6508b2ec3cd12c00ad8c0c21",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1186687,
+        "known_for_department": "Acting",
+        "name": "تميم عبده",
+        "original_name": "Tamim Abdo",
+        "popularity": 0.659,
+        "profile_path": "/5DZb0kZFjuXuCMG5CEWj39hZelz.jpg",
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "688292120e4818a99952a22d",
+        "order": 3
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 936388,
+        "known_for_department": "Camera",
+        "name": "Ahmed Gabr",
+        "original_name": "Ahmed Gabr",
+        "popularity": 0.2219,
+        "profile_path": null,
+        "credit_id": "6508b3898261ee00e209a3d5",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 120320,
+        "known_for_department": "Acting",
+        "name": "Mohamed El Sayed",
+        "original_name": "Mohamed El Sayed",
+        "popularity": 0.5247,
+        "profile_path": null,
+        "credit_id": "6508b35e42d8a5011bd7cdd2",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4278969,
+        "known_for_department": "Production",
+        "name": "Hesham Talha",
+        "original_name": "Hesham Talha",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "6508b3d142d8a500e158db16",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3034867,
+        "known_for_department": "Writing",
+        "name": "Ahmed Sobhi",
+        "original_name": "Ahmed Sobhi",
+        "popularity": 0.3218,
+        "profile_path": null,
+        "credit_id": "6508b347373ac200c5333eaf",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4278968,
+        "known_for_department": "Editing",
+        "name": "Ammar Abu Shady",
+        "original_name": "Ammar Abu Shady",
+        "popularity": 0.2717,
+        "profile_path": null,
+        "credit_id": "6508b3c68a88b200ad5db51c",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2527535,
+        "known_for_department": "Directing",
+        "name": "كريم شعبان",
+        "original_name": "Karim Shaaban",
+        "popularity": 0.3113,
+        "profile_path": "/j7WmgRYKbYsxpqPhkTj0x38pNCQ.jpg",
+        "credit_id": "6508b319fa27f4010c4b832d",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2527535,
+        "known_for_department": "Directing",
+        "name": "كريم شعبان",
+        "original_name": "Karim Shaaban",
+        "popularity": 0.3113,
+        "profile_path": "/j7WmgRYKbYsxpqPhkTj0x38pNCQ.jpg",
+        "credit_id": "6508b305fa27f400ae9f87b2",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2976505,
+        "known_for_department": "Acting",
+        "name": "Sondos Shabayek",
+        "original_name": "Sondos Shabayek",
+        "popularity": 0.1322,
+        "profile_path": null,
+        "credit_id": "6508b32342d8a500c4fcf6c2",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4278972,
+        "known_for_department": "Sound",
+        "name": "Ousso",
+        "original_name": "Ousso",
+        "popularity": 0.0848,
+        "profile_path": null,
+        "credit_id": "6508b3e842d8a500c4fcf6f7",
+        "department": "Sound",
+        "job": "Music"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/itGBDixDYesqz7ysyVsoLYi1jwK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt6916634",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

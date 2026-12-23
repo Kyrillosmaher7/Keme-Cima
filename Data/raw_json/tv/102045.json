@@ -1,0 +1,563 @@
+{
+  "adult": false,
+  "backdrop_path": "/xJwRWUsATroJvuJXiaMJ038Zf8l.jpg",
+  "created_by": [
+    {
+      "id": 1382661,
+      "credit_id": "5ea5a037db72c0001fbd8715",
+      "name": "بيتر ميمي",
+      "original_name": "Peter Mimi",
+      "gender": 2,
+      "profile_path": "/zne5y60WZNUD1jEpbcUXRsESQeH.jpg"
+    }
+  ],
+  "episode_run_time": [
+    45
+  ],
+  "first_air_date": "2020-04-24",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 10768,
+      "name": "حرب وسياسة"
+    },
+    {
+      "id": 10759,
+      "name": "حركة ومغامرة"
+    }
+  ],
+  "homepage": "https://shahid.mbc.net/en/series/Al%20Ikhtiyar-season-1/season-407401-407404",
+  "id": 102045,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2022-04-30",
+  "last_episode_to_air": {
+    "id": 3446764,
+    "name": "الحلقة 30",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2022-04-30",
+    "episode_number": 30,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 45,
+    "season_number": 3,
+    "show_id": 102045,
+    "still_path": null
+  },
+  "name": "الاختيار",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 1928,
+      "logo_path": "/bMjDKMox1AgY8byELQIgrMdw4r9.png",
+      "name": "ON",
+      "origin_country": "EG"
+    },
+    {
+      "id": 3626,
+      "logo_path": "/fPku7XI2slnF3LDaL5Tmiajjmke.png",
+      "name": "MBC Shahid",
+      "origin_country": "SA"
+    }
+  ],
+  "number_of_episodes": 90,
+  "number_of_seasons": 3,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "الاختيار",
+  "overview": "يتناول المسلسل حياة أحمد صابر المنسي قائد الكتيبة 103 صاعقة، الذي استشهد في كمين مربع البرث بمدينة رفح المصرية عام 2017 أثناء التصدي لهجوم إرهابي في سيناء.",
+  "popularity": 4.8548,
+  "poster_path": "/6o6qYyegwuTXABK7bqSD32aXzYy.jpg",
+  "production_companies": [
+    {
+      "id": 127387,
+      "logo_path": "/iAjxfCikzFbEYqnaxAoe9n6XmXV.png",
+      "name": "Synergy",
+      "origin_country": "EG"
+    },
+    {
+      "id": 132305,
+      "logo_path": "/pXbGWbeymSjQ19l8dZhT3c7v71l.png",
+      "name": "United Media Services",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2020-04-23",
+      "episode_count": 30,
+      "id": 148151,
+      "name": "الموسم 1",
+      "overview": "يتناول المسلسل حياة أحمد صابر المنسي قائد الكتيبة 103 صاعقة، الذي استشهد في كمين مربع البرث بمدينة رفح المصرية عام 2017 أثناء التصدي لهجوم إرهابي في سيناء.",
+      "poster_path": "/uEcH1RTBmlKoMKusPSPGmAfqfo0.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2021-04-11",
+      "episode_count": 30,
+      "id": 182151,
+      "name": "الموسم 2",
+      "overview": "يتناول المسلسل قصص حياة شهداء من وزارة الداخلية منذ الفترة 2013 وحتى 2020 تحت عنوان \"حتى لا ننسى\" كما يبرز بطولات رجال القوات المسلحة والشرطة الذين يضحون بالغالى والنفيس من أجل الحفاظ على الوطن.",
+      "poster_path": "/Rk6iy12bLVIemCcWxPLKH2Cmzz.jpg",
+      "season_number": 2,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2022-04-01",
+      "episode_count": 30,
+      "id": 239937,
+      "name": "الموسم 3",
+      "overview": "",
+      "poster_path": "/jm3vXydVjj6uhfXagAjYRjnT9gW.jpg",
+      "season_number": 3,
+      "vote_average": 6.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Miniseries",
+  "vote_average": 6.7,
+  "vote_count": 25,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 230711,
+        "known_for_department": "Acting",
+        "name": "ياسر جلال",
+        "original_name": "ياسر جلال",
+        "popularity": 0.8455,
+        "profile_path": "/eKv8dyxnnBtUofwzq4VjuvwAoEq.jpg",
+        "character": "الفريق أول عبد الفتاح السيسي",
+        "credit_id": "6261c43af495ee009e9cdb52",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 230703,
+        "known_for_department": "Acting",
+        "name": "أحمد السقا",
+        "original_name": "Ahmed El Sakka",
+        "popularity": 0.9428,
+        "profile_path": "/4UhDFNeJ7UVjcyNfMINdHLSqA7q.jpg",
+        "character": "مصطفى",
+        "credit_id": "5eff9dec9dee580035d18d1d",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 232318,
+        "known_for_department": "Acting",
+        "name": "أحمد عز",
+        "original_name": "Ahmed Ezz",
+        "popularity": 0.8447,
+        "profile_path": "/mgQhox7AbzVsQ8xeTZvkK5Gvkd4.jpg",
+        "character": "مروان العدوي",
+        "credit_id": "6260ceff079a970095bfeaf0",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140869,
+        "known_for_department": "Acting",
+        "name": "كريم عبدالعزيز",
+        "original_name": "Karim Abdel Aziz",
+        "popularity": 1.2331,
+        "profile_path": "/2BOyYiFfU1nCPjehs2RCCTmXIxu.jpg",
+        "character": "",
+        "credit_id": "6260cf8caf43240065d5d4a5",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5073266,
+        "known_for_department": "Acting",
+        "name": "Mohamed Hamdy",
+        "original_name": "Mohamed Hamdy",
+        "popularity": 0.6212,
+        "profile_path": "/cvhBBp5ezTeKzeNUQUSiX9eDCec.jpg",
+        "character": "خالد",
+        "credit_id": "673f89db304efc9ad12125cf",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1807352,
+        "known_for_department": "Acting",
+        "name": "محمد رياض",
+        "original_name": "محمد رياض",
+        "popularity": 1.0663,
+        "profile_path": "/jWlapjartKDV1RmTzIaQnnvGvsq.jpg",
+        "character": "العميد يسري",
+        "credit_id": "6784392090f42c32837b5076",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2538905,
+        "known_for_department": "Acting",
+        "name": "كارولين عزمي",
+        "original_name": "Caroline Azmy",
+        "popularity": 1.1959,
+        "profile_path": "/7JFltuZD6oqv5FYivHvkVPKwEVO.jpg",
+        "character": "غادة - المخابرات العامة",
+        "credit_id": "6784397f78cfcd77ed4ec866",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1011074,
+        "known_for_department": "Acting",
+        "name": "أحمد بدير",
+        "original_name": "أحمد بدير",
+        "popularity": 0.6903,
+        "profile_path": "/czumAPB9nIYytuVEELuhnBgqc10.jpg",
+        "character": "المشير طنطاوي",
+        "credit_id": "678439a90690ac06e77b67ec",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1166419,
+        "known_for_department": "Acting",
+        "name": "خالد زكي",
+        "original_name": "Khaled Zaki",
+        "popularity": 0.6117,
+        "profile_path": "/kQ4D3qyHxkVBmPaMWXFlZ7JCyiy.jpg",
+        "character": "المستشار سعيد - والد مروان",
+        "credit_id": "678439bb1431e0591abb9bcb",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1764432,
+        "known_for_department": "Acting",
+        "name": "منى عبدالغني",
+        "original_name": "منى عبدالغني",
+        "popularity": 0.9489,
+        "profile_path": "/7Ux8pVWn61NxJwGp5O3gxC7W1ko.jpg",
+        "character": "انتصار السيسي",
+        "credit_id": "678439dc8c2309ceafbb3331",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3609589,
+        "known_for_department": "Acting",
+        "name": "نادية رشاد",
+        "original_name": "Nadia Rashad",
+        "popularity": 0.4226,
+        "profile_path": "/fgxGVNDU1cPp0i2oL8yyD21Kj30.jpg",
+        "character": "والدة الفريق السيسي",
+        "credit_id": "67843a088c2309ceafbb3372",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 236349,
+        "known_for_department": "Acting",
+        "name": "أشرف زكي",
+        "original_name": "Ashraf Zaki",
+        "popularity": 0.3796,
+        "profile_path": "/AgYzxSLdHj1dEaFKih8UUzATxOZ.jpg",
+        "character": "اللواء مراد موافي",
+        "credit_id": "67843a1e94fc87ef487b16e2",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2050778,
+        "known_for_department": "Acting",
+        "name": "مفيد عاشور",
+        "original_name": "Mofid Ashour",
+        "popularity": 0.1793,
+        "profile_path": "/tkboCQdWWkrLixyJiLn5uTGEffp.jpg",
+        "character": "الإمام أحمد الطيب - شيخ الأزهر",
+        "credit_id": "67843a3d1431e0591abb9c09",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2502187,
+        "known_for_department": "Acting",
+        "name": "مايان السيد",
+        "original_name": "Mayan ElSayed",
+        "popularity": 0.4687,
+        "profile_path": "/9C0D8kzaaQUHzHBCFONQXbY0cOR.jpg",
+        "character": "ابنة الفريق السيسي",
+        "credit_id": "67843a58c81acaa63dbbe2ad",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1941634,
+        "known_for_department": "Acting",
+        "name": "محمد رضوان",
+        "original_name": "محمد رضوان",
+        "popularity": 0.7709,
+        "profile_path": "/e2vasSp3ZkGlRoPWGzCOHYN3oJs.jpg",
+        "character": "اللواء شبراوي",
+        "credit_id": "67843a6c78cfcd77ed4ec8a4",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164334,
+        "known_for_department": "Acting",
+        "name": "إياد نصار",
+        "original_name": "إياد نصار",
+        "popularity": 0.9581,
+        "profile_path": "/1rMMqeDTEWIpEVIEfBYbOTow6kA.jpg",
+        "character": "المقدم محمد مبروك",
+        "credit_id": "67843a8f1431e0591abb9c26",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1834067,
+        "known_for_department": "Acting",
+        "name": "أمير كرارة",
+        "original_name": "Amir Karara",
+        "popularity": 0.5953,
+        "profile_path": "/cfdecL9iTJfhFN2UNNLRVQPr5e.jpg",
+        "character": "الرائد أحمد منسي - ضيف شرف",
+        "credit_id": "67843aaebd793c03544eb35f",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5086053,
+        "known_for_department": "Acting",
+        "name": "ياسين السقا",
+        "original_name": "Yassin El Sakka",
+        "popularity": 0.0992,
+        "profile_path": "/5rfO8uf6wi994Qx0bhRTGTrxZOR.jpg",
+        "character": "",
+        "credit_id": "67a0defc50f5d47625263e03",
+        "order": 21
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2576845,
+        "known_for_department": "Sound",
+        "name": "خالد الكمار",
+        "original_name": "خالد الكمار",
+        "popularity": 0.5867,
+        "profile_path": "/lrTSrOkvRbRbKKr2Ans1VU9WnW.jpg",
+        "credit_id": "6427037b9cc67b06055b38d7",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1382661,
+        "known_for_department": "Directing",
+        "name": "بيتر ميمي",
+        "original_name": "Peter Mimi",
+        "popularity": 0.3532,
+        "profile_path": "/zne5y60WZNUD1jEpbcUXRsESQeH.jpg",
+        "credit_id": "5ea5a09e35c30a001fbeff38",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2614449,
+        "known_for_department": "Writing",
+        "name": "هاني سرحان",
+        "original_name": "Hani Sarhan",
+        "popularity": 0.2814,
+        "profile_path": "/45sSP5qZ9IG0wxg1cztimkrivi0.jpg",
+        "credit_id": "6057a9f29ae6130028d51911",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/w0Y4xI2Uewo9iW5gWDPttrhRdiD.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xJwRWUsATroJvuJXiaMJ038Zf8l.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/o67vkPB7dxViqhssZLp8SQEhVtD.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/uzlKLUs0iXXR7mmz4DwXZkPiOKG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/v1QbMEZkoInA2ssDhQWtxFodKAj.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/674aJJwAsqh9iCjCCIUmfC1Cp8R.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 1.977,
+        "height": 344,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/9R7xpOUNSL8ZpLFNFAnD777jRgH.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 680
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/6o6qYyegwuTXABK7bqSD32aXzYy.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.714,
+        "height": 1009,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/2L2vzEBcyejCIgPIrXgIwj3WV6y.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.714,
+        "height": 960,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/2UwrQ6EIV4BQ5bRXgw6KsWhYKkg.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 685
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/nRDXEjNRaqvFNpUFLoxU4iaSLi4.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.714,
+        "height": 1009,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/oyrp50UsM0FFsJHdThF24wrqcan.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 720
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt12222224",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 380301,
+    "tvrage_id": null,
+    "wikidata_id": "Q77247178",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

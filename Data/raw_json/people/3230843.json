@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Mariya Rival",
+    "Maria Rival",
+    "Мария Риваль",
+    "Мария Костикова"
+  ],
+  "biography": "",
+  "birthday": "1984-10-29",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3230843,
+  "imdb_id": "nm3330879",
+  "known_for_department": "Acting",
+  "name": "Мария Костикова",
+  "place_of_birth": "USSR",
+  "popularity": 0.3058,
+  "profile_path": "/2z9OcyMaaXiovcCBEPYuKDEN8sj.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3330879",
+    "tvrage_id": null,
+    "wikidata_id": "Q4235367",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2z9OcyMaaXiovcCBEPYuKDEN8sj.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 800
+      }
+    ]
+  }
+}

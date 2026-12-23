@@ -1,0 +1,221 @@
+{
+  "adult": false,
+  "backdrop_path": "/pe3NChOAvgPJAQITw0crs4l8B0G.jpg",
+  "belongs_to_collection": null,
+  "budget": 10000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 36,
+      "name": "تاريخ"
+    }
+  ],
+  "homepage": "",
+  "id": 1687989,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "لسة فاكر",
+  "overview": "",
+  "popularity": 0.8846,
+  "poster_path": "/nU19FUL09JfoD0XwU7MziV23yJY.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2026-04-30",
+  "revenue": 0,
+  "runtime": 12,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "لسة فاكر",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3730835,
+        "known_for_department": "Acting",
+        "name": "وليد عبدالغني",
+        "original_name": "Walid Abdel Ghani",
+        "popularity": 0.5664,
+        "profile_path": "/ldpLu0hebuReHOmjQw5uFAyIbX2.jpg",
+        "cast_id": 1,
+        "character": "Khaled",
+        "credit_id": "69f8a68dd350467f0c5094df",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 5575489,
+        "known_for_department": "Acting",
+        "name": "هاجر حاتم",
+        "original_name": "Hager Hatem",
+        "popularity": 0.2761,
+        "profile_path": "/gcSRAbnqTwJC2DVZYZFDBoecXoR.jpg",
+        "cast_id": 2,
+        "character": "Mother",
+        "credit_id": "69f8a6a1a9ce3caf513b36ae",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6188824,
+        "known_for_department": "Acting",
+        "name": "Reham samy",
+        "original_name": "Reham samy",
+        "popularity": 0.0826,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "Sister",
+        "credit_id": "69f8a6c54338c6b5fa3b36cc",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6188825,
+        "known_for_department": "Acting",
+        "name": "Heba Qenawy",
+        "original_name": "Heba Qenawy",
+        "popularity": 0.1103,
+        "profile_path": null,
+        "cast_id": 4,
+        "character": "Wife",
+        "credit_id": "69f8a6dcfd1d15b2fd23eb20",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6188827,
+        "known_for_department": "Acting",
+        "name": "Basmala Hany",
+        "original_name": "Basmala Hany",
+        "popularity": 0.1467,
+        "profile_path": null,
+        "cast_id": 5,
+        "character": "Nada ( Daughter )",
+        "credit_id": "69f8a6ed59ba55da6523eb00",
+        "order": 4
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6188830,
+        "known_for_department": "Directing",
+        "name": "Bahy Taha",
+        "original_name": "Bahy Taha",
+        "popularity": 0.2415,
+        "profile_path": "/gsSxJ0Hray0dl4BL0CGRWqFXSCi.jpg",
+        "credit_id": "69f8a7134457d4061223eb9f",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6188831,
+        "known_for_department": "Sound",
+        "name": "Sherif Tareq",
+        "original_name": "Sherif Tareq",
+        "popularity": 0.0784,
+        "profile_path": "/jj6TLCxlxJ8UQXtQd5ghau0cLUh.jpg",
+        "credit_id": "69f8a726a9ce3caf513b36bf",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6188832,
+        "known_for_department": "Editing",
+        "name": "Omar Sherien",
+        "original_name": "Omar Sherien",
+        "popularity": 0.0978,
+        "profile_path": "/q6RncpTHsRpE6f6KiwW4TTxylUW.jpg",
+        "credit_id": "69f8a7391342513f1d3381d3",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6188833,
+        "known_for_department": "Camera",
+        "name": "Anas Osama",
+        "original_name": "Anas Osama",
+        "popularity": 0.0784,
+        "profile_path": "/iLtOKXuAdlZP4yaaoNINMiMyj7h.jpg",
+        "credit_id": "69f8a7607551dba5453b36bd",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6188834,
+        "known_for_department": "Art",
+        "name": "Mohamed Gad",
+        "original_name": "Mohamed Gad",
+        "popularity": 0.0978,
+        "profile_path": "/h33ep4bBh4zy5A3mdpri8PzoQ2l.jpg",
+        "credit_id": "69f8a78ba5098593cec6029b",
+        "department": "Art",
+        "job": "Art Direction"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1687,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pe3NChOAvgPJAQITw0crs4l8B0G.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3000
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.7,
+        "height": 2857,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/nU19FUL09JfoD0XwU7MziV23yJY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

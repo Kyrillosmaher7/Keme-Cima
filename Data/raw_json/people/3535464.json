@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ياسر زايد"
+  ],
+  "biography": "مخرج مصري، بدأ حياته الفنية كمساعد مخرج في العديد من الأعمال في أواخر الثمانينات والتسعينيات منها (ساكن قصادي، الغول)، وقام أيضاً بإخراج عدة أفلام قصيرة والمسلسلات، قبل أن يخوض تجربة إخراج أول فيلم روائي طويل من خلال فيلم (علمني الحب) عام 2005، لتتوالى أعماله بعد ذلك والتي من أبرزها (هبة رجل الغراب، بنت بنوت).",
+  "birthday": null,
+  "deathday": "2019-12-16",
+  "gender": 2,
+  "homepage": null,
+  "id": 3535464,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "ياسر زايد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2404,
+  "profile_path": "/t1dB7CWBRpPzjQggWAKlGncac1s.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "yasserzaied",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/t1dB7CWBRpPzjQggWAKlGncac1s.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

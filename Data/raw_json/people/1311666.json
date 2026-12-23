@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Dali Ben Jemaa",
+    "Mouhamed Ali Ben Jemaa",
+    "Mohamed Ali Ben Jomaa",
+    "محمد علي بن جمعة"
+  ],
+  "biography": "",
+  "birthday": "1970-11-13",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1311666,
+  "imdb_id": "nm2320980",
+  "known_for_department": "Acting",
+  "name": "Mohamed Ali Ben Jemaa",
+  "place_of_birth": "Tunisia",
+  "popularity": 0.4562,
+  "profile_path": "/aKU1d3VQ7mQJD3C6FMMu9vJhvI1.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm2320980",
+    "tvrage_id": null,
+    "wikidata_id": "Q3318329",
+    "facebook_id": null,
+    "instagram_id": "Dali_benjemaa",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aKU1d3VQ7mQJD3C6FMMu9vJhvI1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 480
+      }
+    ]
+  }
+}

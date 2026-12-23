@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عاطف يوسف"
+  ],
+  "biography": "ممثل مصري، شارك مع المخرج أحمد عبدالله في بطولة أفلام (هليوبوليس، ميكروفون، فرش وغطا، ديكور)، ويعمل كذلك في مجال الدوبلاج.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1200162,
+  "imdb_id": "nm3538354",
+  "known_for_department": "Acting",
+  "name": "عاطف يوسف",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1248,
+  "profile_path": "/u9Om60xiygnSOg0pVqJ89xsoiMb.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3538354",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "Te.NO.Noz",
+    "instagram_id": "atefyousef",
+    "tiktok_id": null,
+    "twitter_id": "AtefYousef1",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/u9Om60xiygnSOg0pVqJ89xsoiMb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

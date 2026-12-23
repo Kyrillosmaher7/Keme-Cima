@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد محيي",
+    "أحمد محيى",
+    "احمد محيي"
+  ],
+  "biography": "مؤلف وممثل مصري، شارك في تأليف مسلسل المغني عام 2016، ومسلسل هربانة منها عام 2017، ومسلسل في بيتنا روبوت عام 2021.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2536703,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد محيي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4158,
+  "profile_path": "/8TsNBHYdAAiP9l16lgRVFQbSZnd.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "Moheeey",
+    "instagram_id": "Ahmedmohy2",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8TsNBHYdAAiP9l16lgRVFQbSZnd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد بجة",
+    "أحمد بجه",
+    "احمد بجة",
+    "احمد بجه",
+    "Ahmed Bagga"
+  ],
+  "biography": "ممثل ومنتج مصري، شارك بالتمثيل من خلال بعض الأدوار الثانوية في عدة مسلسلات تليفزيونية وأفلام سينمائية، منها: مسلسلات (العطار والسبع بنات، مزاج الخير، ومن الجاني)، وأفلام (العيال هربت، ابقى قابلني، ولاد البلد، حصل خير، البار، عبده موتة، القشاش، والنبطشي)، كما ساهم في إنتاج بعض الأفلام، والتي منها: (كرم الكينج) عام 2015، وفيلم (الهرم الرابع) عام 2016.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2536627,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد بجة",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1427,
+  "profile_path": "/7krMi6WJXggROG3QvBDBWtbs82s.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ahmed.begga",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7krMi6WJXggROG3QvBDBWtbs82s.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

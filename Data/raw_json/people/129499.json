@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Ahmed Galal",
+    "احمد جلال"
+  ],
+  "biography": "أحمد نادر جلال هو مخرج مصري، تخرّج من المعهد العالي للسينما قسم الإخراج عام 1997. بدأ مسيرته المهنية في العام التالي كمساعد مخرج في فيلمي 48 ساعة في إسرائيل ورسالة إلى الوالي.\n\nشارك بعد ذلك في إخراج عدد من الأعمال السينمائية والتلفزيونية، قبل أن يخوض تجربة الإخراج المنفرد لأول مرة عام 2003 من خلال فيلم عايز حقي. واصل بعدها تقديم عدة أعمال بارزة، من بينها أفلام واحد من الناس، كده رضا، ومسلسل رقم مجهول.",
+  "birthday": "1970-06-13",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 129499,
+  "imdb_id": "nm1671983",
+  "known_for_department": "Directing",
+  "name": "أحمد نادر جلال",
+  "place_of_birth": "Egypt",
+  "popularity": 0.7073,
+  "profile_path": "/kGMgLkn7BpXyHIdCTwlZQT7toZf.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1671983",
+    "tvrage_id": null,
+    "wikidata_id": "Q12179122",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kGMgLkn7BpXyHIdCTwlZQT7toZf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 480
+      }
+    ]
+  }
+}

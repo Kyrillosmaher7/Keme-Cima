@@ -1,0 +1,85 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Ghassān Masʻūd",
+    "غسان مسعود"
+  ],
+  "biography": "فنان وممثل ونجم سوري عالمي، ولد في بلدة فجليت في محافظة طرطوس في ٢٠ سبتمبر عام ١٩٥٨، عمل أستاذا في المعهد العالي للفنون المسرحية في سوريا لمدة عشر سنوات. وهو ممثل مسرحي وسينمائي وتلفزيوني مبدع ومميز، قدم العديد من الأعمال الناجحة في المسرح وفي التلفزيون وفي السينما السورية والسينما العالمية، وقدم أدوارا متنوعة باقتدار، ومن أهم أدوارة في السينما دور صلاح الدين في فيلم مملكة السماء، وأيضا مشاركته البطولية في مسلسل عمر، حيث أدى دور أبي بكر الصديق رضي الله عنه.",
+  "birthday": "1958-09-20",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 70577,
+  "imdb_id": "nm1586095",
+  "known_for_department": "Acting",
+  "name": "غسان مسعود",
+  "place_of_birth": "Tartus, Syria",
+  "popularity": 1.1468,
+  "profile_path": "/cJuAOuB6M8XortdpdZbz64VIImB.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1586095",
+    "tvrage_id": null,
+    "wikidata_id": "Q546669",
+    "facebook_id": null,
+    "instagram_id": "ghassanmasoudofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cJuAOuB6M8XortdpdZbz64VIImB.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/d02DsjfBcbZctPCUrRxS0vWbpk7.jpg",
+        "vote_average": 2.542,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5VF3DtWF65xpnzbxRl22HlGqK6l.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 960
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qOfxd4Rb5nYxVGJIX1odjGgDpH9.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1186,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/s4UAkwFV8Y40YtT81eZNgOHCPC9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 791
+      }
+    ]
+  }
+}

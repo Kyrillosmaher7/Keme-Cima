@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سعاد القاضي"
+  ],
+  "biography": "مممثلة مصرية، من مواليد عام 1987، تخرجت من المعهد العالي للفنون المسرحية، وشاركت في مجموعة متنوعة من الأعمال الفنية، ومن أبرز أفلامها (أهواك، فتاة المصنع، غرفة 707).",
+  "birthday": "1987-12-25",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 5439570,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "سعاد القاضي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3446,
+  "profile_path": "/pKiW3SloLAOvkTCJH3QW0L8aBA2.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pKiW3SloLAOvkTCJH3QW0L8aBA2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bRP9sV0NcGAhVAywxT03yB5tqTS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8r4seztaryHnGetrb03hyHUg4gU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

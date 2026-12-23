@@ -1,0 +1,33 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد راسم"
+  ],
+  "biography": "",
+  "birthday": "1977-08-14",
+  "deathday": "2017-02-21",
+  "gender": 2,
+  "homepage": null,
+  "id": 3046428,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "Ahmed Rassem",
+  "place_of_birth": "Egypt",
+  "popularity": 0.0784,
+  "profile_path": null,
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": []
+  }
+}

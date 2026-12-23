@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عمرو عرفة"
+  ],
+  "biography": "مخرج سينمائي مصري، وهو الشقيق الأصغر للمخرج شريف عرفة وابن المخرج سعد عرفة، استطاع في وقت قصير أن يُثبت نفسه ويضع قدمه على القمة بين المخرجين، فمع تميزه وذكائه ونجاحه في تقديم أعمال ناجحة تمكن من العمل مع العديد من الممثلين أمثال عادل إمام وأحمد عز، واستطاع أن يصعد معهم سلم المجد بالأفلام المميزة والأداء المتميز.",
+  "birthday": "1962-12-09",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 549120,
+  "imdb_id": "nm1044696",
+  "known_for_department": "Directing",
+  "name": "عمرو عرفة",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6793,
+  "profile_path": "/fidH0cuII8VSjcJLMW9ZY5kPGRe.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1044696",
+    "tvrage_id": null,
+    "wikidata_id": "Q12228554",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": "AArafa",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fidH0cuII8VSjcJLMW9ZY5kPGRe.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 480
+      }
+    ]
+  }
+}

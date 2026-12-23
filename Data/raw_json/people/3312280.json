@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "اوزو",
+    "أوزو"
+  ],
+  "biography": "ممثل مصري. خريج المعهد العالي للفنون المسرحية قسم التمثيل والإخراج. بدأ مشواره الفني في مسلسل الدالي الجزء الأول، حيث قدم شخصية (حسام) ابن سعد الدالي، ثم عمل بعدها في عدة مسلسلات منها (ناصر، شط إسكندرية، ليالي). وفي المسرح قدم عدة مسرحيات منها مسرحية (نساء السعادة، قهوة بلدي).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3312280,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد يوسف",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3426,
+  "profile_path": "/1FWHRSzg18jtZOmZWVCMLC6QX5T.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mohamed.youssef.75033149",
+    "instagram_id": "mohamedyoussef.ouzo",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1068,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1FWHRSzg18jtZOmZWVCMLC6QX5T.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 712
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1B6LD6wEJiD7NMGDB8sE62UsIEp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 488220,
+  "imdb_id": "tt0379354",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "لي لي",
+  "overview": "",
+  "popularity": 0.5605,
+  "poster_path": "/rYqe5q0BZQYqi4JR8Ao8JSoXUhy.jpg",
+  "production_companies": [
+    {
+      "id": 166432,
+      "logo_path": null,
+      "name": "أفلام وحيد حامد",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2001-02-01",
+  "revenue": 0,
+  "runtime": 40,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "لي لي",
+  "video": false,
+  "vote_average": 7.3,
+  "vote_count": 3,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2960,
+        "known_for_department": "Acting",
+        "name": "عمرو واكد",
+        "original_name": "عمرو واكد",
+        "popularity": 1.6449,
+        "profile_path": "/eRcAC2beUP52lQiejmKQA8jiyld.jpg",
+        "cast_id": 1,
+        "character": "Sheikh Abd-Elaal",
+        "credit_id": "5b3859a2c3a3684561000ef2",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140836,
+        "known_for_department": "Acting",
+        "name": "سامي العدل",
+        "original_name": "Samy ElAdl",
+        "popularity": 0.7126,
+        "profile_path": "/3a866qPfEYhTa4ragVkg1lYnA5e.jpg",
+        "cast_id": 2,
+        "character": "Hantita",
+        "credit_id": "5b3859aa0e0a26735d0009a3",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2191380,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Dina Nadim",
+        "original_name": "Dina Nadim",
+        "popularity": 0.1501,
+        "profile_path": "/uktW38CbbJ4y2zsZlWyrkDss36K.jpg",
+        "cast_id": 5,
+        "character": "Li Li",
+        "credit_id": "5c0c472e92514147aa08147e",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3029518,
+        "known_for_department": "Acting",
+        "name": "سعيد الصالح",
+        "original_name": "Saeed Al Saleh",
+        "popularity": 0.9854,
+        "profile_path": "/cj9zsfDIW2PUQRo60HwBq5jhlpD.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "61bc62ec873f00001b1da6bc",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3350152,
+        "known_for_department": "Acting",
+        "name": "Mohamed Ali Eldin",
+        "original_name": "Mohamed Ali Eldin",
+        "popularity": 0.2668,
+        "profile_path": null,
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "61bc6306d2f5b50041b47b22",
+        "order": 4
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1210055,
+        "known_for_department": "Directing",
+        "name": "مروان حامد",
+        "original_name": "مروان حامد",
+        "popularity": 0.7813,
+        "profile_path": "/43tAN4l0AbIFdI61PfepzxZQlsX.jpg",
+        "credit_id": "61bc645628723c001c0d31bf",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2011659,
+        "known_for_department": "Writing",
+        "name": "يوسف إدريس",
+        "original_name": "Yousef Idris",
+        "popularity": 0.4354,
+        "profile_path": "/h5MUcacuKtGuMZqap8BdgRtpt8c.jpg",
+        "credit_id": "61bc6327383df2001d684b67",
+        "department": "Writing",
+        "job": "Novel"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3570349,
+        "known_for_department": "Editing",
+        "name": "ليلى فهمي",
+        "original_name": "Laila Fahmy",
+        "popularity": 0.5405,
+        "profile_path": "/jCToBufcfRopxbs1hm0Ge90EQZ0.jpg",
+        "credit_id": "65a78a674b0c630126e3446d",
+        "department": "Editing",
+        "job": "Negative Cutter"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3032217,
+        "known_for_department": "Editing",
+        "name": "معتز الكاتب",
+        "original_name": "Moataz El Kateb",
+        "popularity": 0.1615,
+        "profile_path": "/aMOTgWgLotvEWCU7DqAlx6BZzUq.jpg",
+        "credit_id": "65a78b955294e7012ad2c175",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3216395,
+        "known_for_department": "Camera",
+        "name": "Ehab Mohamed Ali",
+        "original_name": "Ehab Mohamed Ali",
+        "popularity": 0.1743,
+        "profile_path": null,
+        "credit_id": "65a78bc451c01f012260a79a",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2568898,
+        "known_for_department": "Directing",
+        "name": "Ahmad Alaa Aldeeb",
+        "original_name": "Ahmad Alaa Aldeeb",
+        "popularity": 0.547,
+        "profile_path": "/xEqBXrQ9YUnJco09BoOwcjTzgWo.jpg",
+        "credit_id": "65a7789238765101301a43da",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1210055,
+        "known_for_department": "Directing",
+        "name": "مروان حامد",
+        "original_name": "مروان حامد",
+        "popularity": 0.7813,
+        "profile_path": "/43tAN4l0AbIFdI61PfepzxZQlsX.jpg",
+        "credit_id": "5a132042c3a368628c06a219",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1534747,
+        "known_for_department": "Sound",
+        "name": "خالد حماد",
+        "original_name": "Khaled Hammad",
+        "popularity": 0.2302,
+        "profile_path": "/4xY5gfIFI21GCr4PodWcVSVjMo2.jpg",
+        "credit_id": "5b3b27d192514139e400ccc5",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.7,
+        "height": 1429,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rYqe5q0BZQYqi4JR8Ao8JSoXUhy.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.708,
+        "height": 904,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ukve7fOxaH9aodeROYju0R2HVJd.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1536,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qu6P90cW5XFElt1VEgp2WUsEHSx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1024
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0379354",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

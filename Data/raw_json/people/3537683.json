@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد بهاء",
+    "بوب",
+    "بنقز"
+  ],
+  "biography": "موسيقي وممثل مصري.\n\nيلقب بـ (بوب) أو (بنقز).\n\nأحد مؤسسي فرقة \"شارموفرز\" الموسيقية، حيث يقوم بالغناء وكتابة الأغاني والتلحين والعزف على الآلات الإيقاعية.\n\nكما كان عضوًا / عازفًا في فرقة \"كايروكي\" الغنائية لمدة ٨ سنوات.\n\nشارك بالتمثيل في أول دور رئيسي له في فيلم \"البحث عن منفذ لخروج السيد رامبو\" في عام ٢٠٢٤.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3537683,
+  "imdb_id": null,
+  "known_for_department": "Sound",
+  "name": "أحمد بهاء",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2735,
+  "profile_path": "/4gkxyvjrmUAA7mrVmbq1vTkzPkH.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4gkxyvjrmUAA7mrVmbq1vTkzPkH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "شريف إسماعيل"
+  ],
+  "biography": "مخرج مصري، عمل كمخرج مساعد ومخرج منفذ في العديد من الأفلام منذ عام 2005، حيث عمل في أفلام (زكي شان، ظرف طارق، واحد من الناس، أمير البحار)، وتولى مهمة اﻹخراج للمرة الأولى من خلال مسلسل (لعبة إبليس).",
+  "birthday": "1976-04-20",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1865620,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "شريف إسماعيل",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4813,
+  "profile_path": "/b3sutoMTDVqpxx9ZPaYCOhfKG8a.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/b3sutoMTDVqpxx9ZPaYCOhfKG8a.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

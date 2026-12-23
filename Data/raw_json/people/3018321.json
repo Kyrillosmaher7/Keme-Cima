@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "تميم يونس"
+  ],
+  "biography": "ممثل ومطرب مصري، شارك بالتمثيل في فيلم لا مؤاخذة عام 2014، حيث قام بدور (مدرب الجودو)، وفيلم ليل خارجي عام 2018.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3018321,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "تميم يونس",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5445,
+  "profile_path": "/qRQCqrOUTJxSbvuTogTMf3b9BOf.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "tameem.youness",
+    "instagram_id": "tameemyouness",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.665,
+        "height": 526,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qRQCqrOUTJxSbvuTogTMf3b9BOf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 350
+      }
+    ]
+  }
+}

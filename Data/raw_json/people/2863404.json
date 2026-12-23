@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ياسين أمير",
+    "ياسين امير"
+  ],
+  "biography": "",
+  "birthday": "2012-01-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2863404,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "Yassin Amir",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1096,
+  "profile_path": "/svhBgFOh2fEIuH1ypdGjw6pseSD.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 708,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/svhBgFOh2fEIuH1ypdGjw6pseSD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 472
+      }
+    ]
+  }
+}

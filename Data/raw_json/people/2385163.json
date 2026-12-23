@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "حسني صالح"
+  ],
+  "biography": "تخرج من كلية الفنون التطبيقية قسم تصوير سينمائي وبدأ مشواره كمدير تصوير عام 1982، وشارك في أعمال أخرجها إسماعيل عبد الحافظ كما عمل كمدير إنتاج فني في شركة الجابري و شارك فى العديد من الأعمال التليفزيونية الكبرى ومنها مسلسل «عمرو بن العاص»",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2385163,
+  "imdb_id": "nm6192395",
+  "known_for_department": "Directing",
+  "name": "حسني صالح",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1277,
+  "profile_path": "/dDpDUE6h3gKl8aeWp7vFyhTlz1A.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6192395",
+    "tvrage_id": null,
+    "wikidata_id": "Q117860906",
+    "facebook_id": "hosni.saleh.77",
+    "instagram_id": "hosnysaleh13yah",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dDpDUE6h3gKl8aeWp7vFyhTlz1A.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

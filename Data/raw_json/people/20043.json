@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1964-12-30",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 20043,
+  "imdb_id": "nm0602217",
+  "known_for_department": "Acting",
+  "name": "קרן מור",
+  "place_of_birth": "Bat Yam, Israel",
+  "popularity": 0.3682,
+  "profile_path": "/kB05N0kscsiGS0BEqH4YVEU4GmA.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0602217",
+    "tvrage_id": null,
+    "wikidata_id": "Q528141",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kB05N0kscsiGS0BEqH4YVEU4GmA.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      }
+    ]
+  }
+}

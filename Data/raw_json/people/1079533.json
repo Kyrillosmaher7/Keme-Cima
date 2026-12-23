@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Maisa Abdelhadi"
+  ],
+  "biography": "",
+  "birthday": "1985-11-15",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1079533,
+  "imdb_id": "nm3949541",
+  "known_for_department": "Acting",
+  "name": "ميساء عبد الهادي",
+  "place_of_birth": "Nazareth, Israel",
+  "popularity": 0.8287,
+  "profile_path": "/oB1GjX3FcVjvmFa4casNGc7XR6f.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3949541",
+    "tvrage_id": null,
+    "wikidata_id": "Q17556244",
+    "facebook_id": "MaisaAbdElhadi",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": "maisaabd",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 520,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oB1GjX3FcVjvmFa4casNGc7XR6f.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 347
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 809,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tgnNAybqrkTDzRwBS5PpBb1WJbb.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 539
+      }
+    ]
+  }
+}

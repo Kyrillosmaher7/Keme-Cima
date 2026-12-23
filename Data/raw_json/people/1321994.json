@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد شاكر خضير"
+  ],
+  "biography": "مخرج مصري. أخرج برنامجي (خطوات الشيطان، رحلة اليقين) مع الداعية اﻹسلامي معز مسعود، كما أخرج المسلسل القصير (عرض خاص). و يعد فيلم (هاتولي راجل) أول تجربة له على اﻹطلاق في الأفلام الروائية الطويلة.",
+  "birthday": "1983-02-02",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1321994,
+  "imdb_id": "nm4842969",
+  "known_for_department": "Directing",
+  "name": "محمد شاكر خضير",
+  "place_of_birth": "Egypt",
+  "popularity": 0.225,
+  "profile_path": "/pUFtRwrdbq9Ev14BsY3XJl03zrM.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4842969",
+    "tvrage_id": null,
+    "wikidata_id": "Q106642298",
+    "facebook_id": "mohamed.shaker.526",
+    "instagram_id": "muhamadshaker",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pUFtRwrdbq9Ev14BsY3XJl03zrM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

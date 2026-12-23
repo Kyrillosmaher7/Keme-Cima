@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Shoug Hadi",
+    "شوق الهادي"
+  ],
+  "biography": "ممثلة كويتية. بدأت العمل الفني في عام 2008 وهي بعمر صغير، ومن أعمالها مسلسل مسكنك يوفي عام 2014، ومسرحية مدينة المرجان عام 2014.",
+  "birthday": "1996-12-03",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3381414,
+  "imdb_id": "nm10015040",
+  "known_for_department": "Acting",
+  "name": "شوق الهادي",
+  "place_of_birth": "Kuwait",
+  "popularity": 0.4678,
+  "profile_path": "/8UGdH16YEjhaFnmXAgbPgUS6PiU.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm10015040",
+    "tvrage_id": null,
+    "wikidata_id": "Q12219262",
+    "facebook_id": null,
+    "instagram_id": "shoug_alhadii",
+    "tiktok_id": null,
+    "twitter_id": "shougalhadi_",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 920,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8UGdH16YEjhaFnmXAgbPgUS6PiU.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 613
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rz5YGs8IaKcGxiRWRJdqwtfouxF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

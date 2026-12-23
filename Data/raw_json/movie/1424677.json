@@ -1,0 +1,114 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1424677,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "هوس العمق",
+  "overview": "",
+  "popularity": 0.7543,
+  "poster_path": null,
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2007-07-01",
+  "revenue": 0,
+  "runtime": 15,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "هوس العمق",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226439,
+        "known_for_department": "Acting",
+        "name": "يسرا اللوزي",
+        "original_name": "يسرا اللوزي",
+        "popularity": 0.7483,
+        "profile_path": "/2glB9fdsojFGY4uronEqPb8tpjj.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "6797b7c90a30d6d059242086",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2975988,
+        "known_for_department": "Acting",
+        "name": "طارق مندور",
+        "original_name": "Tarek Mandour",
+        "popularity": 0.2853,
+        "profile_path": "/sNqzSNzQpGYF8Rc9a6wQ5GU7kOY.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "6797b7cf013209f8918f645f",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1940651,
+        "known_for_department": "Editing",
+        "name": "وائل فرج",
+        "original_name": "Wael Farag",
+        "popularity": 0.4069,
+        "profile_path": "/kWzUJ9dOB6Q09DfUG3ek0sT1zDe.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "6797b7d8d4ba1725f12b3812",
+        "order": 2
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2975919,
+        "known_for_department": "Directing",
+        "name": "Osama Al-Abd",
+        "original_name": "Osama Al-Abd",
+        "popularity": 0.5846,
+        "profile_path": null,
+        "credit_id": "6797b7f909c252e3ab23ddcf",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

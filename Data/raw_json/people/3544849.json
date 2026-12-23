@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد طارق"
+  ],
+  "biography": "ممثل مصري، شارك بالتمثيل في عدد من الأعمال الفنية، ومنها: دور دكتور مروان في مسلسل البحث عن علا عام 2022.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3544849,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد طارق",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2331,
+  "profile_path": "/f5XjqY5yttE3NHBwoZmxvBaXzRr.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ahmedtarek1512",
+    "instagram_id": "ahmedatarek",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 669,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/f5XjqY5yttE3NHBwoZmxvBaXzRr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 446
+      }
+    ]
+  }
+}

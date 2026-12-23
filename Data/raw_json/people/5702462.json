@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "شريف الشعشاعي"
+  ],
+  "biography": "ممثل مصري من مواليد محافظة القاهرة، درس بأكاديمية الفنون، المعهد العالي للفنون المسرحية، وشارك بالتمثيل في عدد من الأعمال الفنية، ومنها مسلسل (كارمن) عام 2019 ومسلسل (الاختيار 2: رجال الظل) عام 2021 ومسلسل (العودة) عام 2023 ومسلسل (تيتا زوزو) عام 2024 ومسلسل (وتر حساس) في العام نفسه.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 5702462,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "شريف الشعشاعي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.0889,
+  "profile_path": "/iVyZgRLByDVpJeb0hTJ3mi674zI.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "sherif.elsheashaey",
+    "instagram_id": "sherifelsheashaei",
+    "tiktok_id": "sherifelsheashaei",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iVyZgRLByDVpJeb0hTJ3mi674zI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

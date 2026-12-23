@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "فؤاد محسن"
+  ],
+  "biography": "ممثل مصري، شارك بالتمثيل في عدد من الأعمال الفنية، ومنها: مسلسل موضوع عائلي عام 2021، وفيلم أولاد حريم كريم عام 2023.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 5109844,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "فؤاد محسن",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4527,
+  "profile_path": "/1qkXcPfxcPDInwxO8qB2qdXA3xE.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 808,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1qkXcPfxcPDInwxO8qB2qdXA3xE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 539
+      }
+    ]
+  }
+}

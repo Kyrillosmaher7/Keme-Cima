@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمود بشير"
+  ],
+  "biography": "ممثل مصري، من مواليد 9 مارس عام 1950. ومن أشهر أعماله، مسلسل لن أعيش في جلباب أبي في عام 1996، ومسلسل حديث الصباح والمساء في عام 2001، ومسلسل الليل وآخره في عام 2003، ومسلسل عباس الأبيض في اليوم الأسود في عام 2004، ومسلسل أهو ده اللي صار في عام 2019.",
+  "birthday": "1950-03-09",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3156984,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمود بشير",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1777,
+  "profile_path": "/nYZlRdXrCWBOpqqTuKbo5BZkCKw.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "100038307915194",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nYZlRdXrCWBOpqqTuKbo5BZkCKw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "P.W. Glenn",
+    "Pierre William Glenn",
+    "William Glenn"
+  ],
+  "biography": "",
+  "birthday": "1943-10-31",
+  "deathday": "2024-09-23",
+  "gender": 2,
+  "homepage": null,
+  "id": 20034,
+  "imdb_id": "nm0005723",
+  "known_for_department": "Camera",
+  "name": "Pierre-William Glenn",
+  "place_of_birth": "Paris, France",
+  "popularity": 0.4343,
+  "profile_path": "/zdtJPE1lwIwseSWBoCEPijblVWy.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0005723",
+    "tvrage_id": null,
+    "wikidata_id": "Q728754",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zdtJPE1lwIwseSWBoCEPijblVWy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

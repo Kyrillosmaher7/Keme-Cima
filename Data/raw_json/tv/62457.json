@@ -1,0 +1,244 @@
+{
+  "adult": false,
+  "backdrop_path": "/cskp0s5YsqKmTBNHx6XSu0WuBaB.jpg",
+  "created_by": [
+    {
+      "id": 1457417,
+      "credit_id": "55364cabc3a368447c00221c",
+      "name": "ماجد مجدي",
+      "original_name": "ماجد مجدي",
+      "gender": 0,
+      "profile_path": null
+    }
+  ],
+  "episode_run_time": [
+    30
+  ],
+  "first_air_date": "2008-09-01",
+  "genres": [
+    {
+      "id": 10751,
+      "name": "عائلي"
+    },
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "",
+  "id": 62457,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2009-09-20",
+  "last_episode_to_air": {
+    "id": 1386444,
+    "name": "المصيدة",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2009-09-20",
+    "episode_number": 30,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 30,
+    "season_number": 2,
+    "show_id": 62457,
+    "still_path": "/qomHxcgqrjFNEslsVy1OFj9qvpM.jpg"
+  },
+  "name": "العيادة",
+  "next_episode_to_air": null,
+  "networks": [],
+  "number_of_episodes": 63,
+  "number_of_seasons": 2,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "العيادة",
+  "overview": "تدور أحداث المسلسل حول قيام ثلاثة من الأطباء حديثي التخرج بتأجير شقة صغيرة وتحويلها إلى عيادة ثلاثية رغم إختلاف التخصصات، الأمر الذي يؤدي للعديد من المواقف الكوميدية.",
+  "popularity": 4.6415,
+  "poster_path": "/A93WEyOd5xLuGybjBkmYukfhr5A.jpg",
+  "production_companies": [
+    {
+      "id": 243169,
+      "logo_path": "/dXtVzxvf47H8QxcDL7o4hO9cRYj.png",
+      "name": "Al Karma Media and Entertainment Production",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2008-09-01",
+      "episode_count": 33,
+      "id": 66083,
+      "name": "الموسم 1",
+      "overview": "في هذا الموسم يقوم الدكتور صلاح يإستئجار شقة بغرض تحويلها الى عيادة طبية. كما يقوم بإقناع زملائه الدكتور النفسي كامل وطبيبة الاسنان هدى بمشاركته في العيادة.",
+      "poster_path": "/1htJKjxD92TDAbZ2tzoMXbR58lq.jpg",
+      "season_number": 1,
+      "vote_average": 8.0
+    },
+    {
+      "air_date": "2009-08-22",
+      "episode_count": 30,
+      "id": 92631,
+      "name": "الموسم 2",
+      "overview": "تدور أحداث المسلسل حول قيام ثلاثة من الأطباء حديثي التخرج بتأجير شقة صغيرة وتحويلها إلى عيادة ثلاثية رغم إختلاف التخصصات، الأمر الذي يؤدي للعديد من المواقف الكوميدية",
+      "poster_path": "/jefjGZxqNid7qYURD8Y9Kr8lMm2.jpg",
+      "season_number": 2,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 8.0,
+  "vote_count": 2,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141000,
+        "known_for_department": "Acting",
+        "name": "إدوارد",
+        "original_name": "Edward",
+        "popularity": 1.0493,
+        "profile_path": "/4zMVIGh9IQoDiTWvEy9i2lGYCZA.jpg",
+        "character": "صلاح",
+        "credit_id": "55364d21c3a36842ae000f81",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 140893,
+        "known_for_department": "Acting",
+        "name": "بسمة",
+        "original_name": "Basma",
+        "popularity": 0.3886,
+        "profile_path": "/uHesQTc5W7cEIzC7LktGX9isl62.jpg",
+        "character": "هدى",
+        "credit_id": "55364d51c3a36831dd001089",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140998,
+        "known_for_department": "Acting",
+        "name": "خالد سرحان",
+        "original_name": "خالد سرحان",
+        "popularity": 0.6897,
+        "profile_path": "/fmPmWfGd85UHuG30ldCtBaN9J51.jpg",
+        "character": "كامل",
+        "credit_id": "55364d70c3a36815ac0027a9",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226933,
+        "known_for_department": "Acting",
+        "name": "سليمان عيد",
+        "original_name": "سليمان عيد",
+        "popularity": 0.7813,
+        "profile_path": "/qz4Ok4BEYspiqoek6Jybu9dMO24.jpg",
+        "character": "بكري",
+        "credit_id": "59b58f06c3a368512e000145",
+        "order": 4
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 549120,
+        "known_for_department": "Directing",
+        "name": "عمرو عرفة",
+        "original_name": "عمرو عرفة",
+        "popularity": 0.6793,
+        "profile_path": "/fidH0cuII8VSjcJLMW9ZY5kPGRe.jpg",
+        "credit_id": "6754ecbd79ebab904db3f12b",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1457417,
+        "known_for_department": "Directing",
+        "name": "ماجد مجدي",
+        "original_name": "ماجد مجدي",
+        "popularity": 0.526,
+        "profile_path": null,
+        "credit_id": "59f5c4bd9251414282011465",
+        "department": "Crew",
+        "job": "Creator"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cskp0s5YsqKmTBNHx6XSu0WuBaB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cqNZvVENaU41O1oQQHZDQ0Ewp7K.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 666
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 853,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/A93WEyOd5xLuGybjBkmYukfhr5A.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 569
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

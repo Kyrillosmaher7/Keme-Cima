@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Tawfiq Abdel Hamid",
+    "توفيق عبدالحميد"
+  ],
+  "biography": "ممثل مصري، التحق أولًا بكلية الحقوق وتخرج فيها في عام 1979، ثم التحق بمعهد الفنون المسرحية وتخرج فيه في عام 1983.\n\nبدأ مسيرته الفنية بالعمل في المسرح والذي قضى فيه فترة طويلة، قبل أن ينتقل للتلفزيون. ومن أبرز المسلسلات التي شارك فيها (أم كلثوم، آوان الورد، حديث الصباح والمساء، أميرة في عابدين، بوابة الحلواني). وفي السينما شارك في أفلام (مافيا، أمير الظلام, حلم العمر).",
+  "birthday": "1956-09-18",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3467026,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "توفيق عبدالحميد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.87,
+  "profile_path": "/ywOY0E7nSfL49JCurjcJ1ZFXak0.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "100003315845531",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ywOY0E7nSfL49JCurjcJ1ZFXak0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2Mw1Z8So6EBigxyf1kOEwrcTTmU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

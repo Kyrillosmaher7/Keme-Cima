@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1989-10-24",
+  "deathday": null,
+  "gender": 1,
+  "homepage": "https://www.agencelemilieu.com/profil-nadia-kounda.html",
+  "id": 1489920,
+  "imdb_id": "nm3339204",
+  "known_for_department": "Acting",
+  "name": "Nadia Kounda",
+  "place_of_birth": "Casablanca, Marocco",
+  "popularity": 0.5568,
+  "profile_path": "/71Vucl7guTyMDWykLi5EsJz8ewx.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3339204",
+    "tvrage_id": null,
+    "wikidata_id": "Q3334874",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 550,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/71Vucl7guTyMDWykLi5EsJz8ewx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 367
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Mohamed Farraag ",
+    "Mohamed Farrag"
+  ],
+  "biography": "ممثل مصري. التحق بمعهد السينما، لكنه اضطر لتركه والالتحاق بكلية التجارة بجامعة القاهرة. إلا أنه التحق بعد ذلك بورشة مركز الإبداع الفني تحت رئاسة المخرج (خالد جلال) وقدمت دفعته عرضا بعنوان (قهوة سادة) عام ٢٠٠٩ وحقق نجاحًا ملحوظًا. وفي نفس الفترة بدأ بالعمل في الإعلانات التجارية، كما قدم أدوراً صغيرة بالسينما في أفلام مثل (الرهينة، بنات موتسيكلات). وفي عام ٢٠٠٩ شارك في فيلم (ألف مبروك) بالدور الثاني محققًا شهرة واسعة. وفي عام ٢٠١٣ قدم أول بطولاته الفردية بفيلم (القشاش).",
+  "birthday": "1982-11-15",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "http://www.creativearabtalent.com/en/talent/36/mohamed-farrag",
+  "id": 233479,
+  "imdb_id": "nm4877913",
+  "known_for_department": "Acting",
+  "name": "محمد فراج",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 1.2138,
+  "profile_path": "/hjMAlmyVRbZe9mRrhjO0l5EpsAn.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4877913",
+    "tvrage_id": null,
+    "wikidata_id": "Q12240895",
+    "facebook_id": "mohammed.farrag.923",
+    "instagram_id": "fegoooo",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 928,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hjMAlmyVRbZe9mRrhjO0l5EpsAn.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 618
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9QYlp0d0SFPgUZUSDtzDFqZgYxj.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 926,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5Df7LkWr3wh1A7MuLR6KO5il9gW.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 619
+      },
+      {
+        "aspect_ratio": 0.665,
+        "height": 675,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1v0fWhN6yHGbQqi6pBsRWc00d0h.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 449
+      }
+    ]
+  }
+}

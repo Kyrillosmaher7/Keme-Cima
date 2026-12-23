@@ -1,0 +1,115 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Emy Eslam",
+    "إيمي إسلام"
+  ],
+  "biography": "ممثلة مصرية، شاركت في عدة أعمال فنية منها مسلسل أفراح القبة، ومسلسل شاهد عيان وفيلم إنت إيه وكذلك فيلم بنات ثانوي",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2529422,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "إيمي إسلام",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3706,
+  "profile_path": "/1CPHEezHp7pWHZw8NgGSyJmdRih.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "emy.islam.52",
+    "instagram_id": "emyislam",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1CPHEezHp7pWHZw8NgGSyJmdRih.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oMTBxri0ceSRe8PQkiJ0KUclFM8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lqcfqL1EUrNyHeMVimI7YYNMoPa.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2Stoy37wJKnU1Jc8yU7M2pfjmzH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rP0ynr4Qf9IS5ohmeCzXvNEvJeK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cgKMHq9P41aMGisWXsdwcQbr53N.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/o7RhDdKpR6cOc0TidZUxGfJLKzs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/clGsB56SCT9FTNidJtLHdcAnItx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

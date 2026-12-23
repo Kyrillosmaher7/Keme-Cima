@@ -1,0 +1,33 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Omar Khorshid"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1260383,
+  "imdb_id": "nm2687487",
+  "known_for_department": "Acting",
+  "name": "Omar Khorsheid",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.4706,
+  "profile_path": null,
+  "external_ids": {
+    "freebase_mid": "/m/0dqlx2y",
+    "freebase_id": null,
+    "imdb_id": "nm2687487",
+    "tvrage_id": null,
+    "wikidata_id": "Q2023114",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": []
+  }
+}

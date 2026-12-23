@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد داش"
+  ],
+  "biography": "ممثل مصري، بدأ بالتمثيل في الإعلانات عن طريق الفنانة (مريم أبو عوف) ثم لمع نجمه ببطولته لفيلم (لا مؤاخذة) من إخراج المخرج (عمرو سلامة) وقيامه بأداء الشخصية الرئيسية في الفيلم (هاني بيتر) لفت إليه الأنظار في هذا الدور وشارك بعدها في مسلسلات (امبراطورية مين) و(سراي عابدين).",
+  "birthday": "2000-10-15",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1320597,
+  "imdb_id": "nm6265372",
+  "known_for_department": "Acting",
+  "name": "أحمد داش",
+  "place_of_birth": "Egypt",
+  "popularity": 0.9003,
+  "profile_path": "/245ZMf36BbsVLX0rdgBA4FxUTnn.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6265372",
+    "tvrage_id": null,
+    "wikidata_id": "Q20385732",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 591,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/245ZMf36BbsVLX0rdgBA4FxUTnn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 394
+      }
+    ]
+  }
+}

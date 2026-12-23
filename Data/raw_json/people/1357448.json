@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "يوسف عثمان",
+    "Youssef Othman"
+  ],
+  "biography": "مثل مصري بدأ العمل في سن صغيرة، حيث كان أول ظهور له مع المخرج أسامة فوزي في فيلم (بحب السيما). و عاد للدراما المصرية بمسلسل (فرعون) بعد غياب مع الممثل الراحل خالد صالح فى 2013.",
+  "birthday": "1994-07-14",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1357448,
+  "imdb_id": "nm1670571",
+  "known_for_department": "Acting",
+  "name": "يوسف عثمان",
+  "place_of_birth": "Egypt",
+  "popularity": 0.482,
+  "profile_path": "/g2nx1G5YcNu0l2T1NF4XP87I7pC.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1670571",
+    "tvrage_id": null,
+    "wikidata_id": "Q12252130",
+    "facebook_id": "YoussefOthmanOfficial",
+    "instagram_id": "youssefebnothman",
+    "tiktok_id": null,
+    "twitter_id": "DoNotCallMeJoe",
+    "youtube_id": "@YoussefOthman"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/g2nx1G5YcNu0l2T1NF4XP87I7pC.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 600
+      }
+    ]
+  }
+}

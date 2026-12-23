@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "هاني أبو أسعد"
+  ],
+  "biography": "",
+  "birthday": "1961-10-11",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 357,
+  "imdb_id": "nm0009463",
+  "known_for_department": "Directing",
+  "name": "Hany Abu-Assad",
+  "place_of_birth": null,
+  "popularity": 0.5744,
+  "profile_path": "/y4k7lPSbzJRraN7RhDbgyRcuoSo.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0b390n",
+    "freebase_id": null,
+    "imdb_id": "nm0009463",
+    "tvrage_id": null,
+    "wikidata_id": "Q727108",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1125,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/y4k7lPSbzJRraN7RhDbgyRcuoSo.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 750
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1970-04-30",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 59764,
+  "imdb_id": "nm1669979",
+  "known_for_department": "Acting",
+  "name": "خالد أرغنتش",
+  "place_of_birth": "Istanbul, Turkey",
+  "popularity": 2.1115,
+  "profile_path": "/7L5ivMz1S7ArHTvUaslVVV3ML42.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0fph4t2",
+    "freebase_id": null,
+    "imdb_id": "nm1669979",
+    "tvrage_id": null,
+    "wikidata_id": "Q1259496",
+    "facebook_id": null,
+    "instagram_id": "halitergencresmi",
+    "tiktok_id": null,
+    "twitter_id": "HalitErgenc",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7L5ivMz1S7ArHTvUaslVVV3ML42.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 960
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oKZ4INI8lDpo1fVSY5ZRv0evGzh.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1224,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3pjSedbAA9X4fpJrfPdjlbTifUX.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 816
+      }
+    ]
+  }
+}

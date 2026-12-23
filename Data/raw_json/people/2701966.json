@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "كندا حنا",
+    "كنده حنا",
+    "Kinda Hanna Hanna"
+  ],
+  "biography": "",
+  "birthday": "1984-12-16",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2701966,
+  "imdb_id": "nm4752831",
+  "known_for_department": "Acting",
+  "name": "كندة حنا",
+  "place_of_birth": "Hama, Syria",
+  "popularity": 0.7802,
+  "profile_path": "/rzp7bBPWe568VBnwvL32ss6Angf.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4752831",
+    "tvrage_id": null,
+    "wikidata_id": "Q12236292",
+    "facebook_id": null,
+    "instagram_id": "kindahannaofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1282,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rzp7bBPWe568VBnwvL32ss6Angf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 854
+      }
+    ]
+  }
+}

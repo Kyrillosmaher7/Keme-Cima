@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Magdy Saber",
+    "مجدي صابر"
+  ],
+  "biography": "سيناريست مصري. كان متخصصًا في كتابة أدب الأطفال والأدب البوليسي، ثم اتجه إلى كتابة الدراما التلفزيونية، ومن أشهر أعماله (الرجل الآخر، للعدالة وجوه كثيرة، أين قلبي، يا ورد مين يشتريك).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1259244,
+  "imdb_id": "nm1761094",
+  "known_for_department": "Creator",
+  "name": "مجدي صابر",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6971,
+  "profile_path": "/9oZ2zxF9NTzx1aTVBrDRN3NbGWx.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0vt9vkh",
+    "freebase_id": null,
+    "imdb_id": "nm1761094",
+    "tvrage_id": null,
+    "wikidata_id": "Q107295249",
+    "facebook_id": "magdy.sabber",
+    "instagram_id": "magdy.sabber",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9oZ2zxF9NTzx1aTVBrDRN3NbGWx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

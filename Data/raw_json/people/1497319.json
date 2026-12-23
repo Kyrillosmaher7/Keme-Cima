@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://macquayle.com/",
+  "id": 1497319,
+  "imdb_id": "nm1989340",
+  "known_for_department": "Sound",
+  "name": "Mac Quayle",
+  "place_of_birth": "Suffolk, Virginia, USA",
+  "popularity": 0.3175,
+  "profile_path": "/6o7cCviQVf4JHhXukd7NA1XTUAQ.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/01vrfls",
+    "freebase_id": null,
+    "imdb_id": "nm1989340",
+    "tvrage_id": null,
+    "wikidata_id": "Q105859813",
+    "facebook_id": null,
+    "instagram_id": "macquayle",
+    "tiktok_id": null,
+    "twitter_id": "macquayle",
+    "youtube_id": "@macquayle952"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2700,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6o7cCviQVf4JHhXukd7NA1XTUAQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1800
+      }
+    ]
+  }
+}

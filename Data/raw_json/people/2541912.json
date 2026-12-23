@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ليلى الإسكندرانية",
+    "ليلي الإسكندرانية",
+    "ليلى الإسكندرانيه",
+    "ليلي الإسكندرانيه"
+  ],
+  "biography": "ممثلة مصرية عملت ادوارا صغيرة فى الكثير من الاعمال , تقوم عادة بدور المرأة الشعبية\n\nمن أعمالها مسرحية الزعيم ومسلسل دموع في عيون وقحة، ومسلسل يوميات ونيس.\n\nتوفيت في 3 مارس 2021",
+  "birthday": null,
+  "deathday": "2021-02-03",
+  "gender": 1,
+  "homepage": null,
+  "id": 2541912,
+  "imdb_id": "nm9743941",
+  "known_for_department": "Acting",
+  "name": "ليلى الإسكندرانية",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1469,
+  "profile_path": "/3hJOrtWJHyComgRLTYdT2o8x1GE.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm9743941",
+    "tvrage_id": null,
+    "wikidata_id": "Q126465852",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.669,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3hJOrtWJHyComgRLTYdT2o8x1GE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 301
+      }
+    ]
+  }
+}

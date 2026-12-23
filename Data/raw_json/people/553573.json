@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "داوود عبدالسيد"
+  ],
+  "biography": "مخرج ومؤلف مصري، حصل على بكالوريوس إخراج سينمائي من المعهد العالي للسينما عام 1967. لم يكن ضمن طموحه في الطفولة أن يصبح مخرجًا سينمائيًا لكنه أراد أن يكون صحفي، بدأ العمل كمساعد مخرج في بعض الأفلام أهمها (الأرض) ليوسف شاهين، و(الرجل الذي فقد ظله) لكمال الشيخ، و (أوهام الحب) لممدوح شكري. ليصنع أفلاماً تسجيلية إجتماعية بعد ذلم لشغفه برصد المدينة وأهلها، فقدم العديد من الأفلام التسجيلية أهمها (وصية رجل حكيم في شؤون القرية والتعليم 1976)، و(العمل في الحقل 1979)، و(عن الناس والأنبياء والفنانين 1980)، بعد ذلك بدأ في العمل على أفلام سينمائية ف أخرج فيلم (الصعاليك)، فيلم (أرض الخوف)، و(رسائل البحر).",
+  "birthday": "1946-11-23",
+  "deathday": "2025-12-27",
+  "gender": 2,
+  "homepage": null,
+  "id": 553573,
+  "imdb_id": "nm0008150",
+  "known_for_department": "Directing",
+  "name": "داوود عبدالسيد",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.4538,
+  "profile_path": "/oN1hqDrrmZZrqdocpZxdzWjlYJP.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0008150",
+    "tvrage_id": null,
+    "wikidata_id": "Q3015842",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oN1hqDrrmZZrqdocpZxdzWjlYJP.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.669,
+        "height": 939,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/k63hX8aUDanMXcKjFqezysl4Ywu.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 628
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 457,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/n3imXXJOiQWd582f6t3P65nzvDp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 305
+      }
+    ]
+  }
+}

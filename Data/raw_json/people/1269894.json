@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Філіпо Болон'я"
+  ],
+  "biography": "",
+  "birthday": "1978-01-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1269894,
+  "imdb_id": "nm3798121",
+  "known_for_department": "Writing",
+  "name": "Filippo Bologna",
+  "place_of_birth": "San Casciano dei Bagni, Siena",
+  "popularity": 0.4187,
+  "profile_path": "/tpFp0PW2W9PgmnQDuOWnEkt0n6r.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/011t02hy",
+    "freebase_id": null,
+    "imdb_id": "nm3798121",
+    "tvrage_id": null,
+    "wikidata_id": "Q3745115",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 860,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tpFp0PW2W9PgmnQDuOWnEkt0n6r.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 573
+      }
+    ]
+  }
+}

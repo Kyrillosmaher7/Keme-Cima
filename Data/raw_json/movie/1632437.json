@@ -1,0 +1,78 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1632437,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "ANA TAREK",
+  "overview": "",
+  "popularity": 0.2489,
+  "poster_path": "/oRhoKuh7w385vw3NUevPWmoJ5Qf.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2026-02-08",
+  "revenue": 0,
+  "runtime": 5,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "ANA TAREK",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4462531,
+        "known_for_department": "Acting",
+        "name": "ahmed tarek",
+        "original_name": "ahmed tarek",
+        "popularity": 0.0877,
+        "profile_path": "/sNUOVIzDPHpYKjXZYslyfDh4dn2.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "698a90667a8886a3b58ef8f9",
+        "order": 0
+      }
+    ],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1536,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/oRhoKuh7w385vw3NUevPWmoJ5Qf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1024
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

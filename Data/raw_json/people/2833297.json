@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ايمي المصري",
+    "ايمى المصري"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2833297,
+  "imdb_id": "nm7087750",
+  "known_for_department": "Acting",
+  "name": "إيمي المصري",
+  "place_of_birth": "Alexandria, Egypt",
+  "popularity": 0.1849,
+  "profile_path": "/v6h6vrzpq6PLvW4LSk3VV3rpsq7.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7087750",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "",
+    "instagram_id": "emy_elmasry__queen_",
+    "tiktok_id": "emy_elmasry2",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 679,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/v6h6vrzpq6PLvW4LSk3VV3rpsq7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 452
+      }
+    ]
+  }
+}

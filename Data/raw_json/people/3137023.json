@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "وريم خوري"
+  ],
+  "biography": "ممثلة لبنانية مواليد عام 1994 في بيروت هي وصيفةً ثالثة لملكة جمال لبنان للعام 2017 شاركت ببعض الأفلام القصيرة منها فيلم ‘The Lovebird Syndrome’ وهو من إخراج ماريان طوق، شاركت مسلسل البيت الأبيض عام 2018 غيرها",
+  "birthday": "1994-06-29",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3137023,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "ريم خوري",
+  "place_of_birth": "Lebanon",
+  "popularity": 0.5045,
+  "profile_path": "/kFdaEY1vhwYRpAuKTaqJ58vMPIH.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "reem.khoury.3367",
+    "instagram_id": "reemkhoury__",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.668,
+        "height": 563,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kFdaEY1vhwYRpAuKTaqJ58vMPIH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 376
+      }
+    ]
+  }
+}

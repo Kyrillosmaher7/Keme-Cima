@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "دعاء حجازي"
+  ],
+  "biography": "ممثلة مصرية، من مواليد الشرقية، تخرجت من كلية الفنون الجميلة قسم التصوير الزيتي بجامعة الزقازيق، أثرت الحياة الفنية بالعديد من الأعمال الفنية المتنوعة، ومن أبرز أفلامها (رسائل البحر، ليلة في القمر، فيلم هندي)، ومن مسلسلاتها (حارة اليهود، أوان الورد).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2975858,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "دعاء حجازي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.482,
+  "profile_path": "/iRgXhY2XubqEmLbrT5HcKKcYrk.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "moka.alis.55",
+    "instagram_id": "doaa_hegazy2020",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 2048,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iRgXhY2XubqEmLbrT5HcKKcYrk.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1364
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 2500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/g4w40nVajUfAYGY4gDCK7rDug5B.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1666
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 2048,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8pHFr9uKmwbtmPsKmExWtfeiRy7.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1364
+      }
+    ]
+  }
+}

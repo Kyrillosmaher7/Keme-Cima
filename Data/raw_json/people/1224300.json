@@ -1,0 +1,31 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1969-12-20",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1224300,
+  "imdb_id": "nm0075785",
+  "known_for_department": "Writing",
+  "name": "Josh Berman",
+  "place_of_birth": "Los Angeles County, California, USA",
+  "popularity": 0.4286,
+  "profile_path": null,
+  "external_ids": {
+    "freebase_mid": "/m/0b1l9l",
+    "freebase_id": "/en/josh_berman",
+    "imdb_id": "nm0075785",
+    "tvrage_id": 27418,
+    "wikidata_id": "Q6288652",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": []
+  }
+}

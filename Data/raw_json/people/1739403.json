@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أمير المصري",
+    "Amir ElMasry"
+  ],
+  "biography": "ممثل شاب من مواليد 2 اغسطس 1990\n\nشارك في عدة أعمال فنية من ضمنها فيلم رمضان مبروك أبو العلمين حمودةـ",
+  "birthday": "1990-08-02",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1739403,
+  "imdb_id": "nm5011084",
+  "known_for_department": "Acting",
+  "name": "أمير المصري",
+  "place_of_birth": "United Kingdom",
+  "popularity": 1.3869,
+  "profile_path": "/naHrnri1hs5mMcvydNIORuM2nQn.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm5011084",
+    "tvrage_id": null,
+    "wikidata_id": "Q12180638",
+    "facebook_id": "AmirEl.MasryOfficial",
+    "instagram_id": "amirelmasry",
+    "tiktok_id": null,
+    "twitter_id": "AmirMasry",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/naHrnri1hs5mMcvydNIORuM2nQn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 667
+      }
+    ]
+  }
+}

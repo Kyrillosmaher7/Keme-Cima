@@ -1,0 +1,336 @@
+{
+  "adult": false,
+  "backdrop_path": "/eU1bFOqWarZQ19m8t8WikM0AgPS.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 10749,
+      "name": "رومنسية"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1481579,
+  "imdb_id": "tt38179558",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "جوازة ولا جنازة",
+  "overview": "",
+  "popularity": 1.7384,
+  "poster_path": "/4TRaYtzTNrGLJb3qawdVuPD14vN.jpg",
+  "production_companies": [
+    {
+      "id": 264434,
+      "logo_path": "/xxXqdnCBMNoRvKxFS5X2UZDGhDp.png",
+      "name": "اتحاد الفنانين للسينما والفيديو",
+      "origin_country": "EG"
+    },
+    {
+      "id": 226440,
+      "logo_path": "/9Avpps8L4sJmHdnM1H0ryCHclUe.png",
+      "name": "Rasheedy Films",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2026-01-07",
+  "revenue": 0,
+  "runtime": 97,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "جوازة ولا جنازة",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226912,
+        "known_for_department": "Acting",
+        "name": "نيللى كريم",
+        "original_name": "نيللى كريم",
+        "popularity": 0.9081,
+        "profile_path": "/6URqCTsDW1bPTCRGfyIKUtavDJY.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "6825e5658d67e6a4c60a8147",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226924,
+        "known_for_department": "Acting",
+        "name": "شريف سلامة",
+        "original_name": "شريف سلامة",
+        "popularity": 0.7319,
+        "profile_path": "/1KK2HlLD8m7B0qhOb7OJmvUzGCl.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "6825e57784585c991431580e",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 53445,
+        "known_for_department": "Acting",
+        "name": "عادل كرم",
+        "original_name": "عادل كرم",
+        "popularity": 0.9299,
+        "profile_path": "/vr9nbh7GHuRjQMkkpJPrL6gpYdX.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "6825e5854b49537fd2a1756c",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 223934,
+        "known_for_department": "Acting",
+        "name": "لبلبة",
+        "original_name": "لبلبة",
+        "popularity": 1.2005,
+        "profile_path": "/aS0lRbuphlsd0T2RlaVXn0QAhWr.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "682e0e3a1e90923045f56980",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1534742,
+        "known_for_department": "Acting",
+        "name": "إنتصار",
+        "original_name": "إنتصار",
+        "popularity": 0.9504,
+        "profile_path": "/ljvthYcSu8we0v2CZ1511Dl5LUL.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "685ed990abd2d2fbe49153de",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 578041,
+        "known_for_department": "Acting",
+        "name": "محمود البزاوي",
+        "original_name": "Mahmoud Al Bezzawy",
+        "popularity": 1.3786,
+        "profile_path": "/zSEhTEA07ZE4xchHU5SDwOOytmr.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "685ed998abd2d2fbe49153e4",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1920539,
+        "known_for_department": "Acting",
+        "name": "Amir Salah",
+        "original_name": "Amir Salah",
+        "popularity": 0.504,
+        "profile_path": "/WWHkM5HrZFV7Z9jc43WNS0p3al.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "685ed9a91f181d745e744cbf",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1277982,
+        "known_for_department": "Acting",
+        "name": "دنيا ماهر",
+        "original_name": "Donia Maher",
+        "popularity": 0.6286,
+        "profile_path": "/y4lVAb0EBl5M1sCIeATftZzbi2G.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "685ed9c5d9f00b7c54303545",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4471399,
+        "known_for_department": "Acting",
+        "name": "Farida Ragab",
+        "original_name": "Farida Ragab",
+        "popularity": 0.3074,
+        "profile_path": "/rwLxGq2y4rbEjxD4TGmMMA29PMu.jpg",
+        "cast_id": 15,
+        "character": "Angie",
+        "credit_id": "695d5137793f089df8dd0a54",
+        "order": 8
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844793,
+        "known_for_department": "Writing",
+        "name": "Dina Maher",
+        "original_name": "Dina Maher",
+        "popularity": 0.1903,
+        "profile_path": null,
+        "credit_id": "685eda2babd2d2fbe49153ef",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3069321,
+        "known_for_department": "Production",
+        "name": "Hesham Abdelkhalek",
+        "original_name": "Hesham Abdelkhalek",
+        "popularity": 0.1316,
+        "profile_path": "/dXuhgkeIdbyTf1mD3VFkeX54svU.jpg",
+        "credit_id": "685eda606826fb2dd8744d85",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1813279,
+        "known_for_department": "Production",
+        "name": "Amira Diab",
+        "original_name": "Amira Diab",
+        "popularity": 0.259,
+        "profile_path": "/awUkF3RXxcvUNRg2S97RHvS1zg2.jpg",
+        "credit_id": "685edb73abdd32eef634f6c7",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1813279,
+        "known_for_department": "Production",
+        "name": "Amira Diab",
+        "original_name": "Amira Diab",
+        "popularity": 0.259,
+        "profile_path": "/awUkF3RXxcvUNRg2S97RHvS1zg2.jpg",
+        "credit_id": "685edb7f9dc7d1bf933036ce",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eU1bFOqWarZQ19m8t8WikM0AgPS.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.776,
+        "height": 1036,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4TXp7b5zYz6IX8vjmiOGQOgCfuG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1840
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/4TRaYtzTNrGLJb3qawdVuPD14vN.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/lMngkHJiRWO9VScqxkgR9cPrLEI.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2160,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/AtOfVnjjGGpFUgX7zUIUL9JJTWQ.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1440
+      },
+      {
+        "aspect_ratio": 0.7,
+        "height": 1000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/5n1pa4gqaM6GHoQ3qUgS84q2uXZ.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 700
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/jVjJpd3BvFugDgBN9V8r5cmtZPs.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 853
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt38179558",
+    "wikidata_id": "Q137939834",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

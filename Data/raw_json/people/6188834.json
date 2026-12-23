@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 0,
+  "homepage": null,
+  "id": 6188834,
+  "imdb_id": null,
+  "known_for_department": "Art",
+  "name": "Mohamed Gad",
+  "place_of_birth": null,
+  "popularity": 0.0978,
+  "profile_path": "/h33ep4bBh4zy5A3mdpri8PzoQ2l.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": "m.gaad22",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.668,
+        "height": 2994,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/h33ep4bBh4zy5A3mdpri8PzoQ2l.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

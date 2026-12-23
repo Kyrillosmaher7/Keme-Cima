@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد سلام",
+    "Mohamed Salam"
+  ],
+  "biography": "ممثل مصري من مواليد عام 1983 بمحافظة القاهرة، تخرج من كلية التجارة جامعة القاهرة حيث بدأ عمله الفني على مسرحها وحصل على جائزة أفضل ممثل عدة مرات في المسابقات الجامعية  بجامعة القاهرة, بعدها التحق بورشة مركز الإبداع الفني.\n\nكانت بدايته الفنية من خلال المشاركة بفيلم (الرهينة) عام 2006، ثم انتقل بعدها للعمل بالمسرح حيث شارك بمسرحية (قهوة سادة) عام 2009، والتي حققت نجاح كبير، مما أتاح له الفرصة للمشاركة بثلاث أعمال في العام التالي منها مسلسل (الكبير أوي)، لتتوالى بعدها أعماله والتي من أبرزها (هبة رجل الغراب، كابتن مصر، شربات لوز).",
+  "birthday": "1983-12-15",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1165443,
+  "imdb_id": "nm4002276",
+  "known_for_department": "Acting",
+  "name": "محمد سلام",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.5705,
+  "profile_path": "/pnOF9xHx4LbEHsRunfyRnfV1uDc.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4002276",
+    "tvrage_id": null,
+    "wikidata_id": "Q12240565",
+    "facebook_id": "MohamedSallamOfficials",
+    "instagram_id": "m0hamed.sallam",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pnOF9xHx4LbEHsRunfyRnfV1uDc.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 300
+      }
+    ]
+  }
+}

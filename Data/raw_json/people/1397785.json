@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "صلاح الجهيني"
+  ],
+  "biography": "",
+  "birthday": "1980-12-18",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1397785,
+  "imdb_id": "nm6518965",
+  "known_for_department": "Writing",
+  "name": "Salah El Geheiny",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.3936,
+  "profile_path": "/oVImOkoMPIXuv0kyvacoFlWeC2v.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6518965",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": "sgehiny",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 821,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oVImOkoMPIXuv0kyvacoFlWeC2v.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 547
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ميرنا جميل"
+  ],
+  "biography": "ممثلة ومذيعة مصرية .لعبت الصدفة دورا كبيرا في دخولها مجالي التمثيل وتقديم البرامج, شاركت بمسرحيه أبو جزمه بنفسجى و فيلم “كارت ميموري”.",
+  "birthday": "1992-06-25",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2536481,
+  "imdb_id": "nm10344159",
+  "known_for_department": "Acting",
+  "name": "ميرنا جميل",
+  "place_of_birth": "Jordan",
+  "popularity": 0.4904,
+  "profile_path": "/ZN5cXOyNrHq0oR7FmXnxNWdfBy.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm10344159",
+    "tvrage_id": null,
+    "wikidata_id": "Q55978698",
+    "facebook_id": "Mirna.Gamil.officiall",
+    "instagram_id": "mirnagamil1",
+    "tiktok_id": null,
+    "twitter_id": "MirnaGamil",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ZN5cXOyNrHq0oR7FmXnxNWdfBy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 957,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qCZv4ahHumAhFWghMxh0lJRRKo4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 638
+      }
+    ]
+  }
+}

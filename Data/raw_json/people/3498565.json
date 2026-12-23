@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Farah Bessiso",
+    "Farah Bseiso",
+    "Farah Bsissou",
+    "Farah Bsaiso"
+  ],
+  "biography": "",
+  "birthday": "1965-05-04",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3498565,
+  "imdb_id": "nm5617644",
+  "known_for_department": "Acting",
+  "name": "فرح بسيسو",
+  "place_of_birth": null,
+  "popularity": 0.7627,
+  "profile_path": "/9h8fs0ZKr0gWouRCfyxlsfd3T1n.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm5617644",
+    "tvrage_id": null,
+    "wikidata_id": "Q12230529",
+    "facebook_id": null,
+    "instagram_id": "farahbsieso",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9h8fs0ZKr0gWouRCfyxlsfd3T1n.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      }
+    ]
+  }
+}

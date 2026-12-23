@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد كريم"
+  ],
+  "biography": "ممثل مصري من مواليد 2 يناير 1980.\n\nبدأ محمد كريم عمله بالفن بعدما أتم دراسته الثانوية في لوس أنجلوس بالولايات المتحدة الأمريكية لكن حبه للتمثيل لم يمنعه من دراسة الطب بجامعة عين شمس متبعاً خطى عائلته.\n\nكانت بدايته تليفزيونية في مسلسل (أحلام مؤجلة)1999، (بنات أفكاري) 2001، (مسألة مبدأ) 2003.\n\nبعدها أنطلق سينمائياً ليقدم (يوم الكرامة)، و(أشتاتاً أشتوت) 2004.\n\nلكن اكتشافه الحقيقي كان مع المخرج (خالد يوسف) في أفلام (حين ميسرة) 2007، (الريس عمر حرب) 2008، و(دكان شحاتة) 2009.",
+  "birthday": "1980-01-02",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1164413,
+  "imdb_id": "nm4343850",
+  "known_for_department": "Acting",
+  "name": "محمد كريم",
+  "place_of_birth": null,
+  "popularity": 1.1119,
+  "profile_path": "/oRPuk2qnUM9EV8shBJE7lKPv78R.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4343850",
+    "tvrage_id": null,
+    "wikidata_id": "Q12240936",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 730,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oRPuk2qnUM9EV8shBJE7lKPv78R.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 487
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/H4FmwCE6spEri0mwocZ2tEsy2e.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 500
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أسامة فوزي",
+    "Oussama Fawzi",
+    "Osama Fawzy",
+    "Osama Fawzi"
+  ],
+  "biography": "",
+  "birthday": "1961-03-19",
+  "deathday": "2019-01-08",
+  "gender": 2,
+  "homepage": null,
+  "id": 1165514,
+  "imdb_id": "nm0269533",
+  "known_for_department": "Directing",
+  "name": "Osama Fawzy",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2258,
+  "profile_path": "/5zJNlZPQkio44fMouQN7AqzRglL.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0269533",
+    "tvrage_id": null,
+    "wikidata_id": "Q6823836",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 741,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5zJNlZPQkio44fMouQN7AqzRglL.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 494
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/30botP3OejNhzR2raaeOfQPH1pz.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1080
+      }
+    ]
+  }
+}

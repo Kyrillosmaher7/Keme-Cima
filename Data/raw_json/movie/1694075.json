@@ -1,0 +1,114 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [],
+  "homepage": "",
+  "id": 1694075,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "Of Burning Memories & Wounds",
+  "overview": "",
+  "popularity": 0.8675,
+  "poster_path": "/eBcblDWsdb1JbHJBITFP0AXNema.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2025-10-25",
+  "revenue": 0,
+  "runtime": 18,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "Of Burning Memories & Wounds",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4588316,
+        "known_for_department": "Acting",
+        "name": "جهاد حسام الدين",
+        "original_name": "جهاد حسام الدين",
+        "popularity": 0.6607,
+        "profile_path": "/rZiDUJHugPQBIlB6QL0YdW1vztD.jpg",
+        "cast_id": 1,
+        "character": "Noura",
+        "credit_id": "6a049a6994f9ff911699fed1",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3034521,
+        "known_for_department": "Acting",
+        "name": "Menha Batraoui",
+        "original_name": "Menha Batraoui",
+        "popularity": 0.267,
+        "profile_path": "/acmEREruhW3nsmIFZQvsyez5NlE.jpg",
+        "cast_id": 2,
+        "character": "Anise",
+        "credit_id": "6a049a76ecd150dc8d37778c",
+        "order": 1
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 6210595,
+        "known_for_department": "Directing",
+        "name": "Suha Belal",
+        "original_name": "Suha Belal",
+        "popularity": 0.3733,
+        "profile_path": null,
+        "credit_id": "6a049ac431b0b8984291b0e5",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 6210595,
+        "known_for_department": "Directing",
+        "name": "Suha Belal",
+        "original_name": "Suha Belal",
+        "popularity": 0.3733,
+        "profile_path": null,
+        "credit_id": "6a049adcc09f96c92691aff5",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "AE",
+        "iso_639_1": "ar",
+        "file_path": "/eBcblDWsdb1JbHJBITFP0AXNema.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

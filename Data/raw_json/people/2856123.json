@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "شيرين دياب",
+    "Shireen Diab"
+  ],
+  "biography": "كاتبة سيناريو مصرية، من مواليد محافظة (الإسماعيلية).\n\nتخرجت في كلية (التجارة)، ثم سافرت إلى القاهرة حيث أكلمت دراساتها في الفنون الجميلة، تصميم الحُلي، الكتابة الإبداعية، وكتابة السيناريو، وعملت أربع سنوات في مجال تصميم الحُلي من الفضة والذهب.\n\nأول كتابة لها في مجال السيناريو كان بشراكة مع شقيقها المخرج والمؤلف (محمد دياب) عن تخيّل لثورة مصرية، ثم قامت بالفعل ثورة في ٢٥ يناير ٢٠١١ ولم يُنتَج الفيلم.\n\nثم بشراكة أيضاَ مع محمد وخالد دياب، كتبت مسلسل (خطوات الشيطان) الجزء الأول والثاني، وفيلم (الجزيرة ٢).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2856123,
+  "imdb_id": "nm14381874",
+  "known_for_department": "Writing",
+  "name": "شيرين دياب",
+  "place_of_birth": "Ismailia, Egypt",
+  "popularity": 0.2633,
+  "profile_path": "/wbgQ0BTw1OuGWWOvHg8X4WEfUU9.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm14381874",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "sherine.diab.79",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 628,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wbgQ0BTw1OuGWWOvHg8X4WEfUU9.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 418
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1063,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/buz0UGQZ7tjDWvRRhOTZgR3qeCs.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 709
+      }
+    ]
+  }
+}

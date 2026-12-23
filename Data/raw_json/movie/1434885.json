@@ -1,0 +1,173 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1434885,
+  "imdb_id": "tt35747023",
+  "origin_country": [
+    "DK",
+    "EG",
+    "SA"
+  ],
+  "original_language": "ar",
+  "original_title": "50 متر",
+  "overview": "",
+  "popularity": 0.7137,
+  "poster_path": "/cE8VAhk9STjXDTrFqDkTEAzyn2K.jpg",
+  "production_companies": [
+    {
+      "id": 253657,
+      "logo_path": null,
+      "name": "A.A. Films",
+      "origin_country": "EG"
+    },
+    {
+      "id": 88293,
+      "logo_path": "/q4uunfEJRQhTfzFdAFfC6zMvqPo.png",
+      "name": "Good Company Pictures",
+      "origin_country": "DK"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    },
+    {
+      "iso_3166_1": "DK",
+      "name": "Denmark"
+    },
+    {
+      "iso_3166_1": "SA",
+      "name": "Saudi Arabia"
+    }
+  ],
+  "release_date": "2025-03-24",
+  "revenue": 0,
+  "runtime": 72,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "50 متر",
+  "video": false,
+  "vote_average": 8.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5114975,
+        "known_for_department": "Writing",
+        "name": "Yomna Khattab",
+        "original_name": "Yomna Khattab",
+        "popularity": 0.329,
+        "profile_path": null,
+        "credit_id": "67b11a29a524dd1d0a35bc61",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2614788,
+        "known_for_department": "Directing",
+        "name": "Khaled Moeit",
+        "original_name": "Khaled Moeit",
+        "popularity": 0.1502,
+        "profile_path": "/jllMKnURgdC0xRAU17gBUANXScv.jpg",
+        "credit_id": "67b11a5eac088a41456c58db",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5114975,
+        "known_for_department": "Writing",
+        "name": "Yomna Khattab",
+        "original_name": "Yomna Khattab",
+        "popularity": 0.329,
+        "profile_path": null,
+        "credit_id": "67b11a6547dbfba4646c662a",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1719425,
+        "known_for_department": "Writing",
+        "name": "أحمد عامر",
+        "original_name": "أحمد عامر",
+        "popularity": 0.5683,
+        "profile_path": "/DZYAGtpFvRdMIyxwZ7kHs23NFT.jpg",
+        "credit_id": "67b11b715aca5a71d29f974f",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2274468,
+        "known_for_department": "Production",
+        "name": "Patricia Drati",
+        "original_name": "Patricia Drati",
+        "popularity": 0.2392,
+        "profile_path": "/fE3aHqElFdKCnFKvgK0BJrKCwRn.jpg",
+        "credit_id": "67b11b88d205330d706da7ae",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/cE8VAhk9STjXDTrFqDkTEAzyn2K.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.7,
+        "height": 2579,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ifLRlE7JCJKqR4C0DIH26kMvPeH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1805
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt35747023",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

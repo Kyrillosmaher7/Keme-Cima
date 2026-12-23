@@ -1,0 +1,463 @@
+{
+  "adult": false,
+  "backdrop_path": "/jeH0ylhRoZl3KoTHBuBKioNtkw3.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1510409,
+  "imdb_id": "tt36178471",
+  "origin_country": [
+    "CI",
+    "EG",
+    "FR",
+    "ML",
+    "SN"
+  ],
+  "original_language": "fr",
+  "original_title": "Une si longue lettre",
+  "overview": "",
+  "popularity": 0.7875,
+  "poster_path": "/ev3Gf0epb7srDa5tL7CSw72vngu.jpg",
+  "production_companies": [
+    {
+      "id": 277308,
+      "logo_path": null,
+      "name": "Bakotama Production",
+      "origin_country": "ML"
+    },
+    {
+      "id": 163549,
+      "logo_path": "/6SVWVM4Zp8aQUXEBEM7l9RTJfPw.png",
+      "name": "Karoninka",
+      "origin_country": "SN"
+    },
+    {
+      "id": 118657,
+      "logo_path": null,
+      "name": "Korokoro",
+      "origin_country": "FR"
+    },
+    {
+      "id": 236961,
+      "logo_path": null,
+      "name": "AAFilms",
+      "origin_country": "EG"
+    },
+    {
+      "id": 277309,
+      "logo_path": null,
+      "name": "Ciné Lumière",
+      "origin_country": "CI"
+    },
+    {
+      "id": 2360,
+      "logo_path": null,
+      "name": "La Chauve Souris",
+      "origin_country": "FR"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "FR",
+      "name": "France"
+    },
+    {
+      "iso_3166_1": "SN",
+      "name": "Senegal"
+    },
+    {
+      "iso_3166_1": "ML",
+      "name": "Mali"
+    },
+    {
+      "iso_3166_1": "CI",
+      "name": "Cote D'Ivoire"
+    },
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2025-08-13",
+  "revenue": 0,
+  "runtime": 104,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "French",
+      "iso_639_1": "fr",
+      "name": "Français"
+    },
+    {
+      "english_name": "Wolof",
+      "iso_639_1": "wo",
+      "name": "Wolof"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Une si longue lettre",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5750183,
+        "known_for_department": "Acting",
+        "name": "Ndeye Dionkala Ndiaye",
+        "original_name": "Ndeye Dionkala Ndiaye",
+        "popularity": 0.2584,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "68ef11035cb49d65e34add90",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5750184,
+        "known_for_department": "Acting",
+        "name": "Aïssata Esperanca Sy",
+        "original_name": "Aïssata Esperanca Sy",
+        "popularity": 0.2131,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "68ef1142eeb62a24b3f0a003",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5750185,
+        "known_for_department": "Acting",
+        "name": "Coumba Coulibaly",
+        "original_name": "Coumba Coulibaly",
+        "popularity": 0.2087,
+        "profile_path": null,
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "68ef114999cea5eedbaeddbb",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2896582,
+        "known_for_department": "Acting",
+        "name": "Cheick Babou Gaye",
+        "original_name": "Cheick Babou Gaye",
+        "popularity": 0.1412,
+        "profile_path": null,
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "68ef1154c514499d08f968a5",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5750187,
+        "known_for_department": "Acting",
+        "name": "Sine Ngom Sall",
+        "original_name": "Sine Ngom Sall",
+        "popularity": 0.1604,
+        "profile_path": null,
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "68ef115d1a0a3b3be307504b",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5744465,
+        "known_for_department": "Acting",
+        "name": "Khadia Ndiaye Fall",
+        "original_name": "Khadia Ndiaye Fall",
+        "popularity": 0.1984,
+        "profile_path": null,
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "68ef1169d65862d10a096070",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3491597,
+        "known_for_department": "Acting",
+        "name": "Fatou Gaye",
+        "original_name": "Fatou Gaye",
+        "popularity": 0.0848,
+        "profile_path": null,
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "68ef1170d65862d10a096074",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5750189,
+        "known_for_department": "Acting",
+        "name": "Adama Diouf",
+        "original_name": "Adama Diouf",
+        "popularity": 0.2174,
+        "profile_path": null,
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "68ef11787dd072b52bf96a09",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5750190,
+        "known_for_department": "Acting",
+        "name": "Assymby Jean-Baptiste Diabang",
+        "original_name": "Assymby Jean-Baptiste Diabang",
+        "popularity": 0.1509,
+        "profile_path": null,
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "68ef1182b312fa007f2be838",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5750191,
+        "known_for_department": "Acting",
+        "name": "Cheikh Seck",
+        "original_name": "Cheikh Seck",
+        "popularity": 0.1932,
+        "profile_path": null,
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "68ef11afaad8c30fd2074f70",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2896574,
+        "known_for_department": "Acting",
+        "name": "Fatou Jupiter Touré",
+        "original_name": "Fatou Jupiter Touré",
+        "popularity": 0.281,
+        "profile_path": null,
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "68ef11bfebadab3260075036",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1559156,
+        "known_for_department": "Acting",
+        "name": "Bigué N'Doye",
+        "original_name": "Bigué N'Doye",
+        "popularity": 0.2341,
+        "profile_path": null,
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "68ef11c7e6f543333bf96a9b",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5750194,
+        "known_for_department": "Acting",
+        "name": "Abdoulaye Fall",
+        "original_name": "Abdoulaye Fall",
+        "popularity": 0.112,
+        "profile_path": null,
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "68ef11d0d2a63b3f1af0a03c",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2108444,
+        "known_for_department": "Acting",
+        "name": "Aminata Mbaye",
+        "original_name": "Aminata Mbaye",
+        "popularity": 0.2002,
+        "profile_path": null,
+        "cast_id": 15,
+        "character": "",
+        "credit_id": "68ef11de25e6f8e0c6074fc4",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5750195,
+        "known_for_department": "Acting",
+        "name": "Rouba Seye",
+        "original_name": "Rouba Seye",
+        "popularity": 0.1332,
+        "profile_path": null,
+        "cast_id": 16,
+        "character": "",
+        "credit_id": "68ef11e7dfea770e48aeddd8",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5750196,
+        "known_for_department": "Acting",
+        "name": "Fatou Dame Mbao",
+        "original_name": "Fatou Dame Mbao",
+        "popularity": 0.1646,
+        "profile_path": null,
+        "cast_id": 17,
+        "character": "",
+        "credit_id": "68ef11eebd4cf780918a2210",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5750197,
+        "known_for_department": "Acting",
+        "name": "Yaye Fatou Sy",
+        "original_name": "Yaye Fatou Sy",
+        "popularity": 0.1496,
+        "profile_path": null,
+        "cast_id": 18,
+        "character": "",
+        "credit_id": "68ef11f6185f21d34c096052",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4888520,
+        "known_for_department": "Acting",
+        "name": "Mame Fatou Sène",
+        "original_name": "Mame Fatou Sène",
+        "popularity": 0.1735,
+        "profile_path": null,
+        "cast_id": 21,
+        "character": "",
+        "credit_id": "68ef121716678a15e7074fda",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5750199,
+        "known_for_department": "Acting",
+        "name": "Bamba Traoré",
+        "original_name": "Bamba Traoré",
+        "popularity": 0.1556,
+        "profile_path": null,
+        "cast_id": 20,
+        "character": "",
+        "credit_id": "68ef120ebe4166eff38a219d",
+        "order": 18
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2417025,
+        "known_for_department": "Directing",
+        "name": "Angèle Diabang",
+        "original_name": "Angèle Diabang",
+        "popularity": 0.3122,
+        "profile_path": null,
+        "credit_id": "686d2286980d1a63c7a95fce",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5750201,
+        "known_for_department": "Writing",
+        "name": "Mariama Bâ",
+        "original_name": "Mariama Bâ",
+        "popularity": 0.0826,
+        "profile_path": null,
+        "credit_id": "68ef123dd65862d10a09607f",
+        "department": "Writing",
+        "job": "Novel"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2417025,
+        "known_for_department": "Directing",
+        "name": "Angèle Diabang",
+        "original_name": "Angèle Diabang",
+        "popularity": 0.3122,
+        "profile_path": null,
+        "credit_id": "68ef124fbb995d78cf095ff9",
+        "department": "Writing",
+        "job": "Screenplay"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jeH0ylhRoZl3KoTHBuBKioNtkw3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gDAGWEr5qobyHGkzWcJFVPvhbBU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/t0dAncMyVk56dHe4EXBLqQuYD75.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": "tt36178471",
+    "wikidata_id": "Q136557098",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

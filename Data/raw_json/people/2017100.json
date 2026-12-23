@@ -1,0 +1,96 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "خلود",
+    "نهير جمال الدين",
+    "Nohir gamal AlDin"
+  ],
+  "biography": "ممثلة مصرية ولدت في عام 1962، وبدأت مسيرتها الفنية من خلال الإعلانات، ثم اتجهت إلى التمثيل، وعملت بين السينما والتليفزيون، لكنها لم تقدم سوى أعمال قليلة، منها: (الشاهد الأخرس، شادر السمك، يا صديقي كم تساوي)، ثم ابتعدت عن العمل الفني لسنوات، لكنها عادت لتشارك في بطولة فيلم (خالي من الكوليسترول)، ثم ابتعدت مجددًا.",
+  "birthday": "1962-08-10",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2017100,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "خلود",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2454,
+  "profile_path": "/s9RZJB9olEQqsqtk7M5hZrnE19m.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/s9RZJB9olEQqsqtk7M5hZrnE19m.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uBHpCIzPuPrxJPMW01m1G8DCWGh.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5nXKbiZKdpCsRCAXZzEMzUsbZSp.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 861,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5R3x3fKIWddLB4QXmz8fK8UIh40.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 574
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jf7q2LxYKMynm2nlojKv3TLkJRf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hGNkve6icsn2Vj2vfnBlvh96ANG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

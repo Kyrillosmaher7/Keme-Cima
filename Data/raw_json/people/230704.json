@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "مي سليم",
+    "مي عبد الجبار حمدان"
+  ],
+  "biography": "مغنية وممثلة أردنية. ولدت لأب أردني وأم لبنانية. درست إدارة الأعمال بالاكاديمية البحرية. بدأت مشوارها الفني كمغنية، حيث أنضمت لشركة عالم الفن عام 2004 وأنتجت لها الشركة عدد من الألبومات والفيديوهات المصورة. بعد أن حققت نجاحا كبيرا كمغنية اتجهت للتمثيل في فيلم (الديلر) عام 2010 أمام احمد السقا وخالد النبوي، وبعد نجاحها في الفيلم شاركت في عدة أعمال مثل مسلسل فرتيجو، وشاركت أيضا في مسلسل الوالدة باشا ومسلسل مزاج الخير ومسلسل خلف الله ومسلسل بدون ذكر أسماء.",
+  "birthday": "1983-11-06",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 230704,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "مي سليم",
+  "place_of_birth": "Amman, Jordan",
+  "popularity": 0.6256,
+  "profile_path": "/38MDrZq8iPLKbUbDYtp92ezhZas.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "maiselim",
+    "instagram_id": "maiselim",
+    "tiktok_id": "maiselimhamdan",
+    "twitter_id": "MaiSelim",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 696,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/38MDrZq8iPLKbUbDYtp92ezhZas.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 464
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1693861,
+  "imdb_id": "nm1076446",
+  "known_for_department": "Camera",
+  "name": "Nicolas Duchêne",
+  "place_of_birth": null,
+  "popularity": 0.2836,
+  "profile_path": null,
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1076446",
+    "tvrage_id": null,
+    "wikidata_id": "Q22976285",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": []
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "تامر هاشم"
+  ],
+  "biography": "ممثل وفنان ضمن فرقة كايروكي\n\nبدأ اول عمل احترافي بمسلسل سابع جار وبعدها عمل مع كريم فهمي في علي بابا",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2481691,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "تامر هاشم",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8288,
+  "profile_path": "/v5XjuMdVksxcBGd4DA9L08tfBJM.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "tamerhashem00",
+    "instagram_id": "tamerhashem",
+    "tiktok_id": null,
+    "twitter_id": "Tamerhashem00",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/v5XjuMdVksxcBGd4DA9L08tfBJM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 933
+      }
+    ]
+  }
+}

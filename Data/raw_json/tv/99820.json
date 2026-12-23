@@ -1,0 +1,233 @@
+{
+  "adult": false,
+  "backdrop_path": "/gfOPMk6dMsQOK45tqH7EkyWcucr.jpg",
+  "created_by": [
+    {
+      "id": 2550993,
+      "credit_id": "5e56e8f4f48b34001577b9a0",
+      "name": "Mostafa El Fermawi",
+      "original_name": "Mostafa El Fermawi",
+      "gender": 0,
+      "profile_path": null
+    },
+    {
+      "id": 2550994,
+      "credit_id": "5e56e90da6d93100165bab19",
+      "name": "Mohamad Bahjat",
+      "original_name": "Mohamad Bahjat",
+      "gender": 0,
+      "profile_path": null
+    }
+  ],
+  "episode_run_time": [
+    25
+  ],
+  "first_air_date": "2011-08-01",
+  "genres": [
+    {
+      "id": 16,
+      "name": "رسوم متحركة"
+    },
+    {
+      "id": 10751,
+      "name": "عائلي"
+    }
+  ],
+  "homepage": "",
+  "id": 99820,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2015-07-17",
+  "last_episode_to_air": {
+    "id": 3622379,
+    "name": "الحلقة 30",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2015-07-17",
+    "episode_number": 30,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 25,
+    "season_number": 5,
+    "show_id": 99820,
+    "still_path": null
+  },
+  "name": "قصص فى القرآن",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 1929,
+      "logo_path": "/eacM4a8Soc2FdgkBkmzH3j4au3u.png",
+      "name": "Alhayah ",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 150,
+  "number_of_seasons": 5,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "قصص في القرآن",
+  "overview": "مسلسل \"قصص القرآن\" هو سلسلة رسوم متحركة مصرية شهيرة ثلاثية الأبعاد (3D) من بطولة الفنان القدير يحيى الفخراني، عُرضت أجزاؤها بنجاح كبير على مدار عدة سنوات خلال شهر رمضان المبارك.",
+  "popularity": 4.8787,
+  "poster_path": "/gZbLFkPfaEOsukJ9KYss7qDUBO7.jpg",
+  "production_companies": [
+    {
+      "id": 4897,
+      "logo_path": null,
+      "name": "Code Productions",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2011-08-01",
+      "episode_count": 30,
+      "id": 144094,
+      "name": "قصص الحيوان فى القران",
+      "overview": "تتناول حلقات المسلسل قصص الحيوان التي ذكرت في القرآن الكريم وذلك في إطار قصصي واقعي يرتكز على الحقيقة الدينية موضحا الآيات القرآنية التي ذكرت فيها تلك القصص والدور الذي قامت فيه الحيوانات لتوصيل الرسالة الإلهية ومساعدتها للرسل والانبياء الذين سخرت لهم.",
+      "poster_path": "/4mHSg7idI8PLGGw8qvotjALiyU4.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2012-07-04",
+      "episode_count": 30,
+      "id": 240349,
+      "name": "قصص الانسان فى القران",
+      "overview": "\"قصص الإنسان في القرآن\":  تتناول حلقات المسلسل قصص الإنسان التي ذكرت في القرآن الكريم وذلك في إطار قصصي واقعي يرتكز على الحقيقة الدينية موضحا الآيات القرآنية التي ذكرت فيها تلك القصص والدور الذي قامت فيه الإنسان لتوصيل الرسالة الإلهية ومساعدتها للرسل والأنبياء الذين سخرت لهم وهي تحكي عن بحار يتسلل إلى سفينته طفل صغير اسمه زياد فيبحثان عن اهلة وفي نفس الوقت يقرا لة البحار قصص الإنسان في القرآن",
+      "poster_path": "/a7SKLuSmqVKr5K7csRkJYJ2haOa.jpg",
+      "season_number": 2,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2013-07-22",
+      "episode_count": 30,
+      "id": 240350,
+      "name": "قصص النساء في القرآن",
+      "overview": "المسلسل يحكي عدة قصص للنساء اللواتي ذكرهن القرآن الكريم لتوضيح أهمية المرأة وذلك من خلال القاضي الذي يقوم بدوره يحيى الفخراني والذي يقنع ابنته سلمي بأهمية المرأة وتقوم بدورها ريهام عبد الغفور وهي شخصية ترى أن المرأة ليس لها دور مهم لذا تتمنى لو كانت رجلا الأمر الذي يدفع والدها القاضي باقناعها بدور المرأة في الإسلام حيث يروي لها في كل حلقة قصة واحدة من أعظم النساء",
+      "poster_path": "/b39vKBL0xq1y9PHlOZeyJr1BuZV.jpg",
+      "season_number": 3,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2014-06-28",
+      "episode_count": 30,
+      "id": 282998,
+      "name": "من قصص العجائب في القرآن",
+      "overview": "تبدأ أحداث المسلسل من حيث انتهى مسلسل «قصص النساء في القرآن» الذي عرض خلال شهر رمضان 2013، حيث تتزوج «سلمى» ابنة القاضي الذي يجسد شخصيته الفنان يحيى الفخراني، وتنجب «سلمى» طفلين توأم «صفاء وصفي الدين»، إلا أن القاضي يكتشف أن حفيديه لديهما بعض الصفات التي لا تروق له، فيقرر أن يفرغ لهما من وقته قدر المستطاع لكي يحكى لهما بعض القصص من عجائب القرآن حتى يزرع فيهما القيم الإسلامية والأخلاق النبيلة.",
+      "poster_path": "/2YV4Qmfr62zLljU4PqkwSfV5Pa3.jpg",
+      "season_number": 4,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2015-06-18",
+      "episode_count": 30,
+      "id": 282999,
+      "name": "قصص الآيات في القرآن",
+      "overview": "الطفل صفي الدين حفيد القاضي الذي أصبح ماهراً في الرماية بالقوس والسهم أصاب حمامة زاجلة في قدمها رسالة. يعاتبه جده القاضي على إيذاء الحمامة المسكينة ثم يكتشف وجود تلك الرسالة بها بلغة اجنبية ( حروف لاتينية مثلاً) ويتضح للقاضي أن الرسالة تفشي أدق أسرار المملكة وتفاصيل حياة الناس في الأسواق وهي مُرسلة من جاسوس إلى قائد جيوش أجنبية، وينعقد مجلس الحكم بين الخليفة والأمير خالد والقاضي وصاحب الشرطة .. ويتم تكليف صاحب الشرطة بسرعة التحري في سرية لكشف غموض الرسالة قبل أن تغزوهم جيوش أجنبية . فيبدأ القاضي يحكي لأحفاده أسباب نزول بعض آيات القرآن الكريم والتي من بينهم قصص الصحابة الكِرام وغيرها من القصص الجذابة فيها تفاصيل مشوقة غير معروفة لغالبية الناس وتهدف إلى معرفة أسباب نزول آيات القرآن الكريم والأستفادة منها",
+      "poster_path": "/6BpvA2h0IkO6g57gOVc3KYLVU7e.jpg",
+      "season_number": 5,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1157291,
+        "known_for_department": "Acting",
+        "name": "يحيى الفخراني",
+        "original_name": "يحيى الفخراني",
+        "popularity": 1.3556,
+        "profile_path": "/lzQT2AX0yDTe63eYMjFuTIUGf4X.jpg",
+        "character": "الشيخ الراوى صادق الحكيم",
+        "credit_id": "65b78ac1d55c3d017cfaf124",
+        "order": 0
+      }
+    ],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gfOPMk6dMsQOK45tqH7EkyWcucr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.668,
+        "height": 912,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/gZbLFkPfaEOsukJ9KYss7qDUBO7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 609
+      },
+      {
+        "aspect_ratio": 0.707,
+        "height": 905,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2AEqpFTEgZct0mdjFDdAHkK8YpZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/w0f8TvA1v3BizkuveEi2QFe8xsU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 720
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

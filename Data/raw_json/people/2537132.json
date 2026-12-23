@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أيمن قنديل"
+  ],
+  "biography": "ممثل مصري، تخرج في كلية الشريعة والقانون وعمل محاميا ً، قبل أن يتجه للإعلانات، وذاع صيته عندما قام ببطولة حملة إعلانية لقناة ميلودي الفضائية، إشتهر فيها بشخصية المنتج (تهامى باشا)، ليستثمر نجاح الشخصية ويعيد تقديمها في فيلم (أنا بضيع يا وديع) عام 2011، من أبرز أعماله أيضاً (سجن النسا، الداعية)",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2537132,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أيمن قنديل",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3542,
+  "profile_path": "/vMM1sKqF8udHSbvUQycL1LQ3bgX.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vMM1sKqF8udHSbvUQycL1LQ3bgX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cZnejsjtg62PivBRHdGX7rSHdlU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

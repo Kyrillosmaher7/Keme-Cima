@@ -1,0 +1,246 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "",
+  "id": 618020,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "إعقل يا دكتور",
+  "overview": "تدور المسرحية في إطار كوميدي ساخر حول الطبيب النفسي سعيد، الذي يعتقد أنه يفهم الآخرين ويملك حلولًا لمشكلاتهم، حتى تظهر في حياته امرأة غامضة تقلب عالمه رأسًا على عقب. ومن خلال سلسلة من المواقف الكوميدية والمفارقات النفسية، يكتشف سعيد جوانب خفية في شخصيته، لتؤكد المسرحية أن من يداوي الآخرين قد يكون هو نفسه في حاجة إلى من يساعده على فهم ذاته.",
+  "popularity": 1.1499,
+  "poster_path": "/nQKLKppv7k6gpnUXnMeKbfL1msJ.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2000-07-30",
+  "revenue": 0,
+  "runtime": 166,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "اعقل يا دكتور",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1285357,
+        "known_for_department": "Acting",
+        "name": "فاروق الفيشاوي",
+        "original_name": "فاروق الفيشاوي",
+        "popularity": 0.6201,
+        "profile_path": "/kSatrCW9N69Px33OTRzTwc90XmQ.jpg",
+        "cast_id": 3,
+        "character": "الدكتور سعيد",
+        "credit_id": "69e93e850fbcd6dba6a5a1d6",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 127764,
+        "known_for_department": "Acting",
+        "name": "عبلة كامل",
+        "original_name": "Abla Kamel",
+        "popularity": 0.6358,
+        "profile_path": "/wVFfL9ZEQx4LZ4AfVvx2K8ab80b.jpg",
+        "cast_id": 4,
+        "character": "أحلام / أشجان",
+        "credit_id": "69e93e92b505b1de306b1c9a",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223715,
+        "known_for_department": "Acting",
+        "name": "أحمد راتب",
+        "original_name": "أحمد راتب",
+        "popularity": 0.8256,
+        "profile_path": "/nJr6S2q3hdXZlffPRNp9Mldl34U.jpg",
+        "cast_id": 5,
+        "character": "الدكتور وفيق",
+        "credit_id": "69e93ea43c203d0f0ccd2e30",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 224914,
+        "known_for_department": "Acting",
+        "name": "يوسف داود",
+        "original_name": "يوسف داود",
+        "popularity": 1.1688,
+        "profile_path": "/uTz8sNPGcTMzwNaPdkTcsiDsQPo.jpg",
+        "cast_id": 6,
+        "character": "صابر التمرجي",
+        "credit_id": "69e93ec62b1834fdc5c61735",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 140892,
+        "known_for_department": "Acting",
+        "name": "علا غانم",
+        "original_name": "Ola Ghanem",
+        "popularity": 0.3175,
+        "profile_path": "/u5crUAuOlylo0yFq0dCzZyZv9Om.jpg",
+        "cast_id": 7,
+        "character": "عصمت",
+        "credit_id": "69e93ed142df122da8bcb188",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1885396,
+        "known_for_department": "Acting",
+        "name": "أيمن إسماعيل",
+        "original_name": "أيمن إسماعيل",
+        "popularity": 0.525,
+        "profile_path": "/kgi7y7oCNvybGDJZEZDGa6IdEhZ.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "69e93ee0601a7e2abb0f4b18",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 226452,
+        "known_for_department": "Acting",
+        "name": "آية سليمان",
+        "original_name": "آية سليمان",
+        "popularity": 0.51,
+        "profile_path": null,
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "69e93ef8a78d00134bbb1852",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2418892,
+        "known_for_department": "Acting",
+        "name": "حمدي عباس",
+        "original_name": "Hamdi Abbas",
+        "popularity": 0.6439,
+        "profile_path": "/sbFUoWCKGgNceQwOVt1Rgnbbe79.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "69e93f0a42fbdc62bc0f4aec",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3213877,
+        "known_for_department": "Acting",
+        "name": "Adel ElHusseiny",
+        "original_name": "Adel ElHusseiny",
+        "popularity": 0.7637,
+        "profile_path": null,
+        "cast_id": 11,
+        "character": "المطرب",
+        "credit_id": "69e93f1fb363c463f56b1c6c",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 6479779,
+        "known_for_department": "Acting",
+        "name": "نسرين يوسف",
+        "original_name": "Nesreen Youssef",
+        "popularity": 0.1258,
+        "profile_path": "/tAasGX9WMkgTZoiKqrCSXEmeaDk.jpg",
+        "cast_id": 12,
+        "character": "المذيعة",
+        "credit_id": "6aa90fd454a0fc39f45aaf74",
+        "order": 9
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1166657,
+        "known_for_department": "Writing",
+        "name": "لينين الرملي",
+        "original_name": "Lenin EL Ramly",
+        "popularity": 0.5955,
+        "profile_path": "/g8tGUwxuymUWb5ImOPuMr5cW5hC.jpg",
+        "credit_id": "69e93d87e8be9b8916c6173a",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2454215,
+        "known_for_department": "Directing",
+        "name": "عصام السيد",
+        "original_name": "Esam Al-Sayyed",
+        "popularity": 0.6385,
+        "profile_path": null,
+        "credit_id": "6aa925326e7104ad1bfb250e",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nQKLKppv7k6gpnUXnMeKbfL1msJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ندى عادل"
+  ],
+  "biography": "ممثلة مصرية، خريجة المعهد العالي للفنون المسرحية دخلت عالم التمثيل من خلال مسلسل (سوق الخضار) عام 2006، لتتوالى أعمالها بعد ذلك والتي من أهمها (الريان، الدالي، صديق العمر).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 6253793,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "ندى عادل",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3786,
+  "profile_path": "/oEC7rGCRRZfn9A5r3Cvz3Dfpsg8.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "nadaadelactress",
+    "instagram_id": "nadaadel_nadaadel",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oEC7rGCRRZfn9A5r3Cvz3Dfpsg8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cHsvbOlInf2jZFFO5RPtLvSQhf0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kBCos0rgMv4Xc5MkdBwwQV3p7ks.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/y6brrrQzPz2BvXlbGdGDa12jFWI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zf0X5YJRSAIUJPU6aDFGAcF74Hm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "تيام قمر",
+    "تيام مصطفى قمر"
+  ],
+  "biography": "",
+  "birthday": "1996-09-29",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2872786,
+  "imdb_id": "nm10729102",
+  "known_for_department": "Acting",
+  "name": "Tayam Qamar",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2317,
+  "profile_path": "/5YCzjDw4qXKt04mmc1J8sZke4XY.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm10729102",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5YCzjDw4qXKt04mmc1J8sZke4XY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

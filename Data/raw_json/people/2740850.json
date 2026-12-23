@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Мохамед Гомаа"
+  ],
+  "biography": "ممثل مصري. ولد في الفيوم، بدأ حياته الفنية بعدة أدوار هامشية ببعض الأفلام و المسلسلات مثل مسلسل (أحلام مؤجلة) و فيلم (عن العشق و الهوى). تدرج في الأعمال حتى عرفه الجمهور و برز في دوره بمسلسل (هانم بنت باشا)، و ذاع صيته بعدها في العديد من المسلسلات الشهيرة مثل (شمس الأنصاري، سيدنا السيد، الوصية).",
+  "birthday": "1978-12-09",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2740850,
+  "imdb_id": "nm4248780",
+  "known_for_department": "Acting",
+  "name": "محمد جمعة",
+  "place_of_birth": "Fayoum, Egypt",
+  "popularity": 0.768,
+  "profile_path": "/ufELukh7YOMFOjdCeqAb8kSPe9z.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4248780",
+    "tvrage_id": null,
+    "wikidata_id": "Q60575956",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 474,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ufELukh7YOMFOjdCeqAb8kSPe9z.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 316
+      }
+    ]
+  }
+}

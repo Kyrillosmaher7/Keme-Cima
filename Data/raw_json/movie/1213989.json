@@ -1,0 +1,166 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [],
+  "homepage": "",
+  "id": 1213989,
+  "imdb_id": null,
+  "origin_country": [
+    "EG",
+    "FR",
+    "LB"
+  ],
+  "original_language": "ar",
+  "original_title": "بتتذكري",
+  "overview": "",
+  "popularity": 0.6059,
+  "poster_path": null,
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2023-12-04",
+  "revenue": 0,
+  "runtime": 15,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "بتتذكري",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 53446,
+        "known_for_department": "Acting",
+        "name": "Sihame Haddad",
+        "original_name": "Sihame Haddad",
+        "popularity": 0.2432,
+        "profile_path": "/4dC0do4EfGPZH8SEmYOvv6wEmde.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "656f4acc3dc31300e1ef6580",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3840509,
+        "known_for_department": "Acting",
+        "name": "Dana Mikhail",
+        "original_name": "Dana Mikhail",
+        "popularity": 0.2671,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "656f4ade88055100e3716f3f",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4414255,
+        "known_for_department": "Acting",
+        "name": "Zaven Baaklini",
+        "original_name": "Zaven Baaklini",
+        "popularity": 0.254,
+        "profile_path": null,
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "656f4aee3dc31300e1ef6590",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3158438,
+        "known_for_department": "Acting",
+        "name": "Etienne Assal",
+        "original_name": "Etienne Assal",
+        "popularity": 0.3502,
+        "profile_path": null,
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "656f4b00568463015165438d",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4414262,
+        "known_for_department": "Acting",
+        "name": "Tamara Khoury",
+        "original_name": "Tamara Khoury",
+        "popularity": 0.0826,
+        "profile_path": null,
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "656f4b1446e75f010003047a",
+        "order": 4
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3264611,
+        "known_for_department": "Directing",
+        "name": "Dahlia Nemlich",
+        "original_name": "Dahlia Nemlich",
+        "popularity": 0.298,
+        "profile_path": null,
+        "credit_id": "656f4ab26517d600cc4349bd",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2686401,
+        "known_for_department": "Production",
+        "name": "Muhammad Taymour",
+        "original_name": "Muhammad Taymour",
+        "popularity": 0.5641,
+        "profile_path": "/9bUE0y5CckHHfkg14EFjz9323Oi.jpg",
+        "credit_id": "65ba48a530f79c0183ac19f3",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3939619,
+        "known_for_department": "Production",
+        "name": "Marine Vaillant",
+        "original_name": "Marine Vaillant",
+        "popularity": 0.1157,
+        "profile_path": null,
+        "credit_id": "65ba489ee9da69017bf610c2",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

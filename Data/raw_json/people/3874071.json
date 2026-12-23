@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "نضال نجم"
+  ],
+  "biography": "ممثل أردني من أصل فلسطيني ولد في 26 مايو 1973. تخرج في المعهد العالي للفنون المسرحية بدمشق، وشارك في عدد كبير من المسلسلات التلفزيونية السورية، وانتقل بعد ذلك إلى مصر ليشارك بعدد من الأعمال التلفزيونية والسينمائية.",
+  "birthday": "1973-05-26",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3874071,
+  "imdb_id": "nm5866665",
+  "known_for_department": "Acting",
+  "name": "نضال نجم",
+  "place_of_birth": "Jordan",
+  "popularity": 0.6852,
+  "profile_path": "/cZlDgVPOeh65usg5w9jWkUoqVCy.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm5866665",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "profile.php",
+    "instagram_id": "nedalnajemofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cZlDgVPOeh65usg5w9jWkUoqVCy.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 300
+      }
+    ]
+  }
+}

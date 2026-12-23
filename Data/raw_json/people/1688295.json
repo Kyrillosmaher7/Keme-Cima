@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد كامل",
+    "Mohamed Kamel"
+  ],
+  "biography": "ممثل مصري، من مواليد عام 1944، حاصل على درجة البكالوريوس من المعهد العالي للفنون المسرحية. عمل فى العديد من المسلسلات التليفزيونية في أدوار مساعدة، من أهمها: (أرابيسك، زيزينيا)، وشارك أيضًا في عده مسرحيات، مثل: (الصعايدة وصلوا، الزوبعة)، وبالنسبة للسينما فقد شارك في أفلام (أحلام هند وكاميليا، مبروك وبلبل، جاءنا البيان التالي).\n\nتوفى في 26 يوليو 2016 بعد صراع مع المرض.",
+  "birthday": "1944-06-03",
+  "deathday": "2016-07-26",
+  "gender": 2,
+  "homepage": null,
+  "id": 1688295,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد كامل",
+  "place_of_birth": "Egypt",
+  "popularity": 0.7802,
+  "profile_path": "/xpTxFzfOAFuTSRf14ajh0HVVLXc.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xpTxFzfOAFuTSRf14ajh0HVVLXc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jWKaqJTJTODXszouutliNKcDOfZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7e0eO6bHn7cn7riLcqFBJBfoY2M.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

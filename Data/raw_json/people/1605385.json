@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "نجلاء بدر"
+  ],
+  "biography": "إعلامية وممثلة مصرية. تخرجت من كلية الإعلام جامعة القاهرة عام 1996، كانت أول مذيعة مصرية تظهر علي الشاشة العمانية حيث شاركت الإعلامي محمد المرجبي في تقديم برنامج لقاء الظهيرة، بدأت أولى برامجها في التلفزيون المصري ومنه انطلقت لآفاق أخرى، شاركت في العديد من البرامج التي كانت بوابتها الحقيقية للدخول لمجال التمثيل، ومن هذه البرامج حكاية تشكيلية، سوارية، أنت والمليون، وأيضا البرنامج العالمي بالنسخة العربية Money Drop على قناة المحور. كما شاركت في عدد من الأعمال الفنية الكثيرة سواء في السينما والتلفزيون منها مسلسل شارع عبدالعزيز، ومسلسل إحنا الطلبة، ومسلسل ريش نعام، والزوجة الثانية، وحكاية حياة، وغيرها من المسلسلات الدرامية، كما شاركت في فيلم جدو حبيبي.",
+  "birthday": "1974-10-06",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1605385,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "نجلاء بدر",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.4841,
+  "profile_path": "/2Ke20ALk6WLyNOpqETQwBotBeId.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "NaglaaBadrLovers",
+    "instagram_id": "naglaabadr_official",
+    "tiktok_id": null,
+    "twitter_id": "NaglaBadr",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2Ke20ALk6WLyNOpqETQwBotBeId.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gGNWxDBmzSQdrR0lrKmTCPal7mJ.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1080
+      }
+    ]
+  }
+}

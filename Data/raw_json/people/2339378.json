@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "داليا مصطفى"
+  ],
+  "biography": "ممثلة مصرية، بدأت مسيرتها الفنية بالعمل كفتاة إعلانات، ثم بدأت ببعض الأدوار الصغيرة في الدراما التلفزيونية وذلك من عام 1996 وحتى عام 2000، حين أسند إليها دور في فيلم شورت وفانلة وكاب، وأثناء مشاركاتها الصغيرة في الأعمال الفنية كانت تدرس في (المعهد العالي للفنون المسرحية) إلى أن تخرجت فيه بعد ذلك، وكانت بداية شهرتها في مسلسل أولاد الأكابر عام 2003 مع الفنان حسين فهمي، وبعدها أتبعته بالعديد من الأعمال الناجحة منها مسلسل (أنا وهؤلاء) و (سرايا عابدين)، وفيلم (طباخ الريس) عام 2008.",
+  "birthday": "1980-04-12",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2339378,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "داليا مصطفى",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6226,
+  "profile_path": "/ceCw6VQVFTyFDjqlvkZnvix84E6.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "daliamostafaac",
+    "instagram_id": "daliamostafaac",
+    "tiktok_id": null,
+    "twitter_id": "daliamostafa",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.648,
+        "height": 722,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ceCw6VQVFTyFDjqlvkZnvix84E6.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 468
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/peE0LrJGRezqVEoE5S4OD9PdLCA.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1p697fQLczRIiTOflKJXGrbw53g.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 500
+      }
+    ]
+  }
+}

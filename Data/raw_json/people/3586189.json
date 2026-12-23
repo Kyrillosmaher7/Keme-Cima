@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد المصري"
+  ],
+  "biography": "كاتب سيناريو ومؤلف مصري، ولد في 14 يوليو عام 1990، بدايته كانت مع كتابة سيناريو فيلم فتحي لا يعيش هنا بعد اﻵن عام 2016، ثم انطلق إلى عالم الدراما من خلال سيناريو وحوار مسلسل أبو عمر المصري عام 2018، ثم شارك في ورشة سيناريو مسلسل لعبة النسيان عام 2020.",
+  "birthday": "1990-07-14",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3586189,
+  "imdb_id": "nm7892349",
+  "known_for_department": "Writing",
+  "name": "محمد المصري",
+  "place_of_birth": "Egypt",
+  "popularity": 0.7626,
+  "profile_path": "/vKTyGpE79u4jNXHwS6Hg0s81ehH.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7892349",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mohamed.elmasry.372",
+    "instagram_id": "Melmasry04",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vKTyGpE79u4jNXHwS6Hg0s81ehH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

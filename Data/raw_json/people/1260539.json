@@ -1,0 +1,70 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "دريد لحام",
+    "Дурайд Лахам",
+    "غوار الطوشة",
+    "دريد محمد حسن لحام",
+    "Ghawar El Toshe",
+    "Duraid Laham",
+    "Durreid Lahham"
+  ],
+  "biography": "",
+  "birthday": "1934-02-09",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1260539,
+  "imdb_id": "nm5058719",
+  "known_for_department": "Acting",
+  "name": "دريد لحام",
+  "place_of_birth": "Damascus, Syria",
+  "popularity": 0.8943,
+  "profile_path": "/l7PXITkqYpbrnldFxjt3WoggftZ.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0ckd8_",
+    "freebase_id": "/en/duraid_lahham",
+    "imdb_id": "nm5058719",
+    "tvrage_id": null,
+    "wikidata_id": "Q5316140",
+    "facebook_id": "",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": "@Duraidlaham"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 691,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/l7PXITkqYpbrnldFxjt3WoggftZ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 461
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 495,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jHWmYuVrlsRZDGO7J1BOxlTJd4p.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 330
+      },
+      {
+        "aspect_ratio": 0.665,
+        "height": 759,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zY5ULdPbPBq3a9f1zn0KGgTB8y9.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 505
+      }
+    ]
+  }
+}

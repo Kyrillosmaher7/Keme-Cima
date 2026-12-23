@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد عيد"
+  ],
+  "biography": "هو ممثل ومؤلف مصري، من مواليد المنزلة بمحافظة الدقهلية عام 1968، التحق بكلية الزراعة، ولم يستكمل الدراسة بها، فالتحق بمعهد الفنون المسرحية، وعمل فى العديد من المسرحيات فكانت بدايته الفنية، منها :(سوق الحلاوة)، و(العين الحمرا)، و (ألابندا). نال شهرته بأول بطولة مطلقة له في فيلم (ليلة سقوط بغداد)، له العديد من المسلسلات كذلك مثل مسلسل (أزمة سكر)، و(صاحب السعاد).",
+  "birthday": "1968-01-06",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "http://www.actorahmedeid.com/",
+  "id": 1846019,
+  "imdb_id": "nm1220642",
+  "known_for_department": "Acting",
+  "name": "أحمد عيد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5061,
+  "profile_path": "/8mkmyIoo0EAfZ00YbLetFsUCirY.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1220642",
+    "tvrage_id": null,
+    "wikidata_id": "Q12179025",
+    "facebook_id": "AEidOfficial",
+    "instagram_id": "AEidOfficial",
+    "tiktok_id": null,
+    "twitter_id": "AEidOfficial",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 751,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8mkmyIoo0EAfZ00YbLetFsUCirY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  }
+}

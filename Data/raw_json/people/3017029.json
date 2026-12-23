@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "اصالة نصري"
+  ],
+  "biography": "",
+  "birthday": "1969-05-15",
+  "deathday": null,
+  "gender": 1,
+  "homepage": "http://Assala.ws",
+  "id": 3017029,
+  "imdb_id": null,
+  "known_for_department": "Sound",
+  "name": "Assala Nassri",
+  "place_of_birth": "Damascus, Syria",
+  "popularity": 0.099,
+  "profile_path": "/g0RuO7r5TbGHjmfMppUga3tbuwb.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "AssalaOfficial",
+    "instagram_id": "assala",
+    "tiktok_id": null,
+    "twitter_id": "AssalaOfficial",
+    "youtube_id": "assala"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 945,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/g0RuO7r5TbGHjmfMppUga3tbuwb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 630
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "هنا شيحة",
+    "هنا شيحه"
+  ],
+  "biography": "ممثلة مصرية. ولدت في لبنان لأم لبنانية وأب مصري هو الفنان التشكيلي (أحمد شيحة). عملت وأخواتها (حلا، ورشا، ومايا) في الفن لمدد مختلفة. بدأت حياتها الفنية من خلال العمل في مسلسلات تلفزيونية مثل (وجع البعاد، البر الغربي، طيور الشمس)، كما شاركت خلال تلك الفترة في بطولة أفلام سينمائية مثل (حب البنات، درس خصوصي).",
+  "birthday": "1985-12-25",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1107207,
+  "imdb_id": "nm1555723",
+  "known_for_department": "Acting",
+  "name": "هنا شيحة",
+  "place_of_birth": "Beirut, Lebanon",
+  "popularity": 0.4772,
+  "profile_path": "/wLVWybflDcrp8rDWAmovBqbN4qA.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/025z394",
+    "freebase_id": null,
+    "imdb_id": "nm1555723",
+    "tvrage_id": null,
+    "wikidata_id": "Q5646789",
+    "facebook_id": "Hanashiha.me",
+    "instagram_id": "hanashiha",
+    "tiktok_id": null,
+    "twitter_id": "hanashiha",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 486,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wLVWybflDcrp8rDWAmovBqbN4qA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 324
+      }
+    ]
+  }
+}

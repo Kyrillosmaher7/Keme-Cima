@@ -1,0 +1,57 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Nabil Elhalafwy",
+    "Nabil El Halafawi",
+    "نبيل محمد الحلفاوي",
+    "نبيل الحلفاوي"
+  ],
+  "biography": "ممثل مصري. ولد في حي السيدة زينب، درس مجال إدارة الأعمال في كلية التجارة في جامعة القاهرة في عام 1966، وبعدها التحق بقسم التمثيل في المعهد العالي للفنون المسرحية وتخرج منه عام 1970. اشتهر بمشاركاته في عدة أعمال سينمائية وتلفزيونية، منها في السينما (اغتيال مدرسة، الطريق إلى إيلات، العميل رقم 13)، وفي التلفزيون (زيزينيا، الملك فاروق، الزيني بركات، حكاية بلا بداية ولا نهاية، رأفت الهجان).",
+  "birthday": "1947-04-22",
+  "deathday": "2024-12-15",
+  "gender": 2,
+  "homepage": null,
+  "id": 1034379,
+  "imdb_id": "nm2418020",
+  "known_for_department": "Acting",
+  "name": "نبيل الحلفاوي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.9086,
+  "profile_path": "/oJqBDxlH84abMkt9qOQJqkM0DWm.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm2418020",
+    "tvrage_id": null,
+    "wikidata_id": "Q12247917",
+    "facebook_id": "OfficialNabilElhlafawy",
+    "instagram_id": "nabilelhalfawy",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oJqBDxlH84abMkt9qOQJqkM0DWm.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vKjJXuE5FNJmhPEuHdNKTS0A9OR.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 300
+      }
+    ]
+  }
+}

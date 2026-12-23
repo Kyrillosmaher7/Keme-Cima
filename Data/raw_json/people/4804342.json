@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "شريف أسعد"
+  ],
+  "biography": "كاتب ساخر مصري مواليد 24 _ 10 _ 1976 في القاهرة مصر حاصل على بكالوريوس التجارة من جامعة القاهرة عام 1998 -\n\nشارك في كتابة مسلسل هبة رجل الغراب 4",
+  "birthday": "1976-10-24",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4804342,
+  "imdb_id": null,
+  "known_for_department": "Writing",
+  "name": "شريف أسعد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1078,
+  "profile_path": "/14c9LEsnatnSL1g7Sp9GIdqazUD.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "sherifasaadofficial",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/14c9LEsnatnSL1g7Sp9GIdqazUD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1964-03-30",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 40525,
+  "imdb_id": "nm0389463",
+  "known_for_department": "Acting",
+  "name": "Maria Hofstätter",
+  "place_of_birth": "Linz, Austria",
+  "popularity": 0.4219,
+  "profile_path": "/vTZrok9eKbeq9vIlN7zNocfHSJw.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0389463",
+    "tvrage_id": null,
+    "wikidata_id": "Q88307",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vTZrok9eKbeq9vIlN7zNocfHSJw.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1200
+      }
+    ]
+  }
+}

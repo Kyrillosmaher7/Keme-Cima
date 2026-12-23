@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1106620,
+  "imdb_id": "nm1420059",
+  "known_for_department": "Directing",
+  "name": "Ibrahim El Batout",
+  "place_of_birth": null,
+  "popularity": 0.651,
+  "profile_path": "/AcwRkJ2E7M2ufTAXpSr2MOcbLlU.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1420059",
+    "tvrage_id": null,
+    "wikidata_id": "Q3791587",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AcwRkJ2E7M2ufTAXpSr2MOcbLlU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 933
+      }
+    ]
+  }
+}

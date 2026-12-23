@@ -1,0 +1,133 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 36,
+      "name": "تاريخ"
+    }
+  ],
+  "homepage": "",
+  "id": 986108,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "نسر البرية",
+  "overview": "",
+  "popularity": 0.8663,
+  "poster_path": null,
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2014-03-17",
+  "revenue": 0,
+  "runtime": 147,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "نسر البرية",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165446,
+        "known_for_department": "Acting",
+        "name": "Farid ElNoqrashy",
+        "original_name": "Farid ElNoqrashy",
+        "popularity": 0.427,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "الراهب القمص فلتاؤس السرياني",
+        "credit_id": "6aaf6de08b9f56c256b9f815",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165450,
+        "known_for_department": "Acting",
+        "name": "أحمد حلاوة",
+        "original_name": "أحمد حلاوة",
+        "popularity": 0.7366,
+        "profile_path": "/h9QqZbvZP7ZgLMRkMpkr0XFEnJV.jpg",
+        "cast_id": 4,
+        "character": "جرجس",
+        "credit_id": "6aaf6e13354557fa84f66ac7",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2921012,
+        "known_for_department": "Acting",
+        "name": "سمير فهمي",
+        "original_name": "Samir Fahmy",
+        "popularity": 0.2796,
+        "profile_path": "/zkRkeM0TKRNlHB2UeKzCTtvNGRQ.jpg",
+        "cast_id": 5,
+        "character": "البابا كيرلس السادس",
+        "credit_id": "6aaf6e4adf5fc793cac8b884",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1666468,
+        "known_for_department": "Acting",
+        "name": "محمد عبدالعظيم",
+        "original_name": "محمد عبدالعظيم",
+        "popularity": 0.5918,
+        "profile_path": "/p2IFBCAyvCeR4B0S7UXjgq2huo8.jpg",
+        "cast_id": 6,
+        "character": "توفيق",
+        "credit_id": "6aaf6e5ca8f18a2774b9f832",
+        "order": 3
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3583755,
+        "known_for_department": "Directing",
+        "name": "جوزيف نبيل",
+        "original_name": "Joseph Nabil",
+        "popularity": 0.0826,
+        "profile_path": null,
+        "credit_id": "62a3df987e12f02ff8165991",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

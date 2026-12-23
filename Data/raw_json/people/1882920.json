@@ -1,0 +1,58 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أشرف عبدالغفور",
+    "Ashraf Abdel Ghafour",
+    "Ашраф Абдель Гафур",
+    "Ashraf Abdelghafour",
+    "أشرف عبد الغفور"
+  ],
+  "biography": "ممثل مصري، ولد في مدينة المحلة الكبرى في عام ١٩٤٢.\n\nحصل على دبلوم قسم التمثيل من المعهد العالي للفنون المسرحية في عام ١٩٦٣.\n\nبدأ العمل الفني من خلال المسرح في عام ١٩٦٢ من خلال مسرحية (جلفدان هانم)، وتلاها بمسرحيات (سليمان الحلبي، ثلاث ليال، موتى بلا قبور، مصرع جيفارا، وطني عكا، النار والزيتون).\n\nشارك سينمائيًا بعدد من الأفلام، منها: (الشيطان، رجال في المصيدة، صوت الحب، الشوارع الخلفية).\n\nأغلب عمله كان في التليفزيون، مع تخصصه في تقديم المسلسلات التاريخية والدينية، منها: (اﻹمام مالك، القضاء في اﻹسلام، وداعًا قرطبة، عمر بن عبد العزيز، هارون الرشيد، الليث بن سعد).",
+  "birthday": "1942-06-22",
+  "deathday": "2023-12-03",
+  "gender": 2,
+  "homepage": null,
+  "id": 1882920,
+  "imdb_id": "nm1027650",
+  "known_for_department": "Acting",
+  "name": "أشرف عبدالغفور",
+  "place_of_birth": "Egypt",
+  "popularity": 1.0025,
+  "profile_path": "/aIOtPaEJT3BrnJ5fyQsofvmw2Yq.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1027650",
+    "tvrage_id": null,
+    "wikidata_id": "Q11119783",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aIOtPaEJT3BrnJ5fyQsofvmw2Yq.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/auTJAC2EJkvMn2auDoQ2m7kRHTh.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 720
+      }
+    ]
+  }
+}

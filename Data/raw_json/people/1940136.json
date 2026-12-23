@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سمر مرسي"
+  ],
+  "biography": "",
+  "birthday": "1978-12-16",
+  "deathday": null,
+  "gender": 1,
+  "homepage": "http://www.samarmorsi.com",
+  "id": 1940136,
+  "imdb_id": "nm7079633",
+  "known_for_department": "Acting",
+  "name": "Samar Morsi",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3878,
+  "profile_path": "/9lzjwy1VD86or2ch5L3wT70vj9L.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7079633",
+    "tvrage_id": null,
+    "wikidata_id": "Q84823092",
+    "facebook_id": "SamarMorsiOfficial",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": "",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9lzjwy1VD86or2ch5L3wT70vj9L.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 666
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bBQLLqanYTYob1lhIAgl49krwgK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 666
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 982,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/DxCju6qWNIzjm85W5j5ThFWnSL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 654
+      }
+    ]
+  }
+}

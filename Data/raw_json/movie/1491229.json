@@ -1,0 +1,152 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1491229,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "ذات مكان",
+  "overview": "",
+  "popularity": 0.6478,
+  "poster_path": null,
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2013-04-08",
+  "revenue": 0,
+  "runtime": 26,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "ذات مكان",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5477304,
+        "known_for_department": "Acting",
+        "name": "Mekkawy Saeed",
+        "original_name": "Mekkawy Saeed",
+        "popularity": 0.2847,
+        "profile_path": null,
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "683cc53b776b5bf5e07ba8f8",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5477305,
+        "known_for_department": "Acting",
+        "name": "Shadi Al Dali",
+        "original_name": "Shadi Al Dali",
+        "popularity": 0.2402,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "683cc5447c283d21e07ba9df",
+        "order": 1
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3577341,
+        "known_for_department": "Writing",
+        "name": "Ahmed Shawky",
+        "original_name": "Ahmed Shawky",
+        "popularity": 0.2749,
+        "profile_path": "/zPlbzKcuBDNy2yZkFrFvetPUCAR.jpg",
+        "credit_id": "683cc55819d476dd34689ac4",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3577341,
+        "known_for_department": "Writing",
+        "name": "Ahmed Shawky",
+        "original_name": "Ahmed Shawky",
+        "popularity": 0.2749,
+        "profile_path": "/zPlbzKcuBDNy2yZkFrFvetPUCAR.jpg",
+        "credit_id": "683cc56139ca7e01dead7c2d",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5477306,
+        "known_for_department": "Camera",
+        "name": "Saleh Hawash",
+        "original_name": "Saleh Hawash",
+        "popularity": 0.0826,
+        "profile_path": null,
+        "credit_id": "683cc56d7335d1f780ad7d85",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2989992,
+        "known_for_department": "Writing",
+        "name": "إياد صالح",
+        "original_name": "إياد صالح",
+        "popularity": 0.7276,
+        "profile_path": "/z6WKUH777ZAvusXwH06R9QtlNxo.jpg",
+        "credit_id": "683cc590e6288940ae7f3f75",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4144635,
+        "known_for_department": "Editing",
+        "name": "Micheal Yousef Shafek",
+        "original_name": "Micheal Yousef Shafek",
+        "popularity": 0.0899,
+        "profile_path": null,
+        "credit_id": "683cc5a3aaf0d71da6288ca4",
+        "department": "Editing",
+        "job": "Editor"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

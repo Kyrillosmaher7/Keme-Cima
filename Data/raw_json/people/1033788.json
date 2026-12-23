@@ -1,0 +1,66 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "كنده علوش",
+    "キンダ・アルーシュ",
+    "كندة مازن علوش"
+  ],
+  "biography": "ممثلة سورية، تخرجت في قسم الدراسات المسرحية بالمعهد العالي للفنون المسرحية، كما درست الأدب الفرنسي.\n\nبدأت عملها في المجال الفني مساعدة مخرج في عدد من الأعمال المسرحية، ومن بعدها عملت مساعدة مخرج في السينما في فيلم (المهد) للمخرج الهولندي هافال أمين، وفيلم (حفلة صيد) للمخرج نبيل المالح. عملت بشكل مكثف في الدراما السورية حتى عام 2009 في العديد من المسلسلات، منها (الاجتياح، أشواك ناعمة، شغف)، وعرفها الجمهور المصري لأول مرة من خلال دورها في مسلسل (أهل كايرو) ومن خلال دورها القصير في فيلم (ولاد العم) للمخرج شريف عرفة، ومنذ ذلك الحين ظلت تعمل بشكل متوازن بين مصر وسوريا.\n\nبجانب التمثيل، أخرجت الفيلم الوثائقي (في مهب الريح) الذي يتناول معاناة العمال السوريين في لبنان، كما أعدت وساعدت في إخراج السلسلة الوثائقية (إغراء تتكلم) التي تتحدث عن النجمة السورية إغراء.",
+  "birthday": "1982-03-27",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1033788,
+  "imdb_id": "nm4371761",
+  "known_for_department": "Acting",
+  "name": "كندة علوش",
+  "place_of_birth": "Daraa, Syria",
+  "popularity": 0.69,
+  "profile_path": "/lhjTsn5rfL7yAs31PuWRMHrOytu.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4371761",
+    "tvrage_id": null,
+    "wikidata_id": "Q12236294",
+    "facebook_id": "kindaAlloush",
+    "instagram_id": "KindaAlloush",
+    "tiktok_id": null,
+    "twitter_id": "KindaAlloush",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lhjTsn5rfL7yAs31PuWRMHrOytu.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 768
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/psr767ughkOwnXfwGHDWNiSqzbY.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 768
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pRs2qlGmgBO3bTKPzFflSUaoxZg.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

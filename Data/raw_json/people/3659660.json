@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سيد سيف"
+  ],
+  "biography": "مخرج مصري مواليد 1945 حصل علي ليسانس كلية الاداب قسم اللغة الإنجليزية عل في بداية حياته مدرسا تم سافر الي لندن عام 1976 ليدرس فن الإخراج السينمائي. شارك في أعمال (عذراء و٣ رجال) و(كلاب الحراسة) و(الحلال والحرام) و(المليونير الصعلوك).",
+  "birthday": "1945-10-13",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3659660,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "سيد سيف",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2451,
+  "profile_path": "/me8mt6KcIdFdFNCdeufvv9yfrDH.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.669,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/me8mt6KcIdFdFNCdeufvv9yfrDH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 301
+      }
+    ]
+  }
+}

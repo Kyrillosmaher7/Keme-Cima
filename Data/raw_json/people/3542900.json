@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "نانسي علم الدين"
+  ],
+  "biography": "ممثلة مصرية، شاركت في عدة أعمال فنية من ضمنها مسلسل سقوط حر، وحكايات بنات ٣، ومسلسل سابع جار.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3542900,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "نانسي علم الدين",
+  "place_of_birth": "Egypt",
+  "popularity": 0.592,
+  "profile_path": "/uD6G2HFdHXfRmDrflZpKV3j1IL2.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "nancyalameldeen",
+    "instagram_id": "nancyalameldeen",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uD6G2HFdHXfRmDrflZpKV3j1IL2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

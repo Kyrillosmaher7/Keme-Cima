@@ -1,0 +1,81 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Tomoroo Taguchi",
+    "Tomoro Taguchi",
+    "Tomorô Taguchi",
+    "田口 トモロヲ",
+    "타구치 토모로오",
+    "Tomoo Taguchi",
+    "映☆画次郎",
+    "تومورو تاگوچی"
+  ],
+  "biography": "",
+  "birthday": "1957-11-30",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "http://mash-info.com/profile/t_taguchi.html",
+  "id": 67091,
+  "imdb_id": "nm0846630",
+  "known_for_department": "Acting",
+  "name": "田口トモロヲ",
+  "place_of_birth": "Musashino, Tokyo, Japan",
+  "popularity": 1.4116,
+  "profile_path": "/8dyNOaOW9c9Qy2itA4haxJT4TN6.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/02634j5",
+    "freebase_id": null,
+    "imdb_id": "nm0846630",
+    "tvrage_id": null,
+    "wikidata_id": "Q2365265",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8dyNOaOW9c9Qy2itA4haxJT4TN6.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1521,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2HBKnNsQASpHZbcXGMk8XPrRN7K.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1015
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2BlvEPf5E6xPI2ZJaQfnxaPSnv8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 667
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2246,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xXiJIGNmuOHvW3WCjOUALr6VyKv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1497
+      }
+    ]
+  }
+}

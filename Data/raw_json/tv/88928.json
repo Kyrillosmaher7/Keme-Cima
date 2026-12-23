@@ -1,0 +1,472 @@
+{
+  "adult": false,
+  "backdrop_path": "/b291GeS9Fx4AEgCjKZwIWrtoJk9.jpg",
+  "created_by": [],
+  "episode_run_time": [
+    36
+  ],
+  "first_air_date": "2019-05-05",
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "",
+  "id": 88928,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2019-06-04",
+  "last_episode_to_air": {
+    "id": 1802519,
+    "name": "الحلقة 30",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2019-06-04",
+    "episode_number": 30,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 45,
+    "season_number": 1,
+    "show_id": 88928,
+    "still_path": null
+  },
+  "name": "الواد سيد الشحات",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 3070,
+      "logo_path": "/8fKQ88EOJ6qmgaoPsPJv3isN9VC.png",
+      "name": "DMC",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 30,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "الواد سيد الشحات",
+  "overview": "تدور قصة المسلسل في اطار كوميدي حول شاب فقير يتزوج من فتاة غنية، ويتعجب الناس من هذا الزواج وخلال الأحداث يفاجأ الشاب بمن يطاردونه بسبب مبلغ 6 ملايين جنيه قام أحد أفراد عائلته بالنصب عليهم وأخذ المبلغ ويحاولون استراداد المبلغ منه.",
+  "popularity": 3.8093,
+  "poster_path": "/tt6jFEUIcDis4pEgzdc02QssfEw.jpg",
+  "production_companies": [
+    {
+      "id": 127387,
+      "logo_path": "/iAjxfCikzFbEYqnaxAoe9n6XmXV.png",
+      "name": "Synergy",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2019-05-05",
+      "episode_count": 30,
+      "id": 123338,
+      "name": "الموسم 1",
+      "overview": "",
+      "poster_path": "/tt6jFEUIcDis4pEgzdc02QssfEw.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 6.2,
+  "vote_count": 5,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1163728,
+        "known_for_department": "Acting",
+        "name": "أحمد فهمي",
+        "original_name": "Ahmad Fahmy",
+        "popularity": 1.1958,
+        "profile_path": "/amY80XOZGwcZ8W1qUrTOxNSJy4V.jpg",
+        "character": "",
+        "credit_id": "5d8664af22f5d70020a8deb4",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2043813,
+        "known_for_department": "Acting",
+        "name": "هنا الزاهد",
+        "original_name": "Hana Al Zahed",
+        "popularity": 1.3372,
+        "profile_path": "/kOP7v2gKtf13Go5JitGE19ypick.jpg",
+        "character": "",
+        "credit_id": "5d86656eaf3da60017808e07",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2124037,
+        "known_for_department": "Acting",
+        "name": "محمد عبد الرحمن",
+        "original_name": "محمد عبد الرحمن",
+        "popularity": 0.7967,
+        "profile_path": "/cmvZyoAQ5a6YrMJ5HRNbK6N5nUU.jpg",
+        "character": "",
+        "credit_id": "5db2cf174b0c630017ea8121",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1714493,
+        "known_for_department": "Acting",
+        "name": "محمد محمود",
+        "original_name": "Mohamed Mahmoud",
+        "popularity": 0.9474,
+        "profile_path": "/9UIBmYQDSX8N0XZjOdRD5PpQMtl.jpg",
+        "character": "",
+        "credit_id": "603ed105992fe6005abe4bf9",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226837,
+        "known_for_department": "Acting",
+        "name": "ياسر الطوبجي",
+        "original_name": "Yasser El Tobgy",
+        "popularity": 0.9063,
+        "profile_path": "/ibfMXbe2vGjJvdqcSh9NJLZ4wxf.jpg",
+        "character": "",
+        "credit_id": "603ed112c740d90056e1629c",
+        "order": 4
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226421,
+        "known_for_department": "Directing",
+        "name": "أحمد الجندي",
+        "original_name": "أحمد الجندي",
+        "popularity": 0.7017,
+        "profile_path": "/x7WpVRbQi5iRHX3ZYpNKlO8MLlR.jpg",
+        "credit_id": "603ed2020ed2ab0070a05e62",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223718,
+        "known_for_department": "Sound",
+        "name": "عمرو إسماعيل",
+        "original_name": "Amr Ismail",
+        "popularity": 0.3216,
+        "profile_path": "/mfvOMpnUBfNu2KWuwEB1gO9uekG.jpg",
+        "credit_id": "62a7aa17875d1a0066016c50",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2481683,
+        "known_for_department": "Production",
+        "name": "تامر مرسي",
+        "original_name": "تامر مرسي",
+        "popularity": 0.324,
+        "profile_path": "/hx6OCZQ4jpdY2XSKTpcTLxv1TVI.jpg",
+        "credit_id": "62a7aa275541fa0050cb4443",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1940651,
+        "known_for_department": "Editing",
+        "name": "وائل فرج",
+        "original_name": "Wael Farag",
+        "popularity": 0.4069,
+        "profile_path": "/kWzUJ9dOB6Q09DfUG3ek0sT1zDe.jpg",
+        "credit_id": "62a7aa727e12f00e283263c5",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4649674,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Omnia Ali",
+        "original_name": "Omnia Ali",
+        "popularity": 0.1187,
+        "profile_path": null,
+        "credit_id": "67a0e14aac5a7951b9cb927b",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3968386,
+        "known_for_department": "Camera",
+        "name": "أحمد عبد العزيز",
+        "original_name": "أحمد عبد العزيز",
+        "popularity": 0.1338,
+        "profile_path": "/lMTdExhRzg42XsdXcgtTvLA61wY.jpg",
+        "credit_id": "67a0e16a6b609118d1262b20",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1861669,
+        "known_for_department": "Writing",
+        "name": "Mostafa Sakr",
+        "original_name": "Mostafa Sakr",
+        "popularity": 0.2032,
+        "profile_path": "/nOleyEY3z9CLwgmiBEcdEmOmmmK.jpg",
+        "credit_id": "67a0e18080082986c8cb98e7",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3463673,
+        "known_for_department": "Writing",
+        "name": "Mohamed Ezz El Din",
+        "original_name": "Mohamed Ezz El Din",
+        "popularity": 0.3875,
+        "profile_path": null,
+        "credit_id": "67a0e18b02a74dc73f958576",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2194965,
+        "known_for_department": "Writing",
+        "name": "كريم يوسف",
+        "original_name": "Karim Youssef",
+        "popularity": 0.3418,
+        "profile_path": "/a9cChLe7tk8qwVB5PTTqSVEqkre.jpg",
+        "credit_id": "67a0e1bf02a74dc73f9585b3",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3119987,
+        "known_for_department": "Writing",
+        "name": "Ibrahim Khattab",
+        "original_name": "Ibrahim Khattab",
+        "popularity": 0.1584,
+        "profile_path": null,
+        "credit_id": "67a0e1c9428fcc4a5295356d",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5222350,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Islam Alex",
+        "original_name": "Islam Alex",
+        "popularity": 0.113,
+        "profile_path": null,
+        "credit_id": "67a0e27b776edf4be3955248",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5222351,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Donia Sedky",
+        "original_name": "Donia Sedky",
+        "popularity": 0.1279,
+        "profile_path": null,
+        "credit_id": "67a0e288d0811814be262b1e",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1739157,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Haitham Dahab",
+        "original_name": "Haitham Dahab",
+        "popularity": 0.1113,
+        "profile_path": null,
+        "credit_id": "67a0e29802a74dc73f95865a",
+        "department": "Costume & Make-Up",
+        "job": "Hairstylist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1155067,
+        "known_for_department": "Writing",
+        "name": "أيمن بهجت قمر",
+        "original_name": "Ayman Bahgat Amar",
+        "popularity": 0.4187,
+        "profile_path": "/1RXoHo8H3TT0E3Adbvi7zkEwcOA.jpg",
+        "credit_id": "67a0e2cd776edf4be3955282",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2058873,
+        "known_for_department": "Acting",
+        "name": "أكرم حسني",
+        "original_name": "Akram Hosni",
+        "popularity": 0.7285,
+        "profile_path": "/tZGdekospdRJ9XZ25hQ7W6RwB9M.jpg",
+        "credit_id": "67a0e2d8d0811814be262b70",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5222358,
+        "known_for_department": "Writing",
+        "name": "Samar Hussein",
+        "original_name": "Samar Hussein",
+        "popularity": 0.0989,
+        "profile_path": null,
+        "credit_id": "67a0e2e5a811bd2d07cb2930",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5169481,
+        "known_for_department": "Sound",
+        "name": "Nader Abou Elleef",
+        "original_name": "Nader Abou Elleef",
+        "popularity": 0.1798,
+        "profile_path": null,
+        "credit_id": "67a0e303d0811814be262ba6",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3912219,
+        "known_for_department": "Sound",
+        "name": "Amr Mostafa",
+        "original_name": "Amr Mostafa",
+        "popularity": 0.1253,
+        "profile_path": null,
+        "credit_id": "67a0e35ad0811814be262c09",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2058873,
+        "known_for_department": "Acting",
+        "name": "أكرم حسني",
+        "original_name": "Akram Hosni",
+        "popularity": 0.7285,
+        "profile_path": "/tZGdekospdRJ9XZ25hQ7W6RwB9M.jpg",
+        "credit_id": "67a0e366d0811814be262c11",
+        "department": "Sound",
+        "job": "Songs"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/b291GeS9Fx4AEgCjKZwIWrtoJk9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/tt6jFEUIcDis4pEgzdc02QssfEw.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/yCC0JxbR7TC9JnD0B8TneoxnOG2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pwoo7zRFiktEyClyrbBdmWk3gya.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 667
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt11101504",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 363615,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

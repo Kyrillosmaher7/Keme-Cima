@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Daniel E. Catullo III"
+  ],
+  "biography": "",
+  "birthday": "1971-01-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1091529,
+  "imdb_id": "nm1410292",
+  "known_for_department": "Directing",
+  "name": "Daniel E. Catullo",
+  "place_of_birth": "Yonkers, New York, USA",
+  "popularity": 0.3708,
+  "profile_path": "/6iuKp4I8lfJcSBWYqTjW0sBVo3Y.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1410292",
+    "tvrage_id": null,
+    "wikidata_id": "Q5216779",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 636,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6iuKp4I8lfJcSBWYqTjW0sBVo3Y.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 424
+      }
+    ]
+  }
+}

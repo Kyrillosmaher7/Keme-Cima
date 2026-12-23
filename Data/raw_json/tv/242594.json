@@ -1,0 +1,471 @@
+{
+  "adult": false,
+  "backdrop_path": "/qdsydnHC5NKIrx0zNhBOkA6fe4Y.jpg",
+  "created_by": [
+    {
+      "id": 4016373,
+      "credit_id": "6603cf3060620a01302611d7",
+      "name": "مهاب طارق",
+      "original_name": "Mohab Tarek",
+      "gender": 2,
+      "profile_path": "/vcwOOU9IWIZAVkClxnCuLiFh3tD.jpg"
+    }
+  ],
+  "episode_run_time": [
+    38
+  ],
+  "first_air_date": "2024-01-03",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 242594,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2024-01-31",
+  "last_episode_to_air": {
+    "id": 5051030,
+    "name": "الحلقة 10",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2024-01-31",
+    "episode_number": 10,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": 45,
+    "season_number": 1,
+    "show_id": 242594,
+    "still_path": null
+  },
+  "name": "حالة خاصة",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 4786,
+      "logo_path": "/oVHXZFj2hVFqt0AJSKQJiM9JcSt.png",
+      "name": "WATCH iT!",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 10,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "حالة خاصة",
+  "overview": "",
+  "popularity": 4.2827,
+  "poster_path": "/6i2OuBq3QNRxpGjbc3r0eIyRoTv.jpg",
+  "production_companies": [
+    {
+      "id": 137350,
+      "logo_path": "/oY3qk4j5I4l2yxNA1pSDVgWtbyt.png",
+      "name": "Watch iT! (EG)",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2024-01-03",
+      "episode_count": 10,
+      "id": 372238,
+      "name": "الموسم 1",
+      "overview": "",
+      "poster_path": "/6i2OuBq3QNRxpGjbc3r0eIyRoTv.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Miniseries",
+  "vote_average": 8.4,
+  "vote_count": 8,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 140868,
+        "known_for_department": "Acting",
+        "name": "غادة عادل",
+        "original_name": "Ghada Adel",
+        "popularity": 1.0775,
+        "profile_path": "/z2bEbhdv3gRKPeZ9aASshDgWDEP.jpg",
+        "character": "Amani",
+        "credit_id": "65907bd8f5f1c576f900995e",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3261880,
+        "known_for_department": "Acting",
+        "name": "طه دسوقي",
+        "original_name": "طه دسوقي",
+        "popularity": 0.8711,
+        "profile_path": "/lKkqAQrDKeHkadQIKhWyD7flbxX.jpg",
+        "character": "Nadim",
+        "credit_id": "65907bdd028f14698fc54a07",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3542859,
+        "known_for_department": "Acting",
+        "name": "Haagar ElSarrag",
+        "original_name": "Haagar ElSarrag",
+        "popularity": 1.0112,
+        "profile_path": "/wa8SkH1s3VDsBDCKT9NxWBGptoP.jpg",
+        "character": "",
+        "credit_id": "65907bee651fcf5eba8de4f0",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2650685,
+        "known_for_department": "Acting",
+        "name": "Hassan Abu ElRous",
+        "original_name": "Hassan Abu ElRous",
+        "popularity": 0.3813,
+        "profile_path": null,
+        "character": "",
+        "credit_id": "65907c06a58902725995d888",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226113,
+        "known_for_department": "Sound",
+        "name": "نبيل علي ماهر",
+        "original_name": "نبيل علي ماهر",
+        "popularity": 0.5473,
+        "profile_path": "/dKA4ledyf9ffjfs3HH7sYGQZHcS.jpg",
+        "character": "",
+        "credit_id": "65907cb8f5f1c57832007986",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3350488,
+        "known_for_department": "Acting",
+        "name": "أحمد الأزعر",
+        "original_name": "Ahmed ElAzaar",
+        "popularity": 0.3356,
+        "profile_path": "/lIJfiOtdrgmGNqeljhmPVbaU20H.jpg",
+        "character": "",
+        "credit_id": "65907ccb1bf8762f7fccafa5",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2415810,
+        "known_for_department": "Acting",
+        "name": "آدم وهدان",
+        "original_name": "آدم وهدان",
+        "popularity": 0.36,
+        "profile_path": "/5QecM6C6GzvnrP9552GCD6OLyAg.jpg",
+        "character": "",
+        "credit_id": "65907cd0f5f1c577bc00831c",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3887164,
+        "known_for_department": "Acting",
+        "name": "Adam El Nahas",
+        "original_name": "Adam El Nahas",
+        "popularity": 0.5894,
+        "profile_path": "/hdBXDghxIgg1aPB5jpwbPvhgipl.jpg",
+        "character": "",
+        "credit_id": "65907cdbebb99d5e179e30bf",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3544849,
+        "known_for_department": "Acting",
+        "name": "أحمد طارق",
+        "original_name": "Ahmed Tarek",
+        "popularity": 0.2331,
+        "profile_path": "/f5XjqY5yttE3NHBwoZmxvBaXzRr.jpg",
+        "character": "",
+        "credit_id": "65907ce1ce4ddc6cd37d9b60",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4604490,
+        "known_for_department": "Acting",
+        "name": "وئام مجدي",
+        "original_name": "Weaam Magdy",
+        "popularity": 0.8585,
+        "profile_path": "/2A0pmsw1K0Tsxj7JP7upT2QpsMR.jpg",
+        "character": "",
+        "credit_id": "65faf9a00bc5290149adbd0f",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4604491,
+        "known_for_department": "Acting",
+        "name": "Ali El Sabaa",
+        "original_name": "Ali El Sabaa",
+        "popularity": 0.0848,
+        "profile_path": null,
+        "character": "",
+        "credit_id": "65faf9a604733f017de6b7d9",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2995030,
+        "known_for_department": "Acting",
+        "name": "عبدالرحيم حسن",
+        "original_name": "عبد الرحيم حسن",
+        "popularity": 0.4487,
+        "profile_path": null,
+        "character": "",
+        "credit_id": "65faf9b860620a01302507ad",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3535385,
+        "known_for_department": "Acting",
+        "name": "حمدي هيكل",
+        "original_name": "حمدي هيكل",
+        "popularity": 0.7048,
+        "profile_path": "/ueZ0le6iIIKhsAAzh0OEWpK1CGp.jpg",
+        "character": "",
+        "credit_id": "65faf9be5be00e01636deac8",
+        "order": 12
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3562434,
+        "known_for_department": "Directing",
+        "name": "عبدالعزيز النجار",
+        "original_name": "Abdel Aziz Al Najjar",
+        "popularity": 0.7696,
+        "profile_path": "/4ZMb9a58q3KMCqCTn5ZWzF0DRzK.jpg",
+        "credit_id": "65907cf71bf8763052ccafa9",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4016373,
+        "known_for_department": "Writing",
+        "name": "مهاب طارق",
+        "original_name": "Mohab Tarek",
+        "popularity": 0.3532,
+        "profile_path": "/vcwOOU9IWIZAVkClxnCuLiFh3tD.jpg",
+        "credit_id": "659874e81d1bf402023c901e",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2070980,
+        "known_for_department": "Sound",
+        "name": "هاني شنودة",
+        "original_name": "Hany Shenouda",
+        "popularity": 0.2023,
+        "profile_path": "/1MIp1X5JfUPcpzfbZI0hAcu0AyS.jpg",
+        "credit_id": "659875091d1bf402023c902c",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3391052,
+        "known_for_department": "Production",
+        "name": "طارق الجنايني",
+        "original_name": "Tarek El Ganainy",
+        "popularity": 0.2207,
+        "profile_path": "/ffzrMx05sQK063xlhafmq3DiDHH.jpg",
+        "credit_id": "65eef5172b113d0163f8e0d9",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qdsydnHC5NKIrx0zNhBOkA6fe4Y.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/rTLC23f3h0tbPUIPJIcpyBSPMZp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4Gn4nKh15ZLrSdjEFJGGCLpuHkr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 3.651,
+        "height": 169,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/dhcsFzPQQA6IUh8ogZ2lWtKJU0f.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 617
+      },
+      {
+        "aspect_ratio": 2.824,
+        "height": 170,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/dCYKdmMkxVfPxMFrv21zUrmiuyQ.png",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 480
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 945,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/6i2OuBq3QNRxpGjbc3r0eIyRoTv.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 630
+      },
+      {
+        "aspect_ratio": 0.68,
+        "height": 1000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/solTTOsHftScvZmYgUcrxYKcTdn.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 680
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/wHFuVJSG2PoDE1gQxEkNX7pXpWj.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/sZopKo8IseC6IM9rKzR2ejqRx3l.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.7,
+        "height": 1714,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/1uA9Uklm71GZ2vK14QIUZ8KUQSs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1716,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kSF6mEDQzpSchXQvIIx33W082FY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1144
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 945,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/f2X2xJ0WsZl3ymvd9pK2ERLIDwP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 630
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt30808759",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 440942,
+    "tvrage_id": null,
+    "wikidata_id": "Q124361335",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

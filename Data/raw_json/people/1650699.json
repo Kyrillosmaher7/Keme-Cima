@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "جميله عزيز"
+  ],
+  "biography": "ممثلة مصرية ولدت في القاهرة عام 1968، بدأت مسيرتها الفنية في منتصف التسعينيات، من خلال التلفزيون حيث كان أول أعمالها مسلسل (سر الأرض) عام 1994، ثم شاركت في العام التالي بخمسة أعمال منها فيلم (امرأة هزت عرش مصر)، انضمت لفرقة محمد صبحي المسرحية وشاركت معه في العديد من الأعمال منها (يوميات ونيس، ماما أمريكا)، من أبرز أعمالها أيضاً (أماكن في القلب، كاريوكا، محمود المصري).",
+  "birthday": "1968-08-28",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1650699,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "جميلة عزيز",
+  "place_of_birth": "Egypt",
+  "popularity": 1.0116,
+  "profile_path": "/j1f3DtYllFbRnxigTyWBwOEYSpI.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "gamila.aziz.9",
+    "instagram_id": "azizgamila",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j1f3DtYllFbRnxigTyWBwOEYSpI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

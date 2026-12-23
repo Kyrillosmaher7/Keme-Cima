@@ -1,0 +1,31 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 45121,
+  "imdb_id": "nm1000613",
+  "known_for_department": "Art",
+  "name": "Tamara Conboy",
+  "place_of_birth": null,
+  "popularity": 0.2366,
+  "profile_path": null,
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1000613",
+    "tvrage_id": null,
+    "wikidata_id": "Q113666722",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": []
+  }
+}

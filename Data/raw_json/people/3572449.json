@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "احمد عبدالهادي",
+    "أحمد عبدالهادي حسن"
+  ],
+  "biography": "ممثل مصري راحل، من مواليد القاهرة عام 1938، تخرج من المعهد العالى للسينما وحصل على درجة الماجستير في السينما وعمل معيدًا بقسم التمثيل بالمعهد العالى للفنون المسرحية، قدم خلال مشواره الفني مجموعة كبيرة من الأعمال الفنية المتنوعة بين السينما والمسرح والمسلسلات، ومن أبرز مسرحياته (الواد سيد الشغال، الزعيم، البقية في حماتك)، ومن مسلسلاته (دموع في عيون وقحة، رأفت الهجان 2، ألف ليلة وليلة).",
+  "birthday": "1938-01-14",
+  "deathday": "2012-02-04",
+  "gender": 2,
+  "homepage": null,
+  "id": 3572449,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد عبدالهادي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6299,
+  "profile_path": "/7xeI1a46VgiR9wOU1OaRLdjLhrf.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 795,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7xeI1a46VgiR9wOU1OaRLdjLhrf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 530
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/71po9qqfBn1mgf13j5GJEPHlqNF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

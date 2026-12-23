@@ -1,0 +1,213 @@
+{
+  "adult": false,
+  "backdrop_path": "/zDOQQmWzsF4OU2jyR5BgqCUeuho.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "https://search.worldcat.org/fr/title/maraa-shagaa-femme-courage-louisa-ighilahriz/oclc/840900018",
+  "id": 991398,
+  "imdb_id": "tt0794395",
+  "origin_country": [
+    "DK",
+    "EG",
+    "FR"
+  ],
+  "original_language": "ar",
+  "original_title": "El Maraʼa Shagaʼa - امرأة شجاعة - لويزة إغيل أحريز",
+  "overview": "السيرة الذاتية للحياة المعذبة لشاهد القرن: لويزة إغيل أحريز، الناشطة والشخصية الرائدة في استقلال الجزائر. انضمت كطالبة إلى النضال من أجل الاستقلال في سن العشرين، وانضمت إلى صفوف جبهة التحرير الوطني عشية معركة الجزائر في نهاية عام 1956 تحت اسم ليلى. شاركت في إضراب طلاب المدارس الثانوية، ثم فرت إلى الماكيس عندما تم البحث عنها بنشاط. كانت جزءًا من شبكة دعم جبهة التحرير الوطني الفرنسية \"حاملي الحقائب\" أثناء معركة الجزائر. وقد أصيبت بجروح خطيرة أثناء كمين في عام 1957 مع زعيم شبكتها، سعيد باكل، وتم نقلها إلى المستشفى ثم سجنها، وتعرضت للعديد من التعذيب في السجون الفرنسية. سيتم إنقاذها من موت محقق على يد شخص مجهول، وستبحث عنه لمدة أربعين عامًا فقط لتظهر له امتنانها... قصة لويزا، التي ترمز إلى التاريخ الفرنسي الجزائري المؤلم، مؤثرة ومشبعة بالإنسانية.",
+  "popularity": 0.4862,
+  "poster_path": "/9k55WCMn89cXgdHQKUCujC8UwV4.jpg",
+  "production_companies": [
+    {
+      "id": 1711,
+      "logo_path": null,
+      "name": "Ognon Pictures",
+      "origin_country": "FR"
+    },
+    {
+      "id": 76,
+      "logo_path": "/nebkQYtQKhZyHJfh5v0oGpNbPzu.png",
+      "name": "Zentropa Entertainments",
+      "origin_country": "DK"
+    },
+    {
+      "id": 19263,
+      "logo_path": null,
+      "name": "Commission Européenne",
+      "origin_country": ""
+    },
+    {
+      "id": 11574,
+      "logo_path": "/rgUiPgpxE7oKPFgU3GEirqAWEXx.png",
+      "name": "MISR International Films",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "DK",
+      "name": "Denmark"
+    },
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    },
+    {
+      "iso_3166_1": "FR",
+      "name": "France"
+    }
+  ],
+  "release_date": "2003-01-21",
+  "revenue": 0,
+  "runtime": 58,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    },
+    {
+      "english_name": "French",
+      "iso_639_1": "fr",
+      "name": "Français"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "El Maraʼa Shagaʼa - امرأة شجاعة - لويزة إغيل أحريز",
+  "video": false,
+  "vote_average": 10.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3599686,
+        "known_for_department": "Acting",
+        "name": "لويزة إغيل أحريز",
+        "original_name": "Louisette Ighilahriz",
+        "popularity": 0.2337,
+        "profile_path": "/yLMijhIOeNJsVwHnOreN9N24kWg.jpg",
+        "cast_id": 4,
+        "character": "Self",
+        "credit_id": "62b4b88825b95500615ea0e5",
+        "order": 0
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 543094,
+        "known_for_department": "Directing",
+        "name": "Ahmed Rachedi",
+        "original_name": "Ahmed Rachedi",
+        "popularity": 0.4291,
+        "profile_path": "/yQ4r1onbBDb5MhMMhNwFRpfHnCY.jpg",
+        "credit_id": "62b4b53c9369a200f24d77f6",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3599679,
+        "known_for_department": "Writing",
+        "name": "Madeleine Verschaffelt",
+        "original_name": "Madeleine Verschaffelt",
+        "popularity": 0.2258,
+        "profile_path": null,
+        "credit_id": "62b4b57e383df2008bf802d1",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3599676,
+        "known_for_department": "Directing",
+        "name": "Amine Rachedi",
+        "original_name": "Amine Rachedi",
+        "popularity": 0.1284,
+        "profile_path": null,
+        "credit_id": "62b4b4e6031a1d00897a1d69",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1381139,
+        "known_for_department": "Production",
+        "name": "Marianne Khoury",
+        "original_name": "Marianne Khoury",
+        "popularity": 0.1641,
+        "profile_path": null,
+        "credit_id": "654c87b41ac2927b2dcfe099",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zDOQQmWzsF4OU2jyR5BgqCUeuho.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mXyktS6VQziX18MwjEuYhojpyvp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wROnKpLrUHrXHz1pSEpsiJcQhBY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1922,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9k55WCMn89cXgdHQKUCujC8UwV4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0794395",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

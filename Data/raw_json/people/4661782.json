@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Mohammad Abdel Haleem",
+    "محمد عبدالحليم"
+  ],
+  "biography": "ممثل مصري قدير، تميز في أداء اﻷدوار الثانوية في اﻷعمال الفنية المختلفة، شارك في العديد من المسلسلات التلفزيونية و المسرحيات و الافلام السينمائية.\n\nبدأ حياته الفنية في أواخر السبعينيات عندما أختاره المخرج عبدالرحمن الخميسي ليشارك بفيلمه \"زهرة البنفسج\" في عام 1977. من أهم أعماله \"دموع في عيون وقحة\" ، \"شيخ العرب همام\".",
+  "birthday": null,
+  "deathday": "2021-12-12",
+  "gender": 2,
+  "homepage": null,
+  "id": 4661782,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد عبدالحليم",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1381,
+  "profile_path": "/fAYQi6plvTiKlO3i9ja7jJ5JZt6.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fAYQi6plvTiKlO3i9ja7jJ5JZt6.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

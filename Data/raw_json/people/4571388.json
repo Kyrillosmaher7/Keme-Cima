@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد حمدي الخبيري"
+  ],
+  "biography": "مخرج مصري، عمل مساعد مخرج في مسلسل قابيل عام 2019، وفيلم رغدة متوحشة عام 2018، وعمل مخرج منفذ في مسلسل حشمت في البيت الأبيض عام 2019.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4571388,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "محمد حمدي الخبيري",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8728,
+  "profile_path": "/9xlWzDmsyGYe8F6i3UAYlyrnfF.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "M.ELkhabery7",
+    "instagram_id": "mohamedelkhabery7",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9xlWzDmsyGYe8F6i3UAYlyrnfF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

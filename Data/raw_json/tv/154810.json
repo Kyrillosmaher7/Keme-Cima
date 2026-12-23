@@ -1,0 +1,274 @@
+{
+  "adult": false,
+  "backdrop_path": "/zUtUL2O1BQjU03yNBAPdkcGx4iq.jpg",
+  "created_by": [
+    {
+      "id": 2476329,
+      "credit_id": "643b01258ec4ab04eeae7847",
+      "name": "غادة عبدالعال",
+      "original_name": "Ghada Abdel Aal",
+      "gender": 1,
+      "profile_path": "/35P0pTg5VW43B6yiTuAfgevyQOX.jpg"
+    },
+    {
+      "id": 3548261,
+      "credit_id": "643b01e9719aeb04f5eb9d98",
+      "name": "مها الوزير",
+      "original_name": "مها الوزير",
+      "gender": 1,
+      "profile_path": null
+    }
+  ],
+  "episode_run_time": [
+    52,
+    53,
+    55,
+    46,
+    54
+  ],
+  "first_air_date": "2022-02-03",
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "https://www.netflix.com/title/81198299",
+  "id": 154810,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2024-09-26",
+  "last_episode_to_air": {
+    "id": 5607043,
+    "name": "توتة توتة، ماخلصتش الحدوتة",
+    "overview": "بانتظار \"علا\" المزيد من المفاجآت بعد عودتها من رحلة عمل مليئة بالمكاشفات المفاجئة، فالأمور لم تكن هادئة أيضًا في الديار!",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2024-09-26",
+    "episode_number": 6,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 66,
+    "season_number": 2,
+    "show_id": 154810,
+    "still_path": "/gmwJUznIPWKtwIERC8kCt4GCVdl.jpg"
+  },
+  "name": "البحث عن علا",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 213,
+      "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+      "name": "Netflix",
+      "origin_country": ""
+    }
+  ],
+  "number_of_episodes": 12,
+  "number_of_seasons": 2,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "البحث عن علا",
+  "overview": "بعد حدث غير متوقّع، تشرع \"علا\" في رحلة لإعادة اكتشاف ذاتها، والتأقلم مع تحديات واقعها الجديد، كتربية طفليها واستقلالها المادي.",
+  "popularity": 3.8395,
+  "poster_path": "/xczb1lMP6xvtJLHzGhHQiYSBRwU.jpg",
+  "production_companies": [
+    {
+      "id": 169065,
+      "logo_path": null,
+      "name": "SALAM Production",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2022-02-03",
+      "episode_count": 6,
+      "id": 238521,
+      "name": "الموسم 1",
+      "overview": "بعد حدث غير متوقّع، تشرع \"علا\" في رحلة لإعادة اكتشاف ذاتها، والتأقلم مع تحديات واقعها الجديد، كتربية طفليها واستقلالها المادي.",
+      "poster_path": "/xczb1lMP6xvtJLHzGhHQiYSBRwU.jpg",
+      "season_number": 1,
+      "vote_average": 10.0
+    },
+    {
+      "air_date": "2024-09-26",
+      "episode_count": 6,
+      "id": 419091,
+      "name": "الموسم 2",
+      "overview": "حين يصبح عمل\"علا\" على حافة الانهيار، يتحتم عليها إعادة بناء نفسها من الصفر مجددًا، الأمر الذي يؤدي بها إلى مصادفة قد تغير مجرى حياتها للأبد.",
+      "poster_path": "/guLk5qiN0LVgGJiYHlHdVi9aOgD.jpg",
+      "season_number": 2,
+      "vote_average": 9.5
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 7.2,
+  "vote_count": 23,
+  "credits": {
+    "cast": [],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zUtUL2O1BQjU03yNBAPdkcGx4iq.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/seu7rYRF0diorOz0AD5mbxEpuFN.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/m7WcVguj5l24gfwqypx8ovOrdny.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2048
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.967,
+        "height": 210,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ko3Rpkdjv199fvwg917pfyOsKg3.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 623
+      },
+      {
+        "aspect_ratio": 4.223,
+        "height": 211,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/wxsoPK6LxZkU8iU5F8C29NtGKiV.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 891
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/xczb1lMP6xvtJLHzGhHQiYSBRwU.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/esnwUFZ2mKHNm0TAQXGwxdDwwZ4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dSJivb6PqgJ8WxjqdUQoYGO9qha.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/8RIZ3llgFu7Ey56iCzDPmqiF8qY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/8OtL6NfaZEDaNMavuK2s7dMzanx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.68,
+        "height": 1000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qRsqM6KSy5e6YfR3s8tvTiKAsgd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 680
+      },
+      {
+        "aspect_ratio": 0.68,
+        "height": 1000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zTaEGLhTOBd0Puvu59zPRumIqrG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 680
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt12432642",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 414277,
+    "tvrage_id": null,
+    "wikidata_id": "Q110805288",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "adult": false,
+  "backdrop_path": "/fVSivCN8pR7PANqPSK2NKMjnTmb.jpg",
+  "belongs_to_collection": {
+    "id": 180255,
+    "name": "سلسلة أفلام عمر وسلمى",
+    "poster_path": "/aUqAdv0yxgyKjbNrUOQ5aAM2Mle.jpg",
+    "backdrop_path": "/8rurUv3v19OLjQjJdvJw8IRzMXb.jpg"
+  },
+  "budget": 0,
+  "genres": [
+    {
+      "id": 10749,
+      "name": "رومنسية"
+    },
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "",
+  "id": 57405,
+  "imdb_id": "tt6446848",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "عمر وسلمى",
+  "overview": "تبدا احداث الفيلم بشاب يدعى عمر وهو يعاني من ترك حبيبته له والتي هي ميس حمدان إلى ان تدخل إلى حياته سلمى والتي هي مي عز الدين وتحدث بعض المشاكل لهما و يتعرف عمر لسلمى و يقعى في الحب ثم تحدث خلافات إلى ان يتوصل عمر إلى حل وهو الزواج من سلمى فيلم فيه خيانة ، موسيقى ، كوميدي ، رومانسي و أجمل فيه دمج الأكثر من رائع بين كوميدي ، رومانسي",
+  "popularity": 0.7218,
+  "poster_path": "/iy34nDjkjCt8rEJEDfBFSJSXVnQ.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2007-06-14",
+  "revenue": 1254897,
+  "runtime": 96,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "عمر وسلمى",
+  "video": false,
+  "vote_average": 6.1,
+  "vote_count": 24,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223938,
+        "known_for_department": "Acting",
+        "name": "تامر حسني",
+        "original_name": "Tamer Hosny",
+        "popularity": 0.5099,
+        "profile_path": "/2YGi3xoFD3EKXUKprTkRXVRHquH.jpg",
+        "cast_id": 4,
+        "character": "Omar",
+        "credit_id": "52fe4931c3a36847f818df23",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1162523,
+        "known_for_department": "Acting",
+        "name": "مي عز الدين",
+        "original_name": "مي عز الدين",
+        "popularity": 0.8648,
+        "profile_path": "/wY9iQnLrJTwlTu8Nz4lAk3H5d8l.jpg",
+        "cast_id": 5,
+        "character": "Salma",
+        "credit_id": "52fe4931c3a36847f818df27",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226093,
+        "known_for_department": "Acting",
+        "name": "ميس حمدان",
+        "original_name": "Mais Hamdan",
+        "popularity": 1.008,
+        "profile_path": "/ze825yPz9paYriy5nEyKQ1u3wd9.jpg",
+        "cast_id": 6,
+        "character": "Farah",
+        "credit_id": "52fe4931c3a36847f818df2b",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 129487,
+        "known_for_department": "Acting",
+        "name": "عزت أبو عوف",
+        "original_name": "عزت أبو عوف",
+        "popularity": 0.7541,
+        "profile_path": "/b4YIsca9urhYbAUWf1ftW440gcd.jpg",
+        "cast_id": 7,
+        "character": "Roshdy",
+        "credit_id": "52fe4931c3a36847f818df2f",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1162384,
+        "known_for_department": "Acting",
+        "name": "مروة عبدالمنعم",
+        "original_name": "مروة عبدالمنعم",
+        "popularity": 0.4981,
+        "profile_path": "/tqufwMTkZrfv95mzVGivduTFbFt.jpg",
+        "cast_id": 8,
+        "character": "Amira",
+        "credit_id": "52fe4931c3a36847f818df33",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1162788,
+        "known_for_department": "Acting",
+        "name": "رامي وحيد",
+        "original_name": "Ramy Waheed",
+        "popularity": 0.3305,
+        "profile_path": "/1ufbSbG1Lh2YSvL1pvOJH6OXfbg.jpg",
+        "cast_id": 9,
+        "character": "Hesham Sobhy",
+        "credit_id": "52fe4931c3a36847f818df37",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1162789,
+        "known_for_department": "Acting",
+        "name": "مصطفى هريدي",
+        "original_name": "مصطفى هريدي",
+        "popularity": 0.5914,
+        "profile_path": "/zOy00dPLslOi7yxQAXKfZhKNora.jpg",
+        "cast_id": 10,
+        "character": "Adham - Omar's friend",
+        "credit_id": "52fe4931c3a36847f818df3b",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1162790,
+        "known_for_department": "Acting",
+        "name": "هبة عبدالحكيم",
+        "original_name": "Heba Abdel Hakim",
+        "popularity": 0.6528,
+        "profile_path": "/kBQWMaaeqFgZZQTpdk83eM8Peyi.jpg",
+        "cast_id": 11,
+        "character": "Ne'mat - Roshdy's wife",
+        "credit_id": "52fe4931c3a36847f818df3f",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 997323,
+        "known_for_department": "Acting",
+        "name": "رحاب الجمل",
+        "original_name": "Rehab El Gamal",
+        "popularity": 1.0796,
+        "profile_path": "/jebmsGGNrw51d0KxtV4FawiGTfd.jpg",
+        "cast_id": 15,
+        "character": "Heba - The company secretary",
+        "credit_id": "66ccd1a77c1ae24a300fa57f",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164701,
+        "known_for_department": "Acting",
+        "name": "محمد سليمان",
+        "original_name": "Mohamed Soliman",
+        "popularity": 0.5798,
+        "profile_path": "/xYfpITAPfpoEcBCz5cw6FVLeCwC.jpg",
+        "cast_id": 16,
+        "character": "Khaled",
+        "credit_id": "66ccd1ae835326732a5f23db",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1160201,
+        "known_for_department": "Acting",
+        "name": "هالة صدقي",
+        "original_name": "Hala Sedki",
+        "popularity": 0.8554,
+        "profile_path": "/ymiqUiUibhbed7L1i5pNxTcTwBQ.jpg",
+        "cast_id": 17,
+        "character": "Sika - Omar's Aunt",
+        "credit_id": "66ccd1c48c2fd177571d766c",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2510634,
+        "known_for_department": "Acting",
+        "name": "ثريا إبراهيم",
+        "original_name": "ثريا ابراهيم",
+        "popularity": 0.8811,
+        "profile_path": "/7249NH6S9y7DkervQBNeA4aSELR.jpg",
+        "cast_id": 18,
+        "character": "Nania - The grandomther",
+        "credit_id": "66ccd1ccbb4c96a7cf0d5bd1",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226091,
+        "known_for_department": "Production",
+        "name": "محمد السبكي",
+        "original_name": "Mohamed El Sobky",
+        "popularity": 0.4737,
+        "profile_path": "/9KG5fi6jXlb0J5CmOY1lIISqEzu.jpg",
+        "cast_id": 19,
+        "character": "The section  doctor",
+        "credit_id": "66ccd1d9aca98af48bcaf1c8",
+        "order": 12
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1162791,
+        "known_for_department": "Writing",
+        "name": "أحمد عبدالفتاح",
+        "original_name": "أحمد عبدالفتاح",
+        "popularity": 0.4297,
+        "profile_path": "/5c0oAV4lTalcrfsmdR87N3CRF7M.jpg",
+        "credit_id": "52fe4931c3a36847f818df4b",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226091,
+        "known_for_department": "Production",
+        "name": "محمد السبكي",
+        "original_name": "Mohamed El Sobky",
+        "popularity": 0.4737,
+        "profile_path": "/9KG5fi6jXlb0J5CmOY1lIISqEzu.jpg",
+        "credit_id": "52fe4931c3a36847f818df19",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223938,
+        "known_for_department": "Acting",
+        "name": "تامر حسني",
+        "original_name": "Tamer Hosny",
+        "popularity": 0.5099,
+        "profile_path": "/2YGi3xoFD3EKXUKprTkRXVRHquH.jpg",
+        "credit_id": "52fe4931c3a36847f818df45",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1717829,
+        "known_for_department": "Directing",
+        "name": "أكرم فريد",
+        "original_name": "أكرم فريد",
+        "popularity": 0.4782,
+        "profile_path": "/myHZiMfYsZBYsKbMgJ46HXVbEdE.jpg",
+        "credit_id": "6123815f0f2fbd00818e6c7b",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3048222,
+        "known_for_department": "Production",
+        "name": "Amal Abu Shadi",
+        "original_name": "Amal Abu Shadi",
+        "popularity": 0.1062,
+        "profile_path": null,
+        "credit_id": "66ccd1ef5ba48b084b6eb278",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 20038,
+        "known_for_department": "Camera",
+        "name": "محسن نصر",
+        "original_name": "Mohsen Nasr",
+        "popularity": 0.2635,
+        "profile_path": "/kSxIBEKc5Q7CsVzyJjh2iB1GqG.jpg",
+        "credit_id": "66ccd23510c5e752440d5b02",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3032217,
+        "known_for_department": "Editing",
+        "name": "معتز الكاتب",
+        "original_name": "Moataz El Kateb",
+        "popularity": 0.1615,
+        "profile_path": "/aMOTgWgLotvEWCU7DqAlx6BZzUq.jpg",
+        "credit_id": "66ccd2094650cf4cfb38b225",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223938,
+        "known_for_department": "Acting",
+        "name": "تامر حسني",
+        "original_name": "Tamer Hosny",
+        "popularity": 0.5099,
+        "profile_path": "/2YGi3xoFD3EKXUKprTkRXVRHquH.jpg",
+        "credit_id": "66ccd223acca468aaf0eca98",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226113,
+        "known_for_department": "Sound",
+        "name": "نبيل علي ماهر",
+        "original_name": "نبيل علي ماهر",
+        "popularity": 0.5473,
+        "profile_path": "/dKA4ledyf9ffjfs3HH7sYGQZHcS.jpg",
+        "credit_id": "69452ff03ac49418c4b1bc78",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fVSivCN8pR7PANqPSK2NKMjnTmb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/iy34nDjkjCt8rEJEDfBFSJSXVnQ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.703,
+        "height": 910,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/sJW4XtmTAl4jmdr9ahhh3hfaQjO.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 640
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt6446848",
+    "wikidata_id": "Q12228488",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

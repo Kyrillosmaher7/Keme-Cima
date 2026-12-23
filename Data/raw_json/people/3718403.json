@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "علياء عساف"
+  ],
+  "biography": "",
+  "birthday": "1990-04-05",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3718403,
+  "imdb_id": "nm8207914",
+  "known_for_department": "Acting",
+  "name": "Alyaa Assaf",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1236,
+  "profile_path": "/wNaZhvd6nNabVjSSWxCJYvSyhQK.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm8207914",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "AlyaAssafOfficial1",
+    "instagram_id": "alyaassafofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 997,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wNaZhvd6nNabVjSSWxCJYvSyhQK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 665
+      }
+    ]
+  }
+}

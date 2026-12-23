@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد دوجلاس",
+    "أحمد محارب",
+    "أحمد محارب مصطفى",
+    "دوجلاس"
+  ],
+  "biography": "ممثل مصري , خريج ستديو مركز الابداع الفني بدار الاوبرا المصرية\n\nكانت بدايته مسرح كلية التجارة جامعة القاهرة ثم الاوبرا وبدأ مسيرته علي التليفزيون منذ مسلسل (مواطن إكس) ثم اكمل مشواره بأعمال كثيرة.. اول اعماله في السينما فيلم (الطريق الدائري) مرورا علي فيلم (شد أجزاء) وشارك في فيلم (قلب امه).",
+  "birthday": "1986-06-11",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3374557,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد محارب",
+  "place_of_birth": "Egypt",
+  "popularity": 0.39,
+  "profile_path": "/4SNfiNDc4rONw7nXip3bjiaTtqe.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "AhmedMohareb86",
+    "instagram_id": "ahmedmohareb8",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4SNfiNDc4rONw7nXip3bjiaTtqe.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

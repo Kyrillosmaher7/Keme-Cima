@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Rafeeq Mohsen",
+    "رفيق محسن",
+    "Rafik Mohsen"
+  ],
+  "biography": "ممثل مصري، ومن أشهر أعماله، فيلم معالي الوزير في عام 2002، وفيلم الباشا تلميذ في عام 2004، ومسلسل على نار هادئة في عام 2005، ومسلسل بعد الفراق في عام 2008.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1166421,
+  "imdb_id": "nm5600030",
+  "known_for_department": "Acting",
+  "name": "رفيق محسن",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4779,
+  "profile_path": "/9ZMExTYd7bpqMzPBvQxbmiyB9Z5.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm5600030",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9ZMExTYd7bpqMzPBvQxbmiyB9Z5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

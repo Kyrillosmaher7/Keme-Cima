@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Salwa Othman"
+  ],
+  "biography": "ممثلة مصرية. تخرجت ‏في كلية الآداب قسم اللغة الإنجليزية من جامعة القاهرة. بدأت مسيرتها الفنية منذ عام ١٩٨٠، وعملت في الإذاعة والسينما والمسرح ‏والتلفزيون. من أهم أفلامها (هيستيريا، أيام السادات)، بينما في مجال الدراما التلفزيونية فمن أبرز أعمالها (زمن عماد الدين، ابن الأرندلي، سجن النساء، المال والبنون).",
+  "birthday": "1959-03-20",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1164888,
+  "imdb_id": "nm4896521",
+  "known_for_department": "Acting",
+  "name": "سلوى عثمان",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6965,
+  "profile_path": "/75uA46kdbm9GdmR3a6TK2S8lFEC.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4896521",
+    "tvrage_id": null,
+    "wikidata_id": "Q12216601",
+    "facebook_id": "100012405888518",
+    "instagram_id": "salwaothman959",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/75uA46kdbm9GdmR3a6TK2S8lFEC.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 584,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xtBgCyxQ4qqeK7noeNW31ugD4FU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 390
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/burKatxzGXQ1IYRyTujTIfoZqqQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

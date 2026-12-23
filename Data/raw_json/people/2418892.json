@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Hamdi Abbas",
+    "حمدي عباس"
+  ],
+  "biography": "ممثل مصري، ومن أشهر أعماله، فيلم الجزيرة في عام 2007، ومسلسل حاميها وحراميها في عام 2013، ومسلسل هبة رجل الغراب ج1 في عام 2014، ومسلسل 30 يوم في عام 2017، ومسلسل اللعبة في عام 2020.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2418892,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "حمدي عباس",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6439,
+  "profile_path": "/sbFUoWCKGgNceQwOVt1Rgnbbe79.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "100007591812981",
+    "instagram_id": "hamdyabas2",
+    "tiktok_id": "hamdyabas689",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sbFUoWCKGgNceQwOVt1Rgnbbe79.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

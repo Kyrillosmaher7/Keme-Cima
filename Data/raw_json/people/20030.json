@@ -1,0 +1,107 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Jacques André Perrin Simonet",
+    "Жак Перрен",
+    "Jacques Simonet",
+    "Jacques André Simonet"
+  ],
+  "biography": "",
+  "birthday": "1941-07-13",
+  "deathday": "2022-04-21",
+  "gender": 2,
+  "homepage": null,
+  "id": 20030,
+  "imdb_id": "nm0674742",
+  "known_for_department": "Acting",
+  "name": "Jacques Perrin",
+  "place_of_birth": "Paris, France",
+  "popularity": 1.784,
+  "profile_path": "/lGbDfSdDgFg3QHgungWIDsV9uh7.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0794vn",
+    "freebase_id": null,
+    "imdb_id": "nm0674742",
+    "tvrage_id": 397039,
+    "wikidata_id": "Q561124",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1526,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lGbDfSdDgFg3QHgungWIDsV9uh7.jpg",
+        "vote_average": 6.312,
+        "vote_count": 8,
+        "width": 1017
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/IbMtXB1Sy6JaLsSKrJiplZqKTO.jpg",
+        "vote_average": 5.25,
+        "vote_count": 10,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1023,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5HRh3Ae5pbLB4sUgBz4Rzr9sSPJ.jpg",
+        "vote_average": 4.3,
+        "vote_count": 10,
+        "width": 682
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 830,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/z1ln3VnAVTihdmQ0WWgAAc3Hfng.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 554
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/u7bmVWtAkrrjqSkDqYApW8dq0S1.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1520
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1498,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lpYBBHtcsSunaULnkD31OcKdb5H.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 998
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 675,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/neKTTFMwTEtC0RUvvJ2vwyFaExa.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 450
+      }
+    ]
+  }
+}

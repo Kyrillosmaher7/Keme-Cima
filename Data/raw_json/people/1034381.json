@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "نيكول سابا"
+  ],
+  "biography": "مُغنّيَة وممثلة لبنانية. ظهرت لأول مرة في فيديو كليب للفنان هشام عباس كموديل، ثم بدأت مشوارها الفني الحقيقي من خلال الإنضمام إلى فرقة (فور كاتس) لمؤسسها غسان الرحباني، وأصدرت مع الفرقة ألبومين هما (تيك تيك) عام 1998 و(ليل نهار) عام 2000. دخلت مجال التمثيل في عام 2003 عندما اختارها الفنان المصري عادل إمام لتقوم ببطولة فيلم (التجربة الدنماركية) الذي كان بمثابة نقطة إنطلاقتها الحقيقية خاصةً بعد أن انفصلت عن فرقة (فور كاتس) واستكملت مشوارها الفني منفردة من خلال إصدار البوم عام 2004 بعنوان (يا شاغلني) من إنتاج شركة عالم الفن، ومنذ ذلك الوقت واصلت القيام ببطولة عدد كبير من الأفلام المصرية، منها (قصة الحي الشعبي، عمليات خاصة، السفاح، سمير أبو النيل).",
+  "birthday": "1974-06-26",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1034381,
+  "imdb_id": "nm1690558",
+  "known_for_department": "Acting",
+  "name": "نيكول سابا",
+  "place_of_birth": "Lebanon",
+  "popularity": 0.3712,
+  "profile_path": "/qpPzWzoP3X7W6iwYwXhByCBZwXU.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/03cdgcr",
+    "freebase_id": null,
+    "imdb_id": "nm1690558",
+    "tvrage_id": null,
+    "wikidata_id": "Q420727",
+    "facebook_id": "nicolesaba",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": "NicoleSabaaa",
+    "youtube_id": "c"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qpPzWzoP3X7W6iwYwXhByCBZwXU.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 666
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1185,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/b9F5pHYfpnhspIaNkm8YLVA2vtE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 790
+      }
+    ]
+  }
+}

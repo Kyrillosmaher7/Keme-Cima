@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "داليا الخولي"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3561097,
+  "imdb_id": "nm11580627",
+  "known_for_department": "Acting",
+  "name": "Dalia Al Kholi",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1032,
+  "profile_path": "/tNAs6DGv5KOFOkKR7I5jNT9FrXw.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm11580627",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "dalia.elkholy.99",
+    "instagram_id": "dalia_elkholyy",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1290,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tNAs6DGv5KOFOkKR7I5jNT9FrXw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 860
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "معتصم النهار"
+  ],
+  "biography": "",
+  "birthday": "1984-12-06",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2446219,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "Moatasem al-Nahar",
+  "place_of_birth": "Syria",
+  "popularity": 0.95,
+  "profile_path": "/deGOOk6lXHpGNjqW34lynSUx5UZ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 844,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/deGOOk6lXHpGNjqW34lynSUx5UZ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 563
+      }
+    ]
+  }
+}

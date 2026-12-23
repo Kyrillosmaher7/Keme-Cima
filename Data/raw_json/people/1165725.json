@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Gihane Kamary",
+    "Jihan Qamary"
+  ],
+  "biography": "ممثلة لبنانية، ولدت في 5 يوليو 1969، استقرت في مدينة القاهرة بعد ان عاشت لسنوات في لبنان، وشاركت في العديد من الأدوار التلفزيونية والسينمائية، ومن أبرز أفلامها (مجنون داليا، قاطع شحن، حسن طيارة)، ومن مسلسلاتها (علي مبارك، جرح عمري، ألف سلامة).",
+  "birthday": "1969-07-05",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1165725,
+  "imdb_id": "nm1847258",
+  "known_for_department": "Acting",
+  "name": "جيهان قمري",
+  "place_of_birth": "Lebanon",
+  "popularity": 0.583,
+  "profile_path": "/fT6HAO9rQ203dtHKlzOF997ROwp.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1847258",
+    "tvrage_id": null,
+    "wikidata_id": "Q12206734",
+    "facebook_id": "OfficialGihaneKamary",
+    "instagram_id": "gihanekamari",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fT6HAO9rQ203dtHKlzOF997ROwp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

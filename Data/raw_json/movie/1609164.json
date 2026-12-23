@@ -1,0 +1,113 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1609164,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "البحث عن داوود عبدالسيد",
+  "overview": "",
+  "popularity": 0.9792,
+  "poster_path": null,
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2026-01-14",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "البحث عن داوود عبدالسيد",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 553573,
+        "known_for_department": "Directing",
+        "name": "داوود عبدالسيد",
+        "original_name": "Daoud Abdel Sayed",
+        "popularity": 0.4538,
+        "profile_path": "/oN1hqDrrmZZrqdocpZxdzWjlYJP.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "69593e5dab1bc5d69acbf46a",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1508493,
+        "known_for_department": "Art",
+        "name": "أنسي أبو سيف",
+        "original_name": "Onsi Abou Seif",
+        "popularity": 0.3192,
+        "profile_path": "/1eQHqOx2MsmGWNWzDwwvC4E197w.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "69593e67fba9963c454ad237",
+        "order": 1
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2975919,
+        "known_for_department": "Directing",
+        "name": "Osama Al-Abd",
+        "original_name": "Osama Al-Abd",
+        "popularity": 0.5846,
+        "profile_path": null,
+        "credit_id": "69593e786d2b236ebdd7bbb8",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5568841,
+        "known_for_department": "Production",
+        "name": "Mohammed Abdelwahab",
+        "original_name": "Mohammed Abdelwahab",
+        "popularity": 0.0809,
+        "profile_path": "/oeboCGp0Set5aTlS2sZ2PYy8dUu.jpg",
+        "credit_id": "69593eac3f5867198a7c7b1a",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

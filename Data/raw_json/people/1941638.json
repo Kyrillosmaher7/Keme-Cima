@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "آية سماحة",
+    "اية سماحة",
+    "Ayah Samaha"
+  ],
+  "biography": "ممثلة مصرية مواليد القاهرة خريجة المعهد العالي الفنون المسرح اكتشفها الفنان محمد الشرنوبي الذي يعد نقطة انطلاقها الفنية عن طريق اسناد دور في مسلسل جراند اوتيل، ثم شاركت في فيلم هيبتا",
+  "birthday": "1992-03-31",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1941638,
+  "imdb_id": "nm8325099",
+  "known_for_department": "Acting",
+  "name": "آية سماحة",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 1.2342,
+  "profile_path": "/93WzP9m0wO0R57vMa0c92oRL5wX.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm8325099",
+    "tvrage_id": null,
+    "wikidata_id": "Q101807505",
+    "facebook_id": "ayah.samaha.1",
+    "instagram_id": "ayahsamaha",
+    "tiktok_id": "ayahsamaha.cs",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/93WzP9m0wO0R57vMa0c92oRL5wX.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2ncyzeQDwtPYZrB2E0Hmyp5GifF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

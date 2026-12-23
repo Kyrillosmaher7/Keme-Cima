@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Dalal Abdelaziz"
+  ],
+  "biography": "ممثلة مصرية، تخرجت في كلية الزراعة بجامعة الزقازيق، لتذهب بعدها إلى القاهرة. حصلت على بكالوريوس من كلية الإعلام بجامعة القاهرة و ليسانس الآداب في قسم اللغة الإنجليزية من كلية الآداب بجامعة القاهرة بالإضافة إلى دبلوم في العلوم السياسية من كلية الاقتصاد و العلوم السياسية بجامعة القاهرة.\n\nاكتشفها (نور الدمرداش) ثم عملت مع ثلاثي أضواء المسرح في مسرحية (أهلاً يا دكتور) و التي كانت بداية تعارفها بالجمهور، لتتوالى أعمالها بعد ذلك بين المسرح و السينما و التلفزيون، و من أبرزها (آسف على الإزعاج، الناس في كفر عسكر، يارب ولد).",
+  "birthday": "1960-01-17",
+  "deathday": "2021-08-07",
+  "gender": 1,
+  "homepage": null,
+  "id": 226124,
+  "imdb_id": "nm1695459",
+  "known_for_department": "Acting",
+  "name": "دلال عبدالعزيز",
+  "place_of_birth": "Zagazig, Egypt",
+  "popularity": 0.7598,
+  "profile_path": "/oIW8HsQaRbb1j81Fi4FghJryuTj.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1695459",
+    "tvrage_id": null,
+    "wikidata_id": "Q10999909",
+    "facebook_id": null,
+    "instagram_id": "didii313",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oIW8HsQaRbb1j81Fi4FghJryuTj.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 533
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1499,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eRJFuJFShLROJvaEY9anQ2ce5LV.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      }
+    ]
+  }
+}

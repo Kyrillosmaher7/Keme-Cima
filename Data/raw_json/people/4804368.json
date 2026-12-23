@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سارة نخلة"
+  ],
+  "biography": "ممثلة ومذيعة سورية. ولدت في الدمام بالسعودية وعاشت فيها 13 سنة ثم عادت الى سوريا واستكملت دراسة صيدلة هناك ثم انتقلت إلى مصر في عام 2013. رفض أهلها توجهها إلى الوسط الفني، ولكنها وجدت تشجيع من والدتها ثم بدأت العمل مذيعة ثم شاركت في مسابقة ملكة جمال سوريا ومن بعدها ملكة جمال العرب، وقد حصلت على لقب وصيفة ملكة جمال العرب 2015. من أعمالها مسلسل (كلبش) ومسلسل (حكايتي).",
+  "birthday": "1990-05-30",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4804368,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "سارة نخلة",
+  "place_of_birth": "Syria",
+  "popularity": 0.103,
+  "profile_path": "/AqPbnLuTonQxZQ82SlK4DgIMZgo.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "sarahnakh",
+    "instagram_id": "sarah.nakhleh",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AqPbnLuTonQxZQ82SlK4DgIMZgo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

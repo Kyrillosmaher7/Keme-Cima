@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "رامز أمير"
+  ],
+  "biography": "",
+  "birthday": "1988-12-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1544210,
+  "imdb_id": "nm4952563",
+  "known_for_department": "Acting",
+  "name": "Ramez Amir",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5622,
+  "profile_path": "/6DiZCvzMTX5mwdrFbEV9zCmn3PM.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4952563",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6DiZCvzMTX5mwdrFbEV9zCmn3PM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

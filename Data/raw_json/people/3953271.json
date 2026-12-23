@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عمرو عمروسي",
+    "Amr Amrusi"
+  ],
+  "biography": "",
+  "birthday": "1986-12-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3953271,
+  "imdb_id": "nm12891234",
+  "known_for_department": "Acting",
+  "name": "Amr Amroussy",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1978,
+  "profile_path": "/k7UzkVzuluDXPXg9JKw3VGASbjP.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm12891234",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "AmrAmrosyProfile",
+    "instagram_id": "heshamraptor",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/k7UzkVzuluDXPXg9JKw3VGASbjP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

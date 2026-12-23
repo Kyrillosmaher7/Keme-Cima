@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أمير عيد",
+    "امير عيد",
+    "أمير محمد عيد"
+  ],
+  "biography": "مغني وعازف جيتار وكاتب أغاني وملحن مصري، ولد في حي المعادي بمدينة القاهرة في عام 1983، وشارك في تأسيس فرقة كايروكي الغنائية التي قامت بإحياء عشرات الحفلات الغنائية في مختلف أنحاء مصر، كما أصدر مع الفرقة عدة ألبومات، منها: (وأنا مع نفسي قاعد، مطلوب زعيم، السكة شمال، ناس وناس).\n\nشارك في فيلم لما بنتولد",
+  "birthday": "1983-11-26",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2495013,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أمير عيد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8593,
+  "profile_path": "/fTPQG9NFJ1SjWFlVVGKpfSM2Nup.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "AmirEid.Cairokee",
+    "instagram_id": "amir.eid",
+    "tiktok_id": null,
+    "twitter_id": "Amir3id",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fTPQG9NFJ1SjWFlVVGKpfSM2Nup.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

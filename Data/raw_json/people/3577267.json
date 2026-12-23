@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ياسر الرفاعي"
+  ],
+  "biography": "ممثل ومغني مصري، ولد في 20 سبتمبر 1988، شارك في أعمال فنية، نذكر منها، مسلسل جيران ج1 عام 2017، ومسلسل سلك على إخواتك في دور (منصور)، وشارك في تجارب الأداء في برنامج أراب كاستينج 2.",
+  "birthday": "1988-09-20",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3577267,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "ياسر الرفاعي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1484,
+  "profile_path": "/iBEDvZGY6DZdMFhGYwxHofoeZuk.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "profile.php",
+    "instagram_id": "yasser__elrfaey",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iBEDvZGY6DZdMFhGYwxHofoeZuk.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

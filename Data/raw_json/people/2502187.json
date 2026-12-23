@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "مايان السيد"
+  ],
+  "biography": "ممثلة مصرية. ولدت 9 نوفمبر ١٩٩٧ في القاهرة درست المسرح والسينما في AUC. دخلت للمجال الفني بعام 2016. ،شاركت في أحداث مسلسل كأنه أمبارح، ومسلسل ظل الرئيس عام 2017م ، والأب الروحي ، أبو البنات ،",
+  "birthday": "1997-11-09",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2502187,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "مايان السيد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4687,
+  "profile_path": "/9C0D8kzaaQUHzHBCFONQXbY0cOR.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mayanLsayed",
+    "instagram_id": "mayanelsayed",
+    "tiktok_id": "mayanelsayed",
+    "twitter_id": "mayanelsayed",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9C0D8kzaaQUHzHBCFONQXbY0cOR.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 643,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/v5pEaBMi2HHOXJ1oBJN2IuwsI.jpg",
+        "vote_average": 0.166,
+        "vote_count": 3,
+        "width": 428
+      }
+    ]
+  }
+}

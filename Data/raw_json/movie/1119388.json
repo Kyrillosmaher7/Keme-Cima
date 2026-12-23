@@ -1,0 +1,115 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [],
+  "homepage": "",
+  "id": 1119388,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "Salam Murabbae Llstat",
+  "overview": "فتاة تنهي دراستها الجامعية، وتلتحق بالعمل في إحدى شركات التأمين الشهيرة بمصر وخلال عملها تثبت تفوقها ونجاحها، مما يعرضها للغيرة من زملائها الذين يخططون لاختطافها، ويتم اختطافها بالفعل، ومن هنا يبدأ البحث عمن وراء عملية الخطف.",
+  "popularity": 0.9135,
+  "poster_path": "/pga6rgHmpYA4DsTF6Ho9GHJJkLQ.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2003-04-29",
+  "revenue": 0,
+  "runtime": 101,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "سلام مربع للستات",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140836,
+        "known_for_department": "Acting",
+        "name": "سامي العدل",
+        "original_name": "Samy ElAdl",
+        "popularity": 0.7126,
+        "profile_path": "/3a866qPfEYhTa4ragVkg1lYnA5e.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "644c3e04e2ff3202fbd256f0",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226873,
+        "known_for_department": "Acting",
+        "name": "خالد محمود",
+        "original_name": "Khaled Mahmoud",
+        "popularity": 0.7508,
+        "profile_path": "/oOUg4tF8D5aekTOXoYppeeLjqEN.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "644c3e1b336e0102fb738e90",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3107829,
+        "known_for_department": "Acting",
+        "name": "رضا إدريس",
+        "original_name": "رضا إدريس",
+        "popularity": 0.624,
+        "profile_path": "/6un4MDejWtRmDckQhI2IddNuTgv.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "644c3e34336e01054173922c",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1568185,
+        "known_for_department": "Acting",
+        "name": "حبيبة",
+        "original_name": "Habiba",
+        "popularity": 0.3348,
+        "profile_path": "/9fDme4d3BdRd9jDaL0aKu0VtyNB.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "644c3e3f596a912cec5807f8",
+        "order": 3
+      }
+    ],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pga6rgHmpYA4DsTF6Ho9GHJJkLQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

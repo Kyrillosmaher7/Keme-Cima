@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد ظاظا"
+  ],
+  "biography": "ممثل مصري، كانت بدايته من خلال المشاركة بالعديد من اﻹعلانات التجارية، قبل أن يقتحم مجال الدراما التلفزيونية من خلال المشاركة بمسلسل (بنت أفندينا) عام 2004، لتتوالى بعدها أعماله والتي من أبرزها (لحظات أنوثة، تيمور وشفيقة، قضية نسب).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1164698,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد ظاظا",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1237,
+  "profile_path": "/i2y3YXNXw5vNzjeytIBg7xn39iv.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/i2y3YXNXw5vNzjeytIBg7xn39iv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      }
+    ]
+  }
+}

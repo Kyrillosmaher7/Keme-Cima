@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1981-03-16",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1261376,
+  "imdb_id": "nm1659232",
+  "known_for_department": "Acting",
+  "name": "Louis Tamone",
+  "place_of_birth": "Oxford, Oxfordshire, England UK",
+  "popularity": 0.115,
+  "profile_path": "/rmH327MVmn77Wn7wFbPcyVkxxDf.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0hgssqx",
+    "freebase_id": null,
+    "imdb_id": "nm1659232",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 688,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rmH327MVmn77Wn7wFbPcyVkxxDf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 459
+      }
+    ]
+  }
+}

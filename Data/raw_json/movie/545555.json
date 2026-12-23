@@ -1,0 +1,215 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 545555,
+  "imdb_id": "tt8917792",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "الحلم البعيد",
+  "overview": "تجرى أحداث الفيلم في قالب وثائقي في مدينة شرم الشيخ التي تعد من أهم الوجهات السياحية في مصر، والتي تأثرت بما وقع في البلاد من عمليات إرهابية غاشمة، حيث يتناول الفيلم عدد من الموظفين في إحدى الفنادق، والصدامات بين الثقافة الشرقية والغربية.",
+  "popularity": 1.1938,
+  "poster_path": "/7R7A8YstYAAiAFDmDkvFzEEFQR.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "DE",
+      "name": "Germany"
+    },
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2019-02-07",
+  "revenue": 0,
+  "runtime": 86,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    },
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Russian",
+      "iso_639_1": "ru",
+      "name": "Pусский"
+    },
+    {
+      "english_name": "Ukrainian",
+      "iso_639_1": "uk",
+      "name": "Український"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "الحلم البعيد",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1483470,
+        "known_for_department": "Directing",
+        "name": "Marouan Omara",
+        "original_name": "Marouan Omara",
+        "popularity": 0.2644,
+        "profile_path": null,
+        "credit_id": "640dde5ea6c104009afda0a7",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1483470,
+        "known_for_department": "Directing",
+        "name": "Marouan Omara",
+        "original_name": "Marouan Omara",
+        "popularity": 0.2644,
+        "profile_path": null,
+        "credit_id": "5b8d545d925141517b049a7d",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1483468,
+        "known_for_department": "Directing",
+        "name": "Johanna Domke",
+        "original_name": "Johanna Domke",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "5b8d546b925141518704ba51",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2120926,
+        "known_for_department": "Production",
+        "name": "Roman Roitman",
+        "original_name": "Roman Roitman",
+        "popularity": 0.2342,
+        "profile_path": null,
+        "credit_id": "5b8d547d925141519b04433d",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1483468,
+        "known_for_department": "Directing",
+        "name": "Johanna Domke",
+        "original_name": "Johanna Domke",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "5bca670d0e0a265ed5000e5c",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1599316,
+        "known_for_department": "Editing",
+        "name": "Louly Seif",
+        "original_name": "Louly Seif",
+        "popularity": 0.0809,
+        "profile_path": null,
+        "credit_id": "5f350c9b93828e00353d450b",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2465442,
+        "known_for_department": "Directing",
+        "name": "Mark Lotfy",
+        "original_name": "Mark Lotfy",
+        "popularity": 0.1471,
+        "profile_path": null,
+        "credit_id": "5f350ca633ad8f0037a36eca",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1433124,
+        "known_for_department": "Editing",
+        "name": "Gesa Jäger",
+        "original_name": "Gesa Jäger",
+        "popularity": 0.9964,
+        "profile_path": "/2uABfN90EW4aJ0EnqDFIUIDBZsP.jpg",
+        "credit_id": "5f350c9193828e00353d44e3",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1796456,
+        "known_for_department": "Camera",
+        "name": "Jakob Beurle",
+        "original_name": "Jakob Beurle",
+        "popularity": 0.1179,
+        "profile_path": null,
+        "credit_id": "5f350dd8f6fd1800352a3a2e",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 959,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7R7A8YstYAAiAFDmDkvFzEEFQR.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt8917792",
+    "wikidata_id": "Q60371602",
+    "facebook_id": "Dreamaway.Movie",
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

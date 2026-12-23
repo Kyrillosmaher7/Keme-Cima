@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "حسين أبو حجاج"
+  ],
+  "biography": "ممثل مصري، يملك في الأساس سلسلة ورش لتصليح وبيع وشراء إطارات السيارات بالمنيا، ساعده الفنان هاني رمزي بحكم معرفتهما من نفس المدينة على دخول عالم الفن ليقدم سلسلة من الأدوار الصغيرة التي يتم الاعتماد فيها على بنيانه الجسدي الضخم، ومن الأفلام التي شارك بها: (صعيدي في الجامعة الأمريكية، الناظر، غبي منه فيه، زكي شان)، كما شارك في كافة أجزاء المسلسل الكوميدي (الكبير أوي).",
+  "birthday": "1954-12-02",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1862013,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "حسين أبو حجاج",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6356,
+  "profile_path": "/hIFQT8rnovXgT5MrgkANCg1eRLL.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": "husseinabohaggag",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hIFQT8rnovXgT5MrgkANCg1eRLL.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 767,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/m8KMhiEdOQk61ieyIx8lUTAFHNZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 511
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ملك ياسر"
+  ],
+  "biography": "شاركت بالتمثيل في مسلسل لا تطفئ الشمس عام 2017، ومسرحية جريما في المعادي عام 2018، ومسرحية صباحية مباركة.",
+  "birthday": "1996-03-01",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 5198713,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "ملك ياسر",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2556,
+  "profile_path": "/94jGUSeZ3A5VLl5ueBqqwVwAyDG.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "malak.yasser.967",
+    "instagram_id": "malakyasserr",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 799,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/94jGUSeZ3A5VLl5ueBqqwVwAyDG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 533
+      }
+    ]
+  }
+}

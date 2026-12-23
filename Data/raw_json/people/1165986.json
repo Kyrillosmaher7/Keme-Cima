@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "صالح عبدالنبي",
+    "Saleh Abdel Nabi"
+  ],
+  "biography": "عارض أزياء وممثل لبناني من مواليد 10 يونيو 1980، شارك في العديد من الفيديو كليبات مع الفنانة نانسي عجرم، وكذلك شارك في مجموعة من الإعلانات التجارية، وله أعمال سينمائية ومسلسلات تلفزيونية، مثل مسلسل كله بالحب (2021) وإلا أنا (2020) والحب القديم (2011) وفيلم مربع برمودة (2021).",
+  "birthday": "1980-06-10",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1165986,
+  "imdb_id": "nm2639824",
+  "known_for_department": "Acting",
+  "name": "صالح عبدالنبي",
+  "place_of_birth": "Lebanon",
+  "popularity": 1.0389,
+  "profile_path": "/6lSXRYGXm4ENoaniiSnnXU5OlRH.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm2639824",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "saleh.abdelnaby",
+    "instagram_id": "salehabdelnabi",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6lSXRYGXm4ENoaniiSnnXU5OlRH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ap0D6RhVFzDemnHtAjPpmK1i2HO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

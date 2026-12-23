@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Hawass, Zahi",
+    "Dr Zahi Hawass",
+    "Dr. Zahi Hawass",
+    "Dr. Zahi Hawwass"
+  ],
+  "biography": "",
+  "birthday": "1947-05-28",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "http://drhawass.com/",
+  "id": 1170557,
+  "imdb_id": "nm0369931",
+  "known_for_department": "Acting",
+  "name": "زاهي حواس",
+  "place_of_birth": "Damietta, Egypt",
+  "popularity": 2.4049,
+  "profile_path": "/lDZadqSZrcfDNy79w8nvWZL7cKW.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/01lbkk",
+    "freebase_id": "/en/zahi_hawass",
+    "imdb_id": "nm0369931",
+    "tvrage_id": 330895,
+    "wikidata_id": "Q140575",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lDZadqSZrcfDNy79w8nvWZL7cKW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

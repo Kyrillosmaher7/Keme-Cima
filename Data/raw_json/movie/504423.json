@@ -1,0 +1,292 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 504423,
+  "imdb_id": "tt0234477",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "سوق المتعة",
+  "overview": "",
+  "popularity": 0.9769,
+  "poster_path": "/gouSe4YAI9XxHLu8umnFg23cWYO.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2000-02-14",
+  "revenue": 0,
+  "runtime": 125,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "سوق المتعة",
+  "video": false,
+  "vote_average": 6.8,
+  "vote_count": 5,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 238567,
+        "known_for_department": "Acting",
+        "name": "محمود عبدالعزيز",
+        "original_name": "محمود عبدالعزيز",
+        "popularity": 0.9125,
+        "profile_path": "/2tTG533lGmSsybIVOR6lYkFQ3t5.jpg",
+        "cast_id": 0,
+        "character": "",
+        "credit_id": "5a7fa793c3a36818b70145d9",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1436256,
+        "known_for_department": "Acting",
+        "name": "إلهام شاهين",
+        "original_name": "Elham Shahein",
+        "popularity": 0.576,
+        "profile_path": "/hG3IfVj7D51Qm42ML64IR8dW3h8.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "5a7fa7e30e0a262aae016278",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1285357,
+        "known_for_department": "Acting",
+        "name": "فاروق الفيشاوي",
+        "original_name": "فاروق الفيشاوي",
+        "popularity": 0.6201,
+        "profile_path": "/kSatrCW9N69Px33OTRzTwc90XmQ.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "5a7fa7f49251414101014d9f",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1079522,
+        "known_for_department": "Acting",
+        "name": "حمدي أحمد",
+        "original_name": "Hamdy Ahmed",
+        "popularity": 0.5701,
+        "profile_path": "/1TGdCegYfRRmy7axH09WH3igIzj.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "641246b7b4224200826f57f8",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 936413,
+        "known_for_department": "Acting",
+        "name": "أحمد فؤاد سليم",
+        "original_name": "Ahmed Fouad Selim",
+        "popularity": 0.3566,
+        "profile_path": "/q1NbI2PzKHoF1AxCHgMju9we4qP.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "641246bcede1b028a2b865ff",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226098,
+        "known_for_department": "Acting",
+        "name": "سعيد طرابيك",
+        "original_name": "سعيد طرابيك",
+        "popularity": 0.6153,
+        "profile_path": "/4oFrjTGPqio4pOxmEDD1RBYLfwV.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "641246ca323eba00844b5a7f",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1810097,
+        "known_for_department": "Acting",
+        "name": "سامي سرحان",
+        "original_name": "Sami Sarhan",
+        "popularity": 0.61,
+        "profile_path": "/17P2Lq2YEmyQzw8fZfRhN0QwIfZ.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "641246d0ede1b028635d479b",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2975858,
+        "known_for_department": "Acting",
+        "name": "دعاء حجازي",
+        "original_name": "Doaa Hegazy",
+        "popularity": 0.482,
+        "profile_path": "/iRgXhY2XubqEmLbrT5HcKKcYrk.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "641246e5323eba00ef63933f",
+        "order": 7
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1259267,
+        "known_for_department": "Directing",
+        "name": "سمير سيف",
+        "original_name": "Samir Seif",
+        "popularity": 0.3293,
+        "profile_path": "/mWUInEToV8wzGE17lA85BiRbmkW.jpg",
+        "credit_id": "64124726323eba00844b5a92",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3048222,
+        "known_for_department": "Production",
+        "name": "Amal Abu Shadi",
+        "original_name": "Amal Abu Shadi",
+        "popularity": 0.1062,
+        "profile_path": null,
+        "credit_id": "6412473c26677800ec696a5e",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226113,
+        "known_for_department": "Sound",
+        "name": "نبيل علي ماهر",
+        "original_name": "نبيل علي ماهر",
+        "popularity": 0.5473,
+        "profile_path": "/dKA4ledyf9ffjfs3HH7sYGQZHcS.jpg",
+        "credit_id": "6412474e26677800d7066ff9",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 997279,
+        "known_for_department": "Writing",
+        "name": "وحيد حامد",
+        "original_name": "وحيد حامد",
+        "popularity": 0.9028,
+        "profile_path": "/2HwqAZJHI2avt06R6hWixhlEJ66.jpg",
+        "credit_id": "5a7fa86192514140fb014e39",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3580149,
+        "known_for_department": "Production",
+        "name": "Mahmoud Baraka",
+        "original_name": "Mahmoud Baraka",
+        "popularity": 0.1293,
+        "profile_path": null,
+        "credit_id": "6797cf379ca029099c2b1d4f",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3422013,
+        "known_for_department": "Editing",
+        "name": "سلوى بكير",
+        "original_name": "Salwa Bakir",
+        "popularity": 0.113,
+        "profile_path": "/wUyK7TZ9U6B2OHeE9EfS5Dys69s.jpg",
+        "credit_id": "6797cf5c0e1e0486d62b4e88",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1302817,
+        "known_for_department": "Crew",
+        "name": "رمسيس مرزوق",
+        "original_name": "Ramses Marzouk",
+        "popularity": 0.2643,
+        "profile_path": "/avTtHX5V3VJDYauikfn84c6HSoz.jpg",
+        "credit_id": "6797cf73702f492f478f5bc0",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1210055,
+        "known_for_department": "Directing",
+        "name": "مروان حامد",
+        "original_name": "مروان حامد",
+        "popularity": 0.7813,
+        "profile_path": "/43tAN4l0AbIFdI61PfepzxZQlsX.jpg",
+        "credit_id": "6a1a0b1d4e0af5a13181e7d3",
+        "department": "Directing",
+        "job": "Assistant Director Trainee"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.684,
+        "height": 936,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gouSe4YAI9XxHLu8umnFg23cWYO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0234477",
+    "wikidata_id": "Q12217381",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

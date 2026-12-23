@@ -1,0 +1,506 @@
+{
+  "adult": false,
+  "backdrop_path": "/p6WIrfi13NLfKgkF04ROvQULY8p.jpg",
+  "created_by": [],
+  "episode_run_time": [],
+  "first_air_date": "2010-08-10",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "",
+  "id": 115146,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2010-09-08",
+  "last_episode_to_air": {
+    "id": 2581649,
+    "name": "الحلقة 30",
+    "overview": "يفاجئ حمدي - نبيلة خلال برنامج تلفزيوني على الهواء بحضوره ورغبته في العودة لها، وينتهي انفصالهما لتعود الشقة كما كانت في السابق.",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2010-09-08",
+    "episode_number": 30,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 1,
+    "show_id": 115146,
+    "still_path": null
+  },
+  "name": "نص أنا.. نص هو",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 4724,
+      "logo_path": "/exEln1L201NfXmFNzOHXtyHnjkC.png",
+      "name": "Nile Comedy",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 30,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "نص أنا.. نص هو",
+  "overview": "يقرر زوجين الانفصال بعد أن أتما رسالتهما تجاه أولادهما بتزويج آخر أبنائهم، حيث قسما الشقة الي نصفين ببناء حائط يفصلهما، لأنهما لا يمتلكان المال لشراء كل منهما مسكنًا خاصًا، وتتوالي الأحداث ونرى حياة كل طرف قد تحولت إلى فاصل كبير من كوميديا الموقف التي تعبر بوضوح عن حال مجتمعاتنا الآن.",
+  "popularity": 3.2185,
+  "poster_path": "/tjkfYofbCM5KOqK4PlczsqbPQhJ.jpg",
+  "production_companies": [
+    {
+      "id": 125315,
+      "logo_path": "/s58vMs8aAU7pYCIK2uLlsy22ctC.png",
+      "name": "EMPC",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2010-08-10",
+      "episode_count": 30,
+      "id": 173327,
+      "name": "الموسم 1",
+      "overview": "بعد تزويج آخر أبنائهم أمجد، تصدم الأم نبيلة زوجها حمدي برغبتها في تقسيم الشقة بينهما تمهيدًا للانفصال، ويبدأ الثنائي في الاتفاق على شكل علاقتهما في المستقبل.",
+      "poster_path": null,
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Miniseries",
+  "vote_average": 9.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 127764,
+        "known_for_department": "Acting",
+        "name": "عبلة كامل",
+        "original_name": "Abla Kamel",
+        "popularity": 0.6358,
+        "profile_path": "/wVFfL9ZEQx4LZ4AfVvx2K8ab80b.jpg",
+        "character": "نبيلة",
+        "credit_id": "667e17fdbe5246a467c3369d",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1324542,
+        "known_for_department": "Acting",
+        "name": "محمد وفيق",
+        "original_name": "محمد وفيق",
+        "popularity": 0.5611,
+        "profile_path": "/tb8cGc6aBxM2jZQ9E3vDjtGIKdw.jpg",
+        "character": "حمدي الشناوي",
+        "credit_id": "667e180c305fda9936c22588",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226123,
+        "known_for_department": "Acting",
+        "name": "عبير صبري",
+        "original_name": "Abeer Sabry",
+        "popularity": 0.4813,
+        "profile_path": "/sEX1mAUVltS8Lt0Wv0IbaxisYt.jpg",
+        "character": "",
+        "credit_id": "667e181514f0f3a7d8c6d841",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223936,
+        "known_for_department": "Acting",
+        "name": "أسامة عباس",
+        "original_name": "Osama Abbas",
+        "popularity": 0.7016,
+        "profile_path": "/ow1gKSNAsMefRVJqVcG2kNdpBVT.jpg",
+        "character": "فهيم فهيم",
+        "credit_id": "667e1820219da21c72cca395",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2170525,
+        "known_for_department": "Acting",
+        "name": "تهاني راشد",
+        "original_name": "Tahani Rashed",
+        "popularity": 0.7582,
+        "profile_path": "/ta2TRdWBF1vVv6V6aOpbJRFgT6S.jpg",
+        "character": "رجاء",
+        "credit_id": "667e182b20ccc0d4bac6db24",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1165442,
+        "known_for_department": "Acting",
+        "name": "ملك قورة",
+        "original_name": "Malak Koura",
+        "popularity": 0.5333,
+        "profile_path": "/91gJosTupC3rk3A72MJ2vLrAZsy.jpg",
+        "character": "",
+        "credit_id": "667e183fa521e07ce3cca7de",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 145436,
+        "known_for_department": "Acting",
+        "name": "عايدة رياض",
+        "original_name": "Aaidah Riyadh",
+        "popularity": 1.1101,
+        "profile_path": "/68kUd6yuCLUaIGy1PbBwYsPYPji.jpg",
+        "character": "ضيف شرف",
+        "credit_id": "667e18967b934bfaf1c6d893",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2081853,
+        "known_for_department": "Acting",
+        "name": "نادية عزت",
+        "original_name": "Nadia Ezzat",
+        "popularity": 0.4026,
+        "profile_path": "/zgd4Cd3PuHrm0DaQiVnDeVWZYIZ.jpg",
+        "character": "",
+        "credit_id": "667e189d8cad18076ce570e3",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1885396,
+        "known_for_department": "Acting",
+        "name": "أيمن إسماعيل",
+        "original_name": "أيمن إسماعيل",
+        "popularity": 0.525,
+        "profile_path": "/kgi7y7oCNvybGDJZEZDGa6IdEhZ.jpg",
+        "character": "ماضي",
+        "credit_id": "667e18abf83185d4d0e5746f",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2418892,
+        "known_for_department": "Acting",
+        "name": "حمدي عباس",
+        "original_name": "Hamdi Abbas",
+        "popularity": 0.6439,
+        "profile_path": "/sbFUoWCKGgNceQwOVt1Rgnbbe79.jpg",
+        "character": "",
+        "credit_id": "667e18b35a603e4940c6d8ec",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 224914,
+        "known_for_department": "Acting",
+        "name": "يوسف داود",
+        "original_name": "يوسف داود",
+        "popularity": 1.1688,
+        "profile_path": "/uTz8sNPGcTMzwNaPdkTcsiDsQPo.jpg",
+        "character": "إبراهيم - ضيف شرف",
+        "credit_id": "667e18befaa9b7b80bb3cc43",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1188003,
+        "known_for_department": "Acting",
+        "name": "عزة بهاء",
+        "original_name": "Azza Bahaa",
+        "popularity": 0.9839,
+        "profile_path": "/4nRYlOJqI9j7yX3fQQpTv74u1bv.jpg",
+        "character": "ضيف شرف",
+        "credit_id": "667e18ca7ffd61e91245f162",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4432053,
+        "known_for_department": "Acting",
+        "name": "منة بدر",
+        "original_name": "Menna Badr",
+        "popularity": 0.1315,
+        "profile_path": null,
+        "character": "",
+        "credit_id": "667e23d2f83185d4d0e57651",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2185366,
+        "known_for_department": "Acting",
+        "name": "محمد أبو الحسن",
+        "original_name": "Mohammad Abu Al Hasan",
+        "popularity": 0.8428,
+        "profile_path": "/2ZspVwUnCyK1aAFpX9ZTZZs4PsW.jpg",
+        "character": "ضيف شرف",
+        "credit_id": "667e23eeb868015c8e45f94e",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164340,
+        "known_for_department": "Acting",
+        "name": "سلوى محمد علي",
+        "original_name": "سلوى محمد علي",
+        "popularity": 0.8988,
+        "profile_path": "/mIgBQ3gZeP4EX83zlN8f8ISs6Co.jpg",
+        "character": "ضيف شرف",
+        "credit_id": "667e23fa23ab803b6ac222b9",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164697,
+        "known_for_department": "Acting",
+        "name": "ليلى جمال",
+        "original_name": "Laila Gamal",
+        "popularity": 0.3798,
+        "profile_path": "/fr4zGBoRfIYwZjOstzfE6qnvTjn.jpg",
+        "character": "ضيف شرف",
+        "credit_id": "667e240741a96e5e32b3cc2b",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3572043,
+        "known_for_department": "Acting",
+        "name": "كريم الحسيني",
+        "original_name": "Karim Al Husainy",
+        "popularity": 0.9059,
+        "profile_path": "/kgpzqUa9r4PFzqJqfoSsDcs4qLq.jpg",
+        "character": "اسامه",
+        "credit_id": "667e242c0b386e46be2a655c",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2692931,
+        "known_for_department": "Acting",
+        "name": "مجدي شكري",
+        "original_name": "Magdy Shukry",
+        "popularity": 0.9641,
+        "profile_path": "/bICO0O887JFzNPRKhF8eCf8tOS8.jpg",
+        "character": "",
+        "credit_id": "667e245223ab803b6ac222c7",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1166422,
+        "known_for_department": "Acting",
+        "name": "عفاف مصطفى",
+        "original_name": "Afaf Mostafa",
+        "popularity": 0.4745,
+        "profile_path": "/zJjikDyv3yGqsRbqGAaquCpwz3p.jpg",
+        "character": "",
+        "credit_id": "667e245af83185d4d0e57662",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4661782,
+        "known_for_department": "Acting",
+        "name": "محمد عبدالحليم",
+        "original_name": "Mohammad Abdel Haleem",
+        "popularity": 0.1381,
+        "profile_path": "/fAYQi6plvTiKlO3i9ja7jJ5JZt6.jpg",
+        "character": "",
+        "credit_id": "667e246c780807f0da45ee2d",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2975890,
+        "known_for_department": "Acting",
+        "name": "منحة زيتون",
+        "original_name": "Menha Zaytoon",
+        "popularity": 0.3679,
+        "profile_path": "/cy4uvHWHNZBrH5JIfs1WwdCVdtq.jpg",
+        "character": "",
+        "credit_id": "667e2475fabfe6dbcec33ad8",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2495471,
+        "known_for_department": "Acting",
+        "name": "عبير الطوخي",
+        "original_name": "Abeer ElTokhy",
+        "popularity": 0.1588,
+        "profile_path": "/y1dgqoGlDWdrSCPPYwy5F25fNk5.jpg",
+        "character": "",
+        "credit_id": "667e247e23ab803b6ac222cd",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1458471,
+        "known_for_department": "Acting",
+        "name": "غادة فلفل",
+        "original_name": "Ghada Felfel",
+        "popularity": 0.2575,
+        "profile_path": "/reK34swHhGqi85zVtFhFTaUzr3P.jpg",
+        "character": "",
+        "credit_id": "667e249b780807f0da45ee39",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3693681,
+        "known_for_department": "Acting",
+        "name": "طارق كامل",
+        "original_name": "Tarek Kamel",
+        "popularity": 0.1534,
+        "profile_path": "/pasqProkpek0Q9zCJnvm6p7Qbbg.jpg",
+        "character": "",
+        "credit_id": "667e24a3031cec51a8c4c43a",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1162870,
+        "known_for_department": "Acting",
+        "name": "معتزة عبدالصبور",
+        "original_name": "Moatazza Abdel Sabour",
+        "popularity": 0.2132,
+        "profile_path": "/xzUVx3SiHm7pihaTtLVVYqZe9WQ.jpg",
+        "character": "",
+        "credit_id": "667e24b0db6675c32b8d6adb",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2994094,
+        "known_for_department": "Acting",
+        "name": "بدرية طلبة",
+        "original_name": "بدرية طلبة",
+        "popularity": 0.5591,
+        "profile_path": "/xfdH8f5G9dnEeoYVEj60A6223BU.jpg",
+        "character": "",
+        "credit_id": "66801095bd2af57d2dfef342",
+        "order": 25
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4798642,
+        "known_for_department": "Writing",
+        "name": "فاطمة المعدول",
+        "original_name": "فاطمة المعدول",
+        "popularity": 0.0958,
+        "profile_path": "/hmZuhm2ySMGOOtkKvjGlcIS5f8S.jpg",
+        "credit_id": "667e161655e386b2b58d669f",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4632939,
+        "known_for_department": "Directing",
+        "name": "رائد لبيب",
+        "original_name": "Raed Labib",
+        "popularity": 0.1626,
+        "profile_path": "/lbeMAzfbOOi3GJSMx3U7T5vSqHQ.jpg",
+        "credit_id": "667e153ba521e07ce3cca725",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/p6WIrfi13NLfKgkF04ROvQULY8p.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/tjkfYofbCM5KOqK4PlczsqbPQhJ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 600
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

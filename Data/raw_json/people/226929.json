@@ -1,0 +1,58 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد السعدني",
+    "Ahmed Salah Al-Saadany",
+    "Ahmed El-Saadany ",
+    "أحمد صلاح الدين عثمان إبراهيم السعدني",
+    "أحمد صلاح السعدني"
+  ],
+  "biography": "ممثل مصري، ولد في عام 1979. مثل للمرة الأولى في مسلسل (رجل في زمن العولمة) مع والده صلاح السعدني، ثم مثل على مدار السنوات التالية في السينما والتليفزيون، ومن أفلامه (مرجان أحمد مرجان، عمارة يعقوبيان، وش إجرام، مقلب حرامية)، ومن المسلسلات التي قدمها (من أطلق الرصاص على هند علام، زهرة وأزواجها الخمسة، فرقة ناجي عطا الله).",
+  "birthday": "1979-07-16",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 226929,
+  "imdb_id": "nm3430559",
+  "known_for_department": "Acting",
+  "name": "أحمد السعدني",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6245,
+  "profile_path": "/bWNJ21irKIjy4aT0GB3EEAZAri8.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3430559",
+    "tvrage_id": null,
+    "wikidata_id": "Q12178585",
+    "facebook_id": "ahmed.elsaadany.71",
+    "instagram_id": "ahmedlsaadany",
+    "tiktok_id": null,
+    "twitter_id": "ahmedlsaadany",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 751,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bWNJ21irKIjy4aT0GB3EEAZAri8.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 501
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/meP2KW3LOp6PMh9coIa1PMDkqxU.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 500
+      }
+    ]
+  }
+}

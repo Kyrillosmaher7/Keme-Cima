@@ -1,0 +1,72 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1977-08-16",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 223938,
+  "imdb_id": "nm2347863",
+  "known_for_department": "Acting",
+  "name": "تامر حسني",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.5099,
+  "profile_path": "/2YGi3xoFD3EKXUKprTkRXVRHquH.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0brfrl",
+    "freebase_id": null,
+    "imdb_id": "nm2347863",
+    "tvrage_id": null,
+    "wikidata_id": "Q1391164",
+    "facebook_id": "TamerHosny",
+    "instagram_id": "tamerhosny",
+    "tiktok_id": "tamerhosny",
+    "twitter_id": "TamerHosny",
+    "youtube_id": "tamerhosny"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.668,
+        "height": 677,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2YGi3xoFD3EKXUKprTkRXVRHquH.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 452
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 544,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/smPF0hxrKk0YKKlaXrJkATQPgb.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 367
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/31CCvoNLwcJMtfYVF1jZ4Goxfn.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 480
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 687,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lDaQckKD4ZW8syricZGwIJjNfzy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 458
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد عز"
+  ],
+  "biography": "ممثل مصري. من مواليد 7 سبتمبر 1978، شارك في بداياته في الجزء الخامس من مسلسلات (راجل وست ستات، قلوب، ليلة)، حتى استطاع أن يلفت الأنظار إلى موهبته بدور المميّز في مسرحية (بعد الليل) من إخراج خالد جلال، فتم اختياره للمشاركة في مسلسل (الأب الروحي).",
+  "birthday": "1978-09-07",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2495064,
+  "imdb_id": "nm10004290",
+  "known_for_department": "Acting",
+  "name": "محمد عز",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4012,
+  "profile_path": "/1KyoyP5anz3nFG9temOiypg2dB2.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm10004290",
+    "tvrage_id": null,
+    "wikidata_id": "Q115618471",
+    "facebook_id": null,
+    "instagram_id": "mohamed.ezz.official",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1KyoyP5anz3nFG9temOiypg2dB2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

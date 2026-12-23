@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد يحيى"
+  ],
+  "biography": "",
+  "birthday": "1980-01-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1259265,
+  "imdb_id": "nm9537479",
+  "known_for_department": "Acting",
+  "name": "Ahmed Yehia",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.4734,
+  "profile_path": "/lhhqvHBQu110H6IfLmOyNr25FVn.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0sgcphq",
+    "freebase_id": null,
+    "imdb_id": "nm9537479",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": "ahmed_yehia_official",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lhhqvHBQu110H6IfLmOyNr25FVn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

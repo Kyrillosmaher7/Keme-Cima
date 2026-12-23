@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 118262,
+  "imdb_id": "nm0580725",
+  "known_for_department": "Acting",
+  "name": "Jalal Merhi",
+  "place_of_birth": "Brazil",
+  "popularity": 0.8457,
+  "profile_path": "/4OTfDaflA5SIMhXS5ikDWu7yI5i.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0580725",
+    "tvrage_id": null,
+    "wikidata_id": "Q6125891",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 512,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4OTfDaflA5SIMhXS5ikDWu7yI5i.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 341
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gYepjOV4HTImvM17y7uk5xKODOr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

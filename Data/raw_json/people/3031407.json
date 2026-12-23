@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ロザリン・エルベイ"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3031407,
+  "imdb_id": "nm5527153",
+  "known_for_department": "Acting",
+  "name": "Rosaline Elbay",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.9217,
+  "profile_path": "/pnWeiy0SG2IEkehiYXJHz9OYMge.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm5527153",
+    "tvrage_id": null,
+    "wikidata_id": "Q64515790",
+    "facebook_id": "",
+    "instagram_id": "rosaline.elbay",
+    "tiktok_id": null,
+    "twitter_id": "RosalineElbay",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pnWeiy0SG2IEkehiYXJHz9OYMge.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1596,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pvix3l7WBh4L1In2iCpZOkJ62TE.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1064
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4dq7VZviTcFgboGDvXgGrkqDBBe.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1000
+      }
+    ]
+  }
+}

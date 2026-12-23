@@ -1,0 +1,105 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [],
+  "homepage": "",
+  "id": 1243122,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "علي قنديل : اقطع معايا",
+  "overview": "",
+  "popularity": 1.0687,
+  "poster_path": "/9ZobjQaGGp1r4D5YVQYR3lQxiny.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2024-02-09",
+  "revenue": 0,
+  "runtime": 75,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "علي قنديل : اقطع معايا",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2891053,
+        "known_for_department": "Acting",
+        "name": "Aly Kandil",
+        "original_name": "Aly Kandil",
+        "popularity": 0.6332,
+        "profile_path": "/bjVmlervqkTuw2eJpdpHhc7gDAd.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "65c72ec6680be80162a3797d",
+        "order": 0
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2891053,
+        "known_for_department": "Acting",
+        "name": "Aly Kandil",
+        "original_name": "Aly Kandil",
+        "popularity": 0.6332,
+        "profile_path": "/bjVmlervqkTuw2eJpdpHhc7gDAd.jpg",
+        "credit_id": "65c72ee054a0980184017dbe",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2891053,
+        "known_for_department": "Acting",
+        "name": "Aly Kandil",
+        "original_name": "Aly Kandil",
+        "popularity": 0.6332,
+        "profile_path": "/bjVmlervqkTuw2eJpdpHhc7gDAd.jpg",
+        "credit_id": "65c72ee9e4b576017d1480fa",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1618,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9ZobjQaGGp1r4D5YVQYR3lQxiny.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

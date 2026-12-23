@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Mohamed Nasser",
+    "محمد ناصر"
+  ],
+  "biography": "فنان مسرحي مواليد بور سعيد الطالب بالمعهد العالي للفنون المسرحية (قسم التمثيل والإخراج). شارك في مسلسلي: طاقة نور، وواحة الغروب",
+  "birthday": "1992-09-02",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4697823,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد ناصر",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3442,
+  "profile_path": "/Acrm6ueQo8uKaCKEHWNmefCfgFl.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": "mohamednasser.official",
+    "tiktok_id": null,
+    "twitter_id": "Hamoo_Nasser",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/Acrm6ueQo8uKaCKEHWNmefCfgFl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

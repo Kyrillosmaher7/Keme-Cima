@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1977-05-29",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "http://www.marwanhamed.com/",
+  "id": 1210055,
+  "imdb_id": "nm1441566",
+  "known_for_department": "Directing",
+  "name": "مروان حامد",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.7813,
+  "profile_path": "/43tAN4l0AbIFdI61PfepzxZQlsX.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1441566",
+    "tvrage_id": null,
+    "wikidata_id": "Q3296104",
+    "facebook_id": "Marwan.Hamed.Official",
+    "instagram_id": "marwanwhamed",
+    "tiktok_id": null,
+    "twitter_id": "marwanhamed",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 730,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/43tAN4l0AbIFdI61PfepzxZQlsX.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 487
+      }
+    ]
+  }
+}

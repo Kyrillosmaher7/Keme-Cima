@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "ممثل كويتي، ولد في مدينة الكويت في عام 1958، والتحق بالمعهد العالي للفنون المسرحية، وخلال هذه الفترة شارك بالعديد من العروض المسرحية بين فرق مسرح السور وفرقة المسرح الكويتي وفرقة المسرح العربي. تعرف خلال فترة الدراسة على الفنان عبدالحسين عبدالرضا وشارك معه في مسلسل (العتاوية)، ثم شارك بعدها في عدد كبير من المسلسلات والبرامج الكوميدية.",
+  "birthday": "1958-11-05",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1166674,
+  "imdb_id": "nm2686091",
+  "known_for_department": "Acting",
+  "name": "داوود حسين",
+  "place_of_birth": "Kuwait",
+  "popularity": 0.7207,
+  "profile_path": "/jLc6hh4yIJNYJBE9ChWyieASN7a.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm2686091",
+    "tvrage_id": null,
+    "wikidata_id": "Q12211423",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jLc6hh4yIJNYJBE9ChWyieASN7a.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nWKPP6UZEgeWPBpHCiznSYNPSbQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

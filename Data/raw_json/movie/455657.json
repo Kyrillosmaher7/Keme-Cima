@@ -1,0 +1,468 @@
+{
+  "adult": false,
+  "backdrop_path": "/nx7SzAKZWidlzggOKYTEH1U9Bon.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "",
+  "id": 455657,
+  "imdb_id": "tt0422265",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "فول الصين العظيم",
+  "overview": "ويدور الفيلم حول شاب مصري \"محي زلطة جابر الشرقاوي\" من أسرة عتيدة في الاجرام لا يستطيع أن يساير اعمامه وجده في هذه الأعمال نظراً لقلة حيلته وقصر افقه وخوفه على حياته من أبو موتة يذهب للاختباء عند امه العالمة سهير الباروني في الإسكندرية التي كان قد تسبب هو في حادث أدى إلى ضعف بصرها وهي تغنى أغنية:دخل الحرامى وأنا نايمة، وعندما يضيق به زوج امه فاروق سعيد طرابيك يبعث به إلى الصين ليمثل مصر في مسابقة للطبخ ويتعرف بالمطار على المتشائم ممتاز الدمنهورى تاجر فوانيس رمضان محمد شومان وتستقبله هناك فتاة صينية من لجنة المسابقة تدعى (لي) تتكلم العربية وتقوم بمساعدته حتى عندما يقع في براثن عصابة صينية (يونج) تريد استغلاله في اغتيال أحد الشخصيات الهامة (رئيس لجنة المسابقة)، ولأنه كان واثق من الفوز، يفوز فعلا في المسابقة متفوقا على كل من في المسابقة ومنهمم صديقه اللبنانى (رامى الصفدى) بطبق فول مصري معلب، وهكذا تدور أحداث الفيلم في مفارقات كوميدية.",
+  "popularity": 1.171,
+  "poster_path": "/wU5klVmEAvI55QvH85Qbyz6qhLi.jpg",
+  "production_companies": [
+    {
+      "id": 149764,
+      "logo_path": "/A7xJa9KFykyusQKn3jyQ0yJ4Vws.png",
+      "name": "Oscar Pictures",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2004-08-08",
+  "revenue": 0,
+  "runtime": 105,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    },
+    {
+      "english_name": "Mandarin",
+      "iso_639_1": "zh",
+      "name": "普通话"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "فول الصين العظيم",
+  "video": false,
+  "vote_average": 6.5,
+  "vote_count": 48,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 230737,
+        "known_for_department": "Acting",
+        "name": "محمد هنيدي",
+        "original_name": "محمد هنيدي",
+        "popularity": 1.2434,
+        "profile_path": "/duDDRRuYjC3qvabxA4w1e1y7g6R.jpg",
+        "cast_id": 1,
+        "character": "محيي الشرقاوي",
+        "credit_id": "5d5e073818864b0013fb7e23",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1284812,
+        "known_for_department": "Acting",
+        "name": "Kamala Kumpu Na Ayuthaya",
+        "original_name": "Kamala Kumpu Na Ayuthaya",
+        "popularity": 0.8732,
+        "profile_path": "/lWTBQ9t0h0AWR1WFm2ChU8AHQFX.jpg",
+        "cast_id": 16,
+        "character": "لي - مُترجمة محيي",
+        "credit_id": "643734c36dc6c00100882567",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1267967,
+        "known_for_department": "Acting",
+        "name": "โกวิท วัฒนกุล",
+        "original_name": "โกวิท วัฒนกุล",
+        "popularity": 0.4158,
+        "profile_path": "/fXGb1ZlKVf2RM9U8qd4STuVYK8u.jpg",
+        "cast_id": 17,
+        "character": "أبو لي",
+        "credit_id": "64374f0fc267960077b6a610",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 129484,
+        "known_for_department": "Acting",
+        "name": "Mohamed Shoman",
+        "original_name": "Mohamed Shoman",
+        "popularity": 0.4117,
+        "profile_path": "/uDpqKXRREmCQ0zFW6jj4IMWtYjl.jpg",
+        "cast_id": 2,
+        "character": "ممتاز الدمنهوري",
+        "credit_id": "5d5e075769d2800016ff9e99",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1810097,
+        "known_for_department": "Acting",
+        "name": "سامي سرحان",
+        "original_name": "Sami Sarhan",
+        "popularity": 0.61,
+        "profile_path": "/17P2Lq2YEmyQzw8fZfRhN0QwIfZ.jpg",
+        "cast_id": 19,
+        "character": "جابر الشرقاوي",
+        "credit_id": "643762ca37b3a900d4fd789f",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226933,
+        "known_for_department": "Acting",
+        "name": "سليمان عيد",
+        "original_name": "سليمان عيد",
+        "popularity": 0.7813,
+        "profile_path": "/qz4Ok4BEYspiqoek6Jybu9dMO24.jpg",
+        "cast_id": 6,
+        "character": "عبده - عم محيي",
+        "credit_id": "5d5e07b34a52f80013d9a5d9",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1162871,
+        "known_for_department": "Acting",
+        "name": "حجاج عبدالعظيم",
+        "original_name": "حجاج عبدالعظيم",
+        "popularity": 0.7272,
+        "profile_path": "/7jCaw613wGCWGvTSJp0YDeSwVmI.jpg",
+        "cast_id": 7,
+        "character": "زينهم - عم محيي",
+        "credit_id": "5d5e07de69d2800016ff9f35",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226098,
+        "known_for_department": "Acting",
+        "name": "سعيد طرابيك",
+        "original_name": "سعيد طرابيك",
+        "popularity": 0.6153,
+        "profile_path": "/4oFrjTGPqio4pOxmEDD1RBYLfwV.jpg",
+        "cast_id": 3,
+        "character": "فاروق الطباخ - زوج أم محيى",
+        "credit_id": "5d5e076d4a52f852b7d954fa",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3535385,
+        "known_for_department": "Acting",
+        "name": "حمدي هيكل",
+        "original_name": "حمدي هيكل",
+        "popularity": 0.7048,
+        "profile_path": "/ueZ0le6iIIKhsAAzh0OEWpK1CGp.jpg",
+        "cast_id": 20,
+        "character": "أبو موتة",
+        "credit_id": "644064f9d7cd060564da8a22",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1482587,
+        "known_for_department": "Production",
+        "name": "Rami Yasin",
+        "original_name": "Rami Yasin",
+        "popularity": 0.3046,
+        "profile_path": "/hVaNY3tHSxGTWcxdaYuTW9tMEl7.jpg",
+        "cast_id": 18,
+        "character": "رامي - الطباخ اللبناني",
+        "credit_id": "64375c1e37b3a900d4fd7452",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1162532,
+        "known_for_department": "Acting",
+        "name": "ضياء الميرغني",
+        "original_name": "ضياء الميرغنى",
+        "popularity": 0.6163,
+        "profile_path": "/5Ddo3UpnTLhDuDU4KMzhchc6zbk.jpg",
+        "cast_id": 14,
+        "character": "دوكش الحرامي",
+        "credit_id": "636df09ef14dad007b2644ea",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5433337,
+        "known_for_department": "Acting",
+        "name": "هشام دويك",
+        "original_name": "Hesham Dowaik",
+        "popularity": 0.1784,
+        "profile_path": "/42r095l5NBUS1kzOY8rNX7aeAJF.jpg",
+        "cast_id": 22,
+        "character": "",
+        "credit_id": "693084fcfb815259e538c9a4",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1974728,
+        "known_for_department": "Acting",
+        "name": "سهير الباروني",
+        "original_name": "Sohair El Barooni",
+        "popularity": 0.4547,
+        "profile_path": "/v6lYYCO8ZowzxoQTOs2r2ubzEpL.jpg",
+        "cast_id": 23,
+        "character": "",
+        "credit_id": "6930850a7bde06128a90bb6c",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1885463,
+        "known_for_department": "Acting",
+        "name": "هشام منصور",
+        "original_name": "Hesham Mansour",
+        "popularity": 0.1769,
+        "profile_path": "/k0pdqkbGQyxP5Zj0BaXTGOD94mZ.jpg",
+        "cast_id": 24,
+        "character": "",
+        "credit_id": "6930852363f130bacc79a249",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165435,
+        "known_for_department": "Acting",
+        "name": "أشرف فاروق",
+        "original_name": "Ashraf Farouq",
+        "popularity": 0.3423,
+        "profile_path": "/r7z7LK9BVlv7sNPVoMJlx2KoINK.jpg",
+        "cast_id": 25,
+        "character": "",
+        "credit_id": "6930853d579019d92c07fb58",
+        "order": 14
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 127768,
+        "known_for_department": "Writing",
+        "name": "أحمد عبدالله",
+        "original_name": "Ahmed Abdallah",
+        "popularity": 0.3076,
+        "profile_path": "/3kwENbQPenJmFqE0LkXSO9GpnJN.jpg",
+        "credit_id": "631820d38d77c40080b750bb",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1716277,
+        "known_for_department": "Camera",
+        "name": "سامح سليم",
+        "original_name": "سامح سليم",
+        "popularity": 0.3127,
+        "profile_path": null,
+        "credit_id": "6318210b91745b007b8da219",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2049315,
+        "known_for_department": "Directing",
+        "name": "Shady El-Fakharany",
+        "original_name": "Shady El-Fakharany",
+        "popularity": 0.2189,
+        "profile_path": "/8PPCHR7O1OMHI6wrMYX6eFsQSy1.jpg",
+        "credit_id": "631821340f0da5008255b4ad",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3691378,
+        "known_for_department": "Crew",
+        "name": "Amr Mcgyver",
+        "original_name": "Amr Mcgyver",
+        "popularity": 0.1545,
+        "profile_path": null,
+        "credit_id": "631821511d1bf40090381746",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223719,
+        "known_for_department": "Directing",
+        "name": "شريف عرفة",
+        "original_name": "Sherif Arafa",
+        "popularity": 0.5835,
+        "profile_path": "/9Ug0ScGmFeSe9LO4OHgIn2GoHwc.jpg",
+        "credit_id": "5e92eaf77a97ab00140cd054",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226113,
+        "known_for_department": "Sound",
+        "name": "نبيل علي ماهر",
+        "original_name": "نبيل علي ماهر",
+        "popularity": 0.5473,
+        "profile_path": "/dKA4ledyf9ffjfs3HH7sYGQZHcS.jpg",
+        "credit_id": "69307c776aa3a905ba0d0857",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nx7SzAKZWidlzggOKYTEH1U9Bon.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/hVNTiC7rFjqvwzD6d3rP1lTgL5u.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6W05pxK44Bxtxt1gtP9YfU2DJl1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 1.225,
+        "height": 218,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cmgLiR5lr9ZMGTIyO7sYGeRC7zh.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 267
+      },
+      {
+        "aspect_ratio": 3.758,
+        "height": 95,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/jfdyRRzCo0QuGsoHkZHsG1W0ft2.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 357
+      },
+      {
+        "aspect_ratio": 1.571,
+        "height": 170,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/xgDEdRXfriRywOTIWmCy9jw2b12.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 267
+      },
+      {
+        "aspect_ratio": 3.514,
+        "height": 773,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/rY21aJ368pxWBPnhd2LUp6WtDhs.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2716
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/wU5klVmEAvI55QvH85Qbyz6qhLi.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/smVcG2NG517JliI1YvmVrPOoW63.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xk3cOm7iRFi3kFom3zdh1c7qpKv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0422265",
+    "wikidata_id": "Q5465614",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

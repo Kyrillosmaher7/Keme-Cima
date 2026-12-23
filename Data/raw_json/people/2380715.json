@@ -1,0 +1,57 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عائشة بن أحمد",
+    "عائشه بن احمد",
+    "عائشه بن أحمد",
+    "عائشة بن احمد"
+  ],
+  "biography": "ممثلة تونسية، بدأت مسيرتها الفنية من خلال الرقص ثم دخلت عالم عروض الأزياء، كانت بدايتها مع عالم التمثيل من خلال المشاركة بمسلسل (نجوم الليل) عام 2009، ثم فيلم (صديقي الأخير) عام 2013، من أعمالها أيضاً مسلسل (ألف ليلة وليلة) عام 2015.",
+  "birthday": "1989-02-07",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2380715,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "عائشة بن أحمد",
+  "place_of_birth": "Tunis",
+  "popularity": 0.9595,
+  "profile_path": "/jrViFEKQsMSELJd3yoqW6wbL9rB.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "Aichabahmeed",
+    "instagram_id": "aichabahmed",
+    "tiktok_id": "aichabnahmed",
+    "twitter_id": "AICHABENAHMED1",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jrViFEKQsMSELJd3yoqW6wbL9rB.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1506,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xMK9pGCXLkhw8EHCj9G8nkSKb20.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1004
+      }
+    ]
+  }
+}

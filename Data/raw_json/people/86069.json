@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1980-08-27",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 86069,
+  "imdb_id": "nm1226448",
+  "known_for_department": "Acting",
+  "name": "نيها دوبيا",
+  "place_of_birth": "Cochin, Kerala, India",
+  "popularity": 1.1661,
+  "profile_path": "/tZh9EOs1pEiu9iqRl4gwTubIfAh.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/03khrl",
+    "freebase_id": null,
+    "imdb_id": "nm1226448",
+    "tvrage_id": null,
+    "wikidata_id": "Q3494299",
+    "facebook_id": null,
+    "instagram_id": "nehadhupia",
+    "tiktok_id": null,
+    "twitter_id": "NehaDhupia",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tZh9EOs1pEiu9iqRl4gwTubIfAh.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 480
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 614,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wS7vQXBFwfzb0QHy3SveBAd79vh.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 409
+      }
+    ]
+  }
+}

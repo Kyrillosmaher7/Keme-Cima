@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "منة سماحة"
+  ],
+  "biography": "ممثلة مصرية شاركت في ورشة مروة جبريل للتدريب بدا مشوارها الفني في المشاركة في مسلسل \"تحت السيطرة\"، إلى جانب نيللي كريم قدمت شخصية دينا وشاركت في فيلم هيبتا",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2908082,
+  "imdb_id": "nm8325090",
+  "known_for_department": "Acting",
+  "name": "منة سماحة",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2902,
+  "profile_path": "/m7i9BFJvptwA6mJ6Mq4ciOYkqEK.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm8325090",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "menna.samaha.5",
+    "instagram_id": "menna_samaha",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/m7i9BFJvptwA6mJ6Mq4ciOYkqEK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

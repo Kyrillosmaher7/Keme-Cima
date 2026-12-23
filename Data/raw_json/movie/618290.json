@@ -1,0 +1,250 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "",
+  "id": 618290,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "مسرحية مرسى عاوز كرسى",
+  "overview": "",
+  "popularity": 0.7849,
+  "poster_path": "/6HLfAqfnVFBDdKKgMDaaMlXWPVF.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2008-01-01",
+  "revenue": 0,
+  "runtime": 162,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "مسرحية مرسى عاوز كرسى",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1011074,
+        "known_for_department": "Acting",
+        "name": "أحمد بدير",
+        "original_name": "أحمد بدير",
+        "popularity": 0.6903,
+        "profile_path": "/czumAPB9nIYytuVEELuhnBgqc10.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "6a8666eb9fa41a487dd150a5",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3582596,
+        "known_for_department": "Acting",
+        "name": "ريهام سعيد",
+        "original_name": "Reham Saeid",
+        "popularity": 0.4635,
+        "profile_path": "/nQudpkr61Ku6kLloC6NyWMmWodn.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "6a8666fb204a5de6d424c399",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 226133,
+        "known_for_department": "Acting",
+        "name": "شعبان عبدالرحيم",
+        "original_name": "شعبان عبدالرحيم",
+        "popularity": 0.3078,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "6a866703a62657454542850f",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 213363,
+        "known_for_department": "Acting",
+        "name": "علاء مرسي",
+        "original_name": "علاء مرسي",
+        "popularity": 0.7787,
+        "profile_path": "/wE5NLHpCy3iJa77wDbZmFKhoHsR.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "6a8667271674cc24b7dfa526",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6423902,
+        "known_for_department": "Acting",
+        "name": "ياسر جودة",
+        "original_name": "ياسر جودة",
+        "popularity": 0.2778,
+        "profile_path": null,
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "6a8667c76be33ea1761f5fe5",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6423904,
+        "known_for_department": "Acting",
+        "name": "حسنى عمر",
+        "original_name": "حسنى عمر",
+        "popularity": 0.2664,
+        "profile_path": null,
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "6a8668c5e2bd2528a17677f8",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 6017987,
+        "known_for_department": "Acting",
+        "name": "ريم كوسا",
+        "original_name": "ريم كوسا",
+        "popularity": 0.349,
+        "profile_path": null,
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "6a8668fa47bd5445214cad68",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6423907,
+        "known_for_department": "Acting",
+        "name": "حسين القاضى",
+        "original_name": "حسين القاضى",
+        "popularity": 0.2927,
+        "profile_path": null,
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "6a8669a15c801542e0d15177",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164915,
+        "known_for_department": "Acting",
+        "name": "طارق الإبياري",
+        "original_name": "طارق الإبياري",
+        "popularity": 0.7624,
+        "profile_path": "/taB8S1Md1zoUJCJV0IBrRJTbh4t.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "6a8669d57ddd1e4de2674ef9",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4655189,
+        "known_for_department": "Acting",
+        "name": "علي كمالو",
+        "original_name": "علي كمالو",
+        "popularity": 0.4051,
+        "profile_path": "/1zkcCCvsHG4u7Tu60h2MpPf3E2X.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "6a8669e27ddd1e4de2674efc",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 226899,
+        "known_for_department": "Acting",
+        "name": "دنيا",
+        "original_name": "دنيا",
+        "popularity": 0.0809,
+        "profile_path": null,
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "6a866a21f15a174ffb24c535",
+        "order": 10
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6423916,
+        "known_for_department": "Directing",
+        "name": "فأحمد الإبيارى",
+        "original_name": "فأحمد الإبيارى",
+        "popularity": 0.292,
+        "profile_path": null,
+        "credit_id": "6a866ae917cc5abe871f609a",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6423916,
+        "known_for_department": "Directing",
+        "name": "فأحمد الإبيارى",
+        "original_name": "فأحمد الإبيارى",
+        "popularity": 0.292,
+        "profile_path": null,
+        "credit_id": "6a866cad42c20ba6ce4284f4",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6HLfAqfnVFBDdKKgMDaaMlXWPVF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Omran Bahr",
+    "عمران بحر"
+  ],
+  "biography": "ممثل مصري، ولد في عام 1930، بدأ نشاطه الفني في حقبة الخمسينيات ككومبارس صامت، وتعددت أدواره حتى بدأ يؤدى أدوارًا صغيرة مساعدة في العديد من الأفلام، وفي حقبة التسعينيات بدأ يركز نشاطه فى الدراما التيفزيونية، وكان في غالبية الأحيان يؤدي أدوار الرجل الصعيدي وتاجر الفاكهة والفراش والبواب والعسكرى. من الأفلام التي عمل بها (بابا أمين، في بيتنا رجل، عريس الهنا، خمسة باب، اوعى وشك، أريد خلعًا)، كما عمل في مسلسلات (الرجل الآخر، العصيان، اللي اختشوا ماتوا). توفى في عام 2007 عن عمر يناهز 77 عامًا.",
+  "birthday": "1930-10-27",
+  "deathday": "2007-05-01",
+  "gender": 2,
+  "homepage": null,
+  "id": 2521693,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "عمران بحر",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5224,
+  "profile_path": "/ryChWKaMKJw7DG0L2IPmdjsvkkD.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": "Q12228499",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.668,
+        "height": 749,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ryChWKaMKJw7DG0L2IPmdjsvkkD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pIESZ5E2AyxQg2lfIpPq0KOiCYN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

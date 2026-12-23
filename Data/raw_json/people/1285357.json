@@ -1,0 +1,57 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Farouk El Feshawi",
+    "Farouk Al-Fichawi",
+    "فاروق الفيشاوي",
+    "محمد فاروق فهيم الفيشاوي"
+  ],
+  "biography": "ممثل مصري. حصل على البكالوريوس وقبلها على ليسانس الأداب من جامعة عين شمس. لمع في مسلسل (أبنائى الأعزاء شكرا)، ثم عرف أدوار البطولة بعد دوره فى فيلم (المشبوه). تزوج أكثر من مرة، الأولى من سميه الألفي التي أنجب منها أحمد وعمر، ثم من سهير رمزي، ثم من نوران من خارج الوسط الفني. يعتبر من أغزر النجوم عملا في ثمانينات وتسعينات القرن العشرين، وقام بعمل أدوار كثيرة متباينة، حيث جسد دور الملك فاروق ودور شحات وأدوار عديدة مهمة. توفى في 25 يوليو 2019 بسبب سرطان الكبد.",
+  "birthday": "1952-02-05",
+  "deathday": "2019-07-25",
+  "gender": 2,
+  "homepage": null,
+  "id": 1285357,
+  "imdb_id": "nm1158284",
+  "known_for_department": "Acting",
+  "name": "فاروق الفيشاوي",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.6201,
+  "profile_path": "/kSatrCW9N69Px33OTRzTwc90XmQ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1158284",
+    "tvrage_id": null,
+    "wikidata_id": "Q12230095",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 660,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kSatrCW9N69Px33OTRzTwc90XmQ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 440
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iY4z1iIySn6B7pTB94ZUrkyrSPy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 800
+      }
+    ]
+  }
+}

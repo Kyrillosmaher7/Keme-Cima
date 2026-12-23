@@ -1,0 +1,66 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "غادة عبدالرازق",
+    "Ghada Abdelrazek",
+    "Ghada Abd El Razek"
+  ],
+  "biography": "ممثلة مصرية. ولدت في محافظة الجيزة. حصلت على بكالوريوس في علوم الحاسب الآلي. بدأت حياتها الفنية كفتاة إعلانات، ثم انتقلت للتمثيل في أفلام ومسلسلات بأدوار ثانية، وبدأت شهرتها بالسطوع بعد مسلسل عائلة الحاج متولي، ثم توالت مشاركاتها في أفلام ومسلسلات عديدة، من أشهر المسلسلات التى شاركت فيها (صراع الأقوياء، العائلة والناس)، كما قدمت فوازير رمضان فرح فرح بعام 2003. أما في مجال السينما عملت في أفلام عديدة مع المخرج خالد يوسف الذي أعاد اكتشافها في السينما بشكل جديد، وجعلها تظهر بأدوار جريئة للغاية تقدم للمرة الأولى على الشاشة.",
+  "birthday": "1965-07-06",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 226081,
+  "imdb_id": "nm1728178",
+  "known_for_department": "Acting",
+  "name": "غادة عبدالرازق",
+  "place_of_birth": "Giza, Egypt",
+  "popularity": 1.6095,
+  "profile_path": "/57KpAr5jKo8updReZSqig12LycM.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0vb3fwb",
+    "freebase_id": null,
+    "imdb_id": "nm1728178",
+    "tvrage_id": null,
+    "wikidata_id": "Q12229241",
+    "facebook_id": "Ghada.Abd.ElRazek",
+    "instagram_id": "ghadaabdelrazek",
+    "tiktok_id": null,
+    "twitter_id": "GhadaAbdelRazek",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 755,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/57KpAr5jKo8updReZSqig12LycM.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 503
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3ZciMrIf0ttF80A0E5rHukAK46g.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 512,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zeEfwghIJnbSfsueYhTFshe4lZg.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 341
+      }
+    ]
+  }
+}

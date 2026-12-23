@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمود حمدان"
+  ],
+  "biography": "ممثل ومؤلف مصري.\n\nتخرج في المعهد العالي للفنون المسرحية قسم التمثيل والإخراج\n\nوحصل علي جائزة أفضل ممثل في مهرجان أفلام المبدعين العرب عام 2009، وحصل علي جائزة لجنة التحكيم الخاصة بأكاديميه الفنون عام 2011.\n\nمن أعماله الدرامية مؤلفا مسلسل يوميات زوجة مفروسة أوي ج3، وفيلم الديزل، ومسلسل عوالم خفية، وشارك بالتمثيل في مسلسل إلا أنا، واختراق وغيرها من الأعمال.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3557711,
+  "imdb_id": null,
+  "known_for_department": "Writing",
+  "name": "محمود حمدان",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5511,
+  "profile_path": "/5CLJo0QBC6Bd3cvFX1xitT2CWJf.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "Actor.Mahmoud.Hemdan",
+    "instagram_id": "mahmoudhemdan.official",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5CLJo0QBC6Bd3cvFX1xitT2CWJf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

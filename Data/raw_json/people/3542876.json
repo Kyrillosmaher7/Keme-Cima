@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "كريم دسوقي"
+  ],
+  "biography": "ممثل مصري شارك في العديد من الأعمال الفنية من بينها فيلم الجزيرة 2 ومسلسل ولد الغلابة وهكذا مسلسل ألف ليلة وليلة.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3542876,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "كريم دسوقي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1381,
+  "profile_path": "/yxmBy1jjDBLhMNNJIGLucOEXozV.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "karim.desoky.10",
+    "instagram_id": "karimdesoky10",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yxmBy1jjDBLhMNNJIGLucOEXozV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

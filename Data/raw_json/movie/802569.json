@@ -1,0 +1,298 @@
+{
+  "adult": false,
+  "backdrop_path": "/uS9zErjURGY6bK3x8wgo79dBLbP.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 802569,
+  "imdb_id": "tt10308998",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "قابل للكسر",
+  "overview": "تدور القصة حول (نانسي) التي تستعد للهجرة إلى كندا لتلحق بأسرتها التي سافرت، لكنها قبل السفر تمر بالكثير من الأحداث والمواقف التي تُظهر علاقتها بعدد من الشخصيات حولها من بينهم صديقتها وحبيبها.",
+  "popularity": 1.2048,
+  "poster_path": "/9GNke3x9J4rYgErGGsh3QrB81G2.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2020-03-04",
+  "revenue": 0,
+  "runtime": 103,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "قابل للكسر",
+  "video": false,
+  "vote_average": 10.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 141003,
+        "known_for_department": "Acting",
+        "name": "حنان مطاوع",
+        "original_name": "حنان مطاوع",
+        "popularity": 0.8564,
+        "profile_path": "/3Nl6UYi2fgswbZDL4B5NZEXRPyM.jpg",
+        "cast_id": 3,
+        "character": "Nancy",
+        "credit_id": "60411b57d3719700789ad60c",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1196486,
+        "known_for_department": "Acting",
+        "name": "حنان يوسف",
+        "original_name": "حنان يوسف",
+        "popularity": 0.5843,
+        "profile_path": "/3VwLYLFNDDLI26lWrxWEt5FXZfD.jpg",
+        "cast_id": 11,
+        "character": "Safaa",
+        "credit_id": "6399eee6ce9e9100e694e8bb",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1163070,
+        "known_for_department": "Acting",
+        "name": "رانيا شاهين",
+        "original_name": "Rania Shaheen",
+        "popularity": 0.6622,
+        "profile_path": "/u0Vgb7bSTxZHUI60HYYaHIHQUIj.jpg",
+        "cast_id": 12,
+        "character": "Lobna",
+        "credit_id": "639cef06be4b36007d51c511",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3543075,
+        "known_for_department": "Acting",
+        "name": "عمرو جمال",
+        "original_name": "عمرو جمال",
+        "popularity": 0.6447,
+        "profile_path": "/zat90trCpeFWWPrnp5zA3QbndiW.jpg",
+        "cast_id": 13,
+        "character": "Karim",
+        "credit_id": "63ac1431c8113d0082bb3094",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2548132,
+        "known_for_department": "Acting",
+        "name": "فاطمة عادل",
+        "original_name": "Fatma Adel",
+        "popularity": 0.34,
+        "profile_path": "/1axpBNNDhl5ZgUNgNSXA9zrwjbL.jpg",
+        "cast_id": 14,
+        "character": "Laila",
+        "credit_id": "65aa20ccd9542000cc213afc",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3577450,
+        "known_for_department": "Acting",
+        "name": "Assem Nagaty",
+        "original_name": "Assem Nagaty",
+        "popularity": 0.28,
+        "profile_path": null,
+        "cast_id": 15,
+        "character": "Nader",
+        "credit_id": "65aa21015cea180137c12d47",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4488800,
+        "known_for_department": "Acting",
+        "name": "Khaled Khatab",
+        "original_name": "Khaled Khatab",
+        "popularity": 0.2421,
+        "profile_path": null,
+        "cast_id": 16,
+        "character": "Hussien",
+        "credit_id": "65aa212b0c4c1600ce7b7a72",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1941634,
+        "known_for_department": "Acting",
+        "name": "محمد رضوان",
+        "original_name": "محمد رضوان",
+        "popularity": 0.7709,
+        "profile_path": "/e2vasSp3ZkGlRoPWGzCOHYN3oJs.jpg",
+        "cast_id": 17,
+        "character": "Youssef",
+        "credit_id": "65aa21975cea18012ec13386",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4488804,
+        "known_for_department": "Acting",
+        "name": "Nada Nader",
+        "original_name": "Nada Nader",
+        "popularity": 0.3002,
+        "profile_path": "/xfgMOTDyFnmJSh569y9kmX00yZO.jpg",
+        "cast_id": 18,
+        "character": "Shaima",
+        "credit_id": "65aa2212c433ea00ce7481d8",
+        "order": 8
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3072891,
+        "known_for_department": "Directing",
+        "name": "Ahmed Rashwan",
+        "original_name": "Ahmed Rashwan",
+        "popularity": 0.2676,
+        "profile_path": null,
+        "credit_id": "608b48e58c40f70057e7515b",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3072891,
+        "known_for_department": "Directing",
+        "name": "Ahmed Rashwan",
+        "original_name": "Ahmed Rashwan",
+        "popularity": 0.2676,
+        "profile_path": null,
+        "credit_id": "60e37dc227ff990074dcc5c0",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4488800,
+        "known_for_department": "Acting",
+        "name": "Khaled Khatab",
+        "original_name": "Khaled Khatab",
+        "popularity": 0.2421,
+        "profile_path": null,
+        "credit_id": "65aa239b6af8f8012fbe5c3c",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4488824,
+        "known_for_department": "Camera",
+        "name": "Mahmoud Lotfy",
+        "original_name": "Mahmoud Lotfy",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "65aa255e5cea180134c131f3",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4488831,
+        "known_for_department": "Editing",
+        "name": "Gehan Mosher",
+        "original_name": "Gehan Mosher",
+        "popularity": 0.0877,
+        "profile_path": null,
+        "credit_id": "65aa26106af8f8012cbe60ae",
+        "department": "Editing",
+        "job": "Editor"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/uS9zErjURGY6bK3x8wgo79dBLbP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.699,
+        "height": 915,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/9GNke3x9J4rYgErGGsh3QrB81G2.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.707,
+        "height": 905,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/1jo7CPJtEwnma7JTlVPSO4HJIkp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/yVZ1BQooI3fyVbMg20U5ILpoQla.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt10308998",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

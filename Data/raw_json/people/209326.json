@@ -1,0 +1,104 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Sam Roland Heughan"
+  ],
+  "biography": "",
+  "birthday": "1980-04-30",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 209326,
+  "imdb_id": "nm1537825",
+  "known_for_department": "Acting",
+  "name": "سام هيوين",
+  "place_of_birth": "New Galloway, Dumfriesshire, Scotland, UK",
+  "popularity": 2.7859,
+  "profile_path": "/f35MnE74N2U0Dq6CVKwzF7DL8nN.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/03cxhtv",
+    "freebase_id": null,
+    "imdb_id": "nm1537825",
+    "tvrage_id": null,
+    "wikidata_id": "Q5804278",
+    "facebook_id": null,
+    "instagram_id": "samheughan",
+    "tiktok_id": null,
+    "twitter_id": "samheughan",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/f35MnE74N2U0Dq6CVKwzF7DL8nN.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/toBZ2mxZ2AbYYBfFV3Xvwm2QR4I.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7fSMiPI2Sys0fvoXYzP0ZoR5lGN.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fnCi3yqvB4BPYUIIaaNox55HeUz.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 954,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rU3Whc039MeS4DEuxvf0AavFGH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 636
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/v6wWNnDdTr2Ern93ljCkM6uEyUB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mIV0ZP3WSy72NJ09I068cMqkL4L.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  }
+}

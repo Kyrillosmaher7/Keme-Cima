@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد أبو النجا",
+    "Mohamed Abo El Naga"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3546836,
+  "imdb_id": "nm11387091",
+  "known_for_department": "Acting",
+  "name": "Mohamed Abu El Naga",
+  "place_of_birth": "مصر",
+  "popularity": 0.0958,
+  "profile_path": "/3AftMN3JYM3quem8Nq6myESsNYm.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm11387091",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mo.naga.129142",
+    "instagram_id": "monagaa82",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3AftMN3JYM3quem8Nq6myESsNYm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Rolando Rovello"
+  ],
+  "biography": "",
+  "birthday": "1969-06-04",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 149349,
+  "imdb_id": "nm0712330",
+  "known_for_department": "Acting",
+  "name": "Rolando Ravello",
+  "place_of_birth": "Roma",
+  "popularity": 0.2849,
+  "profile_path": "/gbs0o5DCN4WyyHL4y1UcXPzs5CM.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0gklhcy",
+    "freebase_id": null,
+    "imdb_id": "nm0712330",
+    "tvrage_id": null,
+    "wikidata_id": "Q3940278",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 925,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gbs0o5DCN4WyyHL4y1UcXPzs5CM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 617
+      }
+    ]
+  }
+}

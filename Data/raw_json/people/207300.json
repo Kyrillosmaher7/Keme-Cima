@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1979-10-30",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 207300,
+  "imdb_id": "nm1533208",
+  "known_for_department": "Acting",
+  "name": "Paul Telfer",
+  "place_of_birth": "Paisley, Scotland, UK ",
+  "popularity": 0.7859,
+  "profile_path": "/245fp4wR9rtFhnMvsxPSBcAKHoP.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/064vmx",
+    "freebase_id": "/en/paul_telfer",
+    "imdb_id": "nm1533208",
+    "tvrage_id": null,
+    "wikidata_id": "Q3372268",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2830,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/245fp4wR9rtFhnMvsxPSBcAKHoP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1887
+      }
+    ]
+  }
+}

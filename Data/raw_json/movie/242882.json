@@ -1,0 +1,351 @@
+{
+  "adult": false,
+  "backdrop_path": "/lvxmNF9TMmvZTp8orq5UyC60gk4.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 80,
+      "name": "جريمة"
+    }
+  ],
+  "homepage": "",
+  "id": 242882,
+  "imdb_id": "tt1975153",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "الوتر",
+  "overview": "تدور أحداث الفيلم حول جريمة قتل غامضةويتناول العلاقة بين الأخوات خاصة إن كنّ في سن متقاربة ويتنافسن دائما لدرجة تصل إلى المنافسة على حب رجل واحد.",
+  "popularity": 0.4644,
+  "poster_path": "/z1UJGzaIyI2G0zfAvT8LINgYUko.jpg",
+  "production_companies": [
+    {
+      "id": 119494,
+      "logo_path": null,
+      "name": "United Brothers",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2011-09-15",
+  "revenue": 0,
+  "runtime": 90,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "الوتر",
+  "video": false,
+  "vote_average": 5.4,
+  "vote_count": 5,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1112531,
+        "known_for_department": "Acting",
+        "name": "مصطفى شعبان",
+        "original_name": "مصطفى شعبان",
+        "popularity": 0.7631,
+        "profile_path": "/4INssD8ge1uqtYvtUJeL4WeEqMr.jpg",
+        "cast_id": 7,
+        "character": "Seleem",
+        "credit_id": "59670926925141225111818e",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 140868,
+        "known_for_department": "Acting",
+        "name": "غادة عادل",
+        "original_name": "Ghada Adel",
+        "popularity": 1.0775,
+        "profile_path": "/z2bEbhdv3gRKPeZ9aASshDgWDEP.jpg",
+        "cast_id": 2,
+        "character": "Maysa",
+        "credit_id": "52fe4ed6c3a36847f82ab22b",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1172376,
+        "known_for_department": "Acting",
+        "name": "أروى جودة",
+        "original_name": "أروى جودة",
+        "popularity": 0.8355,
+        "profile_path": "/j4G85Ddx2E0Lr6zXNcviCx9jkFs.jpg",
+        "cast_id": 11,
+        "character": "Menna",
+        "credit_id": "5cffc5180e0a262576cd5d3f",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226929,
+        "known_for_department": "Acting",
+        "name": "أحمد السعدني",
+        "original_name": "أحمد صلاح السعدني",
+        "popularity": 0.6245,
+        "profile_path": "/bWNJ21irKIjy4aT0GB3EEAZAri8.jpg",
+        "cast_id": 8,
+        "character": "Hassan",
+        "credit_id": "5b0aabb7c3a3684af500900c",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 213343,
+        "known_for_department": "Acting",
+        "name": "سوسن بدر",
+        "original_name": "Sawsan Badr",
+        "popularity": 1.1892,
+        "profile_path": "/yHgnipZ0bDUjjdf1Pu9S7bEhcun.jpg",
+        "cast_id": 6,
+        "character": "Maysa's Mother",
+        "credit_id": "52fe4ed6c3a36847f82ab23b",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 236349,
+        "known_for_department": "Acting",
+        "name": "أشرف زكي",
+        "original_name": "Ashraf Zaki",
+        "popularity": 0.3796,
+        "profile_path": "/AgYzxSLdHj1dEaFKih8UUzATxOZ.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "52fe4ed6c3a36847f82ab237",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1714493,
+        "known_for_department": "Acting",
+        "name": "محمد محمود",
+        "original_name": "Mohamed Mahmoud",
+        "popularity": 0.9474,
+        "profile_path": "/9UIBmYQDSX8N0XZjOdRD5PpQMtl.jpg",
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "6061ee8c5c071b00549bff11",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3029518,
+        "known_for_department": "Acting",
+        "name": "سعيد الصالح",
+        "original_name": "Saeed Al Saleh",
+        "popularity": 0.9854,
+        "profile_path": "/cj9zsfDIW2PUQRo60HwBq5jhlpD.jpg",
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "6061ee990b5fd60076442257",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2833297,
+        "known_for_department": "Acting",
+        "name": "إيمي المصري",
+        "original_name": "إيمي المصري",
+        "popularity": 0.1849,
+        "profile_path": "/v6h6vrzpq6PLvW4LSk3VV3rpsq7.jpg",
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "645c9e87156cc700ffa949c4",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2421216,
+        "known_for_department": "Acting",
+        "name": "فاطمة ناصر",
+        "original_name": "Fatma Nasser",
+        "popularity": 0.3584,
+        "profile_path": "/ApDvZpI2zh2e3oKccNDJoIglz8D.jpg",
+        "cast_id": 15,
+        "character": "",
+        "credit_id": "663959cc6611b40124695a6b",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1715704,
+        "known_for_department": "Acting",
+        "name": "علي حسنين",
+        "original_name": "Ali Hassanein",
+        "popularity": 0.349,
+        "profile_path": "/3SDffFlXRRkDZs7gRZropsrB1g2.jpg",
+        "cast_id": 16,
+        "character": "",
+        "credit_id": "663959d4cc277c01262442be",
+        "order": 10
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3022079,
+        "known_for_department": "Directing",
+        "name": "Magdy Al-Hawwary",
+        "original_name": "Magdy Al-Hawwary",
+        "popularity": 0.9342,
+        "profile_path": "/c7S6WMBUtfyvwpAWnXJnpLohbYO.jpg",
+        "credit_id": "663959f4cc277c0123243cde",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1725162,
+        "known_for_department": "Production",
+        "name": "وليد صبري",
+        "original_name": "وليد صبري",
+        "popularity": 0.1668,
+        "profile_path": null,
+        "credit_id": "66395a29e92d83012ad440ae",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3022079,
+        "known_for_department": "Directing",
+        "name": "Magdy Al-Hawwary",
+        "original_name": "Magdy Al-Hawwary",
+        "popularity": 0.9342,
+        "profile_path": "/c7S6WMBUtfyvwpAWnXJnpLohbYO.jpg",
+        "credit_id": "66395a31c9054f0130918acb",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3046451,
+        "known_for_department": "Sound",
+        "name": "محمد مدحت",
+        "original_name": "محمد مدحت",
+        "popularity": 0.2121,
+        "profile_path": null,
+        "credit_id": "66395a4b2a09bc01295ab3f0",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3700955,
+        "known_for_department": "Camera",
+        "name": "Amr Farouk",
+        "original_name": "Amr Farouk",
+        "popularity": 0.0914,
+        "profile_path": null,
+        "credit_id": "66395a66c616ac01221bd1a4",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1320727,
+        "known_for_department": "Writing",
+        "name": "محمد ناير",
+        "original_name": "Mohamed Nayer",
+        "popularity": 0.4141,
+        "profile_path": "/3zlM9JQzyveSnhGAGX3EX2NAd1D.jpg",
+        "credit_id": "5cffc441c3a36801a721c6df",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/yo0JouDPcFOmGAJPx5ErQZPi01V.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lvxmNF9TMmvZTp8orq5UyC60gk4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.278,
+        "height": 540,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jIycKmQ5DAN2HTyr7NEC3RgcWtJ.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1230
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/z1UJGzaIyI2G0zfAvT8LINgYUko.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt1975153",
+    "wikidata_id": "Q12194818",
+    "facebook_id": "The-Chord-%D8%A7%D9%84%D9%88%D8%AA%D8%B1-150742461642919",
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

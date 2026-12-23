@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد محرز"
+  ],
+  "biography": "سيناريست مصري، قام بكتابة المسلسلات الكوميدية (أحلى أيام، عفاريت محرز، بيت المداليز \"مسلسل يمني\"، شغل عفاريت، برنامج كومبارس ولكن 2، حلقات القبطان عزوز ج2).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3535402,
+  "imdb_id": null,
+  "known_for_department": "Writing",
+  "name": "محمد محرز",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3655,
+  "profile_path": "/4jmZ2pV6OmW25YAORvSYfhxaMYH.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mehriz.mohamed",
+    "instagram_id": "mohamed_mehriz",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4jmZ2pV6OmW25YAORvSYfhxaMYH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

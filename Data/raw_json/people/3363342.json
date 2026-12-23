@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد ثابت"
+  ],
+  "biography": "قام بالاشتراك بالتمثيل في عدد من الأعمال الفنية، ومنها: مسلسل حكايات وبنعيشها: هالة والمستخبي عام 2009، ومسلسل طلقة حظ عام 2019، وفيلم صاحب المقام عام 2020.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3363342,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد ثابت",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1191,
+  "profile_path": "/5kj2azbKfVQKe30ZcIdhveM9E9I.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ahmed.thabet.21",
+    "instagram_id": "",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5kj2azbKfVQKe30ZcIdhveM9E9I.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ifZtYtGeZVJvPwLfqGql1XsD72R.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

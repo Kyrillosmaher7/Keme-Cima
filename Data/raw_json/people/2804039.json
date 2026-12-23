@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "كارمن بصيبص"
+  ],
+  "biography": "ممثلة ومخرجة لبنانية بدأت مسيرتها الفنية عام 2011 بمسلسل الجامعة ,وفي عام 2013 قدمت تجربتها الثانية بمسلسل نكدب لو قلنا ما بنحبش ثم استكملت مسيرتها في لبنان. كارمن بصيبص قامت بدراسة الإخراج في لبنان وعادت للظهور مرة آخرى في مصر بمسلسل الزيبق 2017 بدور مريم و حققت نجاح كبير.",
+  "birthday": "1993-10-09",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2804039,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "كارمن بصيبص",
+  "place_of_birth": "Lebanon",
+  "popularity": 0.6614,
+  "profile_path": "/tXvJF3YbadoNVzXH9XWOuKMVSBP.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "profile.php",
+    "instagram_id": "carmenbsaibes",
+    "tiktok_id": null,
+    "twitter_id": "CarmenBsaibes",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tXvJF3YbadoNVzXH9XWOuKMVSBP.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      }
+    ]
+  }
+}

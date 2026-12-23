@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Julia Qassar",
+    "Julya Qassar",
+    "جوليا قصار"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 78134,
+  "imdb_id": "nm1724758",
+  "known_for_department": "Acting",
+  "name": "Julia Kassar",
+  "place_of_birth": null,
+  "popularity": 0.3276,
+  "profile_path": "/2ShtskHuXLCNMlP4cZmWmgqT4sU.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1724758",
+    "tvrage_id": null,
+    "wikidata_id": "Q16647514",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2ShtskHuXLCNMlP4cZmWmgqT4sU.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 594,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aYceW91fOHUa20KIPxJYEssee7V.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 396
+      }
+    ]
+  }
+}

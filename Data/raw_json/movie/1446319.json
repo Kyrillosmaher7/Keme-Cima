@@ -1,0 +1,221 @@
+{
+  "adult": false,
+  "backdrop_path": "/gnU7Q4NXqHiRTpj1NBpcGjfDlla.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 14,
+      "name": "فانتازيا"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1446319,
+  "imdb_id": "tt3757212",
+  "origin_country": [
+    "EG",
+    "FR"
+  ],
+  "original_language": "fr",
+  "original_title": "The Shadow of Cairo",
+  "overview": "",
+  "popularity": 1.8083,
+  "poster_path": "/A8KTJZpT2L18eH1VLsjR05Ef7Pr.jpg",
+  "production_companies": [
+    {
+      "id": 179747,
+      "logo_path": null,
+      "name": "Studio Flopibo",
+      "origin_country": ""
+    },
+    {
+      "id": 263092,
+      "logo_path": null,
+      "name": "RH Productions",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [],
+  "release_date": "2014-05-13",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "The Shadow of Cairo",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226127,
+        "known_for_department": "Acting",
+        "name": "أحمد مجدي",
+        "original_name": "Ahmad Magdy",
+        "popularity": 1.0323,
+        "profile_path": "/kcbZnjkdCZaDm8CHZAhHo5PxgNK.jpg",
+        "cast_id": 2,
+        "character": "Omar",
+        "credit_id": "67cf5759a8b335257e2ac2b9",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5295647,
+        "known_for_department": "Production",
+        "name": "Rahma Hassouna",
+        "original_name": "Rahma Hassouna",
+        "popularity": 0.6237,
+        "profile_path": null,
+        "cast_id": 1,
+        "character": "Woman",
+        "credit_id": "67cf5740a8b335257e2ac2a9",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1740374,
+        "known_for_department": "Directing",
+        "name": "Karim Hanafy",
+        "original_name": "Karim Hanafy",
+        "popularity": 0.1862,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "Wise man",
+        "credit_id": "67cf57736676e994001106c0",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5295729,
+        "known_for_department": "Acting",
+        "name": "Taha Hassouna",
+        "original_name": "Taha Hassouna",
+        "popularity": 0.2145,
+        "profile_path": null,
+        "cast_id": 9,
+        "character": "Henchman",
+        "credit_id": "67cf58cf2794b0d5982adfdf",
+        "order": 3
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5295645,
+        "known_for_department": "Directing",
+        "name": "Thierry Lledo",
+        "original_name": "Thierry Lledo",
+        "popularity": 0.2397,
+        "profile_path": "/1hIVmhgv9abzYEuUKd9r42AOKVp.jpg",
+        "credit_id": "67cf57c7ff1a840b99113804",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5295645,
+        "known_for_department": "Directing",
+        "name": "Thierry Lledo",
+        "original_name": "Thierry Lledo",
+        "popularity": 0.2397,
+        "profile_path": "/1hIVmhgv9abzYEuUKd9r42AOKVp.jpg",
+        "credit_id": "67cf57ddf9a48698e2e32705",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5295718,
+        "known_for_department": "Editing",
+        "name": "Christophe Canis",
+        "original_name": "Christophe Canis",
+        "popularity": 0.3477,
+        "profile_path": null,
+        "credit_id": "67cf5813f9a48698e2e32718",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1598582,
+        "known_for_department": "Sound",
+        "name": "Nicolas Titeux",
+        "original_name": "Nicolas Titeux",
+        "popularity": 0.5209,
+        "profile_path": null,
+        "credit_id": "67cf582cff1a840b99113826",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4018219,
+        "known_for_department": "Sound",
+        "name": "Florent Fournier Sicre",
+        "original_name": "Florent Fournier Sicre",
+        "popularity": 0.5201,
+        "profile_path": null,
+        "credit_id": "67cf58482794b0d5982adf67",
+        "department": "Sound",
+        "job": "Sound Editor"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gnU7Q4NXqHiRTpj1NBpcGjfDlla.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/A8KTJZpT2L18eH1VLsjR05Ef7Pr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt3757212",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

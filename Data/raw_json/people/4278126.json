@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "زياد ظاظا"
+  ],
+  "biography": "ممثل ومطرب مصري، شارك بالتمثيل في عدد من الأعمال الفنية، ومنها: فيلم ﻗﺼﻴﺮ بعنوان ستين جنيه عام 2023، وقام بالغناء في فيلم شماريخ عام 2023.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4278126,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "زياد ظاظا",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3176,
+  "profile_path": "/5VxTsO02tjOoAoWd820IoGbz8kp.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ZeadZaza.1",
+    "instagram_id": "ziiadzaza",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": "@ZIADZAZA"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5VxTsO02tjOoAoWd820IoGbz8kp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "خالد سليم",
+    "خالد محمد سليم سمارة"
+  ],
+  "biography": "مغني وممثل مصري، ولد بالكويت عام 1975 وأنهى تعليمه الثانوي هناك، ثم انتقل إلى مصر، وقد اكتشف والديه موهبته منذ الصغر وعقدا على تنميتها لديه وشجعاه على تعلم الآلات الموسيقية، وفي عام 2000 طرح أول ألبوماته بعنوان (عالم تاني)، وبعدها بعام مَثل في فيلم (السلم والثعبان) للمخرج (طارق العريان). ومن بعدها قدم العديد من الأفلام والألبومات؛ كما قام بإحياء العديد من الحفلات على مسرح دار الأوبرا بالقاهرة والإسكندرية.",
+  "birthday": "1975-11-06",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2225774,
+  "imdb_id": "nm1579437",
+  "known_for_department": "Acting",
+  "name": "خالد سليم",
+  "place_of_birth": "Kuwait",
+  "popularity": 0.3594,
+  "profile_path": "/j3lKKMsFcMG07sxPZfbuX5GCDfN.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1579437",
+    "tvrage_id": null,
+    "wikidata_id": "Q2915484",
+    "facebook_id": "Khaled.Selim",
+    "instagram_id": "khaledselimofficial",
+    "tiktok_id": null,
+    "twitter_id": "khaledselim_ii",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j3lKKMsFcMG07sxPZfbuX5GCDfN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4AnfbwsuabDCxraO6hn40ixz2Uk.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  }
+}

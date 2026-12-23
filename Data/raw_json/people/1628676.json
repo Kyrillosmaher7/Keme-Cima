@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": "https://www.ishtaryasingutierrez.com/",
+  "id": 1628676,
+  "imdb_id": "nm2695704",
+  "known_for_department": "Directing",
+  "name": "Ishtar Yasin Gutiérrez",
+  "place_of_birth": null,
+  "popularity": 0.7216,
+  "profile_path": "/b04c2pBvlUUzk3dIxzJw0XZStGM.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm2695704",
+    "tvrage_id": null,
+    "wikidata_id": "Q6080656",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/b04c2pBvlUUzk3dIxzJw0XZStGM.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1024,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oISAq2g4YgZSA874NXRtHu4xj00.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 683
+      }
+    ]
+  }
+}

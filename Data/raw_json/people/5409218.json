@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "هايدي كابوه",
+    "هايدي سامي كابوه"
+  ],
+  "biography": "ممثلة مصرية من مواليد محافظة المنوفية درست بالمعهد العالي للفنون مسرحية قسم اخراج وتمثيل أول تجربة في التمثيل من خلال مسلسل (ولاد ناس 2021) ثم اختارها المخرج حسني صالح للمشاركة فى مسلسل (الحلم) عام 2022",
+  "birthday": "1999-04-11",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 5409218,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "هايدي كابوه",
+  "place_of_birth": "Egypt",
+  "popularity": 0.0843,
+  "profile_path": "/8wxcY5ltes3rsfLpgXvl7uAZoDQ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "100004490178856",
+    "instagram_id": "haidykabouh",
+    "tiktok_id": "haidykabouh",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8wxcY5ltes3rsfLpgXvl7uAZoDQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4oULiVJUaf4zaHo7myYUd2Glkfj.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

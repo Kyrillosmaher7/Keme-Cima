@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد حفظي",
+    "Mohamed Hefzy"
+  ],
+  "biography": "سيناريست ومنتج. درس الهندسة في لندن (جامعة برنيل) وبعد ذلك عاد إلى مصر ليبدأ عمله ككاتب سيناريو. وبعد سنتين بدأ يستخدم مهاراته العملية وساهم في شركات موسيقى و إدارة مواهب. لم تمر سنتين حتى أصبح يمتلك شركته الخاصة لإنتاج الأفلام (فيلم كلينيك) ومشارك في شركة إنتاج تليفزيوني (ميديا كلينيك).",
+  "birthday": "1977-11-24",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "http://Www.blue-bee.tv",
+  "id": 1940646,
+  "imdb_id": null,
+  "known_for_department": "Production",
+  "name": "محمد حفظي",
+  "place_of_birth": "Syria",
+  "popularity": 0.1913,
+  "profile_path": "/p7rbuVIEmpSMHmGbNP8ezZWpL2d.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/p7rbuVIEmpSMHmGbNP8ezZWpL2d.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xRnJzq34lPxLPvLXkNpfNm96me9.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 300
+      }
+    ]
+  }
+}

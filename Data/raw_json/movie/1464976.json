@@ -1,0 +1,275 @@
+{
+  "adult": false,
+  "backdrop_path": "/e0b5SUAg5cDqkbP8Vedts7dM0om.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1464976,
+  "imdb_id": "tt36599377",
+  "origin_country": [
+    "EG",
+    "FR"
+  ],
+  "original_language": "ar",
+  "original_title": "الحياة بعد سهام",
+  "overview": "",
+  "popularity": 1.7457,
+  "poster_path": "/kWaGOYbGkcE2sv5pBgF4LoxLGZt.jpg",
+  "production_companies": [
+    {
+      "id": 259610,
+      "logo_path": null,
+      "name": "Oweda Films",
+      "origin_country": ""
+    },
+    {
+      "id": 76921,
+      "logo_path": "/dkPpGhEL2uQ5bmNDAqSZRFp894g.png",
+      "name": "Les Films d'Ici",
+      "origin_country": "FR"
+    },
+    {
+      "id": 152604,
+      "logo_path": "/qt6BiPMtMhkNiRJySRpL1cyfkgY.png",
+      "name": "Ambient Light",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "FR",
+      "name": "France"
+    },
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2026-01-28",
+  "revenue": 0,
+  "runtime": 76,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "الحياة بعد سهام",
+  "video": false,
+  "vote_average": 7.1,
+  "vote_count": 4,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5825746,
+        "known_for_department": "Acting",
+        "name": "Siham Abdel Messeeh",
+        "original_name": "Siham Abdel Messeeh",
+        "popularity": 0.8932,
+        "profile_path": null,
+        "cast_id": 7,
+        "character": "Self",
+        "credit_id": "691d1e07b56f621a5624f30e",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5825747,
+        "known_for_department": "Acting",
+        "name": "Waguih Abdel Messeeh",
+        "original_name": "Waguih Abdel Messeeh",
+        "popularity": 0.9411,
+        "profile_path": null,
+        "cast_id": 8,
+        "character": "Self",
+        "credit_id": "691d1e13e868d837bf2c9b8a",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5825748,
+        "known_for_department": "Acting",
+        "name": "Nermine Abdel Messeeh",
+        "original_name": "Nermine Abdel Messeeh",
+        "popularity": 0.4844,
+        "profile_path": null,
+        "cast_id": 9,
+        "character": "Self",
+        "credit_id": "691d1e20a733803da62d40ca",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1090801,
+        "known_for_department": "Directing",
+        "name": "Namir Abdel Messeeh",
+        "original_name": "Namir Abdel Messeeh",
+        "popularity": 0.3006,
+        "profile_path": null,
+        "cast_id": 10,
+        "character": "Self",
+        "credit_id": "691d1e307d091c741357cf21",
+        "order": 3
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1090801,
+        "known_for_department": "Directing",
+        "name": "Namir Abdel Messeeh",
+        "original_name": "Namir Abdel Messeeh",
+        "popularity": 0.3006,
+        "profile_path": null,
+        "credit_id": "67fe80d961b1c4bb329979a8",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1090801,
+        "known_for_department": "Directing",
+        "name": "Namir Abdel Messeeh",
+        "original_name": "Namir Abdel Messeeh",
+        "popularity": 0.3006,
+        "profile_path": null,
+        "credit_id": "68009aebaacf7cfb269a12d9",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2201323,
+        "known_for_department": "Sound",
+        "name": "Clovis Schneider",
+        "original_name": "Clovis Schneider",
+        "popularity": 0.8118,
+        "profile_path": null,
+        "credit_id": "68009af7aacf7cfb269a12df",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1693861,
+        "known_for_department": "Camera",
+        "name": "Nicolas Duchêne",
+        "original_name": "Nicolas Duchêne",
+        "popularity": 0.2836,
+        "profile_path": null,
+        "credit_id": "68009b0dde5e4dec62aeeceb",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165758,
+        "known_for_department": "Editing",
+        "name": "Benoît Alavoine",
+        "original_name": "Benoît Alavoine",
+        "popularity": 0.7646,
+        "profile_path": "/avSY5bqJheDhf2nueV8Gbxhgol4.jpg",
+        "credit_id": "68097eccf913e66a3aee22fe",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2133527,
+        "known_for_department": "Editing",
+        "name": "Emmanuel Manzano",
+        "original_name": "Emmanuel Manzano",
+        "popularity": 0.3735,
+        "profile_path": null,
+        "credit_id": "68097ed7c5c8035fb08aec95",
+        "department": "Editing",
+        "job": "Editor"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.78,
+        "height": 1400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/e0b5SUAg5cDqkbP8Vedts7dM0om.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2492
+      },
+      {
+        "aspect_ratio": 1.78,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/86ACGbE44Q09Q7OFSEu23sgyStF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1602
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.67,
+        "height": 1350,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hrckizoB6QCLHNpeLzVF3X36IUh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 905
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hklBssByg0DYb3j50xBiQu7xya0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 773
+      },
+      {
+        "aspect_ratio": 0.75,
+        "height": 1440,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/kWaGOYbGkcE2sv5pBgF4LoxLGZt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt36599377",
+    "wikidata_id": "Q137809979",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

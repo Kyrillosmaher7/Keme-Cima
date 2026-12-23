@@ -1,0 +1,44 @@
+{
+  "adult": true,
+  "also_known_as": [
+    " Tania"
+  ],
+  "biography": "",
+  "birthday": "1974-07-06",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 550181,
+  "imdb_id": "nm0751759",
+  "known_for_department": "Acting",
+  "name": "Tania Russof",
+  "place_of_birth": "Riga , Latvia",
+  "popularity": 0.0,
+  "profile_path": "/iacC86IWu4TcPbNCrRl3JjiEz4r.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/082vy3",
+    "freebase_id": null,
+    "imdb_id": "nm0751759",
+    "tvrage_id": null,
+    "wikidata_id": "Q448406",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iacC86IWu4TcPbNCrRl3JjiEz4r.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

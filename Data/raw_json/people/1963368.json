@@ -1,0 +1,67 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سلمى أبو ضيف",
+    "سلمى ابو ضيف",
+    "سلمي أبو ضيف",
+    "سلمي ابو ضيف"
+  ],
+  "biography": "ممثلة عارضة ازياء مصرية درست الإعلام عملت عارضة أزياء.\n\nعملت مذيعة راديو عندما كان عمرها 16 سنة شاركت في رمضان 2017 بمسلسل \"حلاة الدنيا\" وفي مسلسل \"لا تطفئ الشمس\" مع ميرفت أمين وعدد كبير من النجوم.",
+  "birthday": "1994-02-02",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1963368,
+  "imdb_id": "nm9078396",
+  "known_for_department": "Acting",
+  "name": "سلمى أبو ضيف",
+  "place_of_birth": "Egypt",
+  "popularity": 1.2513,
+  "profile_path": "/lCFxbfKTnWObrOjU5LdsIBJxXpx.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm9078396",
+    "tvrage_id": null,
+    "wikidata_id": "Q55196917",
+    "facebook_id": null,
+    "instagram_id": "salmaabudeif",
+    "tiktok_id": null,
+    "twitter_id": "abudeif_salma",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lCFxbfKTnWObrOjU5LdsIBJxXpx.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hi8ITjz3WUkBzykPX8Rg8QFDmlI.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/v7z5E17JpiVjhF6CbI2a9gOuHjr.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 2000
+      }
+    ]
+  }
+}

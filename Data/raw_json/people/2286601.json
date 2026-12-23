@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Adam Elshar "
+  ],
+  "biography": "",
+  "birthday": "1994-07-23",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2286601,
+  "imdb_id": "nm6756764",
+  "known_for_department": "Acting",
+  "name": "آدم الشرقاوي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8901,
+  "profile_path": "/276jZUmHgpT1ULl52jBBOcyqq4E.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6756764",
+    "tvrage_id": null,
+    "wikidata_id": "Q115973165",
+    "facebook_id": "AdammElsharkawy",
+    "instagram_id": "adamelsharkawy1",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/276jZUmHgpT1ULl52jBBOcyqq4E.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 800
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 0,
+  "homepage": null,
+  "id": 968911,
+  "imdb_id": "nm0039760",
+  "known_for_department": "Camera",
+  "name": "Ehab Assal",
+  "place_of_birth": null,
+  "popularity": 0.3367,
+  "profile_path": "/agZdykUpsibW6XDHWizBlkVrPpy.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0039760",
+    "tvrage_id": null,
+    "wikidata_id": "Q140986400",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 957,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/agZdykUpsibW6XDHWizBlkVrPpy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 638
+      }
+    ]
+  }
+}

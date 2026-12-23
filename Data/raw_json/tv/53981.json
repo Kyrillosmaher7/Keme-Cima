@@ -1,0 +1,480 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "created_by": [
+    {
+      "id": 4061832,
+      "credit_id": "660635f25900860130b5d94f",
+      "name": "Mahdy Youssef",
+      "original_name": "Mahdy Youssef",
+      "gender": 2,
+      "profile_path": null
+    }
+  ],
+  "episode_run_time": [
+    45
+  ],
+  "first_air_date": "2005-10-04",
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 53981,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2005-11-04",
+  "last_episode_to_air": {
+    "id": 4135477,
+    "name": "الحلقة 32",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2005-11-04",
+    "episode_number": 32,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 39,
+    "season_number": 1,
+    "show_id": 53981,
+    "still_path": "/5Lg4Ak2LeQTuEUvGX0wTj1PyMAk.jpg"
+  },
+  "name": "سارة",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 6458,
+      "logo_path": null,
+      "name": "EMPC TV",
+      "origin_country": ""
+    }
+  ],
+  "number_of_episodes": 32,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "سارة",
+  "overview": "",
+  "popularity": 3.8767,
+  "poster_path": "/5bhoirUhjKNFQRongaPwuRIkB2m.jpg",
+  "production_companies": [
+    {
+      "id": 189564,
+      "logo_path": null,
+      "name": "EMPC TV",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2005-10-04",
+      "episode_count": 32,
+      "id": 322543,
+      "name": "الموسم 1",
+      "overview": "",
+      "poster_path": "/lKQj9xMvbyKQVx5ciRfHdUCPZ6Y.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 8.1,
+  "vote_count": 10,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 236354,
+        "known_for_department": "Acting",
+        "name": "حنان ترك",
+        "original_name": "Hanan Turk",
+        "popularity": 0.4664,
+        "profile_path": "/xwt3vXxlnn3ACC3pNAPVtffxYSP.jpg",
+        "character": "سارة",
+        "credit_id": "63b34031391b9c00e3e556af",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226454,
+        "known_for_department": "Acting",
+        "name": "أحمد رزق",
+        "original_name": "أحمد رزق",
+        "popularity": 0.4629,
+        "profile_path": "/st0gdwDQQ6SuVjdR6YzebQ4rmEg.jpg",
+        "character": "حسن",
+        "credit_id": "63b3406157530e00e184dd31",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 213343,
+        "known_for_department": "Acting",
+        "name": "سوسن بدر",
+        "original_name": "Sawsan Badr",
+        "popularity": 1.1892,
+        "profile_path": "/yHgnipZ0bDUjjdf1Pu9S7bEhcun.jpg",
+        "character": "رئيفه",
+        "credit_id": "63b340c80d417e00bdd486ec",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226137,
+        "known_for_department": "Acting",
+        "name": "طارق لطفي",
+        "original_name": "Tarek Lotfy",
+        "popularity": 0.5133,
+        "profile_path": "/2O7gt6p3zr4OWC308Sfc5i2Ch1x.jpg",
+        "character": "خالد",
+        "credit_id": "63b3410ba9117f05b0da1eb6",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 571641,
+        "known_for_department": "Acting",
+        "name": "رجاء الجداوي",
+        "original_name": "Ragaa Al-Giddawy",
+        "popularity": 1.6762,
+        "profile_path": "/mgZFyKbzxEbT0PZbDSZ2Ue0rAXo.jpg",
+        "character": "دكتورة فللك منصور",
+        "credit_id": "63b34139a9117f0571a466aa",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1534742,
+        "known_for_department": "Acting",
+        "name": "إنتصار",
+        "original_name": "إنتصار",
+        "popularity": 0.9504,
+        "profile_path": "/ljvthYcSu8we0v2CZ1511Dl5LUL.jpg",
+        "character": "زهرة",
+        "credit_id": "643d97e099d5c302fbafbf6d",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223715,
+        "known_for_department": "Acting",
+        "name": "أحمد راتب",
+        "original_name": "أحمد راتب",
+        "popularity": 0.8256,
+        "profile_path": "/nJr6S2q3hdXZlffPRNp9Mldl34U.jpg",
+        "character": "دكتور فوزى",
+        "credit_id": "63b342715ad76b0094c8e0e7",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1355419,
+        "known_for_department": "Acting",
+        "name": "Hanan Metaweh",
+        "original_name": "Hanan Metaweh",
+        "popularity": 0.1464,
+        "profile_path": null,
+        "character": "",
+        "credit_id": "63b3429b1d1bf4007dbd6387",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2491258,
+        "known_for_department": "Acting",
+        "name": "حنان سليمان",
+        "original_name": "Hanan Soliman",
+        "popularity": 0.3738,
+        "profile_path": "/whfk48vNtSAijcOuT3esPlXbVSz.jpg",
+        "character": "سناء",
+        "credit_id": "63b342bc1d1bf400a71d1637",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 236349,
+        "known_for_department": "Acting",
+        "name": "أشرف زكي",
+        "original_name": "Ashraf Zaki",
+        "popularity": 0.3796,
+        "profile_path": "/AgYzxSLdHj1dEaFKih8UUzATxOZ.jpg",
+        "character": "",
+        "credit_id": "63b342dacb80280091d73c14",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3003452,
+        "known_for_department": "Acting",
+        "name": "Yasser Farag",
+        "original_name": "Yasser Farag",
+        "popularity": 0.2496,
+        "profile_path": null,
+        "character": "مراد",
+        "credit_id": "63b343040d2f5300b667f7a4",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2081853,
+        "known_for_department": "Acting",
+        "name": "نادية عزت",
+        "original_name": "Nadia Ezzat",
+        "popularity": 0.4026,
+        "profile_path": "/zgd4Cd3PuHrm0DaQiVnDeVWZYIZ.jpg",
+        "character": "",
+        "credit_id": "63b343591d1bf400a71d1656",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1166610,
+        "known_for_department": "Acting",
+        "name": "سهام جلال",
+        "original_name": "Seham Galal",
+        "popularity": 0.2151,
+        "profile_path": "/aKKeXxYhX06uXdvVT2EDfRpikEJ.jpg",
+        "character": "",
+        "credit_id": "63b343bd0d2f53008a74cd5d",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1350639,
+        "known_for_department": "Acting",
+        "name": "هبة مجدي",
+        "original_name": "Heba Magdi",
+        "popularity": 0.5859,
+        "profile_path": "/vNF2s8blamOHDhDk3uYpGaVgWTD.jpg",
+        "character": "",
+        "credit_id": "6460f207dbbb420170a8f0b9",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1197251,
+        "known_for_department": "Acting",
+        "name": "أحلام الجريتلي",
+        "original_name": "Ahlam AlGritly",
+        "popularity": 0.4876,
+        "profile_path": "/y68wCQgorNTGo94WLufGF1Tobwe.jpg",
+        "character": "",
+        "credit_id": "6460f211e3fa2f0124461d3c",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2594048,
+        "known_for_department": "Acting",
+        "name": "Abdallah Meshref",
+        "original_name": "Abdallah Meshref",
+        "popularity": 0.144,
+        "profile_path": "/rZ71V4GflPytOIc6i4lVuqIDya5.jpg",
+        "character": "",
+        "credit_id": "6460f239e3fa2f0166210ee8",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2050778,
+        "known_for_department": "Acting",
+        "name": "مفيد عاشور",
+        "original_name": "Mofid Ashour",
+        "popularity": 0.1793,
+        "profile_path": "/tkboCQdWWkrLixyJiLn5uTGEffp.jpg",
+        "character": "",
+        "credit_id": "6460f25de3fa2f0145ec7904",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3029518,
+        "known_for_department": "Acting",
+        "name": "سعيد الصالح",
+        "original_name": "Saeed Al Saleh",
+        "popularity": 0.9854,
+        "profile_path": "/cj9zsfDIW2PUQRo60HwBq5jhlpD.jpg",
+        "character": "",
+        "credit_id": "6460f263a6725400e3d1dd79",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1715704,
+        "known_for_department": "Acting",
+        "name": "علي حسنين",
+        "original_name": "Ali Hassanein",
+        "popularity": 0.349,
+        "profile_path": "/3SDffFlXRRkDZs7gRZropsrB1g2.jpg",
+        "character": "",
+        "credit_id": "6460f28ae3fa2f0187b891bf",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1996401,
+        "known_for_department": "Acting",
+        "name": "El Said Radi",
+        "original_name": "El Said Radi",
+        "popularity": 0.1497,
+        "profile_path": null,
+        "character": "",
+        "credit_id": "6460f2afdbbb4200e22cfe36",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2418892,
+        "known_for_department": "Acting",
+        "name": "حمدي عباس",
+        "original_name": "Hamdi Abbas",
+        "popularity": 0.6439,
+        "profile_path": "/sbFUoWCKGgNceQwOVt1Rgnbbe79.jpg",
+        "character": "",
+        "credit_id": "6460f2b9e3fa2f0124461d81",
+        "order": 20
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2674493,
+        "known_for_department": "Directing",
+        "name": "شيرين عادل",
+        "original_name": "Shereen Adel",
+        "popularity": 0.4665,
+        "profile_path": "/olcg3OrRGXTqLZ688UvJv9WCutA.jpg",
+        "credit_id": "63b346f61d1bf4007dbd64aa",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4061830,
+        "known_for_department": "Production",
+        "name": "Mohey Zayed",
+        "original_name": "Mohey Zayed",
+        "popularity": 0.0934,
+        "profile_path": null,
+        "credit_id": "6460f2d46e0d72011eaa6fb0",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4061831,
+        "known_for_department": "Sound",
+        "name": "Nehal Nabil",
+        "original_name": "Nehal Nabil",
+        "popularity": 0.0902,
+        "profile_path": null,
+        "credit_id": "6460f2f0ef8b32011b13f7df",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1882927,
+        "known_for_department": "Sound",
+        "name": "ياسر عبدالرحمن",
+        "original_name": "Yasser Abdel Rahman",
+        "popularity": 0.2623,
+        "profile_path": "/3JOL3DrzJdOtUmvYgbDg8LIU1dK.jpg",
+        "credit_id": "6460f2e7dbbb4200fc879e5a",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4061832,
+        "known_for_department": "Writing",
+        "name": "Mahdy Youssef",
+        "original_name": "Mahdy Youssef",
+        "popularity": 0.5174,
+        "profile_path": null,
+        "credit_id": "6460f3048c44b901706f2221",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5bhoirUhjKNFQRongaPwuRIkB2m.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt2377647",
+    "freebase_mid": "/m/0w2t1jj",
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

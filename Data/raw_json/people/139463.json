@@ -1,0 +1,57 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Farid Shawky",
+    "Farid Chawki",
+    "Ferit Şevki",
+    "Ferid Şevki"
+  ],
+  "biography": "ولد فريد محمد شوقي عبده في شياخة البغالة بحي السيدة زينب .. حصل على دبلوم معهد الهندسة التطبيقية ودبلوم معهد التمثيل وعمل في أدوار صغيرة مع الفنان (أنور وجدي)، ثم بدأ كتابة القصص السينمائية لأفلامه وحقق نجومية وأصبح يلقب بملك الترسو، ووحش الشاشة، الملك. كتب العديد من قصص الأفلام، وعمل على المسرح في العديد من مسرحيات الريحاني مثل (الدلوعة، حكاية كل يوم)، وقام بالعمل في أفلام لبنانية وسورية وتركية منها (شيطان البوسفور، عثمان الجبار). ومن المسلسلات التي عمل بها، (البخيل وأنا ، الشاهد الوحيد، صابر يا عم صابر). تزوج من الفنانة هدى سلطان وانفصلا عام ١٩٦٩، ثم تزوج من سهير ترك بعدها. أسس اتحاد الفنانين عام ١٩٨٦. حصل على جائزة الدولة عن قصة (جعلونى مجرما) عام ١٩٥٥ وعن جائزة الإنتاج في مهرجان برلين عام ١٩٥٦ عن فيلم (الفتوة). حصل على جائزة الدولة للإنتاج عام ١٩٦٢، ووسام العلم عام ١٩٦٤، وكرمه مهرجان القاهرة عام ١٩٩٤. استحق عن جدارة لقب ملك الترسو أو ملك السينما، فهو النجم الذي جدد نفسه دومًا وتخلص من النمطية.",
+  "birthday": "1920-07-30",
+  "deathday": "1998-07-27",
+  "gender": 2,
+  "homepage": null,
+  "id": 139463,
+  "imdb_id": "nm0790096",
+  "known_for_department": "Acting",
+  "name": "فريد شوقي",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 1.0678,
+  "profile_path": "/eGQniixtU1hjF2Fa5rYWlvt3nLk.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/07zlkr",
+    "freebase_id": "/en/farid_shawki",
+    "imdb_id": "nm0790096",
+    "tvrage_id": null,
+    "wikidata_id": "Q981905",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 660,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eGQniixtU1hjF2Fa5rYWlvt3nLk.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 440
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 480,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ykYrlIxhiiIQX3CAakFIvqtQVbe.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 320
+      }
+    ]
+  }
+}

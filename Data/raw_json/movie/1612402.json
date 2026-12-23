@@ -1,0 +1,143 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1612402,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "Home Movie on Location",
+  "overview": "",
+  "popularity": 0.842,
+  "poster_path": null,
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    },
+    {
+      "iso_3166_1": "DE",
+      "name": "Germany"
+    }
+  ],
+  "release_date": "2025-12-15",
+  "revenue": 0,
+  "runtime": 100,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    },
+    {
+      "english_name": "German",
+      "iso_639_1": "de",
+      "name": "Deutsch"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Home Movie on Location",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1508493,
+        "known_for_department": "Art",
+        "name": "أنسي أبو سيف",
+        "original_name": "Onsi Abou Seif",
+        "popularity": 0.3192,
+        "profile_path": "/1eQHqOx2MsmGWNWzDwwvC4E197w.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "69601bb5e948ec7666f3fb9a",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1385720,
+        "known_for_department": "Directing",
+        "name": "Viola Shafik",
+        "original_name": "Viola Shafik",
+        "popularity": 0.1293,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "69601bdee948ec7666f3fb9d",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 553573,
+        "known_for_department": "Directing",
+        "name": "داوود عبدالسيد",
+        "original_name": "Daoud Abdel Sayed",
+        "popularity": 0.4538,
+        "profile_path": "/oN1hqDrrmZZrqdocpZxdzWjlYJP.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "69601c2fa8b14792f9d140fa",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5926866,
+        "known_for_department": "Acting",
+        "name": "Ani Abou Seif",
+        "original_name": "Ani Abou Seif",
+        "popularity": 0.3136,
+        "profile_path": null,
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "69601c56ecc6f8afbbbd2c1a",
+        "order": 3
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1385720,
+        "known_for_department": "Directing",
+        "name": "Viola Shafik",
+        "original_name": "Viola Shafik",
+        "popularity": 0.1293,
+        "profile_path": null,
+        "credit_id": "69601c7bca377f459cbd2beb",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

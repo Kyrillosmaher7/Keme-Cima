@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سهير شلبي",
+    "سهير أحمد شلبي",
+    "Suhair Ahmad Shalabi"
+  ],
+  "biography": "مذيعة مصرية، عملت لفترة طويلة في التلفزيون المصري وقدمت العديد من البرامج الحوارية وبرامج المنوعات، ومنها (نجوم في القلب، دردشة)، وشاركت أيضًا في عدد من الأفلام كمذيعة بشخصيتها الحقيقية، منها (أقوى الرجال، البيضة والحجر)، قبل أن تخوض تجربة التمثيل لأول مرة من خلال مسلسل (سمارة) عام 2011.",
+  "birthday": "1956-01-15",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 5756821,
+  "imdb_id": "nm9531038",
+  "known_for_department": "Acting",
+  "name": "سهير شلبي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2239,
+  "profile_path": "/opYBkExbzoPNAdVoMKdZUBotsAw.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm9531038",
+    "tvrage_id": null,
+    "wikidata_id": "Q112041067",
+    "facebook_id": "sohair.shalaby.3",
+    "instagram_id": "sohairshalaby",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/opYBkExbzoPNAdVoMKdZUBotsAw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

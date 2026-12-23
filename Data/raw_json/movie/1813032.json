@@ -1,0 +1,246 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1813032,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "سينما المقاولات",
+  "overview": "",
+  "popularity": 0.3619,
+  "poster_path": "/3FxvoDvLZHy8MITi4fbcLT6hlC7.jpg",
+  "production_companies": [
+    {
+      "id": 77343,
+      "logo_path": "/1OBKK8qPXdy8DpFXWuSaGhPaosy.png",
+      "name": "Al Jazeera Documentary Channel",
+      "origin_country": "QA"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2026-10-29",
+  "revenue": 0,
+  "runtime": 58,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "سينما المقاولات",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3659660,
+        "known_for_department": "Directing",
+        "name": "سيد سيف",
+        "original_name": "Sayed Seif",
+        "popularity": 0.2451,
+        "profile_path": "/me8mt6KcIdFdFNCdeufvv9yfrDH.jpg",
+        "cast_id": 1,
+        "character": "Self",
+        "credit_id": "6ae4f95d85b07afba16a057a",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3807332,
+        "known_for_department": "Camera",
+        "name": "Mohamed Asar",
+        "original_name": "Mohamed Asar",
+        "popularity": 0.1153,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "Self",
+        "credit_id": "6ae4f99d0aa71617973d34f1",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6588247,
+        "known_for_department": "Acting",
+        "name": "Ibrahim El-Mushnub",
+        "original_name": "Ibrahim El-Mushnub",
+        "popularity": 0.173,
+        "profile_path": "/v8MAyNhqP4GXxQTxiuvvtFsz9nQ.jpg",
+        "cast_id": 4,
+        "character": "Self",
+        "credit_id": "6ae4f9b4191e1c29854c361a",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3156454,
+        "known_for_department": "Writing",
+        "name": "ماجدة خير الله",
+        "original_name": "ماجدة خير الله",
+        "popularity": 0.5316,
+        "profile_path": "/xLDzMO519pkJr36imKYw67EU8Ml.jpg",
+        "cast_id": 5,
+        "character": "Self",
+        "credit_id": "6ae4f9bd9b92f317bf3d3168",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5291495,
+        "known_for_department": "Editing",
+        "name": "Safaa Al-Laithi",
+        "original_name": "Safaa Al-Laithi",
+        "popularity": 0.1159,
+        "profile_path": "/yATGGqJIU5p1GqeAJ8DZO0mZZyL.jpg",
+        "cast_id": 6,
+        "character": "Self",
+        "credit_id": "6ae4f9e0f4168eeb46f184a9",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6588251,
+        "known_for_department": "Acting",
+        "name": "Omnia Adel",
+        "original_name": "Omnia Adel",
+        "popularity": 0.0718,
+        "profile_path": null,
+        "cast_id": 7,
+        "character": "Self",
+        "credit_id": "6ae4f9f29aaef65977cd8a07",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5089922,
+        "known_for_department": "Directing",
+        "name": "Salah Serri",
+        "original_name": "Salah Serri",
+        "popularity": 0.2295,
+        "profile_path": null,
+        "cast_id": 14,
+        "character": "Self",
+        "credit_id": "6ae8055b31b2681343082c09",
+        "order": 6
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3773199,
+        "known_for_department": "Directing",
+        "name": "أحمد نادر",
+        "original_name": "Ahmed Nader",
+        "popularity": 0.1711,
+        "profile_path": "/h6qfVQ3BWflGq1mEoPqP9GLmQDD.jpg",
+        "credit_id": "6ae4fa12dbada81cfbf183eb",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2677536,
+        "known_for_department": "Directing",
+        "name": "Nehal Elkoussi",
+        "original_name": "Nehal Elkoussi",
+        "popularity": 0.1097,
+        "profile_path": "/bSYosCuk33KipfDDvgD9aMyxdBC.jpg",
+        "credit_id": "6ae4fa3ffe60658e023208dc",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3773199,
+        "known_for_department": "Directing",
+        "name": "أحمد نادر",
+        "original_name": "Ahmed Nader",
+        "popularity": 0.1711,
+        "profile_path": "/h6qfVQ3BWflGq1mEoPqP9GLmQDD.jpg",
+        "credit_id": "6ae4fa5383c76a2fd5cb47ab",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3773199,
+        "known_for_department": "Directing",
+        "name": "أحمد نادر",
+        "original_name": "Ahmed Nader",
+        "popularity": 0.1711,
+        "profile_path": "/h6qfVQ3BWflGq1mEoPqP9GLmQDD.jpg",
+        "credit_id": "6ae4fa9b6025ea8f713eaaea",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6545462,
+        "known_for_department": "Camera",
+        "name": "Mohamed Abdelatef",
+        "original_name": "Mohamed Abdelatef",
+        "popularity": 0.1118,
+        "profile_path": "/5Z3guBsn6LeFRlQ7zNbLFhDFVnP.jpg",
+        "credit_id": "6ae63ba2058eb2fff7c8c381",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/3FxvoDvLZHy8MITi4fbcLT6hlC7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

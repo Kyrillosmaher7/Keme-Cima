@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "معتز التوني",
+    "Moataz Altony",
+    "Mootaz El Toony "
+  ],
+  "biography": "ممثل ومخرج مصري. ولد في القاهرة، وتخرج في المعهد العالي للسينما قسم إخراج عام ٢٠٠٠، وعمل في بداية تخرجه كمساعد مخرج في عدة أفلام منها (أفريكانو، حرب أطاليا)، واستغل خفة ظله وقدم عدة أدوار كوميدية خفيفة كممثل ومنها (لعبة الحب، أعز أصحاب)، وقد شارك كممثل في تلك الأفلام بجانب عمله كمخرج مساعد، وفي عام ٢٠١٠ قدم أول عمل له كمخرج في الفيلم الكوميدي (سمير وشهير وبهير).",
+  "birthday": "1979-07-14",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 226425,
+  "imdb_id": "nm7716399",
+  "known_for_department": "Directing",
+  "name": "معتز التوني",
+  "place_of_birth": "Egypt",
+  "popularity": 1.03,
+  "profile_path": "/xnRosqFGmcj5AAEFhs7sNoRDP2B.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7716399",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "Moataaz.Eltoony",
+    "instagram_id": "moataazeltony",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 650,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xnRosqFGmcj5AAEFhs7sNoRDP2B.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 433
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dFHsXeL4MPesqE5v4eb8vgkq6QI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1285996,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "رسائل الشيخ دراز",
+  "overview": "",
+  "popularity": 0.4796,
+  "poster_path": "/sfAuXYlVEmxEKaSrPs4bGQ2NM4i.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2024-04-23",
+  "revenue": 0,
+  "runtime": 82,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "رسائل الشيخ دراز",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4322207,
+        "known_for_department": "Acting",
+        "name": "Noha El Kholy",
+        "original_name": "Noha El Kholy",
+        "popularity": 0.3647,
+        "profile_path": null,
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "673143d7060e42935fb66179",
+        "order": 0
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4697541,
+        "known_for_department": "Sound",
+        "name": "Khaled El Kammar",
+        "original_name": "Khaled El Kammar",
+        "popularity": 0.1309,
+        "profile_path": null,
+        "credit_id": "663908205a469001253eb5a5",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3111073,
+        "known_for_department": "Acting",
+        "name": "Noha ElKholi",
+        "original_name": "Noha ElKholi",
+        "popularity": 0.0909,
+        "profile_path": null,
+        "credit_id": "6639052b5a4690012b3eb84b",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": true,
+        "gender": 1,
+        "id": 2077577,
+        "known_for_department": "Directing",
+        "name": "Maggie Morgan",
+        "original_name": "Maggie Morgan",
+        "popularity": 0.2233,
+        "profile_path": "/5Tn9u7yrIBv8nGwsOr2DiNAfP0j.jpg",
+        "credit_id": "6639050eae3843012bca14dd",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4697539,
+        "known_for_department": "Editing",
+        "name": "Tamer Abdalla",
+        "original_name": "Tamer Abdalla",
+        "popularity": 0.0843,
+        "profile_path": null,
+        "credit_id": "663907c65ed8e9012b157631",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4697540,
+        "known_for_department": "Camera",
+        "name": "Emad Nabil",
+        "original_name": "Emad Nabil",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "663907fbcc277c0129243a57",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226917,
+        "known_for_department": "Writing",
+        "name": "تغريد العصفوري",
+        "original_name": "تغريد العصفوري",
+        "popularity": 0.2769,
+        "profile_path": "/qbVVQe5VinoBVsPiS37jU3nH113.jpg",
+        "credit_id": "663907624d0e8d0133d05a9f",
+        "department": "Crew",
+        "job": "Creative Consultant"
+      },
+      {
+        "adult": true,
+        "gender": 1,
+        "id": 2077577,
+        "known_for_department": "Directing",
+        "name": "Maggie Morgan",
+        "original_name": "Maggie Morgan",
+        "popularity": 0.2233,
+        "profile_path": "/5Tn9u7yrIBv8nGwsOr2DiNAfP0j.jpg",
+        "credit_id": "66390505cc277c01262433ec",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4697538,
+        "known_for_department": "Editing",
+        "name": "Amgad Shafik",
+        "original_name": "Amgad Shafik",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "663907a95a469001223eb974",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1725916,
+        "known_for_department": "Camera",
+        "name": "Amgad Riad",
+        "original_name": "Amgad Riad",
+        "popularity": 0.0956,
+        "profile_path": null,
+        "credit_id": "663907e24d0e8d0133d05ab6",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2880,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tn960pimY4g8bQOyeVwP5zOWLbZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 820,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/sfAuXYlVEmxEKaSrPs4bGQ2NM4i.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 547
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Rajeh Dawood",
+    "راجح داوود",
+    "Rageh Daoud",
+    "راجح سامي داوود",
+    "Rageh Samy Daoud"
+  ],
+  "biography": "لامة ورمز من رموز الموسيقى وعازف بيانو. تخرج في معهد الكونسرفتوار (المعهد العالي للموسيقى) في عام 1977. درس في جامعة فيينا ونال منها شهادة الفنون العليا. عمل في البداية كمعيد في معهد الكونسرفتوار بالقاهرة في عام 1978 ثم مدرس بقسم التأليف في عام 1988، ثم مدرس مساعد في عام 1994 ، وفي عام 2000 أصبح أستاذ بقسم التأليف بمعهد الكونسرفتوار. من أهم إنجازاته تأسيس أروكسترا الهناجر للوتريات في عام 1994، وكان قائد أروسكترا الهناجر حتى عام 1999. له العديد من المؤلفات الموسيقية و ألف الموسيقى التصويرية للعديد من الأفلام الهامة مع كثير من المخرجين مثل داوود عبد السيد ومحمد كامل القليوبي وإيناس الدغيدي. من أهم أعماله الموسيقى التصويرية لفيلمي (الكيت كات) و(سارق الفرح) بالإضافة إلى (رسائل البحر) و(الراعي والنساء) و(الكلام في الممنوع). نال العديد من الجوائز في عدة مهرجانات ومسابقات.",
+  "birthday": "1954-11-23",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1863343,
+  "imdb_id": "nm0200808",
+  "known_for_department": "Sound",
+  "name": "راجح داوود",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1927,
+  "profile_path": "/2awBUCn3cKhBughlKLV2N0067Kv.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0200808",
+    "tvrage_id": null,
+    "wikidata_id": "Q7061550",
+    "facebook_id": "RagehDaoud",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2awBUCn3cKhBughlKLV2N0067Kv.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/twnUGlTkGtSH4JeFp0v5VEb6XHH.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1080
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد رضوان",
+    "Mohamed Radwan"
+  ],
+  "biography": "ممثل مصري، ظهر فى نهاية الثمانينيات، انضم للعمل ضمن فريق الفنان محمد صبحي في المسرح والتليفزيون، ومن المسرحيات التي اشترك بها: (المزاد) ١٩٨٩، (كارمن) ٢٠٠٠، (زكي في الوزارة) ٢٠٠٨، ومن مسلسلاته: (الحفار) ١٩٩٦، (يوميات ونيس) ١٩٩٧ الذي اشتهر من خلاله بشخصية حلقوم، (أنا قلبي دليلي) ٢٠٠٩، (بدون ذكر أسماء) ٢٠١٣. ومن أفلامه: (جاي في السريع) ٢٠٠٥، و(٦٧٨) ٢٠١٠.",
+  "birthday": "1967-05-25",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1941634,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد رضوان",
+  "place_of_birth": "Egypt",
+  "popularity": 0.7709,
+  "profile_path": "/e2vasSp3ZkGlRoPWGzCOHYN3oJs.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "100012367000011",
+    "instagram_id": "mohamed_radwan_official_",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/e2vasSp3ZkGlRoPWGzCOHYN3oJs.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mTJqlVe8RlcfaHWv5aMXHjJ4vIL.jpg",
+        "vote_average": 1.75,
+        "vote_count": 1,
+        "width": 2000
+      }
+    ]
+  }
+}

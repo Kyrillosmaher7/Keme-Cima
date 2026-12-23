@@ -1,0 +1,71 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Michael Gerard Tyson",
+    "Iron Mike",
+    "The Baddest Man on the Planet",
+    "Kid Dynamite",
+    "King Kong",
+    "麥克泰森",
+    "麦克·泰森",
+    "مایک تایسون"
+  ],
+  "biography": "",
+  "birthday": "1966-06-30",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://miketyson.com/",
+  "id": 80757,
+  "imdb_id": "nm0005512",
+  "known_for_department": "Acting",
+  "name": "مايك تايسون",
+  "place_of_birth": "Brownsville, Brooklyn, New York City, New York, USA",
+  "popularity": 1.568,
+  "profile_path": "/7eI1WK9985q8XiUgg3rDjOwa3MR.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/09qvs",
+    "freebase_id": "/en/mike_tyson",
+    "imdb_id": "nm0005512",
+    "tvrage_id": 65014,
+    "wikidata_id": "Q79031",
+    "facebook_id": "Miketyson",
+    "instagram_id": "miketyson",
+    "tiktok_id": "miketyson",
+    "twitter_id": "MikeTyson",
+    "youtube_id": "miketyson"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 605,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7eI1WK9985q8XiUgg3rDjOwa3MR.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 403
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 558,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uJdsg4tz8cdjq3Ih4NkAmkhjPqW.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 372
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/w0Bp2fWbL9C7KtciF56Qey8iY00.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1000
+      }
+    ]
+  }
+}

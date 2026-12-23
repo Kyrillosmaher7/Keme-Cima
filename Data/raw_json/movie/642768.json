@@ -1,0 +1,376 @@
+{
+  "adult": false,
+  "backdrop_path": "/6ZSqijp7Hyu3IqF9uaNvcoh5CKr.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 10749,
+      "name": "رومنسية"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 10402,
+      "name": "موسيقى"
+    }
+  ],
+  "homepage": "",
+  "id": 642768,
+  "imdb_id": "tt10963462",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "لما بنتولد",
+  "overview": "يتناول العمل قصة ثلاثة شخصيات مختلفة، الأول يحاول السعي في مسيرته الفنية في الغناء، والثانية امرأة مسيحية حالمة تقع في حب شاب مسلم، بينما الثالث يعمل في مجال التدريب الرياضي.",
+  "popularity": 1.2127,
+  "poster_path": "/lYLks0eIC3y1FzW9LbmPZeQf7m2.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2019-10-23",
+  "revenue": 0,
+  "runtime": 110,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "لما بنتولد",
+  "video": false,
+  "vote_average": 7.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165445,
+        "known_for_department": "Acting",
+        "name": "عمرو عابد",
+        "original_name": "Amr Abed",
+        "popularity": 0.3478,
+        "profile_path": "/lSy2j3JLZ2LBSJNPvgMe9udns9G.jpg",
+        "cast_id": 2,
+        "character": "Amin - أمين",
+        "credit_id": "5db496f3d2c0c10018114425",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2441462,
+        "known_for_department": "Acting",
+        "name": "إبتهال الصريطي",
+        "original_name": "Ibtihal Elserety",
+        "popularity": 0.1807,
+        "profile_path": "/qtdeSLHxSlmzhoARFuD8ZokhokZ.jpg",
+        "cast_id": 3,
+        "character": "Aida - عايدة",
+        "credit_id": "5db49703f056d500120f27aa",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2441463,
+        "known_for_department": "Acting",
+        "name": "محمد حاتم",
+        "original_name": "Mohamed Hatem",
+        "popularity": 0.8937,
+        "profile_path": "/gHnIjfhMJOrktltvRSrMAKSqh8R.jpg",
+        "cast_id": 4,
+        "character": "Osama - أسامة",
+        "credit_id": "5db4971525a5360011e3aefb",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2495013,
+        "known_for_department": "Acting",
+        "name": "أمير عيد",
+        "original_name": "Amir Eid",
+        "popularity": 0.8593,
+        "profile_path": "/fTPQG9NFJ1SjWFlVVGKpfSM2Nup.jpg",
+        "cast_id": 5,
+        "character": "أحمد",
+        "credit_id": "5e0b7d4b595a560015158961",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1167764,
+        "known_for_department": "Acting",
+        "name": "سامح الصريطي",
+        "original_name": "Sameh ElSoreity",
+        "popularity": 0.5143,
+        "profile_path": "/dXtyHDc9aVYslWjuucJ3VyQTcbZ.jpg",
+        "cast_id": 6,
+        "character": "البلتاجي",
+        "credit_id": "5e0b7d999369a2001491ee99",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1951969,
+        "known_for_department": "Acting",
+        "name": "دانا حمدان",
+        "original_name": "Dana Hamdan",
+        "popularity": 0.3728,
+        "profile_path": null,
+        "cast_id": 7,
+        "character": "ناريمان",
+        "credit_id": "5e0b7dc9ae28110013426412",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2495015,
+        "known_for_department": "Acting",
+        "name": "Doaa Oraiqat",
+        "original_name": "Doaa Oraiqat",
+        "popularity": 0.3855,
+        "profile_path": null,
+        "cast_id": 8,
+        "character": "مريم",
+        "credit_id": "5e0b7dea7a1bd600140b27a9",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2491258,
+        "known_for_department": "Acting",
+        "name": "حنان سليمان",
+        "original_name": "Hanan Soliman",
+        "popularity": 0.3738,
+        "profile_path": "/whfk48vNtSAijcOuT3esPlXbVSz.jpg",
+        "cast_id": 9,
+        "character": "أم فرح",
+        "credit_id": "5e0b7dfd66540800133ddaad",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1832148,
+        "known_for_department": "Acting",
+        "name": "بسنت شوقي",
+        "original_name": "Bassant Shawqi",
+        "popularity": 1.0192,
+        "profile_path": "/vEtZuVBEQllyLyb4p3ZgVlAAqRv.jpg",
+        "cast_id": 10,
+        "character": "يارا",
+        "credit_id": "5e0b7e1dae28110013426439",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1941632,
+        "known_for_department": "Acting",
+        "name": "سلمى حسن",
+        "original_name": "Salma Hassan",
+        "popularity": 0.5438,
+        "profile_path": null,
+        "cast_id": 11,
+        "character": "فرح",
+        "credit_id": "5e0b7e466082eb001681a910",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4988838,
+        "known_for_department": "Acting",
+        "name": "فارس الحداد",
+        "original_name": "Fares Haddad",
+        "popularity": 0.6375,
+        "profile_path": "/3U6Rt10oOwaRUNpdpyzL6ReFwmv.jpg",
+        "cast_id": 17,
+        "character": "ميدو - شقيق أمين",
+        "credit_id": "6ab8329782fcb81737b0211a",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2740835,
+        "known_for_department": "Acting",
+        "name": "مصطفى درويش",
+        "original_name": "Mostafa Darwish",
+        "popularity": 0.3153,
+        "profile_path": "/12zSd7KklZBqocy3FZJFesbUeFi.jpg",
+        "cast_id": 18,
+        "character": "جد أمين",
+        "credit_id": "6ab832b0f43df6acdb97bb1a",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2500835,
+        "known_for_department": "Acting",
+        "name": "نهى عادل",
+        "original_name": "Nada Adel",
+        "popularity": 0.3044,
+        "profile_path": null,
+        "cast_id": 19,
+        "character": "سيدة أعمال",
+        "credit_id": "6ab832bcfe10d8c8fc9bea0a",
+        "order": 12
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3222360,
+        "known_for_department": "Writing",
+        "name": "نادين شمس",
+        "original_name": "Nadine Shams",
+        "popularity": 0.3461,
+        "profile_path": "/fUzI2gEI4z3R9Jn8D2zEUR9SjQz.jpg",
+        "credit_id": "61338fc9a6a4c10043de15c3",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3220654,
+        "known_for_department": "Production",
+        "name": "Moataz Abdelwahab",
+        "original_name": "Moataz Abdelwahab",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "61338f981b72940065f80ab6",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2495013,
+        "known_for_department": "Acting",
+        "name": "أمير عيد",
+        "original_name": "Amir Eid",
+        "popularity": 0.8593,
+        "profile_path": "/fTPQG9NFJ1SjWFlVVGKpfSM2Nup.jpg",
+        "credit_id": "6133901e64f71600629e1725",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3222362,
+        "known_for_department": "Editing",
+        "name": "Micheal Yousef",
+        "original_name": "Micheal Yousef",
+        "popularity": 0.0843,
+        "profile_path": null,
+        "credit_id": "613390012cde980062d2e213",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3222361,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Hanan Keroles",
+        "original_name": "Hanan Keroles",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "61338feae3fa2f008f2da129",
+        "department": "Costume & Make-Up",
+        "job": "Costume Designer"
+      },
+      {
+        "adult": true,
+        "gender": 0,
+        "id": 1027080,
+        "known_for_department": "Directing",
+        "name": "Tamer Ezzat",
+        "original_name": "Tamer Ezzat",
+        "popularity": 0.1148,
+        "profile_path": "/8f9nmkisn59XJNpprvTBfVaRMX9.jpg",
+        "credit_id": "5db4963e0792e100133e87b2",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6ZSqijp7Hyu3IqF9uaNvcoh5CKr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 3.798,
+        "height": 336,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/iJVtwo9SupUHxql6dwW01OZJuW5.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1276
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lYLks0eIC3y1FzW9LbmPZeQf7m2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/b5RahJssOipZdGOWJ63vt2XMtqj.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt10963462",
+    "wikidata_id": "Q104353218",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

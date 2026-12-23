@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "تارا عبود"
+  ],
+  "biography": "ممثلة فلسطينية أردنية، اختارتها مجلة سكرين إنترناشونال ضمن النسخة الرابعة من برنامج نجوم الغد العرب التي قدمتها المجلة خلال الدورة الـ42 من مهرجان القاهرة السينمائي الدولي 2020. بدأت التمثيل منذ كان عمرها 10 سنوات، من خلال عدد من الأفلام القصيرة، من بينها من وراء الباب للمخرج معتز مطر، وLog in للمخرجة تيما الشوملي، ثم ظهرت في دور رئيسي في فيلم أميرة الجبال للمخرج أمجد الرشيد؛ وهي مشروعات تخرج هؤلاء المخرجين من معهد البحر الأحمر للفنون السينمائية. بعدها، شاركت تارا عبود في فيلمي تخرج آخرين لمخرجين من معهد SAE في عمان: فيلم 12 سنتيمتر للمخرج زيد خالد، وفيلم حياة للمخرجة لين عوض، وقد حصل الفيلمين على جوائز.\n\nأحدث أعمال تارا التليفزيونية، المسلسل الأردني عبور (2019)، الذي جمعها مع النجمة صبا مبارك.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2974574,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "تارا عبود",
+  "place_of_birth": "Jordan",
+  "popularity": 0.5796,
+  "profile_path": "/rQXK9cjAdyWFNSmaECoBS6VE6Qc.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.67,
+        "height": 463,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rQXK9cjAdyWFNSmaECoBS6VE6Qc.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 310
+      },
+      {
+        "aspect_ratio": 0.67,
+        "height": 463,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aNMcOmVUNOwINXDJiOsmqfbQe9i.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 310
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 894,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/svyczEejUiILfDTZ96IGfxo3KOF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 596
+      }
+    ]
+  }
+}

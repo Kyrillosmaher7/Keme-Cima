@@ -1,0 +1,121 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [],
+  "homepage": "",
+  "id": 1052795,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "اسود غامق",
+  "overview": "",
+  "popularity": 0.8258,
+  "poster_path": "/A0XN3KDdGPmQ6B0jMBQzpMpVoFY.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2021-06-01",
+  "revenue": 0,
+  "runtime": 78,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "اسود غامق",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1887419,
+        "known_for_department": "Acting",
+        "name": "Taher Badr",
+        "original_name": "Taher Badr",
+        "popularity": 0.1971,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "637f3d0ea4af8f007eec2d39",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2840561,
+        "known_for_department": "Acting",
+        "name": "عمرو عبدالعزيز",
+        "original_name": "Amr Abd Al Aziz",
+        "popularity": 0.8176,
+        "profile_path": "/wnIWpFuRFwJEADwbA9Ats4YskNd.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "637f3d1da4af8f008660d805",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3800554,
+        "known_for_department": "Acting",
+        "name": "Gharam",
+        "original_name": "Gharam",
+        "popularity": 0.0868,
+        "profile_path": null,
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "637f3d33229ae2155c51d0fd",
+        "order": 2
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3800553,
+        "known_for_department": "Directing",
+        "name": "Wael Abdulqader",
+        "original_name": "Wael Abdulqader",
+        "popularity": 0.337,
+        "profile_path": null,
+        "credit_id": "637f3c5d229ae215b45d261d",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.7,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/A0XN3KDdGPmQ6B0jMBQzpMpVoFY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 525
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

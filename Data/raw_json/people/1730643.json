@@ -1,0 +1,57 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "شهيرة فهمي",
+    "شهيرة فهمى",
+    "شهيره فهمي",
+    "شهيره فهمى"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1730643,
+  "imdb_id": "nm7011303",
+  "known_for_department": "Acting",
+  "name": "Shahira Fahmy",
+  "place_of_birth": null,
+  "popularity": 0.4514,
+  "profile_path": "/5SrZjHmMJwrFGguqiffJ1GRLvtW.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7011303",
+    "tvrage_id": null,
+    "wikidata_id": "Q16124071",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1129,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5SrZjHmMJwrFGguqiffJ1GRLvtW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 753
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1070,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jWy2I0SkLGvZKL4VjmpTVxYOgmL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 713
+      }
+    ]
+  }
+}

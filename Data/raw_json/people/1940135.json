@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Bassel Alzaro",
+    "باسل الزارو"
+  ],
+  "biography": "ممثل ومقدم برامج أردني من أصول فلسطينية من أم مصرية. تخرج من جامعة أكتوبر للعلوم والفنون في عام 2008 وحصل على الشهادة بتخصص التسويق الدولي وإدارة الأعمال. فاز في منافسة ميلودي بريميير التلفزيونية لمقدمي البرامج. دخل عالم التمثيل من خلال مسلسل \"لعبة الموت\" الذي شكل الخطوة الأولى له في مجال التمثيل، وكان ثاني عمل له المسلسل العربي \"الأخوة\" مع نخبه من الممثلين الوطن العربي.",
+  "birthday": "1986-07-02",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1940135,
+  "imdb_id": "nm9081081",
+  "known_for_department": "Acting",
+  "name": "باسل الزارو",
+  "place_of_birth": "Jordan",
+  "popularity": 0.39,
+  "profile_path": "/fx2lHsXAn4BPukE2kvGGGdJZOhp.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm9081081",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "BasselAlzaroX",
+    "instagram_id": "basselalzaro",
+    "tiktok_id": null,
+    "twitter_id": "BasselAlzaro",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 630,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fx2lHsXAn4BPukE2kvGGGdJZOhp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 420
+      }
+    ]
+  }
+}

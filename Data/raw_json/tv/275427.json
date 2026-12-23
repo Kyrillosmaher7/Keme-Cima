@@ -1,0 +1,520 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "created_by": [],
+  "episode_run_time": [],
+  "first_air_date": "2009-08-22",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 275427,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2010-09-09",
+  "last_episode_to_air": {
+    "id": 5710699,
+    "name": "الحلقة 15",
+    "overview": "تعترف علياء لفارس أنها ليست ميتة وأنها فعلت كل ذلك هربًا من حياتها السابقة، وتبدأ في قص حكايتها له منذ البداية فيتفق الاثنان على الارتباط.",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2010-09-09",
+    "episode_number": 15,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 4,
+    "show_id": 275427,
+    "still_path": null
+  },
+  "name": "حكايات وبنعيشها",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 2084,
+      "logo_path": "/lpHAP9eZGoDWw8V6CIlqTPaoBuF.png",
+      "name": "Dream TV",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 60,
+  "number_of_seasons": 4,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "حكايات وبنعيشها",
+  "overview": "حكايات وبنعيشها:\n\nهالة والمستخبي: امرأة متزوجة في منزل العائلة تعيش في حي شعبي ولديها خمسة أبناء، وتعيش هي وأسرتها في ظروف مادية صعبة، لأن زوجها عاطل عن العمل، لتتصاعد الأحداث عندما يبيع زوجها أحد أبنائهم دون علمها لأسرة ثرية.\n\nمجنون ليلى: رجل أعمال شاب يدعى عمر يتعرض لصدمة نفسية ليدخل مستشفى الأمراض النفسية لفترة طويلة، قبل أن تظهر الطبيبة ليلى سلام ليقع عمر في حبها، ويقرر التعافي والخروج من تلك الأزمة، لتتصاعد الأحداث.\n\nكابتن عفت: تتحمّل سيدة مسؤولية رعاية أبنائها الثلاثة بعد موت زوجها، وتعين بالخطأ كمدربة لياقة بدنية لأحد النوادي الرياضية لتصبح الكابتن عفت أول سيدة تتولي مسئولية اللياقة البدنية لإحدى فرق كرة القدم.\n\nفتاة الليل: ينهار فارس بسبب رحيل جدته التي كانت تؤنس وحدته، ويصبح وحيدًا في الشقة التي طالما بثت الرعب في نفسه لأسباب يجهلها، وتنقلب حياته حينما يظهر شبح امرأة بمنزله وتسرد له قصتها.",
+  "popularity": 4.8944,
+  "poster_path": "/2Zb7HawfjeMCia2BYxdgbHDtB4q.jpg",
+  "production_companies": [
+    {
+      "id": 243169,
+      "logo_path": "/dXtVzxvf47H8QxcDL7o4hO9cRYj.png",
+      "name": "Al Karma Media and Entertainment Production",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2009-08-22",
+      "episode_count": 15,
+      "id": 425643,
+      "name": "حكايات وبنعيشها: هالة والمستخبي",
+      "overview": "امرأة متزوجة في منزل العائلة تعيش في حي شعبي ولديها خمسة أبناء، وتعيش هي وأسرتها في ظروف مادية صعبة، لأن زوجها عاطل عن العمل، لتتصاعد الأحداث عندما يبيع زوجها أحد أبنائهم دون علمها لأسرة ثرية.",
+      "poster_path": null,
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2009-09-06",
+      "episode_count": 15,
+      "id": 425642,
+      "name": "حكايات وبنعيشها: مجنون ليلى",
+      "overview": "رجل أعمال شاب يدعى عمر يتعرض لصدمة نفسية ليدخل مستشفى الأمراض النفسية لفترة طويلة، قبل أن تظهر الطبيبة ليلى سلام ليقع عمر في حبها، ويقرر التعافي والخروج من تلك الأزمة، لتتصاعد الأحداث.",
+      "poster_path": null,
+      "season_number": 2,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2010-08-11",
+      "episode_count": 15,
+      "id": 425646,
+      "name": "حكايات وبنعيشها: كابتن عفت",
+      "overview": "تتحمّل سيدة مسؤولية رعاية أبنائها الثلاثة بعد موت زوجها، وتعين بالخطأ كمدربة لياقة بدنية لأحد النوادي الرياضية لتصبح الكابتن عفت أول سيدة تتولي مسئولية اللياقة البدنية لإحدى فرق كرة القدم.",
+      "poster_path": null,
+      "season_number": 3,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2010-08-26",
+      "episode_count": 15,
+      "id": 425647,
+      "name": "حكايات وبنعيشها: فتاة الليل",
+      "overview": "ينهار فارس بسبب رحيل جدته التي كانت تؤنس وحدته، ويصبح وحيدًا في الشقة التي طالما بثت الرعب في نفسه لأسباب يجهلها، وتنقلب حياته حينما يظهر شبح امرأة بمنزله وتسرد له قصتها.",
+      "poster_path": null,
+      "season_number": 4,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Miniseries",
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1039934,
+        "known_for_department": "Acting",
+        "name": "ليلى علوي",
+        "original_name": "ليلى علوي",
+        "popularity": 0.8423,
+        "profile_path": "/vX4NzKS2l0SR9z40hfXylXUxRoN.jpg",
+        "character": "هالة, ليلى أحمد سلام, عفت عبدالرحمن الشربيني, علياء فهمي البنهاوي",
+        "credit_id": "671fcb5727bd57d91f63332c",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141004,
+        "known_for_department": "Acting",
+        "name": "باسم سمرة",
+        "original_name": "باسم سمرة",
+        "popularity": 0.9566,
+        "profile_path": "/tKhneTl9BL6W1jIgTV43o5duFPx.jpg",
+        "character": "فارس لمعي",
+        "credit_id": "671fcbd5769107d77b485c08",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2451404,
+        "known_for_department": "Acting",
+        "name": "رانيا محمود ياسين",
+        "original_name": "رانيا محمود ياسين",
+        "popularity": 0.587,
+        "profile_path": "/rBGpHezpA9VhD9zQeJNyIybE3oc.jpg",
+        "character": "آمال",
+        "credit_id": "671fcbde6d6b705dc871fac5",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1834067,
+        "known_for_department": "Acting",
+        "name": "أمير كرارة",
+        "original_name": "Amir Karara",
+        "popularity": 0.5953,
+        "profile_path": "/cfdecL9iTJfhFN2UNNLRVQPr5e.jpg",
+        "character": "سامح",
+        "credit_id": "671fcbe6a4ac8a432c5cd45d",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 936380,
+        "known_for_department": "Acting",
+        "name": "مروة مهران",
+        "original_name": "Marwa Mehran",
+        "popularity": 0.3542,
+        "profile_path": "/z0oHqzhNloYaUkGnyzsKk7Dwk6t.jpg",
+        "character": "نعمات",
+        "credit_id": "671fcbf05be9e8759da7ca63",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2231411,
+        "known_for_department": "Acting",
+        "name": "رشوان توفيق",
+        "original_name": "Rashwan Tawfiq",
+        "popularity": 1.1805,
+        "profile_path": "/8P4492zyvpoBWrdP1VcvyPynS0c.jpg",
+        "character": "فهمي البنهاوي",
+        "credit_id": "671fcbffa4ac8a432c5cd46e",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 997323,
+        "known_for_department": "Acting",
+        "name": "رحاب الجمل",
+        "original_name": "Rehab El Gamal",
+        "popularity": 1.0796,
+        "profile_path": "/jebmsGGNrw51d0KxtV4FawiGTfd.jpg",
+        "character": "منيرة",
+        "credit_id": "671fcc08769107d77b485c11",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1397673,
+        "known_for_department": "Acting",
+        "name": "محمد فريد",
+        "original_name": "محمد فريد",
+        "popularity": 0.6648,
+        "profile_path": "/fvlaVIBn3JU1IyeneeSLX6oWleP.jpg",
+        "character": "سلطان",
+        "credit_id": "671fcc19a4ac8a432c5cd478",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 227022,
+        "known_for_department": "Acting",
+        "name": "هناء الشوربجي",
+        "original_name": "Hanaa ElShorbagi",
+        "popularity": 0.3753,
+        "profile_path": "/8ROuHPttds8mdqEVRQEi6YbwWN6.jpg",
+        "character": "جميلة/جوجو",
+        "credit_id": "671fcc23a4ac8a432c5cd485",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3900257,
+        "known_for_department": "Acting",
+        "name": "ريم حجاب",
+        "original_name": "Reem Hijab",
+        "popularity": 0.4947,
+        "profile_path": "/gPUrIrAEsKDhjhUTVwHiAZS4tJZ.jpg",
+        "character": "عفاف",
+        "credit_id": "671fcc2c769107d77b485c18",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3965236,
+        "known_for_department": "Acting",
+        "name": "محمود جليفون",
+        "original_name": "Mahmoud Glefoun",
+        "popularity": 0.2388,
+        "profile_path": "/qwrSbhjicTBWcnXAVhMBlLxjFPc.jpg",
+        "character": "يحيى",
+        "credit_id": "671fcc345be9e8759da7caa1",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 5027798,
+        "known_for_department": "Acting",
+        "name": "مونيا منير",
+        "original_name": "Monia Mounir",
+        "popularity": 0.0993,
+        "profile_path": "/dBj0ELyfmdOZOovbkWFd3beLAvN.jpg",
+        "character": "أميرة",
+        "credit_id": "671fcc5334c0fabd681d3030",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164898,
+        "known_for_department": "Acting",
+        "name": "هدى الصيفي",
+        "original_name": "Huda Al Saify",
+        "popularity": 0.1874,
+        "profile_path": "/1wvEVP3KrnycoImceqf0qlgDe.jpg",
+        "character": "",
+        "credit_id": "671fcc5b427c5c19f0268144",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3156851,
+        "known_for_department": "Acting",
+        "name": "فاطمة كشري",
+        "original_name": "Fatma Koshari",
+        "popularity": 0.3474,
+        "profile_path": "/5YHMPLEM6CaE9pvzTMshuWGzRJm.jpg",
+        "character": "",
+        "credit_id": "671fcc6034c0fabd681d303c",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4996484,
+        "known_for_department": "Acting",
+        "name": "عزت إبراهيم",
+        "original_name": "عزت إبراهيم",
+        "popularity": 0.1243,
+        "profile_path": null,
+        "character": "",
+        "credit_id": "671fcc66427c5c19f026815a",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1167768,
+        "known_for_department": "Acting",
+        "name": "Sameh Abu ElGhar",
+        "original_name": "Sameh Abu ElGhar",
+        "popularity": 0.3154,
+        "profile_path": "/khwleAJoImVQblqzqauatQYi95f.jpg",
+        "character": "",
+        "credit_id": "671fcc72b3d5cbb842f4aafd",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2510634,
+        "known_for_department": "Acting",
+        "name": "ثريا إبراهيم",
+        "original_name": "ثريا ابراهيم",
+        "popularity": 0.8811,
+        "profile_path": "/7249NH6S9y7DkervQBNeA4aSELR.jpg",
+        "character": "",
+        "credit_id": "671fcc77b3d5cbb842f4ab07",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2581781,
+        "known_for_department": "Acting",
+        "name": "أحمد سامي عبدالله",
+        "original_name": "Ahmed Sami Abdallah",
+        "popularity": 0.459,
+        "profile_path": "/2BTgVRSyvl7a988YurnpoYg6X26.jpg",
+        "character": "",
+        "credit_id": "671fcc7cb3d5cbb842f4ab0c",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164340,
+        "known_for_department": "Acting",
+        "name": "سلوى محمد علي",
+        "original_name": "سلوى محمد علي",
+        "popularity": 0.8988,
+        "profile_path": "/mIgBQ3gZeP4EX83zlN8f8ISs6Co.jpg",
+        "character": "",
+        "credit_id": "671fcc85427c5c19f0268170",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1186525,
+        "known_for_department": "Acting",
+        "name": "سيد رجب",
+        "original_name": "Sayed Ragab",
+        "popularity": 0.6666,
+        "profile_path": "/r6zPbQX4Rj4Y1ynk5Ym4kfdYBpq.jpg",
+        "character": "سعيد",
+        "credit_id": "671fcc8d427c5c19f026817d",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2538914,
+        "known_for_department": "Acting",
+        "name": "مروة عيد",
+        "original_name": "مروة عيد",
+        "popularity": 0.1981,
+        "profile_path": "/mTdgcmgGmWhSWNcNe2e6sQNJZHr.jpg",
+        "character": "",
+        "credit_id": "671fcc9734c0fabd681d305c",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3030274,
+        "known_for_department": "Acting",
+        "name": "Majdi Hanafi",
+        "original_name": "Majdi Hanafi",
+        "popularity": 0.1187,
+        "profile_path": "/7HCt54cYezIBqEzXWBIcf4P2NBk.jpg",
+        "character": "",
+        "credit_id": "671fcca1a4ac8a432c5cd4c1",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2495489,
+        "known_for_department": "Acting",
+        "name": "Hani Ibrahim",
+        "original_name": "Hani Ibrahim",
+        "popularity": 0.1211,
+        "profile_path": null,
+        "character": "",
+        "credit_id": "671fccab6d6b705dc871fb2b",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3312289,
+        "known_for_department": "Acting",
+        "name": "شريف العجمي",
+        "original_name": "Sharif Al Ajami",
+        "popularity": 0.1349,
+        "profile_path": "/sglRo6ePZ0YiD6M1BUlNg8h5r61.jpg",
+        "character": "مهيب",
+        "credit_id": "671fccb64be15469e70e4d77",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1320598,
+        "known_for_department": "Acting",
+        "name": "بيومي فؤاد",
+        "original_name": "بيومي فؤاد",
+        "popularity": 1.5369,
+        "profile_path": "/79rD72T50i6tohSW9OLrahNExjP.jpg",
+        "character": "علي",
+        "credit_id": "671fccbf34c0fabd681d3071",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1163339,
+        "known_for_department": "Acting",
+        "name": "ليلى عز العرب",
+        "original_name": "Laila Ezz El Arab",
+        "popularity": 0.9496,
+        "profile_path": "/dQ0dZdiT5j3DWQIRANdur2vw44G.jpg",
+        "character": "نهلة",
+        "credit_id": "671fccc76d6b705dc871fb4b",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3552720,
+        "known_for_department": "Acting",
+        "name": "Amr Farid",
+        "original_name": "Amr Farid",
+        "popularity": 0.1167,
+        "profile_path": "/2WiSw7qQzBLwRpSqtcpmgongbDf.jpg",
+        "character": "",
+        "credit_id": "671fcce0427c5c19f02681c6",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3546762,
+        "known_for_department": "Acting",
+        "name": "أحمد عبدالحي",
+        "original_name": "أحمد عبدالحي",
+        "popularity": 0.1339,
+        "profile_path": "/dJalHHwvBN68UzUYHPHGNYRyjFG.jpg",
+        "character": "",
+        "credit_id": "692efcb9850c525bd8286c7f",
+        "order": 90
+      }
+    ],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2Zb7HawfjeMCia2BYxdgbHDtB4q.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt2341700",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 333184,
+    "tvrage_id": null,
+    "wikidata_id": "Q12208496",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

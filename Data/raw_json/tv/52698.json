@@ -1,0 +1,545 @@
+{
+  "adult": false,
+  "backdrop_path": "/wZsD7yIXU4f7IORXEv2lb5MKao0.jpg",
+  "created_by": [
+    {
+      "id": 226423,
+      "credit_id": "52598326760ee34661aacb00",
+      "name": "أحمد مكي",
+      "original_name": "أحمد مكي",
+      "gender": 2,
+      "profile_path": "/9uK9EhWwhB2mepg73CB3wN64DlU.jpg"
+    }
+  ],
+  "episode_run_time": [],
+  "first_air_date": "2010-08-11",
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 10751,
+      "name": "عائلي"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "https://shahid.mbc.net/en/series/Al-Kabeer-Awi-season-6/season-935732-935733",
+  "id": 52698,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2024-04-09",
+  "last_episode_to_air": {
+    "id": 5252895,
+    "name": "الحلقة 30",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2024-04-09",
+    "episode_number": 30,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 8,
+    "show_id": 52698,
+    "still_path": null
+  },
+  "name": "الكبير أوي",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 1928,
+      "logo_path": "/bMjDKMox1AgY8byELQIgrMdw4r9.png",
+      "name": "ON",
+      "origin_country": "EG"
+    },
+    {
+      "id": 1054,
+      "logo_path": "/32tQMhkKVygMWt5C7WhW8c5fywN.png",
+      "name": "MBC MASR",
+      "origin_country": "EG"
+    },
+    {
+      "id": 3626,
+      "logo_path": "/fPku7XI2slnF3LDaL5Tmiajjmke.png",
+      "name": "MBC Shahid",
+      "origin_country": "SA"
+    }
+  ],
+  "number_of_episodes": 210,
+  "number_of_seasons": 8,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "الكبير أوي",
+  "overview": "بعد وفاة الكبير آوي تدور أحداث المسلسل حول مواقف كوميدية بين أبنائه واختلاف ثقافتهم وعاداتهم وتقاليدهم",
+  "popularity": 16.7598,
+  "poster_path": "/vZ6mCFQazwMxZ1uOm2OmGX9tA5e.jpg",
+  "production_companies": [
+    {
+      "id": 93130,
+      "logo_path": null,
+      "name": "Sel Media",
+      "origin_country": ""
+    },
+    {
+      "id": 15208,
+      "logo_path": null,
+      "name": "Bird Eye Film Production",
+      "origin_country": "EG"
+    },
+    {
+      "id": 127387,
+      "logo_path": "/iAjxfCikzFbEYqnaxAoe9n6XmXV.png",
+      "name": "Synergy",
+      "origin_country": "EG"
+    },
+    {
+      "id": 150718,
+      "logo_path": "/9WNCdYfkJYs4Yjv2i4ElcoazDly.png",
+      "name": "MBC Shahid",
+      "origin_country": "SA"
+    },
+    {
+      "id": 137350,
+      "logo_path": "/oY3qk4j5I4l2yxNA1pSDVgWtbyt.png",
+      "name": "Watch iT! (EG)",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2010-08-11",
+      "episode_count": 15,
+      "id": 82552,
+      "name": "الموسم 1",
+      "overview": "قبل وفاته، يفصح عمدة قرية في الصعيد لابنه بأن لديه أخ توأم في الغربة ومن حقه المطالبة بنصف الميراث، والترشح ضده لمنصب العمدة.",
+      "poster_path": "/tDXia1jAK9s3Cyu8Lu7HkT9NJZ9.jpg",
+      "season_number": 1,
+      "vote_average": 5.9
+    },
+    {
+      "air_date": "2011-08-01",
+      "episode_count": 15,
+      "id": 90946,
+      "name": "الموسم 2",
+      "overview": "قبل وفاته، يفصح عمدة قرية في الصعيد لابنه بأن لديه أخ توأم في الغربة ومن حقه المطالبة بنصف الميراث، والترشح ضده للمنصب.",
+      "poster_path": "/mp0P6Eta9G1PNx87tT1LoRfpaUH.jpg",
+      "season_number": 2,
+      "vote_average": 3.6
+    },
+    {
+      "air_date": "2013-07-10",
+      "episode_count": 30,
+      "id": 90947,
+      "name": "الموسم 3",
+      "overview": "يشعل ظهور أخ جديد يدعى حزلئوم صراعا تنافسيا كبيرا في إطار كوميدي بين الأشقاء الثلاثة الذين يسعوون للفوز بمنصب العمدة.",
+      "poster_path": "/hc317o0fPKQeYZIUJyNIEvDi0QY.jpg",
+      "season_number": 3,
+      "vote_average": 2.2
+    },
+    {
+      "air_date": "2014-06-29",
+      "episode_count": 30,
+      "id": 90948,
+      "name": "الموسم 4",
+      "overview": "بعد عودته من السفر، يقوم حزلئوم بشراء البيت، الأمر الذي يضاعف الصراع بينه وبين شقيقيه حيث ما زالت فكرة التخلص منه قائمة.",
+      "poster_path": "/ws7LyyO83NlriA1SYnl2WoAya1s.jpg",
+      "season_number": 4,
+      "vote_average": 1.8
+    },
+    {
+      "air_date": "2015-06-18",
+      "episode_count": 30,
+      "id": 90949,
+      "name": "الموسم 5",
+      "overview": "يتفاجأ الكبير وإخوته بظهور شقيق سوداني لهم في القرية يعود ليدخل معهم الصراع على الإرث ومنصب العمدة، الأمر الذي يؤدي إلى العديد من المفارقات الكوميدية.",
+      "poster_path": "/moHBc1BhOE1jDqsZAu5MRKbN5zq.jpg",
+      "season_number": 5,
+      "vote_average": 1.0
+    },
+    {
+      "air_date": "2022-04-02",
+      "episode_count": 30,
+      "id": 283714,
+      "name": "الموسم 6",
+      "overview": "يسعى الكبير لإيجاد الحب من جديد بعد غياب زوجته، غير مدرك بأن ما يبحث عنه أقرب مما يتصور.",
+      "poster_path": "/5P97b0lzfBH9mRS3Z1T5uXcrvVO.jpg",
+      "season_number": 6,
+      "vote_average": 1.0
+    },
+    {
+      "air_date": "2023-03-23",
+      "episode_count": 30,
+      "id": 324351,
+      "name": "الموسم 7",
+      "overview": "لإنقاذ زواجهما، يلجأ الكبير ومربوحة إلى أساليب مختلفة ومنها الاستشارة الزوجية. في المقابل، يعمل جوني وهجرس على افتتاح ناد رياضي في القرية.",
+      "poster_path": "/iYLfi3O45isaCitnGU2gSYUOC3I.jpg",
+      "season_number": 7,
+      "vote_average": 6.6
+    },
+    {
+      "air_date": "2024-03-11",
+      "episode_count": 30,
+      "id": 383125,
+      "name": "الموسم 8",
+      "overview": "في هذا الجزء من المسلسل، يتعرض (الكبير أوي) عمدة قرية (المزاريطة) لضغوط عديدة، حيث يجد نفسه مضطرًا للاهتمام بقضايا ومشاكل من حوله، ويتعرض لمواقف كوميدية.",
+      "poster_path": "/wSFmmrn0BcEP8OCzq5zstPdOcQ6.jpg",
+      "season_number": 8,
+      "vote_average": 6.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 6.9,
+  "vote_count": 57,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226423,
+        "known_for_department": "Acting",
+        "name": "أحمد مكي",
+        "original_name": "أحمد مكي",
+        "popularity": 1.0645,
+        "profile_path": "/9uK9EhWwhB2mepg73CB3wN64DlU.jpg",
+        "character": "Al Kabeer, Johnny and Hazalqoum",
+        "credit_id": "5842e906c3a36876b4008e3a",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165443,
+        "known_for_department": "Acting",
+        "name": "محمد سلام",
+        "original_name": "Mohamed Sallam",
+        "popularity": 0.5705,
+        "profile_path": "/pnOF9xHx4LbEHsRunfyRnfV1uDc.jpg",
+        "character": "Hagras",
+        "credit_id": "597faa309251413160000326",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3533810,
+        "known_for_department": "Acting",
+        "name": "مصطفى غريب",
+        "original_name": "مصطفى غريب",
+        "popularity": 1.1284,
+        "profile_path": "/glzcFTExMpbS6Jnfwtmkv4x2hDR.jpg",
+        "character": "",
+        "credit_id": "63c2cc428efe73007d8fe5f9",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3533786,
+        "known_for_department": "Acting",
+        "name": "رحمة أحمد فرج",
+        "original_name": "Rahma Ahmed Farag",
+        "popularity": 0.7966,
+        "profile_path": "/fGXxmZ2BVf2B6nbBAurJCaalCRU.jpg",
+        "character": "مربوحة",
+        "credit_id": "65f0549366a7c3017bdf2d38",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3533812,
+        "known_for_department": "Acting",
+        "name": "حاتم صلاح",
+        "original_name": "Hatim Salah",
+        "popularity": 0.7463,
+        "profile_path": "/oMKk9Z3Jbmk5JLpLBP3Nsnd5JNc.jpg",
+        "character": "",
+        "credit_id": "63c2cc2b05a5330085a58512",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1320598,
+        "known_for_department": "Acting",
+        "name": "بيومي فؤاد",
+        "original_name": "بيومي فؤاد",
+        "popularity": 1.5369,
+        "profile_path": "/79rD72T50i6tohSW9OLrahNExjP.jpg",
+        "character": "دكتور ربيع",
+        "credit_id": "65f0550ee19de90165b89232",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4587627,
+        "known_for_department": "Acting",
+        "name": "عبدالرحمن طه",
+        "original_name": "عبدالرحمن طه",
+        "popularity": 0.1016,
+        "profile_path": "/2ScwA2OAV7dWcpUlK6bJ8VAIvY6.jpg",
+        "character": "جوني جونيور",
+        "credit_id": "65f0558b66a7c30162de6e4c",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4587630,
+        "known_for_department": "Acting",
+        "name": "عبد الرحمن حسن",
+        "original_name": "عبد الرحمن حسن (ظاظا)",
+        "popularity": 0.573,
+        "profile_path": "/c6Gore56u6SY09wGq3BjfSPtUol.jpg",
+        "character": "طبازة",
+        "credit_id": "65f055ad946318018561f63d",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1862013,
+        "known_for_department": "Acting",
+        "name": "حسين أبو حجاج",
+        "original_name": "Husain Abu-Haggag",
+        "popularity": 0.6356,
+        "profile_path": "/hIFQT8rnovXgT5MrgkANCg1eRLL.jpg",
+        "character": "Ashraf",
+        "credit_id": "59808aa19251414921011a64",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2536586,
+        "known_for_department": "Acting",
+        "name": "محمد جمال قلبظ",
+        "original_name": "محمد جمال قلبظ",
+        "popularity": 0.4281,
+        "profile_path": "/yIDeRGM2pxxGIG5l78Wlw81VjD0.jpg",
+        "character": "salem",
+        "credit_id": "63206dde0b7316008a13f99b",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1320598,
+        "known_for_department": "Acting",
+        "name": "بيومي فؤاد",
+        "original_name": "بيومي فؤاد",
+        "popularity": 1.5369,
+        "profile_path": "/79rD72T50i6tohSW9OLrahNExjP.jpg",
+        "character": "Dr. Rabie'",
+        "credit_id": "660365d4197de40149161c5b",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3721527,
+        "known_for_department": "Acting",
+        "name": "Sherif Hossny",
+        "original_name": "Sherif Hossny",
+        "popularity": 0.1594,
+        "profile_path": "/eOUrab9kUKI8LqmlKkQqjqNsHwM.jpg",
+        "character": "Ayham",
+        "credit_id": "6aecd9f7f05b35a2281b0d0f",
+        "order": 30
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226423,
+        "known_for_department": "Acting",
+        "name": "أحمد مكي",
+        "original_name": "أحمد مكي",
+        "popularity": 1.0645,
+        "profile_path": "/9uK9EhWwhB2mepg73CB3wN64DlU.jpg",
+        "credit_id": "597fb1559251413160000a4b",
+        "department": "Writing",
+        "job": "Story"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.78,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/A6uiMhZaJA6KHmzx1qTJfNMaWuf.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 1922
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wZsD7yIXU4f7IORXEv2lb5MKao0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6NvWGy5uc9zoQxpdun9PORAVCyD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zmQm8knbb4tJf8Q278QZSe1QwrH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2048
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 3.655,
+        "height": 171,
+        "iso_3166_1": "AE",
+        "iso_639_1": "ar",
+        "file_path": "/sbKdIdND3PYaFfMjQgdvNwv2NFJ.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 625
+      },
+      {
+        "aspect_ratio": 2.79,
+        "height": 224,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/gcVOapWu7HFKEkK2PjKoGNpA4vm.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 625
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/oj4XM6wpGRIcx3QoQx1PF1fx5E5.jpg",
+        "vote_average": 6.722,
+        "vote_count": 6,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/vZ6mCFQazwMxZ1uOm2OmGX9tA5e.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2048,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/lglK9yIMgzunYZl1ZuACW6ZQV0L.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1366
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/5Kf1CDTUiulyYXRYS7p9T4SgYcl.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/yOyoBsVGGmSAsvvgJ1NAi7GHR1j.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/7KDADAA3FG8oKdbG0ZjTaf1xKu7.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 667
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/9fgiJvvJL9hjOXH6DVWcoEjoYbs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt2290891",
+    "freebase_mid": "/m/0w16zxf",
+    "freebase_id": null,
+    "tvdb_id": 264128,
+    "tvrage_id": null,
+    "wikidata_id": "Q5351478",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

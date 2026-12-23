@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2320933,
+  "imdb_id": "nm10420304",
+  "known_for_department": "Acting",
+  "name": "Maggie Bourgein",
+  "place_of_birth": null,
+  "popularity": 0.2256,
+  "profile_path": "/wIOWBz9T9cJEE5gsPM3g8PwCB9D.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm10420304",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 498,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wIOWBz9T9cJEE5gsPM3g8PwCB9D.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 332
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 540,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/z0wFJuH7V5Kj2WaMIdwstn5VOMO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 360
+      }
+    ]
+  }
+}

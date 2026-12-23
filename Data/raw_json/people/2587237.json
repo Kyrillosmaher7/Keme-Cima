@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "دينا محسن (ويزو)",
+    "دينا محسن",
+    "ويزو"
+  ],
+  "biography": "ممثلة مصرية، تخرجت من كلية التربية بجامعة عين شمس، وبدأت التمثيل من خلال المسرح في مسرحيات (صالون مدام إيمان) و(بلوتيكا)، لكنها نالت شهرة كبرى عندما عملت مع الفنان أشرف عبدالباقي في سلسلة عروض (تياترو مصر) المسرحية، وهو ما أهلها للعمل فيما بعد في السينما من خلال أفلام (جيران السعد، جوازة ميري).",
+  "birthday": "1991-04-19",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2587237,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "دينا محسن",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.4243,
+  "profile_path": "/1kSwB3v1wc1jCBhCAIgqHVrEDwD.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "profile.php",
+    "instagram_id": "wezawizo",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 640,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1kSwB3v1wc1jCBhCAIgqHVrEDwD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 426
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1290,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6zF89ltX7N7fGRfjn1uK1T730db.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 860
+      }
+    ]
+  }
+}

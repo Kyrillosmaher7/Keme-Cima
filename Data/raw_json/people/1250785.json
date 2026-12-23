@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عباس النوري",
+    "Abbas ElNoury",
+    "Abbas Al-Noury"
+  ],
+  "biography": "",
+  "birthday": "1952-12-08",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1250785,
+  "imdb_id": "nm4646744",
+  "known_for_department": "Acting",
+  "name": "عباس النوري",
+  "place_of_birth": null,
+  "popularity": 0.7099,
+  "profile_path": "/7DsjxullF8RvtGW3AIT7ejVkyoG.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/03cr0r1",
+    "freebase_id": "/en/abbas_al_noury",
+    "imdb_id": "nm4646744",
+    "tvrage_id": null,
+    "wikidata_id": "Q1638056",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 879,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7DsjxullF8RvtGW3AIT7ejVkyoG.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 586
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/u5iuuxyljJs2fB1IJQ84XeaT9Rm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

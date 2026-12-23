@@ -1,0 +1,74 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محسنة توفيق"
+  ],
+  "biography": "ممثلة مصرية، ولدت في عام 1939، حصل على درجة البكالوريوس في الزراعة في عام 1968، وعرفت بتعاونها الفني مع المخرج الراحل يوسف شاهين في مجموعة من أبرز أعماله، هى: (اسكندرية ليه، العصفور، الوداع يا بونابرت)، لكنها عملت على نحو أكبر خلال مشوارها الفني في الدراما التليفزيونية، من مسلسلاتها: (ليالي الحلمية، الشوارع الخلفية، الوسيه، أم كلثوم).\n\nرحلت عن الدنيا مساء يوم الإثنين 6 مايو 2019 الموافق أول رمضان 1440 عن عمر يناهز 80 عاما.",
+  "birthday": "1939-12-29",
+  "deathday": "2019-05-06",
+  "gender": 1,
+  "homepage": null,
+  "id": 1172261,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محسنة توفيق",
+  "place_of_birth": "Giza, Egypt",
+  "popularity": 0.6445,
+  "profile_path": "/zNkm4lw4rSHN48STY67xjQQ3NA5.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mohsena.tawfik",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zNkm4lw4rSHN48STY67xjQQ3NA5.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xCncxpHKXjW55woJkXbdYhB1puk.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1334
+      },
+      {
+        "aspect_ratio": 0.67,
+        "height": 1612,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/l1LIn1SBj6nvCZMRqmA6vz7u5R3.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qywK3ZQc2CiLftBkaMUR07HqB3j.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 300
+      }
+    ]
+  }
+}

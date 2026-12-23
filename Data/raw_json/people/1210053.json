@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Muhammad Ali",
+    "محمد علي"
+  ],
+  "biography": "مخرج مصري، بدأ مسيرته الفنية من خلال العمل كمخرج مساعد في فيلم (سارق الفرح) عام 1995، قبل أن يقوم بإخراج فيلمه الأول عام 2006 وهو فيلم (لعبة الحب)، توالت بعدها أعماله ما بين السينما والتلفزيون، من أبرز أعماله (أهل كايرو، الأولة في الغرام، مريم).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1210053,
+  "imdb_id": "nm2115426",
+  "known_for_department": "Directing",
+  "name": "محمد علي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.624,
+  "profile_path": "/w9YPZNx1McrCsu1GMg7enjYoMR8.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm2115426",
+    "tvrage_id": null,
+    "wikidata_id": "Q110082533",
+    "facebook_id": "profile.php",
+    "instagram_id": "moe_dali",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 640,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/w9YPZNx1McrCsu1GMg7enjYoMR8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 427
+      }
+    ]
+  }
+}

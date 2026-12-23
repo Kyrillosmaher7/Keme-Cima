@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "خالد مرعي",
+    "خالد مرعى",
+    " Khaled Marei"
+  ],
+  "biography": "مخرج ومونتير مصري، ولد في مدينة القاهرة في عام 1970، وعمل على مدار عشر سنوات كمونتير في العديد من الأعمال، منها: (جنة الشياطين، أيام السادات، سهر الليالي، تيتو، بحب السيما)، ثم إتجه إلى اﻹخراج منذ عام 2007 من خلال فيلم (تيمور وشفيقة)، وواصل منذ الوقت مسيرته في اﻹخراج، حيث قدم افلام (آسف على الازعاج، عسل أسود، بلبل حيران)، كما قدم للدراما التليفزيونية مسلسلات (شربات لوز، نيران صديقة، السبع وصايا)",
+  "birthday": "1970-09-22",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 224916,
+  "imdb_id": "nm0580727",
+  "known_for_department": "Directing",
+  "name": "خالد مرعي",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.3394,
+  "profile_path": "/3OXP1SOtC97fZwIrEgGRXzfXcBl.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0580727",
+    "tvrage_id": null,
+    "wikidata_id": "Q22928635",
+    "facebook_id": "khaled.marei.98",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3OXP1SOtC97fZwIrEgGRXzfXcBl.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hfonDTMsseKpc9mDap5rl0lgODN.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 933
+      }
+    ]
+  }
+}

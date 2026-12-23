@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "طارق التلمساني",
+    "Tarek El-Telmisany",
+    "Tarek El-Telmissany"
+  ],
+  "biography": "",
+  "birthday": "1950-04-25",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1163424,
+  "imdb_id": "nm0252885",
+  "known_for_department": "Camera",
+  "name": "Tarek El Tilmisany",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.5869,
+  "profile_path": "/p5p5IdLFmdTCZiHkO0JBXP0klkp.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0252885",
+    "tvrage_id": null,
+    "wikidata_id": "Q7685759",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/p5p5IdLFmdTCZiHkO0JBXP0klkp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  }
+}

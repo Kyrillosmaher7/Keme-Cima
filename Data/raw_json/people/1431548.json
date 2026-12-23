@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Anna Van Brée"
+  ],
+  "biography": "",
+  "birthday": "1964-01-01",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1431548,
+  "imdb_id": "nm0885804",
+  "known_for_department": "Costume & Make-Up",
+  "name": "Anne Van Brée",
+  "place_of_birth": "Bruxelles, Belgium",
+  "popularity": 0.162,
+  "profile_path": "/gtpp1YOyWlUTwBcZJkjDZKlX1Ni.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0885804",
+    "tvrage_id": null,
+    "wikidata_id": "Q95748222",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 570,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gtpp1YOyWlUTwBcZJkjDZKlX1Ni.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 380
+      }
+    ]
+  }
+}

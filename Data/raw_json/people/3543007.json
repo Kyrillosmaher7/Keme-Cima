@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "إيهاب بليبل"
+  ],
+  "biography": "مؤلف مصري، شارك في كتابة سيناريو فيلم (أوشن 14) عام 2015 من بطولة نجوم فرقة (تياترو مصر).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3543007,
+  "imdb_id": null,
+  "known_for_department": "Writing",
+  "name": "إيهاب بليبل",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2986,
+  "profile_path": "/7X7TrlPu5OG5hmbxlyNUaWhaoOM.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.665,
+        "height": 526,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7X7TrlPu5OG5hmbxlyNUaWhaoOM.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 350
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zsMACfta4fTcUcDywvGcxninIqM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

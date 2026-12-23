@@ -1,0 +1,527 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "created_by": [],
+  "episode_run_time": [],
+  "first_air_date": "2014-06-29",
+  "genres": [
+    {
+      "id": 9648,
+      "name": "غموض"
+    }
+  ],
+  "homepage": "https://oscarpictures.com/portfolio-item/%d8%a7%d9%84%d8%a7%d9%83%d8%b3%d9%84%d8%a7%d9%86%d8%b3/",
+  "id": 110400,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2014-07-28",
+  "last_episode_to_air": {
+    "id": 2747004,
+    "name": "الحلقة 30",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2014-07-28",
+    "episode_number": 30,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 1,
+    "show_id": 110400,
+    "still_path": null
+  },
+  "name": "الإكسلانس",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 1929,
+      "logo_path": "/eacM4a8Soc2FdgkBkmzH3j4au3u.png",
+      "name": "Alhayah ",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 30,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "الإكسلانس",
+  "overview": "",
+  "popularity": 3.9361,
+  "poster_path": "/6D5fv0TG0x0iHrHjiNOzp4cRKXh.jpg",
+  "production_companies": [
+    {
+      "id": 149764,
+      "logo_path": "/A7xJa9KFykyusQKn3jyQ0yJ4Vws.png",
+      "name": "Oscar Pictures",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2014-06-29",
+      "episode_count": 30,
+      "id": 163653,
+      "name": "الموسم 1",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Miniseries",
+  "vote_average": 2.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 232318,
+        "known_for_department": "Acting",
+        "name": "أحمد عز",
+        "original_name": "Ahmed Ezz",
+        "popularity": 0.8447,
+        "profile_path": "/mgQhox7AbzVsQ8xeTZvkK5Gvkd4.jpg",
+        "character": "Seff Al Dusui \"El Excellence\"",
+        "credit_id": "5f6a2523e267de00341dd9e1",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 127782,
+        "known_for_department": "Acting",
+        "name": "نور اللبنانية",
+        "original_name": "نور اللبنانية",
+        "popularity": 1.1461,
+        "profile_path": "/3WrMP0CHwi3fPdxtOkbQtMdMHpW.jpg",
+        "character": "",
+        "credit_id": "5f6a2533cee2f60036350b4d",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226454,
+        "known_for_department": "Acting",
+        "name": "أحمد رزق",
+        "original_name": "أحمد رزق",
+        "popularity": 0.4629,
+        "profile_path": "/st0gdwDQQ6SuVjdR6YzebQ4rmEg.jpg",
+        "character": "",
+        "credit_id": "5f6a253a688cd000361ea4d5",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140839,
+        "known_for_department": "Acting",
+        "name": "صلاح عبدالله",
+        "original_name": "صلاح عبدالله",
+        "popularity": 1.2277,
+        "profile_path": "/dlpv6csuikKoRAhOQQEdkvmZwUX.jpg",
+        "character": "",
+        "credit_id": "5f6a2540c1ffbd0036dd9d4e",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1162373,
+        "known_for_department": "Acting",
+        "name": "منة فضالي",
+        "original_name": "Menna Fadali",
+        "popularity": 0.7606,
+        "profile_path": "/a8OIUvT0f7lTQUrBNo6W2HBT4SD.jpg",
+        "character": "",
+        "credit_id": "5f6a2547688cd000351c5db5",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 227022,
+        "known_for_department": "Acting",
+        "name": "هناء الشوربجي",
+        "original_name": "Hanaa ElShorbagi",
+        "popularity": 0.3753,
+        "profile_path": "/8ROuHPttds8mdqEVRQEi6YbwWN6.jpg",
+        "character": "",
+        "credit_id": "5f6a254efbe36f00374c394e",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2534331,
+        "known_for_department": "Acting",
+        "name": "Gamal Farag",
+        "original_name": "Gamal Farag",
+        "popularity": 0.1648,
+        "profile_path": "/suiSHFSp6otAIG6W5hgKOWNOyMT.jpg",
+        "character": "العقيد نجيب",
+        "credit_id": "66f7ad030a12215631cbfdc4",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1162792,
+        "known_for_department": "Acting",
+        "name": "ميرهان حسين",
+        "original_name": "ميرهان حسين",
+        "popularity": 0.7627,
+        "profile_path": "/8v7taXGl3VPIjIhVn5rkP9Atz8j.jpg",
+        "character": "",
+        "credit_id": "698154f49562c05d2de91875",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1534742,
+        "known_for_department": "Acting",
+        "name": "إنتصار",
+        "original_name": "إنتصار",
+        "popularity": 0.9504,
+        "profile_path": "/ljvthYcSu8we0v2CZ1511Dl5LUL.jpg",
+        "character": "",
+        "credit_id": "6981550660fd9150fc313fe6",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2340139,
+        "known_for_department": "Acting",
+        "name": "حمزة العيلي",
+        "original_name": "حمزة العيلي",
+        "popularity": 0.6898,
+        "profile_path": "/gLkzCbRdV16Ou8xH7RnO3oRk9nd.jpg",
+        "character": "",
+        "credit_id": "698155159f8691f5e84190b0",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165450,
+        "known_for_department": "Acting",
+        "name": "أحمد حلاوة",
+        "original_name": "أحمد حلاوة",
+        "popularity": 0.7366,
+        "profile_path": "/h9QqZbvZP7ZgLMRkMpkr0XFEnJV.jpg",
+        "character": "",
+        "credit_id": "6981551b9f8691f5e84190b3",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226888,
+        "known_for_department": "Acting",
+        "name": "تامر ضيائي",
+        "original_name": "Tamer Diai",
+        "popularity": 0.1891,
+        "profile_path": "/dmLGgLyYiQHK2Yq6LNp0CG8XtBW.jpg",
+        "character": "",
+        "credit_id": "6981553e9f8691f5e84190b7",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3107829,
+        "known_for_department": "Acting",
+        "name": "رضا إدريس",
+        "original_name": "رضا إدريس",
+        "popularity": 0.624,
+        "profile_path": "/6un4MDejWtRmDckQhI2IddNuTgv.jpg",
+        "character": "",
+        "credit_id": "698155489f8691f5e84190bb",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2995030,
+        "known_for_department": "Acting",
+        "name": "عبدالرحيم حسن",
+        "original_name": "عبد الرحيم حسن",
+        "popularity": 0.4487,
+        "profile_path": null,
+        "character": "",
+        "credit_id": "698155589f8691f5e84190c0",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1845044,
+        "known_for_department": "Acting",
+        "name": "حسني شتا",
+        "original_name": "حسني شتا",
+        "popularity": 0.4955,
+        "profile_path": "/7YzThzxZP8iFZm93g7xf0VnlMIa.jpg",
+        "character": "",
+        "credit_id": "698155614b65a9ddcf419036",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2510632,
+        "known_for_department": "Acting",
+        "name": "أحمد جمال سعيد",
+        "original_name": "Ahmed Gamal Saeed",
+        "popularity": 0.4565,
+        "profile_path": "/2ozlmPOkClZI1F2PdbPbCdViPD5.jpg",
+        "character": "",
+        "credit_id": "6981556e09a8503785705346",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2501312,
+        "known_for_department": "Acting",
+        "name": "Yasser ElZankalouni",
+        "original_name": "Yasser ElZankalouni",
+        "popularity": 0.6087,
+        "profile_path": "/8CUHAfYdn0LfgMWsNscMcVluzTu.jpg",
+        "character": "",
+        "credit_id": "69815576032eae1b93e06354",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 578041,
+        "known_for_department": "Acting",
+        "name": "محمود البزاوي",
+        "original_name": "Mahmoud Al Bezzawy",
+        "popularity": 1.3786,
+        "profile_path": "/zSEhTEA07ZE4xchHU5SDwOOytmr.jpg",
+        "character": "",
+        "credit_id": "698155fb5401f50d926cce8e",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1846427,
+        "known_for_department": "Acting",
+        "name": "أيمن الشيوي",
+        "original_name": "Ayman El-Shewy",
+        "popularity": 0.7908,
+        "profile_path": "/9JAjmhi7B4PmVROwWMYI550llMo.jpg",
+        "character": "",
+        "credit_id": "698156035401f50d926cce91",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1163073,
+        "known_for_department": "Acting",
+        "name": "صبري عبدالمنعم",
+        "original_name": "صبري عبد المنعم",
+        "popularity": 0.597,
+        "profile_path": "/mD3kaGX3ub0EzniUJmtiZ0D4cXA.jpg",
+        "character": "",
+        "credit_id": "698156194b65a9ddcf41904c",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 578039,
+        "known_for_department": "Acting",
+        "name": "إيمان العاصي",
+        "original_name": "Eman El Assi",
+        "popularity": 1.1808,
+        "profile_path": "/raeuNnSkVgDJ1lbbYFeWVcIqSm9.jpg",
+        "character": "",
+        "credit_id": "69815629f5a8a6a8b3705316",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4650849,
+        "known_for_department": "Acting",
+        "name": "Mohamed El Sherbini",
+        "original_name": "Mohamed El Sherbini",
+        "popularity": 0.1201,
+        "profile_path": "/79S85ApkcJsZmkWFn9nb4cB6772.jpg",
+        "character": "",
+        "credit_id": "6981562fef2df915983140fe",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5371155,
+        "known_for_department": "Acting",
+        "name": "Mostafa Abd Elsalam",
+        "original_name": "Mostafa Abd Elsalam",
+        "popularity": 0.123,
+        "profile_path": null,
+        "character": "",
+        "credit_id": "6981563e032eae1b93e0635a",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3425194,
+        "known_for_department": "Acting",
+        "name": "سيف زهران",
+        "original_name": "Saif Zahran",
+        "popularity": 0.1997,
+        "profile_path": "/nEVEeAeTiGYqTQhCy8Ijz1kiQvS.jpg",
+        "character": "",
+        "credit_id": "69815651f5a8a6a8b370531e",
+        "order": 23
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2986678,
+        "known_for_department": "Production",
+        "name": "Wael Abdullah",
+        "original_name": "Wael Abdullah",
+        "popularity": 0.3506,
+        "profile_path": null,
+        "credit_id": "6033a1cb1fb94f0040905469",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1259160,
+        "known_for_department": "Creator",
+        "name": "أيمن سلامة",
+        "original_name": "Ayman Salama",
+        "popularity": 0.4616,
+        "profile_path": null,
+        "credit_id": "6033a1a69af171004046cfd8",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2225774,
+        "known_for_department": "Acting",
+        "name": "خالد سليم",
+        "original_name": "Khaled Selim",
+        "popularity": 0.3594,
+        "profile_path": "/j3lKKMsFcMG07sxPZfbuX5GCDfN.jpg",
+        "credit_id": "698155a346d98246d96ccf8a",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223718,
+        "known_for_department": "Sound",
+        "name": "عمرو إسماعيل",
+        "original_name": "Amr Ismail",
+        "popularity": 0.3216,
+        "profile_path": "/mfvOMpnUBfNu2KWuwEB1gO9uekG.jpg",
+        "credit_id": "698155ac74e64ff3af6ccdc4",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3524860,
+        "known_for_department": "Production",
+        "name": "Loai Abdullah",
+        "original_name": "Loai Abdullah",
+        "popularity": 0.1161,
+        "profile_path": null,
+        "credit_id": "698155baabc84e52e481bf68",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4604544,
+        "known_for_department": "Camera",
+        "name": "Mostafa Ashraf Fahmy",
+        "original_name": "Mostafa Ashraf Fahmy",
+        "popularity": 0.1291,
+        "profile_path": null,
+        "credit_id": "698155e02728d0deb56cce82",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1920,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/6D5fv0TG0x0iHrHjiNOzp4cRKXh.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/kZcNSq49TwfPgwnOBxrQQGf5uxN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

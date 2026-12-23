@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ماريان صلاح"
+  ],
+  "biography": "مذيعة وممثلة وعارضة أزياء مصرية. تخرجت في بكلية الإعلام بجامعة القاهرة.\n\nشاركت في عدد من الأعمال الفنية مثل :فيلم يابانى أصلى فى دور \"السيدة اللبنانية\" ومسلسل اللهم أنى صائم في دور\" رقيه\" وفيلم دعدوش فى دور \"رابحه\".",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4872480,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "ماريان صلاح",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1797,
+  "profile_path": "/nXWRTNz6Q8XjaDLLmF2Ar61pKlC.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mora.salah.549",
+    "instagram_id": "marian_salah_official",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nXWRTNz6Q8XjaDLLmF2Ar61pKlC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gENcwugm3WBhUlN5b6FHixpohHd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kOvqqvxfOKHAki8hBuKUPBDOHRR.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

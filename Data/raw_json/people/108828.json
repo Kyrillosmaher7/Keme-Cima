@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "جورج خباز",
+    "جورج خبّاز"
+  ],
+  "biography": "",
+  "birthday": "1976-11-09",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 108828,
+  "imdb_id": "nm2759610",
+  "known_for_department": "Writing",
+  "name": "جورج خباز",
+  "place_of_birth": "Hasbaya, Lebanon",
+  "popularity": 0.3396,
+  "profile_path": "/t3unMEVcXTY1aoZRqUW8DWTh4j5.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm2759610",
+    "tvrage_id": null,
+    "wikidata_id": "Q5546840",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/t3unMEVcXTY1aoZRqUW8DWTh4j5.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jDZPOOGIdqTRIirSCwXKVXHhKYe.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 1080
+      }
+    ]
+  }
+}

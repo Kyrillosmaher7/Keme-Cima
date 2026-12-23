@@ -1,0 +1,62 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1955-07-25",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "http://ggagency.ca/mccamus/",
+  "id": 64712,
+  "imdb_id": "nm0564805",
+  "known_for_department": "Acting",
+  "name": "Tom McCamus",
+  "place_of_birth": "Winnipeg, Manitoba, Canada",
+  "popularity": 0.5468,
+  "profile_path": "/t9OjLyV9i0LilORn3kBp1YXwMYD.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/04_2wp",
+    "freebase_id": "/en/tom_mccamus",
+    "imdb_id": "nm0564805",
+    "tvrage_id": 35600,
+    "wikidata_id": "Q2439878",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/t9OjLyV9i0LilORn3kBp1YXwMYD.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rdKdNQedH350kWxwH2vbP8CFdsi.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5jUb52q5KSgxM0d0vuzo3cjBCyy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 400
+      }
+    ]
+  }
+}

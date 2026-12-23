@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1997-11-14",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://filmfreeway.com/HossamWaleed",
+  "id": 5749451,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "Hossam Waleed",
+  "place_of_birth": "Giza, Egypt",
+  "popularity": 0.1103,
+  "profile_path": "/womaHJ0hd5eX62kltH1kEu2cIii.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "hossam.waleed.365007",
+    "instagram_id": "hossam_waleed42",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/womaHJ0hd5eX62kltH1kEu2cIii.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد سلامة",
+    "أحمد سلامه",
+    "احمد سلامة",
+    "احمد سلامه",
+    "Ahmad Salama"
+  ],
+  "biography": "مثل مصري، ولد في عام 1960 في مدينة القاهرة، وحصل على درجة البكالوريوس من المعهد العالي للفنون المسرحية. بدأ حياته الفنية منذ بداية حقبة السبعينات وظل حتى مطلع التسعينات يعمل بنشاط في السينما، من أفلامه في هذه الفترة: (اسكندرية ليه، احنا بتوع الأوتوبيس، أفواه وأرانب، أبناء وقتلة). مع قدوم التسعينات توجه أحمد سلامة للعمل في الدراما التليفزيونية لتقل مشاركاته السينمائية منذ ذلك الحين، ومن أبرز المسلسلات التي قدمها: (ذئاب الجبل، لن اعيش في جلباب أبي، للعدالة وجوه كثيرة، عفاريت السيالة، لا أحد ينام في الاسكندرية).",
+  "birthday": "1960-05-10",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1166688,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد سلامة",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.3917,
+  "profile_path": "/7ZGBqt04LgkNQVRp1Tj3t8ElCye.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "100000907708846",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7ZGBqt04LgkNQVRp1Tj3t8ElCye.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

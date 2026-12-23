@@ -1,0 +1,82 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "ممثل سعودي، ولد في العاصمة السعودية الرياض في عام 1961، درس في كلية الزراعة بجامعة الملك سعود. بدأ ناصر التمثيل من خلال المسرح الجامعي، قدم العديد من الأعمال المسرحية و التلفزيونية وبدايته الفعليه منذ منتصف الثمانينات في العديد من الأعمال منها: (عودة عصويد، بداية النهاية، القصر، رفاقة درب)، ولكن يظل نجاحه الأكبر على مدار تاريخه الفني من خلال مسلسله الأشهر (طاش ما طاش) الذي بدأ بثه في التليفزيون السعودي بعد ذلك انتقل إلى محطة mbc لمدة 18 عامًا، وصار من أكثر الأعمال التليفزيونية شعبية لدى المشاهدين في السعودية والخليج.",
+  "birthday": "1961-11-28",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1674946,
+  "imdb_id": "nm7470254",
+  "known_for_department": "Acting",
+  "name": "ناصر القصبي",
+  "place_of_birth": "Riyadh, Saudi Arabia",
+  "popularity": 0.9224,
+  "profile_path": "/hNo0lzvLp323QjomlcS3Dw6rSbA.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7470254",
+    "tvrage_id": null,
+    "wikidata_id": "Q3280817",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 704,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hNo0lzvLp323QjomlcS3Dw6rSbA.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 469
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6iiBCRPg9A7oXeKX5g590zuPo0M.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 768
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 513,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/f99HJX2xWLMLEdQrPIX5FShqI4B.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 342
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rCxnRcVyyD1SuLxJUVX3efOSBuv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1667
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/skId0ofmgGyeFsDKwZKBv1h6X4f.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "adult": false,
+  "backdrop_path": "/ApW11Ri69f1VKLOQ5G5oos6fyKG.jpg",
+  "created_by": [],
+  "episode_run_time": [],
+  "first_air_date": "2020-01-04",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 97350,
+  "in_production": true,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2020-11-07",
+  "last_episode_to_air": {
+    "id": 4301387,
+    "name": "الحلقة 45",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2020-11-07",
+    "episode_number": 45,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 1,
+    "show_id": 97350,
+    "still_path": null
+  },
+  "name": "الأخ الكبير",
+  "next_episode_to_air": null,
+  "networks": [],
+  "number_of_episodes": 45,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "الأخ الكبير",
+  "overview": "",
+  "popularity": 3.3771,
+  "poster_path": "/p5OhJnjjKrqMBcEG9krhktqElsX.jpg",
+  "production_companies": [
+    {
+      "id": 127387,
+      "logo_path": "/iAjxfCikzFbEYqnaxAoe9n6XmXV.png",
+      "name": "Synergy",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2020-01-04",
+      "episode_count": 45,
+      "id": 140052,
+      "name": "الموسم 1",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Returning Series",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140871,
+        "known_for_department": "Acting",
+        "name": "محمد رجب",
+        "original_name": "Mohamed Ragab",
+        "popularity": 0.687,
+        "profile_path": "/y3ikC3lnvbJohi6UHMPiRXRYnMb.jpg",
+        "character": "",
+        "credit_id": "5e12562758361b0010c63198",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164726,
+        "known_for_department": "Acting",
+        "name": "محسن منصور",
+        "original_name": "محسن منصور",
+        "popularity": 0.822,
+        "profile_path": "/rjixT1y8JtRJHfp4i9bUIN5SPKy.jpg",
+        "character": "",
+        "credit_id": "5e12565858361b0015c5eb06",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1350639,
+        "known_for_department": "Acting",
+        "name": "هبة مجدي",
+        "original_name": "Heba Magdi",
+        "popularity": 0.5859,
+        "profile_path": "/vNF2s8blamOHDhDk3uYpGaVgWTD.jpg",
+        "character": "",
+        "credit_id": "5e1256975907de0012dde5d5",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 233476,
+        "known_for_department": "Acting",
+        "name": "دينا فؤاد",
+        "original_name": "دينا فؤاد",
+        "popularity": 0.7364,
+        "profile_path": "/AiVFEKxpKa3iJs26O5Q1ASnOpx0.jpg",
+        "character": "",
+        "credit_id": "5e1256b1d8af670014bd3d6e",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1162792,
+        "known_for_department": "Acting",
+        "name": "ميرهان حسين",
+        "original_name": "ميرهان حسين",
+        "popularity": 0.7627,
+        "profile_path": "/8v7taXGl3VPIjIhVn5rkP9Atz8j.jpg",
+        "character": "",
+        "credit_id": "5e1256ce58361b0012c5aab6",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 140837,
+        "known_for_department": "Acting",
+        "name": "راندا البحيري",
+        "original_name": "راندا البحيري",
+        "popularity": 0.2287,
+        "profile_path": "/9ZpESRYq72kF4CxX86TuSVBXBBo.jpg",
+        "character": "",
+        "credit_id": "5e1256f258361b0015c5eb6d",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226123,
+        "known_for_department": "Acting",
+        "name": "عبير صبري",
+        "original_name": "Abeer Sabry",
+        "popularity": 0.4813,
+        "profile_path": "/sEX1mAUVltS8Lt0Wv0IbaxisYt.jpg",
+        "character": "",
+        "credit_id": "5e125709ae26be00124b1521",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2495064,
+        "known_for_department": "Acting",
+        "name": "محمد عز",
+        "original_name": "Mohamed Ezz",
+        "popularity": 0.4012,
+        "profile_path": "/1KyoyP5anz3nFG9temOiypg2dB2.jpg",
+        "character": "",
+        "credit_id": "5e125751fc5f0600158f913a",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165450,
+        "known_for_department": "Acting",
+        "name": "أحمد حلاوة",
+        "original_name": "أحمد حلاوة",
+        "popularity": 0.7366,
+        "profile_path": "/h9QqZbvZP7ZgLMRkMpkr0XFEnJV.jpg",
+        "character": "",
+        "credit_id": "5e125773ae26be00124b15e9",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226889,
+        "known_for_department": "Acting",
+        "name": "إيهاب فهمي",
+        "original_name": "Ehab Fahmy",
+        "popularity": 0.928,
+        "profile_path": "/upDuaN9GI86Ch5spYI9iAqj5hqt.jpg",
+        "character": "",
+        "credit_id": "5e1257a18741c400173cb8e5",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 236349,
+        "known_for_department": "Acting",
+        "name": "أشرف زكي",
+        "original_name": "Ashraf Zaki",
+        "popularity": 0.3796,
+        "profile_path": "/AgYzxSLdHj1dEaFKih8UUzATxOZ.jpg",
+        "character": "",
+        "credit_id": "5e1257dad8af670014bd3fd2",
+        "order": 10
+      }
+    ],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.784,
+        "height": 756,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ApW11Ri69f1VKLOQ5G5oos6fyKG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1349
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.72,
+        "height": 889,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/p5OhJnjjKrqMBcEG9krhktqElsX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eE1urwKSsl8Kprw2PgszD0W5YoV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

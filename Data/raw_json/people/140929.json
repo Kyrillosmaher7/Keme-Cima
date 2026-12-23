@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "رحمة حسن"
+  ],
+  "biography": "ممثلة مصرية. بدأت العمل الفني بالظهور كموديل في أغنيتين للمغني نديم نور، كما قدمت عدة إعلانات تجارية في نفس الفترة. أول أعمالها السينمائية كان فيلم (ألف مبروك) مع المخرج أحمد جلال والنجم أحمد حلمي عام ٢٠٠٩ الذي قدمت به دوراً صغيراً، لكن انطلاقتها الحقيقية جاءت مع فيلم (العالمي) مع الفنان يوسف الشريف في نفس العام، ثم فيلم (سمير وشهير وبهير) في عام ٢٠١٠، اتجهت بعدها للدراما التلفزيونية، فقدمت مسلسلات عدة منها (أزمة سكر، الداعية، موجة حارة).",
+  "birthday": "1988-12-15",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 140929,
+  "imdb_id": "nm4876314",
+  "known_for_department": "Acting",
+  "name": "رحمة حسن",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 1.0223,
+  "profile_path": "/u6zsgedDZ5RkZkPIk3UbzpAXSFw.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4876314",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "Rahma.Hassan.Official.Page",
+    "instagram_id": "realrahmahassan",
+    "tiktok_id": null,
+    "twitter_id": "RahmaHassan3",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 2500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/u6zsgedDZ5RkZkPIk3UbzpAXSFw.jpg",
+        "vote_average": 3.334,
+        "vote_count": 3,
+        "width": 1666
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/86HJIRBgk0RelC3JV5AmiShMDHd.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 300
+      }
+    ]
+  }
+}

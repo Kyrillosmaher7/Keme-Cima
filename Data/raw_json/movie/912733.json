@@ -1,0 +1,383 @@
+{
+  "adult": false,
+  "backdrop_path": "/kMNWbAbkBecEb8lKJ8fnIElyEVs.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 912733,
+  "imdb_id": "tt11419488",
+  "origin_country": [
+    "EG",
+    "DE",
+    "FR",
+    "LU",
+    "TN"
+  ],
+  "original_language": "ar",
+  "original_title": "شرف",
+  "overview": "عندما يقتل شرف رجلاً دفاعاً عن النفس ويتم سجنه و تطحمت أحلامه . يعكس السجن عالم مصغر لوضع معقد للمجتمعات العربية التي تعيش في ظله الدكتاتورية والفقر، يعتمدان على اقتصاد عالمي ظالم يقرر شرف تحقيق التقدم الاجتماعي من خلف قضبان السجن، لكنه سيضطر لى دفع ثمن باهظ للغاية مقابل ذلك.",
+  "popularity": 1.8526,
+  "poster_path": "/j0XPPQwYOjw6wSoTWtnq6o3fbS.jpg",
+  "production_companies": [
+    {
+      "id": 149314,
+      "logo_path": "/ap2f3eIsqZvadOmGvEwdnmyJbHc.png",
+      "name": "soilfilms",
+      "origin_country": "DE"
+    },
+    {
+      "id": 101209,
+      "logo_path": "/x4jYNTwhroWirG7JjjPSYoTLHch.png",
+      "name": "Wady Films",
+      "origin_country": "LU"
+    },
+    {
+      "id": 31649,
+      "logo_path": "/hQspUFeUMXOrWdztYGeFRqFlXnM.png",
+      "name": "teamWERK. Die FilmProduktion GmbH",
+      "origin_country": "DE"
+    },
+    {
+      "id": 49622,
+      "logo_path": "/fSefLdp5kMX1HXHVLoSd0wR9qVq.png",
+      "name": "Neue Mediopolis Filmproduktion",
+      "origin_country": "DE"
+    },
+    {
+      "id": 121045,
+      "logo_path": "/hPpfekiqg9VyIA69BvIcbcoXhaf.png",
+      "name": "Les Contes Modernes",
+      "origin_country": "FR"
+    },
+    {
+      "id": 11237,
+      "logo_path": "/nzPEges9ftjCDQWru0qrIfTX8OR.png",
+      "name": "ZDF/Arte",
+      "origin_country": "DE"
+    },
+    {
+      "id": 172824,
+      "logo_path": "/KLm9i8NWrk2a75QDPRouC0WA8X.png",
+      "name": "Zone Art Films",
+      "origin_country": "TN"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2023-01-26",
+  "revenue": 0,
+  "runtime": 95,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "شرف",
+  "video": false,
+  "vote_average": 4.8,
+  "vote_count": 5,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4374748,
+        "known_for_department": "Acting",
+        "name": "Ahmed Al Munirawi",
+        "original_name": "Ahmed Al Munirawi",
+        "popularity": 0.2401,
+        "profile_path": "/aeQQuHfqfh2v6SJpx2NWVOUKVWH.jpg",
+        "cast_id": 5,
+        "character": "Sharaf",
+        "credit_id": "6552819cea84c710959bfda9",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 67345,
+        "known_for_department": "Acting",
+        "name": "Fadi Abi Samra",
+        "original_name": "Fadi Abi Samra",
+        "popularity": 0.4912,
+        "profile_path": "/ttYU20sBXUYimLVFPmfVpjRc4o9.jpg",
+        "cast_id": 6,
+        "character": "Dr. Ramzy Yacoub",
+        "credit_id": "655281a6903c52011b6a1619",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2631861,
+        "known_for_department": "Acting",
+        "name": "Khaled Houissa",
+        "original_name": "Khaled Houissa",
+        "popularity": 0.1856,
+        "profile_path": "/uXvgr7mAcIGwKyqmwOGq3SFEGSv.jpg",
+        "cast_id": 7,
+        "character": "Officer Edko",
+        "credit_id": "655281aefb529900c6d611ed",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2458970,
+        "known_for_department": "Acting",
+        "name": "Ridha Boukadida",
+        "original_name": "Ridha Boukadida",
+        "popularity": 0.1014,
+        "profile_path": null,
+        "cast_id": 8,
+        "character": "The Mahdi",
+        "credit_id": "655281c0fb529900ad7adfaa",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1605104,
+        "known_for_department": "Acting",
+        "name": "Taoufik El Bahri",
+        "original_name": "Taoufik El Bahri",
+        "popularity": 1.2899,
+        "profile_path": "/2lWcOw1C6bGzcFttm9hSLkjwmde.jpg",
+        "cast_id": 16,
+        "character": "Uncle Fawzi",
+        "credit_id": "65528458903c520138f9b259",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2048102,
+        "known_for_department": "Acting",
+        "name": "Mohamed Dahech",
+        "original_name": "Mohamed Dahech",
+        "popularity": 0.4424,
+        "profile_path": "/qVSMF0mMPW5RNQLrVU4ESO1pwuj.jpg",
+        "cast_id": 11,
+        "character": "Reda Bond",
+        "credit_id": "655281d6fd6fa100c474c3e8",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2534381,
+        "known_for_department": "Acting",
+        "name": "Jihed Cherni",
+        "original_name": "Jihed Cherni",
+        "popularity": 0.3122,
+        "profile_path": "/afl3Yvh4moR179QF8oWpLJEMMQa.jpg",
+        "cast_id": 10,
+        "character": "Salsa",
+        "credit_id": "655281ce0816c700e017bc49",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3072757,
+        "known_for_department": "Acting",
+        "name": "جلا هشام",
+        "original_name": "Gala Hesham",
+        "popularity": 1.7205,
+        "profile_path": "/6RPJ8TCgkDfdMjWseNJYN8lYNxA.jpg",
+        "cast_id": 12,
+        "character": "Hoda",
+        "credit_id": "655281dc903c5200ac6d21d5",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2048103,
+        "known_for_department": "Acting",
+        "name": "Salha Nasraoui",
+        "original_name": "Salha Nasraoui",
+        "popularity": 0.6062,
+        "profile_path": "/e9nSThHlzhzaVv86ITliQLrfnon.jpg",
+        "cast_id": 13,
+        "character": "Sharaf's Mother",
+        "credit_id": "655281e667b61345cb4c6180",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1873617,
+        "known_for_department": "Acting",
+        "name": "Ibrahim Salah",
+        "original_name": "Ibrahim Salah",
+        "popularity": 0.3033,
+        "profile_path": "/fiOCofv64oiZKo02xxgMAVBfMOF.jpg",
+        "cast_id": 14,
+        "character": "Salem",
+        "credit_id": "6552820bfd6fa100ab9745bc",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4374751,
+        "known_for_department": "Acting",
+        "name": "Saad Mahfouz",
+        "original_name": "Saad Mahfouz",
+        "popularity": 0.112,
+        "profile_path": null,
+        "cast_id": 15,
+        "character": "Maccaroni",
+        "credit_id": "65528212fd6fa100ab9745c9",
+        "order": 10
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2998042,
+        "known_for_department": "Writing",
+        "name": "صنع الله إبراهيم",
+        "original_name": "Sonallah Ibrahim",
+        "popularity": 0.1609,
+        "profile_path": "/wYvW7azejnLsdNSkJvV3Dege90z.jpg",
+        "credit_id": "65528161d4fe04011b8ff25e",
+        "department": "Writing",
+        "job": "Novel"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 43434,
+        "known_for_department": "Directing",
+        "name": "Samir Nasr",
+        "original_name": "Samir Nasr",
+        "popularity": 0.4609,
+        "profile_path": "/9978QAwuqyELF25lWQh76KmLfbq.jpg",
+        "credit_id": "6552817a9653f613f862ee4f",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2998042,
+        "known_for_department": "Writing",
+        "name": "صنع الله إبراهيم",
+        "original_name": "Sonallah Ibrahim",
+        "popularity": 0.1609,
+        "profile_path": "/wYvW7azejnLsdNSkJvV3Dege90z.jpg",
+        "credit_id": "65528188fb5299011d95fbe3",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 19916,
+        "known_for_department": "Sound",
+        "name": "Oliver Biehler",
+        "original_name": "Oliver Biehler",
+        "popularity": 0.1788,
+        "profile_path": null,
+        "credit_id": "655289b80816c700e017be89",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 43434,
+        "known_for_department": "Directing",
+        "name": "Samir Nasr",
+        "original_name": "Samir Nasr",
+        "popularity": 0.4609,
+        "profile_path": "/9978QAwuqyELF25lWQh76KmLfbq.jpg",
+        "credit_id": "61af529833ad8f005ef44a16",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1716,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kMNWbAbkBecEb8lKJ8fnIElyEVs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3051
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/akFGNRZtFPSaBOUMNq10dvKbH91.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2508,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/umi2aW59EGQ4vkLS4pL2cXqc7Wz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1672
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bJkc2OX7BKJGw9vlByj0FqY1S3g.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/j0XPPQwYOjw6wSoTWtnq6o3fbS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt11419488",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

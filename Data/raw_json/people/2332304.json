@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد نور",
+    "Mohamed Nour"
+  ],
+  "biography": "مغني وملحن وممثل مصري. تخرج من معهد الكونسرفتوار. بدأ مشواره الفني كجزء من فريق واما الغنائي، بعدها قدم ألبومات منفردة له مثل (نور عينيك، واحشك قوي، مع نفسي، حلوة الأيام).",
+  "birthday": "1981-01-18",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2332304,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد نور",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4269,
+  "profile_path": "/c9pZra68U3TXbmDYKuJ3kfQDztQ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "Mohamed.Nour.Official",
+    "instagram_id": "mohamednourofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 473,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/c9pZra68U3TXbmDYKuJ3kfQDztQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 315
+      }
+    ]
+  }
+}

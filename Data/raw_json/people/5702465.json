@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "زياد زعتر"
+  ],
+  "biography": "طبيب أسنان وممثل مصري من خريجي مركز الإبداع الفني شارك مع المخرج خالد جلال الكثير من العروض المسرحية أشهرهم عرض \"سينما مصر\" في دور استيفان روستي و مؤخرا شارك بالجزء الثاني من مسلسل الأختيار \"رجال الظل\"",
+  "birthday": "1997-01-07",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 5702465,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "زياد زعتر",
+  "place_of_birth": "Egypt",
+  "popularity": 0.0784,
+  "profile_path": "/fcuRmJUz3daLkfWiudVWnkunWxq.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "zeyadzaatar",
+    "instagram_id": "zeyadzaatar",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fcuRmJUz3daLkfWiudVWnkunWxq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

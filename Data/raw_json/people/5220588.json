@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أمير شاكر"
+  ],
+  "biography": "مخرج تليفزيوني سينمائى ومسرحى حر\n\nعضو عامل بنقابة المهن السينمائية المصرية شعبة إخراج وعضو عامل ايضا بنقابة المهن التمثيلية المصرية شعبة نقد وإخراج حصل على بكالوريوس تجارة. وقد عمل مخرجا منفذا لأكثر من 50 عمل فنى من مسلسل تليفزيوني وفيلم سينمائي وأعمال مسرحية",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 5220588,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أمير شاكر",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1137,
+  "profile_path": "/jte7XgAxdgDN6ULTxTDjbh3oxeU.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "amir.shaker.7",
+    "instagram_id": "amir_shaker625",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jte7XgAxdgDN6ULTxTDjbh3oxeU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

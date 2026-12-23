@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "ممثلة مصرية، شاركت بالتمثيل في عدد من الأعمال الفنية، ومنها: فيلم بنات عبد الرحمن عام 2021، ومسلسل البحث عن علا عام 2022.",
+  "birthday": "2006-06-08",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3316370,
+  "imdb_id": "nm10007653",
+  "known_for_department": "Acting",
+  "name": "ياسمينا العبد",
+  "place_of_birth": "Geneva, Geneva, Switzerland",
+  "popularity": 0.4949,
+  "profile_path": "/dcvfClmdu6E6RWWaf8JLCrqHr2.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm10007653",
+    "tvrage_id": null,
+    "wikidata_id": "Q113157812",
+    "facebook_id": "yasminaelabdofficial",
+    "instagram_id": "yasminaelabd_",
+    "tiktok_id": "yasminaelabd",
+    "twitter_id": null,
+    "youtube_id": "yasminael-abd6166"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.668,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dcvfClmdu6E6RWWaf8JLCrqHr2.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 855
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ypZoeuVc8NJylTTmxxHpJ3pFsfy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

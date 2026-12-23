@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد عبدالله",
+    "أحمد عبدالله السيد"
+  ],
+  "biography": "مخرج ومونتير مصري، تخرّج من كلية التربية الموسيقية، عمل مونتيرا في العديد من الأفلام المصرية مثل ورقة شفرة، آخر الدنيا، عين شمس، أخرج أول أفلامه المستقلة هليوبوليس عام 2009، ثم فيلم ميكروفون والذي اختاره مهرجان دبي السينمائي ضمن أفضل 100 فيلم عربي في التاريخ، وشارك في العديد من المهرجانات السينمائية وحصد أكثر من 20 جائزة دولية.\n\nوفي 2013، أخرج أحمد عبدالله فيلم فرش وغطا، والذي حظي على عرضه العالمي الأول بمهرجان تورنتو السينمائي الدولي، ثم فيلم ديكور الذي أعاد من خلاله روح أفلام الأبيض والأسود إلى السينما العربية، ثم فيلم ليل خارجي الذي فاز بجائزة أفضل فيلم في مهرجان مالمو للسينما العربية، وجائزة لجنة التحكيم في مهرجان الأقصر السينمائي الدولي، بجانب 4 جوائز من المهرجان القومي للسينما.\n\nكما شارك أحمد عبدالله كعضو لجنة التحكيم في العديد من المهرجانات مثل لندن السينمائي الدولي، مهرجان دبي السينمائي الدولي 2017، مهرجان قرطاج السينمائي 2012.",
+  "birthday": "1979-12-19",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://www.ahmadabdalla.net/",
+  "id": 931867,
+  "imdb_id": "nm3010637",
+  "known_for_department": "Directing",
+  "name": "أحمد عبدالله",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.2574,
+  "profile_path": "/ri1JuxuR5hSlAZjRdn4sswPZQwt.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3010637",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ahmadabdalla.net",
+    "instagram_id": "ahmada2",
+    "tiktok_id": null,
+    "twitter_id": "ahmada2",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2305,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ri1JuxuR5hSlAZjRdn4sswPZQwt.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1537
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1501,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8yYuB1bm8crb9GJiWrykLrZNZXW.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 819,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/slq189OIyuMuhGL3tmlBSkhKWyE.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 546
+      }
+    ]
+  }
+}

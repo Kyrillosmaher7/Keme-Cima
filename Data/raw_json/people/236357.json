@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "صبا مبارك",
+    "Saba Mubarak"
+  ],
+  "biography": "فنانة أردنية تمتلك مسيرة ثرية في السينما، التلفزيون والمسرح عبر دول العالم العربي، التحقت صبا بكلية الفنون الجميلة في جامعة اليرموك ثم تحولت إلى دراسة المسرح والإخراج، وكانت انطلاقتها من خلال المسلسل الاجتماعي الأردني قمر وسحر، لتفرض موهبتها على الساحة العربية وتشارك في بطولة عدد من الأعمال المهمة، من بينها مسلسلات بلقيس، موجة حارة، العهد: الكلام المباح وحكايات بنات بأجزائه الثلاثة، وأفلام بنتين من مصر ومملكة النمل. وعبر مسيرتها فازت صبا بالعديد من الجوائز على المستوى العربي والدولي، منها جائزة تايكي لأفضل ممثلة أردنية وعربية، جائزة أفضل ممثلة في مهرجان الشرق الأوسط الآن بإيطاليا. وتقوم صبا مبارك بالإنتاج الفني أيضاً، ففي 2011 أطلقت شركة الإنتاج الأردنية Pan East Media.",
+  "birthday": "1976-04-10",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 236357,
+  "imdb_id": "nm4141375",
+  "known_for_department": "Acting",
+  "name": "صبا مبارك",
+  "place_of_birth": "Amman, Jordan",
+  "popularity": 0.9339,
+  "profile_path": "/yo4cSaWK1cyQ4QznOeGdUkZgvC3.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4141375",
+    "tvrage_id": null,
+    "wikidata_id": "Q12219687",
+    "facebook_id": "sabamubarakofficial",
+    "instagram_id": "sabamubarak",
+    "tiktok_id": "sabzmubarak",
+    "twitter_id": "sabamubarak",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yo4cSaWK1cyQ4QznOeGdUkZgvC3.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gp5qCPMdOmhWeccaIkiX2BIQp7l.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hE6jxUtrOVXWg9ECYe8acWPzML9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 667
+      }
+    ]
+  }
+}

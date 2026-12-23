@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد الدباح"
+  ],
+  "biography": "كاتب سيناريو ومخرج، حصل على بكالوريوس تجارة عام 2012. درس تطور فن السينما والسيناريو السينمائي والإخراج، بدأ بكتابه بعض القصص المصورة للأطفال، ثم كتب وأخرج بعض التجارب السينمائية القصيرة أولهم هو فيلم (مجرد) الذي تم تصويره بالكامل بالموبايل وحصل علي جائزة أفضل فيلم وأفضل مخرج من مهرجان سينما الموبايل وتم قبوله في مهرجان سينفون الدولي بأسبانيا وموبجرافيا بالبرازيل، وفيلمه الثاني باسم (برودة) والذي شارك أيضًا بمهرجانات دولية عديدة.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3451291,
+  "imdb_id": null,
+  "known_for_department": "Writing",
+  "name": "محمد الدباح",
+  "place_of_birth": "Egypt",
+  "popularity": 0.598,
+  "profile_path": "/kpgTqW7O5JpNjtFkLL61MDsAYwu.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "hamada.eldabah",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 768,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kpgTqW7O5JpNjtFkLL61MDsAYwu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 512
+      }
+    ]
+  }
+}

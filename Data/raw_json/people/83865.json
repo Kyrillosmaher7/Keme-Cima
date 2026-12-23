@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Zbigniew Rybczynski",
+    "Zbig Rybczynski"
+  ],
+  "biography": "",
+  "birthday": "1949-01-27",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 83865,
+  "imdb_id": "nm0752960",
+  "known_for_department": "Directing",
+  "name": "Zbigniew Rybczyński",
+  "place_of_birth": "Łódź, Poland",
+  "popularity": 0.8473,
+  "profile_path": "/1oJ6D9QiZPWnBtWQliYezC7qwSz.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0752960",
+    "tvrage_id": null,
+    "wikidata_id": "Q168169",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1158,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1oJ6D9QiZPWnBtWQliYezC7qwSz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 772
+      }
+    ]
+  }
+}

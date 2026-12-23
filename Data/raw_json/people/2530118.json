@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد حسين",
+    "Ахмед Хуссейн"
+  ],
+  "biography": "ممثل مصري ظهر في منتصف الستينيات بدور صغير فى \"القاهرة ٣٠\" واستمر فى أداء أدوار ثانوية فى السينما المصرية وغالبا فى دور الضابط. كما عمل فى العديد من مسلسلات التليفزيون ومن أشهرها \"محمد رسول الله\"عام ١٩٨١،\"احلام الفتى الطائر\" عام ١٩٧٨،\"ملك الياناصيب\"عام ١٩٧٣. كما عمل فى المسرح فى عدة مسرحيات منها \"العصمة فى أيد حماتى\". يمكن رؤيته فى دور نادر ابو سويلم الطبال الذى تحول الى قواد فى فيلم \" الأقمر \" عام ١٩٧٨.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2530118,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد حسين",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2977,
+  "profile_path": "/5GGW8OJnKVrYf0HZQIgg64xIKKr.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5GGW8OJnKVrYf0HZQIgg64xIKKr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

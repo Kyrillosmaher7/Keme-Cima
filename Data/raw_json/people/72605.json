@@ -1,0 +1,89 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Mitsuko Baishô",
+    "바이쇼 미츠코",
+    "Мицуко Байсё",
+    "میتسوکو بایشو",
+    "倍賞美津子",
+    "Mitsuko Baishō"
+  ],
+  "biography": "",
+  "birthday": "1946-11-22",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 72605,
+  "imdb_id": "nm0047963",
+  "known_for_department": "Acting",
+  "name": "倍賞美津子",
+  "place_of_birth": "Ibaraki, Japan",
+  "popularity": 1.4875,
+  "profile_path": "/cveQi03gBaZ6vkbGaECQAX1NG5D.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/04260g",
+    "freebase_id": "/en/mitsuko_baisho",
+    "imdb_id": "nm0047963",
+    "tvrage_id": 164236,
+    "wikidata_id": "Q1138422",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cveQi03gBaZ6vkbGaECQAX1NG5D.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 490,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7D3sXU7J9ckEu7eDfHFundcLpdr.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 327
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2421,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9KxtTA9ygsuWrWOFWp75A8D4EPc.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1614
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 462,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7jhcKsq4XLimjj4lLzbUJeTpfZC.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 308
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 980,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/p7dp3UCgJs2Bs576nqnDDj3z3dg.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 653
+      }
+    ]
+  }
+}

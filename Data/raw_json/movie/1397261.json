@@ -1,0 +1,160 @@
+{
+  "adult": false,
+  "backdrop_path": "/kEGuuwArKG1sJFC5sSp4xZAtQNE.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 53,
+      "name": "إثارة"
+    }
+  ],
+  "homepage": "",
+  "id": 1397261,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "و من الحب",
+  "overview": "",
+  "popularity": 0.7778,
+  "poster_path": "/ctuKvYCK4cb2jeijmNryQSCrd0T.jpg",
+  "production_companies": [
+    {
+      "id": 163120,
+      "logo_path": null,
+      "name": "High Cinema Institute",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2025-10-05",
+  "revenue": 0,
+  "runtime": 11,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "و من الحب",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4518415,
+        "known_for_department": "Acting",
+        "name": "Nohad Nour",
+        "original_name": "Nohad Nour",
+        "popularity": 0.6439,
+        "profile_path": "/ueeaPzIznMyS1tBArQAfyvziPIY.jpg",
+        "cast_id": 1,
+        "character": "Hussein",
+        "credit_id": "674ffa418012f93dbc699694",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5098163,
+        "known_for_department": "Acting",
+        "name": "Myriam ElTahawy",
+        "original_name": "Myriam ElTahawy",
+        "popularity": 0.1891,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "Salma",
+        "credit_id": "674ffa718012f93dbc6996a2",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5098164,
+        "known_for_department": "Acting",
+        "name": "Lina Sakr",
+        "original_name": "Lina Sakr",
+        "popularity": 0.1546,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "Mariam",
+        "credit_id": "674ffac08012f93dbc6996db",
+        "order": 2
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4476538,
+        "known_for_department": "Acting",
+        "name": "Nihal Nour",
+        "original_name": "Nihal Nour",
+        "popularity": 0.1346,
+        "profile_path": null,
+        "credit_id": "674ffb055f744bf1741dfd1f",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4476538,
+        "known_for_department": "Acting",
+        "name": "Nihal Nour",
+        "original_name": "Nihal Nour",
+        "popularity": 0.1346,
+        "profile_path": null,
+        "credit_id": "68e2fd242a5a41ed2f61792a",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kEGuuwArKG1sJFC5sSp4xZAtQNE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ctuKvYCK4cb2jeijmNryQSCrd0T.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": "wamenalhob",
+    "twitter_id": null
+  }
+}

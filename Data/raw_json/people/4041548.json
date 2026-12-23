@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد رمزي الدمرداش",
+    "أحمد رمزي",
+    "Ahmad Ramzi Al Demerdash"
+  ],
+  "biography": "ممثل مصري، ولد في ١٨ مارس عام ١٩٩٧, بالسيدة زينب، ودرس في المعهد العالي للفنون المسرحية، بدأ مشواره الفني من خلال الفيديوهات الساخرة عبر مواقع التواصل الاجتماعي، وشارك بالتمثيل في عدد من الأعمال الفنية منها: مسرحية حب علي نضافة عام 2016، ومسلسل في بيتنا روبوت ج2 عام 2022 وغيرها.",
+  "birthday": "1997-03-18",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4041548,
+  "imdb_id": "nm13639603",
+  "known_for_department": "Acting",
+  "name": "أحمد رمزي",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.2652,
+  "profile_path": "/7MUoRnShNqLWISOSnim92O7rmor.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm13639603",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": "ahmedramzy",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": "@aahmedramzyy"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7MUoRnShNqLWISOSnim92O7rmor.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

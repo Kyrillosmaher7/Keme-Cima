@@ -1,0 +1,369 @@
+{
+  "adult": false,
+  "backdrop_path": "/mO4EsdLsy19jvmfBuySRMAO8KGS.jpg",
+  "created_by": [],
+  "episode_run_time": [],
+  "first_air_date": "2012-01-01",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 323596,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2012-01-30",
+  "last_episode_to_air": {
+    "id": 7310106,
+    "name": "الحلقة 30",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2012-01-30",
+    "episode_number": 30,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 1,
+    "show_id": 323596,
+    "still_path": null
+  },
+  "name": "واحة الغروب",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 9216,
+      "logo_path": null,
+      "name": "البرنامج العام",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 30,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "واحة الغروب",
+  "overview": "ينتقل الضابط محمود للعمل في واحة سيوة عقابًا له على أفكاره الثورية، ويصحبه في ذلك زوجته كاثرين، الفتاة الأجنبية المهتمة بالآثار الفرعونية. وهناك تبدأ تجربة رومانسية حضارية تمزج بين الثقافتين الشرقية والغربية.",
+  "popularity": 3.5054,
+  "poster_path": "/iRHoJNr64nMmWwAWL1EKBiyDsOi.jpg",
+  "production_companies": [
+    {
+      "id": 299615,
+      "logo_path": null,
+      "name": "البرنامج العام",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2012-01-01",
+      "episode_count": 30,
+      "id": 518448,
+      "name": "Season 1",
+      "overview": "ينتقل الضابط محمود للعمل في واحة سيوة عقابًا له على أفكاره الثورية، ويصحبه في ذلك زوجته كاثرين، الفتاة الأجنبية المهتمة بالآثار الفرعونية. وهناك تبدأ تجربة رومانسية حضارية تمزج بين الثقافتين الشرقية والغربية.",
+      "poster_path": null,
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Miniseries",
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226929,
+        "known_for_department": "Acting",
+        "name": "أحمد السعدني",
+        "original_name": "أحمد صلاح السعدني",
+        "popularity": 0.6245,
+        "profile_path": "/bWNJ21irKIjy4aT0GB3EEAZAri8.jpg",
+        "character": "",
+        "credit_id": "6a140bec3c6917eea6bf570d",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164718,
+        "known_for_department": "Acting",
+        "name": "مادلين طبر",
+        "original_name": "Madline Tabar",
+        "popularity": 0.5926,
+        "profile_path": "/yE9kasjptvwYMZ3iXu3jhNBPdHr.jpg",
+        "character": "",
+        "credit_id": "6a140bf2828a7b07366e9a75",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 140837,
+        "known_for_department": "Acting",
+        "name": "راندا البحيري",
+        "original_name": "راندا البحيري",
+        "popularity": 0.2287,
+        "profile_path": "/9ZpESRYq72kF4CxX86TuSVBXBBo.jpg",
+        "character": "",
+        "credit_id": "6a140bf8db9e72509a9ff3e7",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164282,
+        "known_for_department": "Acting",
+        "name": "مديحة حمدي",
+        "original_name": "Madiha Hamdy",
+        "popularity": 0.8769,
+        "profile_path": "/rdwbUcqf6OKuA1deQwL7xuTzKZ2.jpg",
+        "character": "",
+        "credit_id": "6a140bfe39da5baf19bf5302",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164917,
+        "known_for_department": "Acting",
+        "name": "جمال إسماعيل",
+        "original_name": "Gamal Ismail",
+        "popularity": 0.6983,
+        "profile_path": "/wNvs1uFFum4cVnVvJzRNBheSZ9G.jpg",
+        "character": "",
+        "credit_id": "6a140c055b6e6f6d2148e2e7",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1166443,
+        "known_for_department": "Acting",
+        "name": "خليل مرسي",
+        "original_name": "Khalil Morsi",
+        "popularity": 0.405,
+        "profile_path": "/wKEOGCpkgqB1VVCr08zcCimoaBc.jpg",
+        "character": "",
+        "credit_id": "6a140c0b36387361d348e3e7",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4678989,
+        "known_for_department": "Acting",
+        "name": "محمود الحديني",
+        "original_name": "Mahmoud El Heddini",
+        "popularity": 0.2063,
+        "profile_path": "/saL5WyTfuQNXuxA3vUrzeorr38o.jpg",
+        "character": "",
+        "credit_id": "6a140c11f1be0ae58c9ff344",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3900230,
+        "known_for_department": "Acting",
+        "name": "حلمي فودة",
+        "original_name": "Helmy Fouda",
+        "popularity": 0.4472,
+        "profile_path": "/9yOUhHS3d5oITbmXvWuTLN3FGOe.jpg",
+        "character": "",
+        "credit_id": "6a140c17575cacbaa26e9a1a",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2050778,
+        "known_for_department": "Acting",
+        "name": "مفيد عاشور",
+        "original_name": "Mofid Ashour",
+        "popularity": 0.1793,
+        "profile_path": "/tkboCQdWWkrLixyJiLn5uTGEffp.jpg",
+        "character": "",
+        "credit_id": "6a140c20828a7b07366e9a7d",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1470620,
+        "known_for_department": "Acting",
+        "name": "أحمد صيام",
+        "original_name": "Ahmad Seyam",
+        "popularity": 0.4804,
+        "profile_path": "/1NOtuMfgN4K1a8sAuuywV8DHgf9.jpg",
+        "character": "",
+        "credit_id": "6a140c26a5e2a3dab3fd2cb8",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2721989,
+        "known_for_department": "Acting",
+        "name": "محمد عبدالجواد",
+        "original_name": "Mohamed Abdel Gawad",
+        "popularity": 1.1645,
+        "profile_path": "/wqwCa88XaRpoQnTkFPEUJDJdbKl.jpg",
+        "character": "",
+        "credit_id": "6a140c353c6917eea6bf5712",
+        "order": 10
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3577644,
+        "known_for_department": "Writing",
+        "name": "بهاء طاهر",
+        "original_name": "Bahaa Taher",
+        "popularity": 0.1047,
+        "profile_path": null,
+        "credit_id": "6a14099b407adeacc3db62e9",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6238447,
+        "known_for_department": "Writing",
+        "name": "محمد علي",
+        "original_name": "Mohamed Ali",
+        "popularity": 0.1768,
+        "profile_path": null,
+        "credit_id": "6a140a2d40ddb43b0e6e972e",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6238450,
+        "known_for_department": "Writing",
+        "name": "هاني شحاتة",
+        "original_name": "Hani Shehata",
+        "popularity": 0.2006,
+        "profile_path": null,
+        "credit_id": "6a140a9726d691683b48e316",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3232589,
+        "known_for_department": "Sound",
+        "name": "صلاح الشرنوبي",
+        "original_name": "Salah El-Sharnouby",
+        "popularity": 0.107,
+        "profile_path": null,
+        "credit_id": "6a140adb7188312232bf5537",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1635919,
+        "known_for_department": "Acting",
+        "name": "علي الحجار",
+        "original_name": "Ali El Haggar",
+        "popularity": 1.1427,
+        "profile_path": "/dQoIQJEAQFlCKRMH6tDEox3TQki.jpg",
+        "credit_id": "6a140b3ab5b2dab33dbf533f",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6238456,
+        "known_for_department": "Directing",
+        "name": "محمد لطفي",
+        "original_name": "Mohammad Lutfy",
+        "popularity": 0.1946,
+        "profile_path": null,
+        "credit_id": "6a140b595b6e6f6d2148e2db",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mO4EsdLsy19jvmfBuySRMAO8KGS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1920,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/iRHoJNr64nMmWwAWL1EKBiyDsOi.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wGIgWHGp1kK43i695LaLIxWUHhG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "يحيى الموجي"
+  ],
+  "biography": "مؤلف موسيقي وموزع وعازف كمان مصري، شارك في وضع الموسيقى التصويرية لعدد من الأفلام السينمائية، منها: (المصير، الآخر، إسكندرية نيويورك، أنت عمري).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3151601,
+  "imdb_id": null,
+  "known_for_department": "Sound",
+  "name": "يحيى الموجي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1195,
+  "profile_path": "/dsZEBXx2JU5cbV3A5LSgkS4qB7R.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "yehiaelmougy",
+    "instagram_id": "yehiaelmougy",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dsZEBXx2JU5cbV3A5LSgkS4qB7R.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

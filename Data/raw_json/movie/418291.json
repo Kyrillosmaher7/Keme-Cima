@@ -1,0 +1,379 @@
+{
+  "adult": false,
+  "backdrop_path": "/yUQOG3DdMncPK62Foav5Py4sAo7.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 28,
+      "name": "حركة"
+    },
+    {
+      "id": 12,
+      "name": "مغامرة"
+    }
+  ],
+  "homepage": "",
+  "id": 418291,
+  "imdb_id": "tt0290402",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "افريكانو",
+  "overview": "(بدر) طبيب بيطري شاب يعشق مهنته، ولكنه يواجه عقبات عديدة تمنعه من تحقيق طموحه العلمي، يحلم بالسفر إلى عمه المهاجر منذ سنوات عديدة إلى (جنوب أفريقيا) حيث يمكنه العمل في جو علمي يقدر مجاله، ويفاجأ بعد موت عمه أن عليه السفر ليشترك في الميراث مع ابنة عمه حسب وصية العم في التركة، وهي عبارة عن حديقة حيوان مفتوحة .وهناك يتعرف على (جميلة) ابنة عمه، وتبدو علاقتهما منذ اللحظة الأولى علاقة شرسة غير مريحة، ويفاجأ الجميع بوجود خطر رهيب يهددهم بفقد الحديقة، فيوحدون جهودهم من أجل إنقاد أرضهم وأحلامهم.",
+  "popularity": 1.1264,
+  "poster_path": "/nBI7WzoTLX6akMQVVQ9N8llhfKG.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2001-09-11",
+  "revenue": 0,
+  "runtime": 105,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "افريكانو",
+  "video": false,
+  "vote_average": 6.0,
+  "vote_count": 27,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 230703,
+        "known_for_department": "Acting",
+        "name": "أحمد السقا",
+        "original_name": "Ahmed El Sakka",
+        "popularity": 0.9428,
+        "profile_path": "/4UhDFNeJ7UVjcyNfMINdHLSqA7q.jpg",
+        "cast_id": 0,
+        "character": "Badr",
+        "credit_id": "5a9eaa1692514110210122d0",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 130207,
+        "known_for_department": "Acting",
+        "name": "منى زكي",
+        "original_name": "منى زكي",
+        "popularity": 1.3241,
+        "profile_path": "/qXImbMkrqYpWg2jEerb1RDPr3hN.jpg",
+        "cast_id": 1,
+        "character": "Gamila",
+        "credit_id": "5a9eaa21c3a368428b01439e",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1846019,
+        "known_for_department": "Acting",
+        "name": "أحمد عيد",
+        "original_name": "Ahmed Eid",
+        "popularity": 0.5061,
+        "profile_path": "/8mkmyIoo0EAfZ00YbLetFsUCirY.jpg",
+        "cast_id": 2,
+        "character": "Essam",
+        "credit_id": "5a9eaa350e0a2671f0011bf5",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 127765,
+        "known_for_department": "Acting",
+        "name": "حسن حسني",
+        "original_name": "حسن حسني",
+        "popularity": 1.1957,
+        "profile_path": "/vMG9Carh5bi18v5unk06aYvvKZw.jpg",
+        "cast_id": 3,
+        "character": "Shaker",
+        "credit_id": "5a9eaa530e0a267205014967",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 128287,
+        "known_for_department": "Acting",
+        "name": "نشوى مصطفى",
+        "original_name": "Nashwa Mustafa",
+        "popularity": 0.3867,
+        "profile_path": "/cqwtC9EkhyHbejXQbVZir6xjqiU.jpg",
+        "cast_id": 7,
+        "character": "Zaineb",
+        "credit_id": "5a9eade7925141102e012457",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140844,
+        "known_for_department": "Acting",
+        "name": "Talaat Zein",
+        "original_name": "Talaat Zein",
+        "popularity": 0.2952,
+        "profile_path": "/7hW605AJl17OE0kKuASKf5ALsNs.jpg",
+        "cast_id": 9,
+        "character": "Adam",
+        "credit_id": "5fce1bb9a5743d0041080f7d",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2108053,
+        "known_for_department": "Acting",
+        "name": "سمير شمص",
+        "original_name": "Samir Chamas",
+        "popularity": 0.3325,
+        "profile_path": "/sPQdQGUboGh5qGp9DkHIrPflFBc.jpg",
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "692ddef4c63812c043398e09",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3484797,
+        "known_for_department": "Acting",
+        "name": "فوزية عبدالعليم",
+        "original_name": "فوزية عبدالعليم",
+        "popularity": 0.1659,
+        "profile_path": null,
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "692ddf1499eb8389703ea35f",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226933,
+        "known_for_department": "Acting",
+        "name": "سليمان عيد",
+        "original_name": "سليمان عيد",
+        "popularity": 0.7813,
+        "profile_path": "/qz4Ok4BEYspiqoek6Jybu9dMO24.jpg",
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "692ddf3d6a881ea04851224d",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1810097,
+        "known_for_department": "Acting",
+        "name": "سامي سرحان",
+        "original_name": "Sami Sarhan",
+        "popularity": 0.61,
+        "profile_path": "/17P2Lq2YEmyQzw8fZfRhN0QwIfZ.jpg",
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "692ddf45dcdde0e284286831",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5850081,
+        "known_for_department": "Acting",
+        "name": "أسامة سرحان",
+        "original_name": "أسامة سرحان",
+        "popularity": 0.1103,
+        "profile_path": null,
+        "cast_id": 15,
+        "character": "",
+        "credit_id": "692ddfcfdad0914600398da9",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1188011,
+        "known_for_department": "Acting",
+        "name": "نادية العراقية",
+        "original_name": "Nadia Al Iraqiya",
+        "popularity": 0.3398,
+        "profile_path": "/v8yagaxDygUXmPkahYSwZmK2P5J.jpg",
+        "cast_id": 16,
+        "character": "",
+        "credit_id": "692de01b6a881ea04851225c",
+        "order": 11
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 236355,
+        "known_for_department": "Directing",
+        "name": "محمد أمين",
+        "original_name": "Mohamed Amin",
+        "popularity": 0.7907,
+        "profile_path": "/9kcWatt7K7TgAc0oowN9Y2w8prW.jpg",
+        "credit_id": "5a9eaabb9251411024011dbb",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 549120,
+        "known_for_department": "Directing",
+        "name": "عمرو عرفة",
+        "original_name": "عمرو عرفة",
+        "popularity": 0.6793,
+        "profile_path": "/fidH0cuII8VSjcJLMW9ZY5kPGRe.jpg",
+        "credit_id": "5a9eaa95925141101f012beb",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 549120,
+        "known_for_department": "Directing",
+        "name": "عمرو عرفة",
+        "original_name": "عمرو عرفة",
+        "popularity": 0.6793,
+        "profile_path": "/fidH0cuII8VSjcJLMW9ZY5kPGRe.jpg",
+        "credit_id": "5a9eaaaa0e0a2671f0011c86",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1534747,
+        "known_for_department": "Sound",
+        "name": "خالد حماد",
+        "original_name": "Khaled Hammad",
+        "popularity": 0.2302,
+        "profile_path": "/4xY5gfIFI21GCr4PodWcVSVjMo2.jpg",
+        "credit_id": "5b3b2473c3a36846b80129b2",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1716277,
+        "known_for_department": "Camera",
+        "name": "سامح سليم",
+        "original_name": "سامح سليم",
+        "popularity": 0.3127,
+        "profile_path": null,
+        "credit_id": "692ddec6e4fc42c9a2114235",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yUQOG3DdMncPK62Foav5Py4sAo7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gQ1o5cRvIbGdB2FoJ8B9anktQfD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/zOf9PeJiHtnQ02dtaAs2qcaDQtM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.125,
+        "height": 536,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/kpMfhRbjrhBE0qsI48a5sz2p9gW.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1139
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/nBI7WzoTLX6akMQVVQ9N8llhfKG.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/1m2Sq2ZL4oh9ASdJyTR3OfeStDX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/bDVPMR0Pdf5Py8UEM6x3bi0mYEf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0290402",
+    "wikidata_id": "Q12180011",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Кэн Огата",
+    "오가타 켄",
+    "绪形拳",
+    "Ken Ogata",
+    "Akinobu Ogata"
+  ],
+  "biography": "",
+  "birthday": "1937-07-20",
+  "deathday": "2008-10-05",
+  "gender": 2,
+  "homepage": null,
+  "id": 95345,
+  "imdb_id": "nm0644523",
+  "known_for_department": "Acting",
+  "name": "緒形拳",
+  "place_of_birth": "Tokyo, Tokyo Prefecture, Japan",
+  "popularity": 1.1551,
+  "profile_path": "/t3V4ajdDNTNaLnH3xhOEAuOXmB6.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/02csf7",
+    "freebase_id": "/en/ken_ogata",
+    "imdb_id": "nm0644523",
+    "tvrage_id": 162318,
+    "wikidata_id": "Q1370767",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1167,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/t3V4ajdDNTNaLnH3xhOEAuOXmB6.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 778
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 566,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5S55DfJWCNhuqhT5F4YM9nuHiml.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 377
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1ITtGvh0sUrREirQzo59jrcPo8I.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 300
+      }
+    ]
+  }
+}

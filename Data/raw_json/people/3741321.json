@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "كارول سماحة"
+  ],
+  "biography": "",
+  "birthday": "1972-07-25",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3741321,
+  "imdb_id": "nm4517504",
+  "known_for_department": "Crew",
+  "name": "كارول سماحة",
+  "place_of_birth": "Lebanon",
+  "popularity": 0.4651,
+  "profile_path": "/r2neKAliELzIsYSLpwOi7STIGE8.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4517504",
+    "tvrage_id": null,
+    "wikidata_id": "Q2916301",
+    "facebook_id": "carolesamaha",
+    "instagram_id": "carolesamaha",
+    "tiktok_id": null,
+    "twitter_id": "CAROLE_SAMAHA",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/r2neKAliELzIsYSLpwOi7STIGE8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Reda Idrees"
+  ],
+  "biography": "ممثل مصري، من مواليد ٢٦ يناير عام ١٩٦٠، ومن أشهر أعماله، مسلسل حارة العوانس في عام ٢٠٠٦، وفيلم الباشا تلميذ في عام ٢٠٠٤، وفيلم آسف على الإزعاج في عام ٢٠٠٨، وفيلم نور عيني في عام ٢٠١٠ ومسلسل اللعبة في عام ٢٠٢٠.",
+  "birthday": "1960-01-26",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3107829,
+  "imdb_id": "nm4518768",
+  "known_for_department": "Acting",
+  "name": "رضا إدريس",
+  "place_of_birth": "Egypt",
+  "popularity": 0.624,
+  "profile_path": "/6un4MDejWtRmDckQhI2IddNuTgv.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4518768",
+    "tvrage_id": null,
+    "wikidata_id": "Q28717257",
+    "facebook_id": "redaidreesoffical",
+    "instagram_id": "redaidreesofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 678,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6un4MDejWtRmDckQhI2IddNuTgv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 452
+      }
+    ]
+  }
+}

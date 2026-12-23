@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1977-09-16",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://persandholt.dk/",
+  "id": 1147777,
+  "imdb_id": "nm1230560",
+  "known_for_department": "Editing",
+  "name": "Per Sandholt",
+  "place_of_birth": null,
+  "popularity": 0.2843,
+  "profile_path": "/rDgAFBfEUYhGsRnehqU5aKCVCPT.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1230560",
+    "tvrage_id": null,
+    "wikidata_id": "Q40087778",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": "persandholt"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rDgAFBfEUYhGsRnehqU5aKCVCPT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

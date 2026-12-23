@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد خيري"
+  ],
+  "biography": "ممثل مصري، ولد في مدينة القاهرة في عام 1942، بدت موهبة التمثيل عليه وهو فى سن صغيرة، ولذلك التحق بمسرح كلية التجارة خلال دراسته بها وتخرج في عام 1966، ثم بدأ العمل فى المسرح والسينما، وعمل فى أدوار صغيرة ثم التحق بالمعهد العالى للسينما وتخرج منه في عام 1970. ابتعد عن التمثيل فترة حيث تم تجنيده بضع سنوات، ثم حصل على بطولة مطلقة واحدة أمام ماجدة في (العمر لحظة) لكن التجربة لم تتكرر، وظل بعدها يقدم أدوارًا مساعدة، من مسرحياته: (البكاسين، بداية ونهاية، النحلة والدبور، انطونيو وكليوباترا، السيرة المحمدية)، ومن مسلسلاته : (واحة فى بطن الجبل، بنات ثانوي، جراح الماضي، رجل غامض، العصابة، الرجل والقضبان).",
+  "birthday": "1942-10-16",
+  "deathday": "2019-12-02",
+  "gender": 2,
+  "homepage": null,
+  "id": 1324543,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد خيري",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3812,
+  "profile_path": "/fiz2KQXZbO5Q0zhGyzWPM5Lf0Vf.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fiz2KQXZbO5Q0zhGyzWPM5Lf0Vf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3rRrxYieee5pGb4EKJhCJYUUi7H.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,460 @@
+{
+  "adult": false,
+  "backdrop_path": "/ovjCmjR64K53pl1ootS5pqcpQ4w.jpg",
+  "created_by": [
+    {
+      "id": 4706637,
+      "credit_id": "685086495dd1a05320665a08",
+      "name": "عمرو أبو زيد",
+      "original_name": "Amr Abu Zaid",
+      "gender": 2,
+      "profile_path": "/isIaCvwvjClSGi3jLslxO9dkszC.jpg"
+    },
+    {
+      "id": 4860167,
+      "credit_id": "6850865342fb6c94fe150bc8",
+      "name": "أحمد هشام",
+      "original_name": "Ahmed Hesham",
+      "gender": 2,
+      "profile_path": "/zZpB2H3VlcGhdAY7FE3k4zMRKz.jpg"
+    }
+  ],
+  "episode_run_time": [],
+  "first_air_date": "2026-09-17",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 80,
+      "name": "جريمة"
+    }
+  ],
+  "homepage": "https://play.yango.com/ar/movies/film/09f3b58cf865452592615a38479ce066",
+  "id": 293991,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2026-10-29",
+  "last_episode_to_air": {
+    "id": 7858170,
+    "name": "الحلقة 15",
+    "overview": "يبدو أن شاكر لن يهدأ قبل أن يسترجع عقده، حتى لو كلفه ذلك اختطاف رامي، بينما عصام يستلم عقد شاكر. هل ستجد رانيا طريقة أخرى لإنقاذ الموقف؟",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2026-10-29",
+    "episode_number": 15,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 46,
+    "season_number": 1,
+    "show_id": 293991,
+    "still_path": null
+  },
+  "name": "خمسين خمسين",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 7736,
+      "logo_path": "/5JzxPs4DCFboxyNRHeAwhbaFydN.png",
+      "name": "Yango Play",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 15,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "خمسين خمسين",
+  "overview": "تدور الأحداث حول (رانيا)، المحامية المتفانية التي تنقلب حياتها رأسًا على عقب بعد اختفاء زوجها فجأةً، لتتحول إلى امرأة قوية تسعى للانتقام واستعادة حياتها بطرقها الخاصة بالتعاون مع ابنها.",
+  "popularity": 3.4896,
+  "poster_path": "/kqafxAeXY5TTrYHh9rUHO4ju3rN.jpg",
+  "production_companies": [
+    {
+      "id": 139693,
+      "logo_path": "/k3scbj6cSI3Q6dJOeUGCjFj6cfz.png",
+      "name": "S Productions",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2026-09-17",
+      "episode_count": 15,
+      "id": 461232,
+      "name": "الموسم 1",
+      "overview": "تدور الأحداث حول (رانيا)، المحامية المتفانية التي تنقلب حياتها رأسًا على عقب بعد اختفاء زوجها فجأةً، لتتحول إلى امرأة قوية تسعى للانتقام واستعادة حياتها بطرقها الخاصة بالتعاون مع ابنها.",
+      "poster_path": "/hIJ92wE7yICEwbthLdjlCh5wu5l.jpg",
+      "season_number": 1,
+      "vote_average": 6.6
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Miniseries",
+  "vote_average": 8.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1033788,
+        "known_for_department": "Acting",
+        "name": "كندة علوش",
+        "original_name": "Kinda Alloush",
+        "popularity": 0.69,
+        "profile_path": "/lhjTsn5rfL7yAs31PuWRMHrOytu.jpg",
+        "character": "رانيا",
+        "credit_id": "685089a14b2ab4a4cdb99f21",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3547498,
+        "known_for_department": "Acting",
+        "name": "معتز هشام",
+        "original_name": "Moataz Hesham",
+        "popularity": 0.8675,
+        "profile_path": "/mMawNSQ0Rf4f7b04XfStcdSldbM.jpg",
+        "character": "أمريكاني",
+        "credit_id": "685089ae78d243eeab150c56",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3316370,
+        "known_for_department": "Acting",
+        "name": "ياسمينا العبد",
+        "original_name": "Yasmina El Abd",
+        "popularity": 0.4949,
+        "profile_path": "/dcvfClmdu6E6RWWaf8JLCrqHr2.jpg",
+        "character": "إسراء",
+        "credit_id": "685089cb5bbd0d357f666829",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4284203,
+        "known_for_department": "Acting",
+        "name": "حمزة دياب",
+        "original_name": "Hamza Diab",
+        "popularity": 2.4176,
+        "profile_path": "/zGH3eExDM4wJPqixEoN3VwqB6Am.jpg",
+        "character": "رامي",
+        "credit_id": "685089dd46f316d7320c5f0d",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1534742,
+        "known_for_department": "Acting",
+        "name": "إنتصار",
+        "original_name": "إنتصار",
+        "popularity": 0.9504,
+        "profile_path": "/ljvthYcSu8we0v2CZ1511Dl5LUL.jpg",
+        "character": "أم محمود",
+        "credit_id": "685089e27c25ab7915666804",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2537153,
+        "known_for_department": "Acting",
+        "name": "حازم إيهاب",
+        "original_name": "Hazem Ehab",
+        "popularity": 0.5293,
+        "profile_path": "/pQerOJHnJeaDklPJgerpWiSAnl1.jpg",
+        "character": "سامح",
+        "credit_id": "685089f114be6ea90e150bd8",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3533481,
+        "known_for_department": "Acting",
+        "name": "هبة عبدالعزيز",
+        "original_name": "هبة عبدالعزيز",
+        "popularity": 0.6348,
+        "profile_path": "/qGg6x8NQOs8EwhLeO7KXx9tzl5l.jpg",
+        "character": "شيرين",
+        "credit_id": "6aac048bd7962b6fccfb0fb8",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2049298,
+        "known_for_department": "Acting",
+        "name": "شيماء سيف",
+        "original_name": "Shaima Saif",
+        "popularity": 0.7091,
+        "profile_path": "/n5IyDKHdVSY4fDjqXjt5nuyOD9N.jpg",
+        "character": "",
+        "credit_id": "6aac04924a123a37fbe7d780",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4621842,
+        "known_for_department": "Acting",
+        "name": "محمد عبده",
+        "original_name": "Mohamed Abduo",
+        "popularity": 0.6736,
+        "profile_path": "/BhU2wZu8updrJnPJEGl4ujZuKl.jpg",
+        "character": "عصام",
+        "credit_id": "6aac04a0d0f956505413046f",
+        "order": 8
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4706637,
+        "known_for_department": "Writing",
+        "name": "عمرو أبو زيد",
+        "original_name": "Amr Abu Zaid",
+        "popularity": 0.5192,
+        "profile_path": "/isIaCvwvjClSGi3jLslxO9dkszC.jpg",
+        "credit_id": "685086a14c76b5d6e8f7905d",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4860167,
+        "known_for_department": "Acting",
+        "name": "أحمد هشام",
+        "original_name": "Ahmed Hesham",
+        "popularity": 0.4307,
+        "profile_path": "/zZpB2H3VlcGhdAY7FE3k4zMRKz.jpg",
+        "credit_id": "685086ab76ba464f4399bd3b",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3862726,
+        "known_for_department": "Directing",
+        "name": "أحمد عبدالوهاب",
+        "original_name": "Ahmed Abdel Wahab",
+        "popularity": 0.6381,
+        "profile_path": "/gb12APr0cdvMOYEn5AJJHOIGwcx.jpg",
+        "credit_id": "6850874218f625ff17b99eea",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3557651,
+        "known_for_department": "Sound",
+        "name": "Hesham Abbas",
+        "original_name": "Hesham Abbas",
+        "popularity": 0.1243,
+        "profile_path": null,
+        "credit_id": "6aae88fe8f685610c48da561",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3577393,
+        "known_for_department": "Writing",
+        "name": "منة عدلي القيعي",
+        "original_name": "منة عدلي القيعي",
+        "popularity": 0.1793,
+        "profile_path": "/ulHky41AVMRBAdV4GNaLqLKxozI.jpg",
+        "credit_id": "6aae891051038ab5e5a1dee0",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4045403,
+        "known_for_department": "Sound",
+        "name": "Aziz El Shafei",
+        "original_name": "Aziz El Shafei",
+        "popularity": 0.1378,
+        "profile_path": null,
+        "credit_id": "6aae89206c7de1cd363cb43a",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3664639,
+        "known_for_department": "Sound",
+        "name": "Karim Gaber (El Waili)",
+        "original_name": "Karim Gaber (El Waili)",
+        "popularity": 0.1353,
+        "profile_path": null,
+        "credit_id": "6aae8956d6071dd7a28da457",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3912194,
+        "known_for_department": "Editing",
+        "name": "Amr Assem",
+        "original_name": "Amr Assem",
+        "popularity": 0.0892,
+        "profile_path": "/dkhkodB3BlS3Jw0tBTf2edisVUN.jpg",
+        "credit_id": "6aae8965e9ba225245f670f4",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 5223262,
+        "known_for_department": "Costume & Make-Up",
+        "name": "عبير الأنصاري",
+        "original_name": "Abir El Ansary",
+        "popularity": 0.1245,
+        "profile_path": "/fChY1DNU4roJGfLCMfLKBYKtSJs.jpg",
+        "credit_id": "6aae899cd0cd0f2b29afb944",
+        "department": "Costume & Make-Up",
+        "job": "Costume Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5621995,
+        "known_for_department": "Camera",
+        "name": "Abdelrahman elsayed",
+        "original_name": "Abdelrahman elsayed",
+        "popularity": 0.1727,
+        "profile_path": null,
+        "credit_id": "6aae8a1a3ab17ac9848da480",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3148124,
+        "known_for_department": "Production",
+        "name": "سالي والي",
+        "original_name": "Sally Waly",
+        "popularity": 0.1905,
+        "profile_path": "/bzFbNkkG5NZ9UshpkbIZi8Ws7fY.jpg",
+        "credit_id": "6aae8e13118822f375a1df64",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1134,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/rkbeIJrnsYjPy1R5WxiCrcynugw.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2016
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1134,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ovjCmjR64K53pl1ootS5pqcpQ4w.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2016
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.487,
+        "height": 113,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/imW3zdZ4d18kUGyh19MUHmBu6gy.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 281
+      },
+      {
+        "aspect_ratio": 2.379,
+        "height": 525,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/3zeT6WFcFChOV8Luk3n96eZxslg.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1249
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/kqafxAeXY5TTrYHh9rUHO4ju3rN.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/1etLtYu7fE7kO8fmgvSrbqJ5xtw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 720
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt45470102",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 482603,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

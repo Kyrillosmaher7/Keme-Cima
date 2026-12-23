@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    " يوسف وهبي"
+  ],
+  "biography": "ممثل مصري، شارك بالتمثيل في مسلسل ليه لأ؟! 3 عام 2023، مع المخرجة نادين خان، من بطولة نيللي كريم وأحمد طارق.",
+  "birthday": "2001-03-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4611683,
+  "imdb_id": "nm17578296",
+  "known_for_department": "Acting",
+  "name": "يوسف وهبي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3154,
+  "profile_path": "/8eJ0lAOWPWSru1TsSJuEny4PCCB.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm17578296",
+    "tvrage_id": null,
+    "wikidata_id": "Q138793820",
+    "facebook_id": "youssef.a.wahby",
+    "instagram_id": "youssefwahby",
+    "tiktok_id": "youssef__wahby",
+    "twitter_id": null,
+    "youtube_id": "youssef_wahby"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8eJ0lAOWPWSru1TsSJuEny4PCCB.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vEVp5KwFM3asEyqJe1LaAjUH8ea.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 600
+      }
+    ]
+  }
+}

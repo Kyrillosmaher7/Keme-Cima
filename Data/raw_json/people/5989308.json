@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Karim Abdel Aleem",
+    "كريم عبدالعليم"
+  ],
+  "biography": "ممثل مصري، ولد فى محافظة الغربية، في 1 مايو 1997، وبدأ التمثيل من مسرح جامعة طنطا، ثم التحق بالمعهد العالي للفنون المسرحية، شارك بالتمثيل في عدد من الأعمال الفنية، ومنها: مسلسل الضاحك الباكي عام 2022 في دور أمين عطا الله.",
+  "birthday": "1997-05-01",
+  "deathday": "2026-06-21",
+  "gender": 2,
+  "homepage": null,
+  "id": 5989308,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "كريم عبدالعليم",
+  "place_of_birth": "Gharbia Governorate, Egypt",
+  "popularity": 0.2715,
+  "profile_path": "/4rG2xSZ8fcKsLpDlbm3c2Ppn1mT.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "KarimAbdElAleemOfficial",
+    "instagram_id": "karimabdelaleemofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4rG2xSZ8fcKsLpDlbm3c2Ppn1mT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/k52iW3IR7IV5swbshz7Ia1rV0Gs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

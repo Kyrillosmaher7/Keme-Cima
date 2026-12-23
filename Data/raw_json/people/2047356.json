@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Muhammad Hadaki",
+    "محمد حداقي",
+    "Mohamad Hadaki"
+  ],
+  "biography": "ممثل سوري، ولد في ريف دمشق في عام ١٩٧٠، والتحق بالمعهد العالي للفنون المسرحية في عام ١٩٩٣، وعمل في الدراما التليفزيونية، ومن مسلسلاته عنترة (٢٠٠٧) والاجتياح (٢٠٠٧) وعمر الخيام (٢٠٠٢) وأبو الطيب المتنبي (٢٠٠٢).\n\nكما شارك في الأداء الصوتي في مسلسلات (باتمان، القناع، سوبرمان، نقار الخشب).",
+  "birthday": "1970-01-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2047356,
+  "imdb_id": "nm7784577",
+  "known_for_department": "Acting",
+  "name": "محمد حداقي",
+  "place_of_birth": "دمشق، سوريا",
+  "popularity": 0.9605,
+  "profile_path": "/8aPZ2jzyWX4irsCtoMf07WpcEb4.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7784577",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mhamad.hdakki",
+    "instagram_id": "mhamadhdakki",
+    "tiktok_id": "mhamad.hdakki",
+    "twitter_id": "mohammadhdakki",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8aPZ2jzyWX4irsCtoMf07WpcEb4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "حمدي حفني",
+    "حمدى حفنى",
+    "حمدى حفني",
+    "حمدي حفنى"
+  ],
+  "biography": "ممثل مصري مواليد القاهرة خريج المعهد العالي الفنون المسرح بدا مشوار الفني عام 1988 قدم عدد من اعمال منها فيلم ( يوم من الأيام ) من انتاج حسين القلي\n\n, مسلسل ( سلسال الدم ج4 ) تأليف مجدي صابر وإخراج مصطفى الشال حيث يجسد شخصية ( رجب ) تاجر الآثار من أول الجزء الأول.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2500841,
+  "imdb_id": "nm10680201",
+  "known_for_department": "Acting",
+  "name": "حمدي حفني",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.1653,
+  "profile_path": "/9UGNOKrvnAeLf3KPYxeSkB6AkoT.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm10680201",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "profile.php",
+    "instagram_id": "hamdyhafny",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 873,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9UGNOKrvnAeLf3KPYxeSkB6AkoT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 582
+      }
+    ]
+  }
+}

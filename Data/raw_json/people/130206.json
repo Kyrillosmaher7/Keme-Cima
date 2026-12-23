@@ -1,0 +1,57 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Youssra",
+    "سيفين محمد حافظ نسيم",
+    "Sivin Mohammad Hafez Naseem",
+    "یوسرا"
+  ],
+  "biography": "ممثلة مصرية، اسمها الحقيقي (سيفين محمد حافظ نسيم). اكتشف موهبتها مدير التصوير (عبد الحليم نصر). بدأت التمثيل في السينما منذ منتصف سبعينيات القرن العشرين، و استطاعت بشكل تدريجي أن تكتسب شعبية كبيرة في السينما خاصة من خلال تعاونها مع (عادل إمام) و (أحمد زكي). من أشهر أفلامها (الجلسة سرية، امرأة واحدة لا تكفي، المنسي)، كما عملت في كثير من المسلسلات التلفزيونية، من أشهرها (رأفت الهجان، أوان الورد، أين قلبي).",
+  "birthday": "1955-03-10",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 130206,
+  "imdb_id": "nm0950345",
+  "known_for_department": "Acting",
+  "name": "يسرا",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.9624,
+  "profile_path": "/8t6l70q7XT8Mv1hQSFqHqqnVSgX.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/041yhg",
+    "freebase_id": "/en/youssra",
+    "imdb_id": "nm0950345",
+    "tvrage_id": null,
+    "wikidata_id": "Q2732233",
+    "facebook_id": "YoussraOfficial",
+    "instagram_id": "youssra",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8t6l70q7XT8Mv1hQSFqHqqnVSgX.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 560,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/odLUCoxg3uhUSOep9KvdK7jW5UP.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 373
+      }
+    ]
+  }
+}

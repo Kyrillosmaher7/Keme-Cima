@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "إسلام جمال",
+    "Eslam Gamal",
+    "Islam Gamal"
+  ],
+  "biography": "ممثل مصري، ولد في مدينة القاهرة في عام 1989، عرفه الجمهور من خلال فيلم (نور عيني) الذي شارك فيه مع الفنان تامر حسني، ونال عنه عدة تكريمات من جهات مختلفة، ومثل بعد ذلك في أفلام (المركب، خطة جيمي)، وفي مسلسل (ابن حلال).",
+  "birthday": "1989-02-16",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1544049,
+  "imdb_id": "nm4598034",
+  "known_for_department": "Acting",
+  "name": "إسلام جمال",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.4007,
+  "profile_path": "/84JcpCRBGIc1mlynWSAlmGaqDIH.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4598034",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "EsslamGamal",
+    "instagram_id": "eslamgamalahmed",
+    "tiktok_id": null,
+    "twitter_id": "eslamgamalahmad",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/84JcpCRBGIc1mlynWSAlmGaqDIH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1290,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/x9clf5tyPhxZ62eUeeotaQhN6jH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 860
+      }
+    ]
+  }
+}

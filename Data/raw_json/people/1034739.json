@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Mohamed Yasine"
+  ],
+  "biography": "خرج من المعهد العالي للسينما عام 1987. قدم فيلم محامي خلع والوعد مع السيناريست وحيد حامد ودم الغزال مخرجا بذلك العديد من الإعمال الفنية المتنوعة.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1034739,
+  "imdb_id": "nm1937926",
+  "known_for_department": "Directing",
+  "name": "محمد ياسين",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3154,
+  "profile_path": "/uY51JN8u3NCdkwzXS9Ib6GQGd1F.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1937926",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "moh.yassin.31",
+    "instagram_id": "yassin.cine",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uY51JN8u3NCdkwzXS9Ib6GQGd1F.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Aida El-Kashef"
+  ],
+  "biography": "",
+  "birthday": "1990-06-17",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1285546,
+  "imdb_id": "nm3733098",
+  "known_for_department": "Acting",
+  "name": "Aida El Kashef",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.5756,
+  "profile_path": "/rSqxhtBdgo3b8bIlLY4ySED2c2w.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3733098",
+    "tvrage_id": null,
+    "wikidata_id": "Q19938151",
+    "facebook_id": null,
+    "instagram_id": "aidaelkashef",
+    "tiktok_id": null,
+    "twitter_id": "AidaElkashef",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rSqxhtBdgo3b8bIlLY4ySED2c2w.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 561,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3IEBNXfqWUi75ErwdQx63221Wdn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 374
+      }
+    ]
+  }
+}

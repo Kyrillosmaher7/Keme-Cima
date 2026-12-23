@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد مظهر",
+    "احمد مظهر",
+    "فومانشي",
+    "Fomanshi"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2542467,
+  "imdb_id": "nm9851162",
+  "known_for_department": "Acting",
+  "name": "Ahmed Mazhar",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1301,
+  "profile_path": "/x2Jl2cYKy6BgJfkc7JDfck0R4TS.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm9851162",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "fomanshiofficialpage",
+    "instagram_id": "fomanshii",
+    "tiktok_id": "fomanshi11",
+    "twitter_id": null,
+    "youtube_id": "@ahmedmazhar6325"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1212,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/x2Jl2cYKy6BgJfkc7JDfck0R4TS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 808
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "مروان فارس"
+  ],
+  "biography": "ممثل وكوميديان مصرى بدأ مشواره الفني في المسرح ثم انتقل إلى الستاند أب كوميدى والإرتجال قبل أن يشارك في الدراما والسينما من خلال مسلسل سوق الكانتو ومسلسل 6 شهور وفيلم ال شنب.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4992052,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "مروان فارس",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5358,
+  "profile_path": "/A1PpN4hWr1AtUFw2sOZrjE0PhDp.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": "marwannfares",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 889,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/A1PpN4hWr1AtUFw2sOZrjE0PhDp.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 592
+      }
+    ]
+  }
+}

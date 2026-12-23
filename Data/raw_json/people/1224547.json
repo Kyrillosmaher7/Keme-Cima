@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "미쉘 킹"
+  ],
+  "biography": "",
+  "birthday": "1958-01-01",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1224547,
+  "imdb_id": "nm0455080",
+  "known_for_department": "Writing",
+  "name": "Michelle King",
+  "place_of_birth": null,
+  "popularity": 0.77,
+  "profile_path": "/xwl32WoskL63q9jbBCeZxvU8FIR.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0gmp0h",
+    "freebase_id": "/en/michelle_king",
+    "imdb_id": "nm0455080",
+    "tvrage_id": 74154,
+    "wikidata_id": "Q6837103",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1725,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xwl32WoskL63q9jbBCeZxvU8FIR.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1150
+      }
+    ]
+  }
+}

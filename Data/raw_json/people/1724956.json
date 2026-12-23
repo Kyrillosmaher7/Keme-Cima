@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "جمال سليمان"
+  ],
+  "biography": "ممثل سوري، ولد في مدينة دمشق في عام ١٩٥٩. حصل على إجازة من المعهد العالي للفنون المسرحية بدمشق. حصل على درجة الماجيستير في اﻹخراج المسرحي بجامعة ليدز في عام ١٩٨٨. وبعد عودته إلى سوريا بدأ التمثيل في عدد كبير من الأعمال الدرامية، منها (صلاح الدين الأيوبي، ربيع قرطبة، ملوك الطوائف، التغريبة الفلسطينية).\n\nبدأت رحلة جمال سليمان مع العمل في الدراما المصرية منذ أواسط العقد الأول من الألفية الثالثة عندما جسد شخصية مندور أبو الدهب من خلال مسلسل (حدائق الشيطان) في عام ٢٠٠٦، ومنذ ذلك الوقت قام ببطولة العديد من المسلسلات التليفزونية المصرية، من أهمها (قصة حب، الشوارع الخلفية، سيدنا السيد، نقطة ضعف).",
+  "birthday": "1959-11-20",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1724956,
+  "imdb_id": "nm3037272",
+  "known_for_department": "Acting",
+  "name": "جمال سليمان",
+  "place_of_birth": "دمشق، سوريا",
+  "popularity": 0.9692,
+  "profile_path": "/lc7zKY4FrYR652UkIuZTYXqesMG.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3037272",
+    "tvrage_id": null,
+    "wikidata_id": "Q6127617",
+    "facebook_id": "gamalSoliman",
+    "instagram_id": "mjamalsoliman",
+    "tiktok_id": null,
+    "twitter_id": "jamal__soliman",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lc7zKY4FrYR652UkIuZTYXqesMG.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oe8jhWwRWjXO6nGzg4JJvZ4XjcR.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 500
+      }
+    ]
+  }
+}

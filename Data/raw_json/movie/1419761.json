@@ -1,0 +1,583 @@
+{
+  "adult": false,
+  "backdrop_path": "/gg6MEj5PeMJbMAECM3Kh8lPIV4K.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 16,
+      "name": "رسوم متحركة"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1419761,
+  "imdb_id": "tt35257962",
+  "origin_country": [
+    "EG",
+    "DE",
+    "FR"
+  ],
+  "original_language": "ar",
+  "original_title": "خائنة الأعين",
+  "overview": "",
+  "popularity": 0.6283,
+  "poster_path": "/16ZhMJIvedW51RGsGjeBxDzUDKu.jpg",
+  "production_companies": [
+    {
+      "id": 250626,
+      "logo_path": null,
+      "name": "Dnewar Films",
+      "origin_country": "EG"
+    },
+    {
+      "id": 250627,
+      "logo_path": null,
+      "name": "Milkman Films",
+      "origin_country": ""
+    },
+    {
+      "id": 46942,
+      "logo_path": null,
+      "name": "Punchline Cinéma",
+      "origin_country": "FR"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    },
+    {
+      "iso_3166_1": "DE",
+      "name": "Germany"
+    },
+    {
+      "iso_3166_1": "FR",
+      "name": "France"
+    }
+  ],
+  "release_date": "2025-11-02",
+  "revenue": 0,
+  "runtime": 15,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "خائنة الأعين",
+  "video": false,
+  "vote_average": 8.0,
+  "vote_count": 2,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5188501,
+        "known_for_department": "Directing",
+        "name": "Abdelrahman Dnewar",
+        "original_name": "Abdelrahman Dnewar",
+        "popularity": 0.1015,
+        "profile_path": null,
+        "cast_id": 15,
+        "character": "Adult Wesam",
+        "credit_id": "678c227f35902b0f936dec8c",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5188514,
+        "known_for_department": "Acting",
+        "name": "Omar Aly Osman",
+        "original_name": "Omar Aly Osman",
+        "popularity": 0.1847,
+        "profile_path": null,
+        "cast_id": 14,
+        "character": "Adult Omar",
+        "credit_id": "678c2279a915feb71064fa5c",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5188516,
+        "known_for_department": "Acting",
+        "name": "Hind Usf",
+        "original_name": "Hind Usf",
+        "popularity": 0.0895,
+        "profile_path": null,
+        "cast_id": 16,
+        "character": "Mother",
+        "credit_id": "678c228608dd708bb96debfa",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3557864,
+        "known_for_department": "Acting",
+        "name": "Khaled ElEssawy",
+        "original_name": "Khaled ElEssawy",
+        "popularity": 0.1111,
+        "profile_path": null,
+        "cast_id": 17,
+        "character": "Father",
+        "credit_id": "678c228ea915feb71064fa67",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6436264,
+        "known_for_department": "Acting",
+        "name": "Omar Hassan Hussein",
+        "original_name": "Omar Hassan Hussein",
+        "popularity": 0.1082,
+        "profile_path": null,
+        "cast_id": 18,
+        "character": "Young Omar",
+        "credit_id": "6a8e1cb97cf9fd8208ecaeef",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6436265,
+        "known_for_department": "Acting",
+        "name": "Adham Hamdy",
+        "original_name": "Adham Hamdy",
+        "popularity": 0.1065,
+        "profile_path": null,
+        "cast_id": 19,
+        "character": "Young Wesam",
+        "credit_id": "6a8e1cde4aa729490fc854be",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6436266,
+        "known_for_department": "Acting",
+        "name": "Donia Hamdy",
+        "original_name": "Donia Hamdy",
+        "popularity": 0.1455,
+        "profile_path": null,
+        "cast_id": 20,
+        "character": "Sister 1",
+        "credit_id": "6a8e1cf6a8ddcf3491694d76",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6436267,
+        "known_for_department": "Acting",
+        "name": "Ronzy Maher",
+        "original_name": "Ronzy Maher",
+        "popularity": 0.1656,
+        "profile_path": null,
+        "cast_id": 21,
+        "character": "Sister 2",
+        "credit_id": "6a8e1d1ea23d485cba111d80",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6436268,
+        "known_for_department": "Acting",
+        "name": "Sufyan Khaled Mahmoud",
+        "original_name": "Sufyan Khaled Mahmoud",
+        "popularity": 0.1836,
+        "profile_path": null,
+        "cast_id": 22,
+        "character": "Bully 1",
+        "credit_id": "6a8e1d4b702bb1a07c111de5",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6436269,
+        "known_for_department": "Acting",
+        "name": "Mohamed Khames",
+        "original_name": "Mohamed Khames",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "cast_id": 23,
+        "character": "Bully 2",
+        "credit_id": "6a8e1d6d289f59234fb4bd6d",
+        "order": 9
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5188500,
+        "known_for_department": "Directing",
+        "name": "Saad Dnewar",
+        "original_name": "Saad Dnewar",
+        "popularity": 0.1188,
+        "profile_path": "/hdQOl8iOJkNdVO4wNF67U4zS4PW.jpg",
+        "credit_id": "678c21a28bca661d05431ff7",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5188501,
+        "known_for_department": "Directing",
+        "name": "Abdelrahman Dnewar",
+        "original_name": "Abdelrahman Dnewar",
+        "popularity": 0.1015,
+        "profile_path": null,
+        "credit_id": "678c21ae8bca661d05432009",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5188500,
+        "known_for_department": "Directing",
+        "name": "Saad Dnewar",
+        "original_name": "Saad Dnewar",
+        "popularity": 0.1188,
+        "profile_path": "/hdQOl8iOJkNdVO4wNF67U4zS4PW.jpg",
+        "credit_id": "678c21b708dd708bb96debc5",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5188501,
+        "known_for_department": "Directing",
+        "name": "Abdelrahman Dnewar",
+        "original_name": "Abdelrahman Dnewar",
+        "popularity": 0.1015,
+        "profile_path": null,
+        "credit_id": "678c21bd8bca661d05432012",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5188504,
+        "known_for_department": "Production",
+        "name": "Abdallah Dnewar",
+        "original_name": "Abdallah Dnewar",
+        "popularity": 0.0834,
+        "profile_path": "/zcBg40lcV9KusRVL4Vi0eLK03f7.jpg",
+        "credit_id": "678c21d4dbcff33a9c650208",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3769448,
+        "known_for_department": "Production",
+        "name": "Hesham Marold",
+        "original_name": "Hesham Marold",
+        "popularity": 0.0942,
+        "profile_path": "/1lYfMNlCAaIt0W7wKxOaa38kmav.jpg",
+        "credit_id": "678c21e642f27c754c64ffbf",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2517594,
+        "known_for_department": "Production",
+        "name": "Lucas Tothe",
+        "original_name": "Lucas Tothe",
+        "popularity": 0.1268,
+        "profile_path": null,
+        "credit_id": "678c21ef08dd708bb96debcf",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5046636,
+        "known_for_department": "Production",
+        "name": "Jessica Arfuso",
+        "original_name": "Jessica Arfuso",
+        "popularity": 0.1054,
+        "profile_path": null,
+        "credit_id": "678c221535902b0f936dec6c",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3438868,
+        "known_for_department": "Camera",
+        "name": "Karim Marold",
+        "original_name": "Karim Marold",
+        "popularity": 0.1045,
+        "profile_path": "/z4SDDvrqO2mKU5R3DLlFXAi5FMP.jpg",
+        "credit_id": "678c22238bca661d054320b2",
+        "department": "Crew",
+        "job": "Cinematography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2686391,
+        "known_for_department": "Editing",
+        "name": "Yasser Azmy",
+        "original_name": "Yasser Azmy",
+        "popularity": 0.085,
+        "profile_path": "/ifSMuT9x2aw9QWCjAQC9Gtuak14.jpg",
+        "credit_id": "678c2242a915feb71064fa41",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5188511,
+        "known_for_department": "Art",
+        "name": "Nour Elmassry",
+        "original_name": "Nour Elmassry",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "678c22548bca661d054320e8",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1207014,
+        "known_for_department": "Sound",
+        "name": "Roman Strack",
+        "original_name": "Roman Strack",
+        "popularity": 0.1583,
+        "profile_path": null,
+        "credit_id": "678c22608bca661d054320f0",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5188513,
+        "known_for_department": "Sound",
+        "name": "Selim El Sadek",
+        "original_name": "Selim El Sadek",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "678c226f42f27c754c64ffee",
+        "department": "Sound",
+        "job": "Music"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gg6MEj5PeMJbMAECM3Kh8lPIV4K.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 729,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9VLt2dGy200RauNt4HkC7jrEChe.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1296
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/21Rh3xwQZ109jnw5STgXXGZPkYt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xE97o0MCxNeRDJEo8LeouX1lHMW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/a2V9vmlSpKARES7Tv5O15CVngLb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9icA8Wy7wU1PqekHRfs0E8QKqnT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dmM0SvqvznQwCHycCwhvYFwds2e.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mE7hUNKRxdPC9DxUl7HUgJGGCWi.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wvk1UXfDfbA6jgeWXBVYNWPa4cw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hsCMGe3U1uib3Eu0w0UeRoMMk24.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AgRhU5rW4lDSEgSeMIMEHSCBiYj.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5aLEeQAAFqT0cQKS2g0TDsKaJTw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.714,
+        "height": 2800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/16ZhMJIvedW51RGsGjeBxDzUDKu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 2800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/clCXGjqsDIoZBogHRcuNfEs58co.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1866
+      },
+      {
+        "aspect_ratio": 0.643,
+        "height": 1536,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3WFcMw1nY0qdyfllnqUbYl5YNaE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 987
+      },
+      {
+        "aspect_ratio": 0.747,
+        "height": 2400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nkllvwOtevu8tm2QNPLKjwNnLqL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1792
+      },
+      {
+        "aspect_ratio": 0.671,
+        "height": 1264,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8HNW5vqDP0vM44hTQRHRgtzCwjP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 848
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt35257962",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

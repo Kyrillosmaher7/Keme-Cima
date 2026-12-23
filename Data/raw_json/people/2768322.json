@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1980-01-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2768322,
+  "imdb_id": "nm7696180",
+  "known_for_department": "Acting",
+  "name": "Nadeem Rimawi",
+  "place_of_birth": null,
+  "popularity": 0.3915,
+  "profile_path": "/jAcUfiTqUQBgkUhkCv3DxfttHRt.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7696180",
+    "tvrage_id": null,
+    "wikidata_id": "Q115617931",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jAcUfiTqUQBgkUhkCv3DxfttHRt.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/c65UV0kEbOwsdOZXb3oIekfZJsD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

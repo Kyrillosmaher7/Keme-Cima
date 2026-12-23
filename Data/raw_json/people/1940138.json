@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أسماء أبو اليزيد",
+    "Asmaa Aboul Yazeed"
+  ],
+  "biography": "ممثلة مصرية، درست في كلية الفنون الجميلة، شاركت في عدد كبير من العروض المسرحية، من بينها (حلم بلاستيك، ضحك السنين) ومسرحية (خلطة السعادة السحرية) التي عرضت على مسرح الهناجر ونافست على جائزة الشيخ سلطان القاسمي لأفضل عرض مسرحي لعام ٢٠١٦، كما لفتت الانظار بقوة من خلال أدائها لشخصية \"تقى\" في مسلسل (هذا المساء).",
+  "birthday": "1980-07-10",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1940138,
+  "imdb_id": "nm7607890",
+  "known_for_department": "Acting",
+  "name": "أسماء أبو اليزيد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.9166,
+  "profile_path": "/qM9mfKLafVZQoPSi9BlqZjDLYCK.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7607890",
+    "tvrage_id": null,
+    "wikidata_id": "Q65227749",
+    "facebook_id": "AsmaAbulyazeid",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qM9mfKLafVZQoPSi9BlqZjDLYCK.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1366,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yJrsy7KLn86f01CM4TssTxa3VKq.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 910
+      }
+    ]
+  }
+}

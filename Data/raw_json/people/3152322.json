@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد البيه"
+  ],
+  "biography": "",
+  "birthday": "1969-03-29",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3152322,
+  "imdb_id": "nm1650315",
+  "known_for_department": "Writing",
+  "name": "أحمد البيه",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4619,
+  "profile_path": "/5RGu5ZCJG1s0hYoIKXqiV0nB63K.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1650315",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5RGu5ZCJG1s0hYoIKXqiV0nB63K.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

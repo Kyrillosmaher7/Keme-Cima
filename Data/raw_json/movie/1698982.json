@@ -1,0 +1,228 @@
+{
+  "adult": false,
+  "backdrop_path": "/az1yFGbpNxpivPmM7ZckFHaAc6G.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 10402,
+      "name": "موسيقى"
+    }
+  ],
+  "homepage": "",
+  "id": 1698982,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "Cairokee: from the studio",
+  "overview": "",
+  "popularity": 1.1942,
+  "poster_path": "/29elmk1rxJv7MdJ1Fe9mJd1RDBL.jpg",
+  "production_companies": [
+    {
+      "id": 78490,
+      "logo_path": "/7ciSjdIL8E4jeZ7ORGKprCTC3km.png",
+      "name": "vodafone",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [],
+  "release_date": "2020-04-17",
+  "revenue": 0,
+  "runtime": 75,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "Cairokee: from the studio",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2495013,
+        "known_for_department": "Acting",
+        "name": "أمير عيد",
+        "original_name": "Amir Eid",
+        "popularity": 0.8593,
+        "profile_path": "/fTPQG9NFJ1SjWFlVVGKpfSM2Nup.jpg",
+        "cast_id": 1,
+        "character": "Self/ Lead Singer - Guitarist",
+        "credit_id": "6a0d8362764643228c5bd653",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6224621,
+        "known_for_department": "Acting",
+        "name": "Sherif Hawary",
+        "original_name": "Sherif Hawary",
+        "popularity": 0.1626,
+        "profile_path": "/cUHTUp6DjdiYdyBglZMdUbbHtYf.jpg",
+        "cast_id": 2,
+        "character": "Self/ Guitarist",
+        "credit_id": "6a0d8379bafedf8af9edb72f",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2481691,
+        "known_for_department": "Acting",
+        "name": "تامر هاشم",
+        "original_name": "تامر هاشم",
+        "popularity": 0.8288,
+        "profile_path": "/v5XjuMdVksxcBGd4DA9L08tfBJM.jpg",
+        "cast_id": 5,
+        "character": "Self/ Percussion - Drums",
+        "credit_id": "6a0d8515764643228c5bd66a",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6224614,
+        "known_for_department": "Acting",
+        "name": "Adam El-Alfy",
+        "original_name": "Adam El-Alfy",
+        "popularity": 0.4804,
+        "profile_path": "/kHfoEzFI3fJh2tZvLbnHkqRtjVm.jpg",
+        "cast_id": 4,
+        "character": "Self/ Bass",
+        "credit_id": "6a0d84a31dc87bef5aedb4ac",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6224617,
+        "known_for_department": "Acting",
+        "name": "Sherif Mostafa",
+        "original_name": "Sherif Mostafa",
+        "popularity": 0.1835,
+        "profile_path": "/h97Dc0MFU0MMH53v5lDitOPzhBv.jpg",
+        "cast_id": 3,
+        "character": "Self/ Piano - Keyboard - Vocals",
+        "credit_id": "6a0d8490c2c930c027b8178e",
+        "order": 4
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2495013,
+        "known_for_department": "Acting",
+        "name": "أمير عيد",
+        "original_name": "Amir Eid",
+        "popularity": 0.8593,
+        "profile_path": "/fTPQG9NFJ1SjWFlVVGKpfSM2Nup.jpg",
+        "credit_id": "6a0d863fa099afa7950e1eb9",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6224617,
+        "known_for_department": "Acting",
+        "name": "Sherif Mostafa",
+        "original_name": "Sherif Mostafa",
+        "popularity": 0.1835,
+        "profile_path": "/h97Dc0MFU0MMH53v5lDitOPzhBv.jpg",
+        "credit_id": "6a0d8649e3a9db95d7f8dfa5",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6224621,
+        "known_for_department": "Acting",
+        "name": "Sherif Hawary",
+        "original_name": "Sherif Hawary",
+        "popularity": 0.1626,
+        "profile_path": "/cUHTUp6DjdiYdyBglZMdUbbHtYf.jpg",
+        "credit_id": "6a0d8654576384ce965bd729",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2481691,
+        "known_for_department": "Acting",
+        "name": "تامر هاشم",
+        "original_name": "تامر هاشم",
+        "popularity": 0.8288,
+        "profile_path": "/v5XjuMdVksxcBGd4DA9L08tfBJM.jpg",
+        "credit_id": "6a0d8661a0d8f689880e2392",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6224614,
+        "known_for_department": "Acting",
+        "name": "Adam El-Alfy",
+        "original_name": "Adam El-Alfy",
+        "popularity": 0.4804,
+        "profile_path": "/kHfoEzFI3fJh2tZvLbnHkqRtjVm.jpg",
+        "credit_id": "6a0d8683cd39f489f8b81a4f",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/az1yFGbpNxpivPmM7ZckFHaAc6G.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gKjZp2OrDJAQx3sXn1p3TUIzrxm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/29elmk1rxJv7MdJ1Fe9mJd1RDBL.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

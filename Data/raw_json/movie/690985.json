@@ -1,0 +1,335 @@
+{
+  "adult": false,
+  "backdrop_path": "/vqO7PTDrYMiOyhTu3lDv7iRzdKC.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 80,
+      "name": "جريمة"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 690985,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "حفل زفاف",
+  "overview": "يستعد كل من أميرة وأشرف لعقد حفل زفافهما، وبهذه المناسبة يدعو أشرف أصدقائه للحضور إلى مدينة شرم الشيخ من رحلتهم السنوية التي اعتادوا القيام بها سنويًا، لكن كارثة كبرى تحل على رؤوسهم هذه المرة.",
+  "popularity": 1.0194,
+  "poster_path": "/ueujDSSMhBI8IkEZ6TDXFZeiJYR.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2009-01-01",
+  "revenue": 0,
+  "runtime": 72,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Hafel Zafaf",
+  "video": false,
+  "vote_average": 6.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1807352,
+        "known_for_department": "Acting",
+        "name": "محمد رياض",
+        "original_name": "محمد رياض",
+        "popularity": 1.0663,
+        "profile_path": "/jWlapjartKDV1RmTzIaQnnvGvsq.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "63964eba9f5dfb00916d84a7",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6492865,
+        "known_for_department": "Acting",
+        "name": "Iwan",
+        "original_name": "Iwan",
+        "popularity": 0.5604,
+        "profile_path": null,
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "6ab0725468d70e1ef19b148c",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1926546,
+        "known_for_department": "Acting",
+        "name": "هيدي كرم",
+        "original_name": "Haidy Karam",
+        "popularity": 0.4696,
+        "profile_path": "/oAKSE5MRo0SwWmgoHbn0t3UnSzE.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "5e8db1733434300015d5b091",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164334,
+        "known_for_department": "Acting",
+        "name": "إياد نصار",
+        "original_name": "إياد نصار",
+        "popularity": 0.9581,
+        "profile_path": "/1rMMqeDTEWIpEVIEfBYbOTow6kA.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "5e8db17dce997a0015b9001e",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2529415,
+        "known_for_department": "Acting",
+        "name": "أحمد التهامي",
+        "original_name": "Ahmed El Tohami",
+        "popularity": 0.3101,
+        "profile_path": "/jOz7cX1kM82ej0UmhJICF2283ab.jpg",
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "6ab0725b8d466f57699e8b6b",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1162789,
+        "known_for_department": "Acting",
+        "name": "مصطفى هريدي",
+        "original_name": "مصطفى هريدي",
+        "popularity": 0.5914,
+        "profile_path": "/zOy00dPLslOi7yxQAXKfZhKNora.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "5e8db18f3434307604d58d60",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 224915,
+        "known_for_department": "Acting",
+        "name": "عبدالله مشرف",
+        "original_name": "Abd Allah Meshref",
+        "popularity": 0.3733,
+        "profile_path": "/agbxF5mqQws2izKEnJz2zvaz4Rw.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "6385a5d9229ae21597d4700f",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1516428,
+        "known_for_department": "Acting",
+        "name": "Farah",
+        "original_name": "Farah",
+        "popularity": 0.3694,
+        "profile_path": "/uaCu8eSn8WDN3Dreo3jH9bkw8ap.jpg",
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "6ab072813f6cac77929edbb9",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3965216,
+        "known_for_department": "Acting",
+        "name": "Hossam El Husseini",
+        "original_name": "Hossam El Husseini",
+        "popularity": 0.7765,
+        "profile_path": "/6Lxj8XnS360WrAmDtz1TVtHXnof.jpg",
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "6ab072874733e18523f681be",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1320727,
+        "known_for_department": "Writing",
+        "name": "محمد ناير",
+        "original_name": "Mohamed Nayer",
+        "popularity": 0.4141,
+        "profile_path": "/3zlM9JQzyveSnhGAGX3EX2NAd1D.jpg",
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "6ab0729951b7d7bdccfa438b",
+        "order": 9
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3015412,
+        "known_for_department": "Directing",
+        "name": "أحمد يسري",
+        "original_name": "Ahmed Yousri",
+        "popularity": 0.9382,
+        "profile_path": "/c9wuB3LhRF691KcEQDuZ9iP5OUw.jpg",
+        "credit_id": "6055408ffd4f800074b86d07",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3015412,
+        "known_for_department": "Directing",
+        "name": "أحمد يسري",
+        "original_name": "Ahmed Yousri",
+        "popularity": 0.9382,
+        "profile_path": "/c9wuB3LhRF691KcEQDuZ9iP5OUw.jpg",
+        "credit_id": "605540b45c071b003d4d5781",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3342987,
+        "known_for_department": "Writing",
+        "name": "محمود زهران",
+        "original_name": "Mahmoud Zahran",
+        "popularity": 0.2536,
+        "profile_path": "/aVcRuRfIrGPTU2giZZcwhKi3KJg.jpg",
+        "credit_id": "6ab072b84e51724caea02ffb",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6492868,
+        "known_for_department": "Writing",
+        "name": "Hossam Halim",
+        "original_name": "Hossam Halim",
+        "popularity": 0.249,
+        "profile_path": null,
+        "credit_id": "6ab072d1bbbdd837a6c8b6e1",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1753078,
+        "known_for_department": "Writing",
+        "name": "Haitham Wahid",
+        "original_name": "Haitham Wahid",
+        "popularity": 0.3181,
+        "profile_path": null,
+        "credit_id": "6ab072dae9ba225245f681de",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2027090,
+        "known_for_department": "Camera",
+        "name": "جلال الزكي",
+        "original_name": "Galal El Zaky",
+        "popularity": 0.3559,
+        "profile_path": "/tV0VVG94Ym8hDuI3f4REvVheB7e.jpg",
+        "credit_id": "6ab072eb4aa1ad7fb5c62758",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 936370,
+        "known_for_department": "Editing",
+        "name": "Ahmed Hafez",
+        "original_name": "Ahmed Hafez",
+        "popularity": 0.2696,
+        "profile_path": "/48Kx7fBBrUDEJWaJtpZ6Z8Wze0T.jpg",
+        "credit_id": "6ab072f7a16ae742c3c8b7c1",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5845941,
+        "known_for_department": "Art",
+        "name": "Ahmad Shaker Khodai",
+        "original_name": "Ahmad Shaker Khodai",
+        "popularity": 0.1193,
+        "profile_path": null,
+        "credit_id": "6ab0730599e99aad8af6744d",
+        "department": "Art",
+        "job": "Art Direction"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vqO7PTDrYMiOyhTu3lDv7iRzdKC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.7,
+        "height": 914,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ueujDSSMhBI8IkEZ6TDXFZeiJYR.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

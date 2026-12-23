@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "رشوان توفيق",
+    "Рашван Тауфик",
+    "Rashwan Tawfiq"
+  ],
+  "biography": "ممثل مصري، ولد في حي السيدة زينب بمدينة القاهرة في عام 1933، وحاز على درجة البكالوريوس في التمثيل واﻹخراج من المعهد العالي للفنون المسرحية، وعمل بعد التخرج في التليفزيون المصري، ثم انضم إلى فرق التليفزيون المسرحية مع بدايتها، وشارك حلال هذه الفترة في بطولة عدد كبير من المسرحيات، منها: (شيء في صدري، الشوارع الخلفية، ثورة قرية، بيت الفنانين)، كما عمل كذلك مع فرقة مسرح الحكيم وفرقة المسرح الحديث وفرقة المسرح القومي. بعد سنوات طويلة من العمل المسرحي، تفرغ رشوان توفيق للعمل في الدراما التليفزيونية منذ اواخر السبعينات، ومن أشهر مسلسلاته: (أبنائي الأعزاء شكرًا، الأيام، محمد رسول الله، الشهد والدموع، الزيني بركات، لن اعيش في جلباب أبي).",
+  "birthday": "1933-02-02",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2231411,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "رشوان توفيق",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 1.1805,
+  "profile_path": "/8P4492zyvpoBWrdP1VcvyPynS0c.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 771,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8P4492zyvpoBWrdP1VcvyPynS0c.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 514
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pKjJzdFKzREynzk2EqWQ4jUczSM.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 300
+      }
+    ]
+  }
+}

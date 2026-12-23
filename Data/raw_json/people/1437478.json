@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Полина Гренц"
+  ],
+  "biography": "",
+  "birthday": "1994-10-28",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1437478,
+  "imdb_id": "nm6452448",
+  "known_for_department": "Acting",
+  "name": "Полина Гренц",
+  "place_of_birth": "Moscow, Russia",
+  "popularity": 0.4166,
+  "profile_path": "/cwiNOxyvPTCnfHhzg8ikkogwtxR.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6452448",
+    "tvrage_id": null,
+    "wikidata_id": "Q108689278",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dkEXSEXJHHv9RXdAL4BiBgRM1UJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7KwcWkad0XVrAasCCqXmEYF6fYT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 525,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rKUzTXKSSRDEqalhQUYzsYu8lQL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 350
+      }
+    ]
+  }
+}

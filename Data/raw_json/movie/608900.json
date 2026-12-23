@@ -1,0 +1,307 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 10000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 608900,
+  "imdb_id": "tt9675772",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "The Giraffe",
+  "overview": "في شوارع المدينة الخالية سوى من أشباحها؛ يجد أحمد نفسه تائه ولكن الليلة يجب عليه مساعدة فتاة لا يعرفها لعمل عملية إجهاض؛ ولجلب المبلغ المطلوب يتورط مع مجموعة تقودهم فتاة أخرى تود كشف سر الزرافة المخبأة في حديقة الحيوان",
+  "popularity": 2.4444,
+  "poster_path": "/whPLYx7gFtpSrjuScrex3VhKp4C.jpg",
+  "production_companies": [
+    {
+      "id": 73500,
+      "logo_path": "/b1Pe7NTyySln1vCT2iW6fJIrFQR.png",
+      "name": "Fig Leaf Studios",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2018-11-30",
+  "revenue": 0,
+  "runtime": 75,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "لا أحد هناك",
+  "video": false,
+  "vote_average": 5.3,
+  "vote_count": 3,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2338433,
+        "known_for_department": "Acting",
+        "name": "Amr Hosny",
+        "original_name": "Amr Hosny",
+        "popularity": 0.2611,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "5d04ec10c3a36810271f0189",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2338434,
+        "known_for_department": "Acting",
+        "name": "Haidy Koussa",
+        "original_name": "Haidy Koussa",
+        "popularity": 0.0906,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "5d04ec1c92514104c4b9313c",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2338435,
+        "known_for_department": "Acting",
+        "name": "Rasha Magdy",
+        "original_name": "Rasha Magdy",
+        "popularity": 0.3818,
+        "profile_path": null,
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "5d04ec2592514163d1bd41fc",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2323301,
+        "known_for_department": "Acting",
+        "name": "Shaza Moharam",
+        "original_name": "Shaza Moharam",
+        "popularity": 0.1109,
+        "profile_path": null,
+        "cast_id": 5,
+        "character": "Sarah",
+        "credit_id": "5d04ec6c9251416876bdfccc",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1941632,
+        "known_for_department": "Acting",
+        "name": "سلمى حسن",
+        "original_name": "Salma Hassan",
+        "popularity": 0.5438,
+        "profile_path": null,
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "639bcb5b18864b00931e0019",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226127,
+        "known_for_department": "Acting",
+        "name": "أحمد مجدي",
+        "original_name": "Ahmad Magdy",
+        "popularity": 1.0323,
+        "profile_path": "/kcbZnjkdCZaDm8CHZAhHo5PxgNK.jpg",
+        "cast_id": 17,
+        "character": "",
+        "credit_id": "692881a1e587e7c06a30d2a5",
+        "order": 5
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2338437,
+        "known_for_department": "Sound",
+        "name": "Michael Fawzy",
+        "original_name": "Michael Fawzy",
+        "popularity": 0.1317,
+        "profile_path": null,
+        "credit_id": "5d04ed4f0e0a260eddcac2b5",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226127,
+        "known_for_department": "Acting",
+        "name": "أحمد مجدي",
+        "original_name": "Ahmad Magdy",
+        "popularity": 1.0323,
+        "profile_path": "/kcbZnjkdCZaDm8CHZAhHo5PxgNK.jpg",
+        "credit_id": "5d04eca5c3a3684adb28af75",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226127,
+        "known_for_department": "Acting",
+        "name": "أحمد مجدي",
+        "original_name": "Ahmad Magdy",
+        "popularity": 1.0323,
+        "profile_path": "/kcbZnjkdCZaDm8CHZAhHo5PxgNK.jpg",
+        "credit_id": "5d04ecdc0e0a267fa9cac7f9",
+        "department": "Crew",
+        "job": "Cinematography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226127,
+        "known_for_department": "Acting",
+        "name": "أحمد مجدي",
+        "original_name": "Ahmad Magdy",
+        "popularity": 1.0323,
+        "profile_path": "/kcbZnjkdCZaDm8CHZAhHo5PxgNK.jpg",
+        "credit_id": "5d04ed970e0a267fa9cac93c",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226127,
+        "known_for_department": "Acting",
+        "name": "أحمد مجدي",
+        "original_name": "Ahmad Magdy",
+        "popularity": 1.0323,
+        "profile_path": "/kcbZnjkdCZaDm8CHZAhHo5PxgNK.jpg",
+        "credit_id": "5d04ed2f92514104c4b932c3",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226127,
+        "known_for_department": "Acting",
+        "name": "أحمد مجدي",
+        "original_name": "Ahmad Magdy",
+        "popularity": 1.0323,
+        "profile_path": "/kcbZnjkdCZaDm8CHZAhHo5PxgNK.jpg",
+        "credit_id": "5d04ed0ec3a36808701ef614",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1897250,
+        "known_for_department": "Directing",
+        "name": "Mahmoud Lotfy",
+        "original_name": "Mahmoud Lotfy",
+        "popularity": 0.2288,
+        "profile_path": "/ruy6SVtZeMmzYAdXgpiFbzMPTqd.jpg",
+        "credit_id": "68d794ce12e2c833aeb99510",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1897250,
+        "known_for_department": "Directing",
+        "name": "Mahmoud Lotfy",
+        "original_name": "Mahmoud Lotfy",
+        "popularity": 0.2288,
+        "profile_path": "/ruy6SVtZeMmzYAdXgpiFbzMPTqd.jpg",
+        "credit_id": "68d794f3dbc4b02213e1b1dd",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1897250,
+        "known_for_department": "Directing",
+        "name": "Mahmoud Lotfy",
+        "original_name": "Mahmoud Lotfy",
+        "popularity": 0.2288,
+        "profile_path": "/ruy6SVtZeMmzYAdXgpiFbzMPTqd.jpg",
+        "credit_id": "68d7952d492ebe417fe1b0fd",
+        "department": "Lighting",
+        "job": "Lighting Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4449196,
+        "known_for_department": "Production",
+        "name": "Mark Lotfi",
+        "original_name": "Mark Lotfi",
+        "popularity": 0.2293,
+        "profile_path": null,
+        "credit_id": "68d79f10d3e94966c02ddeff",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.707,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/whPLYx7gFtpSrjuScrex3VhKp4C.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 707
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8bvzNqhcmMLHlwVOQW4vtaqMfyz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 667
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt9675772",
+    "wikidata_id": null,
+    "facebook_id": "thegiraffethemovie",
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

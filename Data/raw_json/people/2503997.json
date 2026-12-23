@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Aziz Attougui"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2503997,
+  "imdb_id": "nm6289671",
+  "known_for_department": "Crew",
+  "name": "Abdelaaziz Attougui",
+  "place_of_birth": "Marrakech, Morocco",
+  "popularity": 0.4014,
+  "profile_path": "/AvmZANOzJu0elw63UFp6opsY2xZ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6289671",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "aziz.attougui",
+    "instagram_id": "attouguiabdelaaziz",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AvmZANOzJu0elw63UFp6opsY2xZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "شريف الخيام",
+    "Sherif Elkhayam"
+  ],
+  "biography": "ممثل مصري ولد بمحافظة الجيزة عام 1982، حاصل على بكالوريوس فنون تطبيقية عام 2002 قسم ديكور، ثم تخرج من قصر ثقافة السينما قسم تمثيل، كانت بدايته من خلال المسرح ثم شارك بالعديد من الأفلام القصيرة والوثائقية منها فيلم (بين يومين) عام 2006، إقتحم مجال الدراما التلفزيونية عام 2009 من خلال المشاركة بثلاث مسلسلات منها مسلسل (خاص جداً)، لتتوالى بعدها أعماله والتي من أبرزها (سجن النسا، الحفلة، الفيل الأزرق).",
+  "birthday": "1982-09-22",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2540127,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "شريف الخيام",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1168,
+  "profile_path": "/b0LdsOThIXa1w3lgcP0N9rYAxO5.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/b0LdsOThIXa1w3lgcP0N9rYAxO5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

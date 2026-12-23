@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "كريم أبو زيد"
+  ],
+  "biography": "منتج ومخرج مصري، عمل في مجالات عديدة مثل الإعلان والموسيقى والسينما والإذاعة والتلفزيون.\n\nأنتج مسلسلات مثل زودياك، انا شيري دوت كوم، وأنتج مسلسل (حسنات وحمام التلات)، وأخرج سيت كوم (ملهمش فيها) من إنتاج قنوات ART. وأخرج العديد من الكليبات و الإعلانات والبرامج التلفزيونية.",
+  "birthday": "1979-09-09",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2976375,
+  "imdb_id": null,
+  "known_for_department": "Production",
+  "name": "كريم أبو زيد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1157,
+  "profile_path": "/6QXFU0QBWvghEh7ZkbLtwG1hrOt.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6QXFU0QBWvghEh7ZkbLtwG1hrOt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 27,
+      "name": "رعب"
+    },
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 80,
+      "name": "جريمة"
+    },
+    {
+      "id": 14,
+      "name": "فانتازيا"
+    }
+  ],
+  "homepage": "",
+  "id": 754347,
+  "imdb_id": "tt8343756",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "عمارة رشدي",
+  "overview": "تدور الأحداث حول عمارة رشدي الموجودة بالإسكندرية، والتي يدور حولها عدد من الأساطير والحكايات المرعبة، حيث يشاع عنها أنها مسكونة بالأرواح، وأن أي شخص يقترب منها ويحاول السكن بها، يجد نفسه موجود في الشارع، ويحاول شاب شرير إثبات صحة هذه الإشاعات عن العمارة.",
+  "popularity": 1.3374,
+  "poster_path": "/krSzx19K28D6RaAhhZWMUwEqGL2.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2017-12-13",
+  "revenue": 0,
+  "runtime": 93,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "عمارة رشدي",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1326677,
+        "known_for_department": "Acting",
+        "name": "نرمين ماهر",
+        "original_name": "Nermin Maher",
+        "popularity": 0.4177,
+        "profile_path": "/uEs67igsrz7oZFITAvhBrcVLpWH.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "64c02a7f05822400b076b737",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2537132,
+        "known_for_department": "Acting",
+        "name": "أيمن قنديل",
+        "original_name": "Ayman Kandil",
+        "popularity": 0.3542,
+        "profile_path": "/vMM1sKqF8udHSbvUQycL1LQ3bgX.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "64c02a876d4c9700ad5547e7",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1867098,
+        "known_for_department": "Acting",
+        "name": "حسن عيد",
+        "original_name": "Hassan Eid",
+        "popularity": 0.7105,
+        "profile_path": "/7OAvgtECfFDLqAPY3Al3FyrkuCW.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "64c02a8d17c44300fe2192fe",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1188011,
+        "known_for_department": "Acting",
+        "name": "نادية العراقية",
+        "original_name": "Nadia Al Iraqiya",
+        "popularity": 0.3398,
+        "profile_path": "/v8yagaxDygUXmPkahYSwZmK2P5J.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "64c02a936d4c9700c5e3b04f",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164719,
+        "known_for_department": "Acting",
+        "name": "إنجي خطاب",
+        "original_name": "Engy Khattab",
+        "popularity": 0.9018,
+        "profile_path": "/gnIsrlreXQJ6ntopBRm4e3xexS.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "64c02aa46d4c9700e2765e0e",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4179987,
+        "known_for_department": "Acting",
+        "name": "محمد صلاح آدم",
+        "original_name": "Mohamed Salah Adam",
+        "popularity": 0.384,
+        "profile_path": "/m4rztlpW2Sa3BTW5s2glGltnhSe.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "64c02ace01757f00ad741dcd",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2500812,
+        "known_for_department": "Acting",
+        "name": "Medrona Selim",
+        "original_name": "Medrona Selim",
+        "popularity": 0.1723,
+        "profile_path": null,
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "64c02ad96d4c97011cba5065",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4179988,
+        "known_for_department": "Acting",
+        "name": "أميرة حافظ",
+        "original_name": "أميرة حافظ",
+        "popularity": 0.3274,
+        "profile_path": "/gQLwjEj67gjLhScYmvZQcH5BQHC.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "64c02adf6ee3d700ac435bda",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4179989,
+        "known_for_department": "Acting",
+        "name": "أحمد بسيم",
+        "original_name": "أحمد بسيم",
+        "popularity": 0.3786,
+        "profile_path": null,
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "64c02ae86d4c9700ff49947f",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2793966,
+        "known_for_department": "Acting",
+        "name": "محمد العمروسي",
+        "original_name": "Mohamed El Amrosy",
+        "popularity": 0.7203,
+        "profile_path": null,
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "64c02af017497300fe183bf4",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2501848,
+        "known_for_department": "Acting",
+        "name": "Mahmoud ElGabalawy",
+        "original_name": "Mahmoud ElGabalawy",
+        "popularity": 0.1294,
+        "profile_path": null,
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "64c02aff17497300e16cb345",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2134568,
+        "known_for_department": "Acting",
+        "name": "مدحت إسماعيل",
+        "original_name": "Medhat Tekha",
+        "popularity": 0.2828,
+        "profile_path": "/vYn3SZ2eZm6onNCwqzemQiCDj6o.jpg",
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "68787be0eb857db12a3db4d9",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3587328,
+        "known_for_department": "Acting",
+        "name": "مراد فكري صادق",
+        "original_name": "مراد فكري صادق",
+        "popularity": 0.4127,
+        "profile_path": null,
+        "cast_id": 15,
+        "character": "",
+        "credit_id": "696bc87901b4f9009c68982d",
+        "order": 12
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2410006,
+        "known_for_department": "Directing",
+        "name": "Hasan El-Sayyed",
+        "original_name": "Hasan El-Sayyed",
+        "popularity": 0.5636,
+        "profile_path": null,
+        "credit_id": "68c6e18acda8e3e269e2fe30",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.68,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/krSzx19K28D6RaAhhZWMUwEqGL2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 680
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt8343756",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد البوهي",
+    "Mohamed Al Bohi"
+  ],
+  "biography": "- تخرج من كلية الهندسة بجامعة المنيا عام ٢٠٠٦\n\n-درس السينما بالجامعة الفرنسية و حصل علي دبلومة السينما منها عام ٢٠١٣\n\n- حصل علي جائزة افضل الكتاب الشباب من مهرجان القاهرة السينمائي الدولي عام ٢٠١٦\n\n-اللتحق بالعديد من ورش اعداد الممثل\n\n- بدات مسيرته الفنية في التمثيل سنة ٢٠١٨\n\n- فيلم الحفلة -فيلم قصير - للمخرج حازم فوده.\n\nمن أعماله مسلسل ﻷخر نفس، وحدوتة مرة.",
+  "birthday": "1983-10-05",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4749495,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد البوهي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1234,
+  "profile_path": "/F0wo52ZM1XwUaZOkf31oOpBGhs.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mohamad.ebrahim",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/F0wo52ZM1XwUaZOkf31oOpBGhs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

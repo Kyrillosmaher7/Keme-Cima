@@ -1,0 +1,245 @@
+{
+  "adult": false,
+  "backdrop_path": "/sRK0VC56shNBRjGbgsXHHJTvjUr.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "حركة"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 53,
+      "name": "إثارة"
+    }
+  ],
+  "homepage": "",
+  "id": 689726,
+  "imdb_id": "tt8683068",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "عمليات خاصة",
+  "overview": "",
+  "popularity": 0.7235,
+  "poster_path": "/qVu7gjrwsDxCoqIvc5roiKoYIqv.jpg",
+  "production_companies": [
+    {
+      "id": 66886,
+      "logo_path": "/qLnGiWqoaDldqw1VJaTmQPPag48.png",
+      "name": "العربية للسينما (الشركة العربية للإنتاج والتوزيع السينمائي)",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2007-01-01",
+  "revenue": 0,
+  "runtime": 81,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "عمليات خاصة",
+  "video": false,
+  "vote_average": 6.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1834067,
+        "known_for_department": "Acting",
+        "name": "أمير كرارة",
+        "original_name": "Amir Karara",
+        "popularity": 0.5953,
+        "profile_path": "/cfdecL9iTJfhFN2UNNLRVQPr5e.jpg",
+        "cast_id": 1,
+        "character": "Youssef",
+        "credit_id": "5e8903406c74b90015960c9b",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2225774,
+        "known_for_department": "Acting",
+        "name": "خالد سليم",
+        "original_name": "Khaled Selim",
+        "popularity": 0.3594,
+        "profile_path": "/j3lKKMsFcMG07sxPZfbuX5GCDfN.jpg",
+        "cast_id": 2,
+        "character": "Omar",
+        "credit_id": "5e89037b24f2ce0013677250",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1950170,
+        "known_for_department": "Acting",
+        "name": "نبيل عيسى",
+        "original_name": "Nabil Issa",
+        "popularity": 0.7111,
+        "profile_path": "/rZTGdfjmDBWs7iw68JvWTulHBl4.jpg",
+        "cast_id": 3,
+        "character": "Makky",
+        "credit_id": "5e8903b1d55c3d001a521f83",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1034381,
+        "known_for_department": "Acting",
+        "name": "نيكول سابا",
+        "original_name": "Nicole Saba",
+        "popularity": 0.3712,
+        "profile_path": "/qpPzWzoP3X7W6iwYwXhByCBZwXU.jpg",
+        "cast_id": 4,
+        "character": "Deema",
+        "credit_id": "5e8904707a1bd6001856f9c4",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1544051,
+        "known_for_department": "Acting",
+        "name": "تامر هجرس",
+        "original_name": "Tamer Hagras",
+        "popularity": 0.3068,
+        "profile_path": "/cErQY0DdLyCmuAkq44K6s6CNzo6.jpg",
+        "cast_id": 8,
+        "character": "Sherif",
+        "credit_id": "5e8907a97a1bd600155716f7",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2470498,
+        "known_for_department": "Acting",
+        "name": "مصطفى فهمي",
+        "original_name": "Mostafa Fahmy",
+        "popularity": 0.3688,
+        "profile_path": "/5u3Eb2YTA4k6vd9w1aK9v3PefW8.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "5e8904997a1bd6001856f9d9",
+        "order": 5
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1166416,
+        "known_for_department": "Directing",
+        "name": "Othman Abu Laban",
+        "original_name": "Othman Abu Laban",
+        "popularity": 0.6017,
+        "profile_path": "/c1DE1njqIDYGTU2bT6vfxrmNC6m.jpg",
+        "credit_id": "5e8906556c74b90015961265",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2871381,
+        "known_for_department": "Writing",
+        "name": "Ahmed Essa",
+        "original_name": "Ahmed Essa",
+        "popularity": 0.1792,
+        "profile_path": null,
+        "credit_id": "5fc026789d2b63003ff1603c",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2871381,
+        "known_for_department": "Writing",
+        "name": "Ahmed Essa",
+        "original_name": "Ahmed Essa",
+        "popularity": 0.1792,
+        "profile_path": null,
+        "credit_id": "5fc026189d2b63003ff15fc6",
+        "department": "Writing",
+        "job": "Script Editor"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/sRK0VC56shNBRjGbgsXHHJTvjUr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/qVu7gjrwsDxCoqIvc5roiKoYIqv.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/yO0Komkq0tkJ2Do8t2Qe86fJ5E0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/yMskUdfYwllYtVy3jP4R8IyUliq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt8683068",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

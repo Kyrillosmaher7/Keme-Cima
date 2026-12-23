@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "خالد الحجر",
+    "Khalid Al-Haggar",
+    "Khalid El Haggar",
+    "Khaled el Hagar"
+  ],
+  "biography": "",
+  "birthday": "1963-01-03",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1470058,
+  "imdb_id": "nm0015706",
+  "known_for_department": "Directing",
+  "name": "Khaled El Hagar",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2212,
+  "profile_path": "/zOHEszFGWHnyuOwDoXyCeJychrh.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0015706",
+    "tvrage_id": null,
+    "wikidata_id": "Q43032620",
+    "facebook_id": "khaled.elhagar",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zOHEszFGWHnyuOwDoXyCeJychrh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

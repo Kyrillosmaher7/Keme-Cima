@@ -1,0 +1,84 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "مريم الفرجاني"
+  ],
+  "biography": "ممثلة تونسية.حاصلة على جائزة أفضل ممثلة لعام 2017 من \"مركز السينما العربية\"، عن دورها في فيلم \"على كف عفريت\".درست الإخراج السينمائي في إيطاليا، إلى جانب دراستها التمثيل قبل السينما، درست الطّب أربعة أعوام فقط، ثم تخلّت عنه: \"لم يستهوني بصفة خاصة\". لذا، اختارت التوجّه إلى دراسة السينما في إطار عملها الإخراجي.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1821824,
+  "imdb_id": "nm8985329",
+  "known_for_department": "Acting",
+  "name": "مريم الفرجاني",
+  "place_of_birth": "Tunisia",
+  "popularity": 0.3978,
+  "profile_path": "/b7rQ2b8BKQpA3yQZcX7UAalLLNN.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm8985329",
+    "tvrage_id": null,
+    "wikidata_id": "Q111178202",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 612,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/b7rQ2b8BKQpA3yQZcX7UAalLLNN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 408
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/p1XeFz1t1gupcBch43Q1pBLuMB0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sxV1We8obMYKsYYRsvnwaevA7iw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hw0iEO7uyuQ8A7AuzXI7Wz17Snf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uFRhmkw9BBPbgDiD6zAAcIBpGtU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  }
+}

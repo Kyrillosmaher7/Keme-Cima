@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "دارين حداد",
+    "Dareen Haddad"
+  ],
+  "biography": "ممثلة تونسية. شاركت في عدة مسلسلات درامية في مصر مثل (زي الورد، فيرتيجو، فرقة ناجي عطا الله)، كما شاركت في فيلم (الفيل الأزرق) وأعمال أخرى.",
+  "birthday": "1980-04-24",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1544079,
+  "imdb_id": "nm6519074",
+  "known_for_department": "Acting",
+  "name": "دارين حداد",
+  "place_of_birth": "Tunis, Tunisia",
+  "popularity": 0.79,
+  "profile_path": "/q1cfyRjaGocp2XebNQdO8Lq0eNL.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6519074",
+    "tvrage_id": null,
+    "wikidata_id": "Q22688001",
+    "facebook_id": "DareenHaddadOff",
+    "instagram_id": "dareen_haddad",
+    "tiktok_id": null,
+    "twitter_id": "haddaddareen",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1290,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/q1cfyRjaGocp2XebNQdO8Lq0eNL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 860
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1290,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uPfCsNpT6WGXRy0U0DwgaiHz8dS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 860
+      }
+    ]
+  }
+}

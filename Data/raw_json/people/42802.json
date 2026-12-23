@@ -1,0 +1,102 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1965-12-27",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 42802,
+  "imdb_id": "nm0006795",
+  "known_for_department": "Acting",
+  "name": "Salman Khan",
+  "place_of_birth": "Indore, Madhya Pradesh, India",
+  "popularity": 3.2718,
+  "profile_path": "/gxKwCCcs777HzsXRpdGsBV87pXn.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": "/m/01s0l0",
+    "imdb_id": "nm0006795",
+    "tvrage_id": null,
+    "wikidata_id": "Q9543",
+    "facebook_id": "BeingSalmanKhan",
+    "instagram_id": "beingsalmankhan",
+    "tiktok_id": null,
+    "twitter_id": "BeingSalmanKhan",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1958,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gxKwCCcs777HzsXRpdGsBV87pXn.jpg",
+        "vote_average": 1.562,
+        "vote_count": 8,
+        "width": 1305
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2s1mcPmCOPLn7tDwXulgRR9ecGm.jpg",
+        "vote_average": 1.444,
+        "vote_count": 9,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sWmGnYPMMKK2xYfU6gpp13aajLY.jpg",
+        "vote_average": 1.31,
+        "vote_count": 7,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1907,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/n7pKtccmf2jVOz8Qn90q2ThqLge.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1271
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5TdXGmwapuZe76luOZyBiWkLQAz.jpg",
+        "vote_average": 1.066,
+        "vote_count": 5,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 499,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pa8oq1I6oMRELVcZUxKPkwAwlpH.jpg",
+        "vote_average": 0.972,
+        "vote_count": 6,
+        "width": 333
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1461,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/VPgckpx5DKfYiqsiic2AQWCP3i.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 974
+      }
+    ]
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "adult": false,
+  "backdrop_path": "/f3EXOes36bbyEaQqCxtEMpLoSIA.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1633339,
+  "imdb_id": "tt42603578",
+  "origin_country": [
+    "EG",
+    "FR",
+    "GB"
+  ],
+  "original_language": "ar",
+  "original_title": "شكوى البقرة",
+  "overview": "",
+  "popularity": 0.4691,
+  "poster_path": "/YrQvupqtF9rDETv7YkxwQkMRFi.jpg",
+  "production_companies": [
+    {
+      "id": 198995,
+      "logo_path": null,
+      "name": "GRAVEGOOD Production",
+      "origin_country": ""
+    },
+    {
+      "id": 38913,
+      "logo_path": "/pTzPwiOQCd0GjJ9bTU9Rhc14zWL.png",
+      "name": "Supernova Films",
+      "origin_country": "FR"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    },
+    {
+      "iso_3166_1": "FR",
+      "name": "France"
+    },
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    }
+  ],
+  "release_date": "2026-03-21",
+  "revenue": 0,
+  "runtime": 95,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "شكوى البقرة",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4037183,
+        "known_for_department": "Directing",
+        "name": "Mahdy Abo Bahat",
+        "original_name": "Mahdy Abo Bahat",
+        "popularity": 0.161,
+        "profile_path": "/ay9btBUsbW50lmKTYDpRHkfcAL6.jpg",
+        "credit_id": "698c7e6a60993b029dbb79d3",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4037186,
+        "known_for_department": "Directing",
+        "name": "Abdo Zin Eldin",
+        "original_name": "Abdo Zin Eldin",
+        "popularity": 0.1349,
+        "profile_path": null,
+        "credit_id": "698c7e7131d8ce6b36885f50",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4037183,
+        "known_for_department": "Directing",
+        "name": "Mahdy Abo Bahat",
+        "original_name": "Mahdy Abo Bahat",
+        "popularity": 0.161,
+        "profile_path": "/ay9btBUsbW50lmKTYDpRHkfcAL6.jpg",
+        "credit_id": "69a81bb55a7cb170a2b6d486",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4037186,
+        "known_for_department": "Directing",
+        "name": "Abdo Zin Eldin",
+        "original_name": "Abdo Zin Eldin",
+        "popularity": 0.1349,
+        "profile_path": null,
+        "credit_id": "69a81bbc0623ceb562db1d3e",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1481491,
+        "known_for_department": "Production",
+        "name": "Farès Ladjimi",
+        "original_name": "Farès Ladjimi",
+        "popularity": 0.4109,
+        "profile_path": null,
+        "credit_id": "69a81bc7fb69ec75f1c6cd7d",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/f3EXOes36bbyEaQqCxtEMpLoSIA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3bBW802r9jhtv9KSSnM8hQmG3tS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.675,
+        "height": 2963,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/YrQvupqtF9rDETv7YkxwQkMRFi.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rdGl83rJNyhjEw2rOwPRgMAmZwr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 720
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt42603578",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

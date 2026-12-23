@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>Email Confirmed | Keme-Cima</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+    :root {
+      --sand: #f3e5c7; --papyrus: #fff8e9; --ink: #292316;
+      --gold: #bd8b32; --deep-gold: #805b1e; --teal: #174e4b;
+      --muted: #756b58; --line: #ddc99f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 28px 16px; color: var(--ink);
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(189,139,50,.18), transparent 48%),
+        repeating-linear-gradient(0deg, rgba(128,91,30,.035) 0 1px, transparent 1px 5px),
+        var(--sand);
+      font-family: Inter, Arial, sans-serif;
+    }
+    .page { width: min(100%, 560px); position: relative; }
+    .frame {
+      position: relative; padding: 3px; border: 1px solid var(--gold);
+      background: var(--gold); box-shadow: 0 22px 60px rgba(55,39,12,.16);
+      clip-path: polygon(0 18px,18px 0,calc(100% - 18px) 0,100% 18px,100% calc(100% - 18px),calc(100% - 18px) 100%,18px 100%,0 calc(100% - 18px));
+    }
+    .card {
+      text-align: center; padding: 48px 42px 42px;
+      background:
+        linear-gradient(rgba(255,248,233,.96),rgba(255,248,233,.96)),
+        repeating-linear-gradient(90deg, transparent 0 34px, rgba(189,139,50,.08) 34px 35px);
+      clip-path: polygon(0 17px,17px 0,calc(100% - 17px) 0,100% 17px,100% calc(100% - 17px),calc(100% - 17px) 100%,17px 100%,0 calc(100% - 17px));
+    }
+    .brand { font: 800 29px Cinzel, Georgia, serif; letter-spacing: 3px; color: var(--teal); }
+    .tagline { margin-top: 5px; color: var(--muted); font: 11px Cinzel, Georgia, serif; letter-spacing: 2px; text-transform: uppercase; }
+    .rule { display:flex; align-items:center; gap:12px; margin: 27px 0; color:var(--gold); }
+    .rule::before,.rule::after { content:""; height:1px; flex:1; background:var(--line); }
+    .ankh { font-size: 25px; line-height:1; }
+    .seal {
+      width: 104px; height:104px; margin: 0 auto 23px; display:grid; place-items:center;
+      border: 2px solid var(--gold); border-radius:50%;
+      outline: 1px solid rgba(189,139,50,.45); outline-offset:5px;
+      background: #f5ebd5; color:var(--teal); font-size:47px;
+    }
+    h1 { margin:0; font:700 clamp(25px,5vw,34px) Cinzel, Georgia, serif; color:var(--teal); }
+    .message { max-width:390px; margin:15px auto 0; color:#625944; font-size:15px; line-height:1.75; }
+    .status { margin:25px auto 0; display:inline-flex; gap:8px; align-items:center; padding:9px 15px; border:1px solid #b9c9a9; border-radius:3px; background:#edf2e5; color:#315b39; font-size:12px; font-weight:700; letter-spacing:.7px; text-transform:uppercase; }
+    .dot { width:7px; height:7px; border-radius:50%; background:#54845a; }
+    .button {
+      display:inline-block; margin-top:28px; padding:14px 25px; color:#fff8e9;
+      background:var(--teal); border:1px solid #0e3937; text-decoration:none;
+      font:600 12px Cinzel, Georgia, serif; letter-spacing:1.3px; text-transform:uppercase;
+      transition:transform .2s, background .2s;
+    }
+    .button:hover { background:#0f3e3b; transform:translateY(-2px); }
+    .foot { margin-top:29px; color:#8a7b5e; font-size:11px; line-height:1.7; }
+    .symbols { margin-top:22px; color:var(--gold); letter-spacing:12px; font-size:16px; }
+    @media(max-width:480px) { .card{padding:38px 23px 32px;} .brand{font-size:25px;} }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="frame">
+      <section class="card" aria-labelledby="title">
+        <div class="brand">KEME-CIMA</div>
+        <div class="tagline">The stories of Egypt, and beyond</div>
+        <div class="rule"><span class="ankh" aria-hidden="true">☥</span></div>
+        <div class="seal" aria-hidden="true">𓋹</div>
+        <h1 id="title">Your email is confirmed</h1>
+        <p class="message">
+          The gates are open. Your email address has been successfully verified
+          and your Keme-Cima account is ready.
+        </p>
+        <div class="status"><span class="dot"></span> Verification complete</div>
+        <div><a class="button" href="/">Enter Keme-Cima</a></div>
+        <div class="symbols" aria-hidden="true">𓂀 𓆣 𓇳</div>
+        <p class="foot">Welcome to the world of cinema.<br>May your next story be unforgettable.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

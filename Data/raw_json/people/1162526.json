@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد منير"
+  ],
+  "biography": "ممثل مصرى , له بعض الأعمال المميزة فى السينما وقد لفت الأنظار له فى فيلم رشة جريئة، تعددت أعماله الفنية بين الدراما السينمائية والتلفزيونية فشارك في العديد من المسلسلات منها مسلسل لحظات حرجة 2010 وكذلك مسلسل العائلة 2009. كما شارك في الكثير من الأفلام منها الفاجومي ، خليك ف حالك.",
+  "birthday": "1959-01-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1162526,
+  "imdb_id": "nm1142196",
+  "known_for_department": "Acting",
+  "name": "أحمد منير",
+  "place_of_birth": "El Mansoura, Egypt",
+  "popularity": 0.3115,
+  "profile_path": "/7s5mqxvpab7pXddzXIgP0csUFkB.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1142196",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "profile.php",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7s5mqxvpab7pXddzXIgP0csUFkB.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      }
+    ]
+  }
+}

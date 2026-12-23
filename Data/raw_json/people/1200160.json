@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "מוחמד ממדוח"
+  ],
+  "biography": "ولد في عام 1981 في الكويت، وانتقل مع عائلته للعيش في منطقة الحلمية في مدينة القاهرة وترعرع فيها. عمل لفترة في المسرح، ثم شارك منذ بداية الألفية الثالثة في عدد من الأعمال السينمائية والتليفزيونية، ومن أعماله في السينما: (بيبو وبشير، الحفلة، فرش وغطا، الفيل الأزرق)، وقدم للتليفزيون (باب الخلق، سيدنا السيد، نيران صديقة، امبراطورية مين).",
+  "birthday": "1981-03-09",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1200160,
+  "imdb_id": "nm4937378",
+  "known_for_department": "Acting",
+  "name": "محمد ممدوح",
+  "place_of_birth": "مدينة المنصورة, محافظة الدقهلية, مصر",
+  "popularity": 0.8096,
+  "profile_path": "/wH6JHGej3ISZr1vQZxOGmlHHErH.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4937378",
+    "tvrage_id": null,
+    "wikidata_id": "Q22930844",
+    "facebook_id": "mohamedmamdouhactor",
+    "instagram_id": "mohamedmamdouhofficial_",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wH6JHGej3ISZr1vQZxOGmlHHErH.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ktiDgQl5GD6fR7lNNdmSxHNXRE3.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kWAmyWHJzaXSIjZ6VbF3lmUAVpe.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 600
+      }
+    ]
+  }
+}

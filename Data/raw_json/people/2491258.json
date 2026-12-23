@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "حنان سليمان",
+    "Hanan Sulieman",
+    "Hanan Soliman"
+  ],
+  "biography": "ممثلة مصرية. درست في قسم التمثيل بالمعهد العالي للفنون المسرحية وتخرجت منه في عام 1984. قدمت عدة أفلام سينمائية منها (يا رب ولد، اثنين على الطريق، الجوع، الحب فوق هضبة الهرم، أرض الأحلام، واحد صحيح)، وفي المقابل شاركت في عشرات المسلسلات التلفزيونية منها (موجة حارة، العتبة الحمرا، سارة، الضوء الشارد، المال والبنون).",
+  "birthday": "1960-08-22",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2491258,
+  "imdb_id": "nm4898465",
+  "known_for_department": "Acting",
+  "name": "حنان سليمان",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3738,
+  "profile_path": "/whfk48vNtSAijcOuT3esPlXbVSz.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4898465",
+    "tvrage_id": null,
+    "wikidata_id": "Q12208962",
+    "facebook_id": "hanansoliman11",
+    "instagram_id": "soliman7938",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/whfk48vNtSAijcOuT3esPlXbVSz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد فهمي",
+    "أحمد فهمى",
+    "احمد فهمي",
+    "احمد فهمى"
+  ],
+  "biography": "ممثل وكاتب سيناريو مصري. تخرج من كلية الاقتصاد والعلوم السياسية بجامعة القاهرة. كون مع أصدقائه في فترة الجامعة فرقة عرفت باسم (تمر هندي للإنتاج الفني)، وقدموا أفلاماً سخرت من الأفلام المصرية الشهيرة، كان أنجحها هو فيلم (رجال لا تعرف المستحيل). لفتت الفكرة نظر محمد حفظي الذي كان وقتها يتجه للإنتاج، وبالفعل أنتج لهم مسلسل (أفيش وتشبيه) الذي كان يقدم في كل حلقة صورة ساخرة لأحد كلاسيكيات السينما المصرية، ثم أنتج لهم حفظي بعدها فيلم (ورقة شفرة) الذي حقق نجاحا كبيرا على المستوى النقدي والجماهيري. كانت انطلاقته في عالم السينما من خلال كتابة سيناريو فيلم (كده رضا) لأحمد حلمي، ثم قام بعدها بالمشاركة في كتابة وتمثيل فيلم (ورقة شفرة) الذي جعل وجهه معروفاً لدى الجماهير. حاز على جائزة النقاد لأفضل وجه جديد في العام 2008 مناصفة مع زميليه في فيلم ورقة شفرة هشام ماجد وشيكو. وهو شقيق الممثل والسيناريست كريم فهمي.",
+  "birthday": "1980-11-06",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1163728,
+  "imdb_id": "nm3093554",
+  "known_for_department": "Acting",
+  "name": "أحمد فهمي",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 1.1958,
+  "profile_path": "/amY80XOZGwcZ8W1qUrTOxNSJy4V.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3093554",
+    "tvrage_id": null,
+    "wikidata_id": "Q12179049",
+    "facebook_id": null,
+    "instagram_id": "ahmadfahmy_official",
+    "tiktok_id": null,
+    "twitter_id": "",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1621,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/amY80XOZGwcZ8W1qUrTOxNSJy4V.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1621,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/masgGTFksDBXAMBDKSD9ky6J84y.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1205,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oINUDAV7BJlk5tSRv9Z7J8vkR5y.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 803
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6KBPFevQYUIvAXKTmsP63YvvyPn.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1080
+      }
+    ]
+  }
+}

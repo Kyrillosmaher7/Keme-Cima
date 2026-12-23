@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "حمزة دياب"
+  ],
+  "biography": "ممثل مصري، شارك بالتمثيل في عدد من الأعمال الفنية، ومنها: مسلسل صوت وصورة عام 2023، ومسلسل كامل العدد +1 عام 2024.",
+  "birthday": "2006-04-30",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4284203,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "حمزة دياب",
+  "place_of_birth": "مصر",
+  "popularity": 2.4176,
+  "profile_path": "/zGH3eExDM4wJPqixEoN3VwqB6Am.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "100091329609641",
+    "instagram_id": "hamzadiab._",
+    "tiktok_id": "hamzadiab_",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zGH3eExDM4wJPqixEoN3VwqB6Am.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

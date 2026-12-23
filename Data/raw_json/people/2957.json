@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Siddig El Fadil",
+    "الکساندر صدیق"
+  ],
+  "biography": "",
+  "birthday": "1965-11-21",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2957,
+  "imdb_id": "nm0796502",
+  "known_for_department": "Acting",
+  "name": "Alexander Siddig",
+  "place_of_birth": "Omdurman, Sudan",
+  "popularity": 3.0074,
+  "profile_path": "/oETjmdGRXgahgwGue7k52ZwMs5x.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/01s30d",
+    "freebase_id": "/en/alexander_siddig",
+    "imdb_id": "nm0796502",
+    "tvrage_id": 37397,
+    "wikidata_id": "Q311165",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oETjmdGRXgahgwGue7k52ZwMs5x.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 666
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "نادية عزت",
+    "ناديه عزت"
+  ],
+  "biography": "ممثلة مصرية من مواليد عام 1938، تُوفت عام 2011 عن عمر يناهز 73 عامًا، شاركت في العديد من الأعمال الفنية والمسرح والإذاعة، ومن أبرز أفلامها (السفاح، علمني الحب، رحلة حب)، ومن مسلسلاتها (حدث في الهرم، مسألة مبدأ، إمام الدعاة).",
+  "birthday": "1938-02-22",
+  "deathday": "2011-05-21",
+  "gender": 1,
+  "homepage": null,
+  "id": 2081853,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "نادية عزت",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4026,
+  "profile_path": "/zgd4Cd3PuHrm0DaQiVnDeVWZYIZ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zgd4Cd3PuHrm0DaQiVnDeVWZYIZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dz06naoLVL6QdDSdBEkaVXaGfjn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

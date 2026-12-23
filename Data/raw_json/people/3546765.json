@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سمير كامل",
+    "Samir Kamel"
+  ],
+  "biography": "ممثل مصري، قدمه المخرج محمود أبو جليلة في المسرح،\n\nشارك في العديد من الأعمال المسرحية منها مسرحية عطاعيطو\n\nوشارك في أفلام عسل أسود وفاصل ونعود وكذلك مسلسل ريا وسكينة وغيرها من الأعمال",
+  "birthday": null,
+  "deathday": null,
+  "gender": 0,
+  "homepage": null,
+  "id": 3546765,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "سمير كامل",
+  "place_of_birth": "Egypt",
+  "popularity": 0.294,
+  "profile_path": "/nNz82GWGWdKxaLrTNjaWZqMuhV9.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nNz82GWGWdKxaLrTNjaWZqMuhV9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

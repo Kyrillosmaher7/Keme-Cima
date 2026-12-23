@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سليم حلال"
+  ],
+  "biography": "ممثل لبناني، شارك بالتمثيل في عدد من الأعمال الفنية، نذكر منها، مسلسل دعوة إلى المجهول عام 2008، ومسلسل السجينة عام 2008، حيث قام بدور فوزي، ومسلسل حكايتي إنتاج 2021.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 5280551,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "سليم حلال",
+  "place_of_birth": "Lebanon",
+  "popularity": 0.2562,
+  "profile_path": "/9MYT7v3TeYRfA38gNzXAY2qn0SK.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9MYT7v3TeYRfA38gNzXAY2qn0SK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

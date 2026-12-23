@@ -1,0 +1,72 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Mrs. Max Mallowan",
+    "Lady Agatha Mary Clarissa Mallowan",
+    "Agatha Mary Clarissa Christie",
+    "Dame Agatha Mary Clarissa Christie",
+    "Lady Mallowan",
+    "The Queen of Crime",
+    "Mary Westmacott",
+    "Agatha Mary Clarissa Miller",
+    "Agatha Miller"
+  ],
+  "biography": "واحدة من أشهر الكتاب اﻹنجليز على اﻹطلاق. ولدت في 15 سبتمبر 1890 في توركواي بديفون بإنجلترا المملكة المتحدة. تخصصت في كتابة الروايات البوليسية، نشرت أول أعمالها الروائية عام 1920، والتي كانت بعنوان (The Mysterious Affair at Styles)، العديد من رواياتها تم تحويلها إلى مسلسلات وأفلام في دول كثيرة، خلقت العديد من الشخصيات والتي استخدمتها في معظم أعمالها. من أعمالها (And Then There Were None) و(Murder on the Orient Express) و(A Night of Terror). توفيت في 12 يناير 1976 في والينجفورد بأوكسفوردشاير بإنجلترا بالمملكة المتحدة.",
+  "birthday": "1890-09-14",
+  "deathday": "1976-01-12",
+  "gender": 1,
+  "homepage": "https://www.agathachristie.com",
+  "id": 47562,
+  "imdb_id": "nm0002005",
+  "known_for_department": "Writing",
+  "name": "أجاثا كريستي",
+  "place_of_birth": "Torquay, Devon, England, UK",
+  "popularity": 1.4549,
+  "profile_path": "/1L4su640toYra8iuG3r8WP2pPth.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0ldd",
+    "freebase_id": "/en/agatha_christie",
+    "imdb_id": "nm0002005",
+    "tvrage_id": 86662,
+    "wikidata_id": "Q35064",
+    "facebook_id": "OfficialAgathaChristie",
+    "instagram_id": "officialagathachristie",
+    "tiktok_id": null,
+    "twitter_id": "agathachristie",
+    "youtube_id": "@AgathaChristieOfficial"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.665,
+        "height": 849,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1L4su640toYra8iuG3r8WP2pPth.jpg",
+        "vote_average": 8.034,
+        "vote_count": 5,
+        "width": 565
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1353,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fZz3NUCZISsmdXOVWbO9jgGC1k4.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 901
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 633,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ODuKn32LKTdE0vdPONk2FEbkcl.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 422
+      }
+    ]
+  }
+}

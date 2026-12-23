@@ -1,0 +1,61 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Kamal Al-Shennawi",
+    "Kamal El Shennawy",
+    "Kamal AlShennawi",
+    "Kamal ElShennawy",
+    "كمال الشناوي",
+    "Камаль аль-Шанави",
+    "Камаль эль-Шенави",
+    "Kamal El-Shinnawi"
+  ],
+  "biography": "ممثل ومنتج مصري.\n\nولد في مدينة المنصورة التابعة لمحافظة الدقهلية.  درس في كلية التربية الفنية التابعة لجامعة حلوان وتخرج منها، ثم عمل مدرسًا للتربية الفنية والرسم، وفي أواخر حقبة أربعينات القرن العشرين قرر خوض مجال التمثيل، وكان أول أعماله هو فيلم (غني حرب)، ومنذ ذلك الحين وحتى عام 2006 شارك في بطولة أكثر من مائتي فيلم سينمائي من أبرزها (الأستاذة فاطمة، الحموات الفاتنات، المرأة المجهولة، اللص والكلاب، الكرنك، الرجل الذي فقد ظله، اﻹرهاب والكباب). شارك أيضًا في بطولة عدد من المسلسلات التلفزيونية منذ حقبة السبعينات منها (هند والدكتور نعمان، أولاد حضرة الناظر، العائلة والناس، لدواعي أمنية، آخر المشوار). توفي في عام 2011 من جراء مضاعفات مرض السرطان.",
+  "birthday": "1918-12-25",
+  "deathday": "2011-08-22",
+  "gender": 2,
+  "homepage": null,
+  "id": 1239122,
+  "imdb_id": "nm0015737",
+  "known_for_department": "Acting",
+  "name": "كمال الشناوي",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 1.2585,
+  "profile_path": "/hT887J0ndDEChmjFiKU1OsSrHk8.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/027y1zx",
+    "freebase_id": "/en/kamal_al_shennawi",
+    "imdb_id": "nm0015737",
+    "tvrage_id": null,
+    "wikidata_id": "Q4165430",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hT887J0ndDEChmjFiKU1OsSrHk8.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 575,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vgtCNQJVsJlc9WEJsyw87YH5u4g.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 383
+      }
+    ]
+  }
+}

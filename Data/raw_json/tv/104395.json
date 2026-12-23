@@ -1,0 +1,621 @@
+{
+  "adult": false,
+  "backdrop_path": "/m24CgFMjUJVzlbvmndG8ammqsG7.jpg",
+  "created_by": [
+    {
+      "id": 1210051,
+      "credit_id": "609598d9e942ee003e64472a",
+      "name": "مريم أبو عوف",
+      "original_name": "Mariam Abou Ouf",
+      "gender": 1,
+      "profile_path": "/cvDvs8rN260qQUmYHJJhXMatpxA.jpg"
+    },
+    {
+      "id": 226910,
+      "credit_id": "609598e0e942ee003e64472d",
+      "name": "مريم نعوم",
+      "original_name": "Mariam Naoum",
+      "gender": 1,
+      "profile_path": "/igP1jRI8Patj8KLXV2jtOBbA8u2.jpg"
+    },
+    {
+      "id": 3265346,
+      "credit_id": "672972833bfdae56e246012a",
+      "name": "SARD",
+      "original_name": "SARD",
+      "gender": 0,
+      "profile_path": "/tr6Uqfi4sdIsTcEOzFQ5BROBmEb.jpg"
+    }
+  ],
+  "episode_run_time": [],
+  "first_air_date": "2020-06-03",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "https://shahid.mbc.net/en/series/Leh-Laa%3F!-season-1/season-413520-413521",
+  "id": 104395,
+  "in_production": true,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2023-07-06",
+  "last_episode_to_air": {
+    "id": 4543182,
+    "name": "الحلقة 15",
+    "overview": "تتحسن علاقة ياسمين بوالدها، وكذلك ياسين بشيري، وتحتفل درية ومنير بخطبتهما، ويعتذر ياسين لشربيني ويخبره الأخير بسفره للسعودية مع والده، ويعود كريم لشيري.",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2023-07-06",
+    "episode_number": 15,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 3,
+    "show_id": 104395,
+    "still_path": null
+  },
+  "name": "ليه لأ",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 963,
+      "logo_path": "/oG6DMW1SajkvYpbMAZ9m2LZURYx.png",
+      "name": "MBC 1",
+      "origin_country": "AE"
+    },
+    {
+      "id": 3626,
+      "logo_path": "/fPku7XI2slnF3LDaL5Tmiajjmke.png",
+      "name": "MBC Shahid",
+      "origin_country": "SA"
+    }
+  ],
+  "number_of_episodes": 45,
+  "number_of_seasons": 3,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "ليه لأ",
+  "overview": "يتناول العمل عدة قضايا أبرزها الاختلاف بين الأجيال فى الفكر والأخلاق والتكنولوجيا، بالإضافة إلى التطرق للقضايا المجتمعية التي يمر بها الأبناء ويعترض عليها الأباء.",
+  "popularity": 5.0026,
+  "poster_path": "/pXdH0tJDhcMSZnx9ehJgGcSBTv1.jpg",
+  "production_companies": [
+    {
+      "id": 91407,
+      "logo_path": "/txMg1KrBWebQNJZGQcQPCtSboaa.png",
+      "name": "E producers",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2020-06-03",
+      "episode_count": 15,
+      "id": 152721,
+      "name": "الموسم 1",
+      "overview": "يتناول العمل عدة قضايا أبرزها الاختلاف بين الأجيال فى الفكر والأخلاق والتكنولوجيا، بالإضافة إلى التطرق للقضايا المجتمعية التي يمر بها الأبناء ويعترض عليها الأباء.",
+      "poster_path": "/7mhjCDZF6W1TnbKcflCOCtYUwDv.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2021-06-09",
+      "episode_count": 15,
+      "id": 194018,
+      "name": "الموسم 2",
+      "overview": "يدور المسلسل حول قضية التبني، حيث تنقلب حياة طبيبة العيون ندى رأسا على عقب عندما يُلقى على كاهلها مسؤولية إنقاذ حياة طفلة رضيعة، بجانب كفالة الطفل يونس من دار الأيتام، ومواجهة صعوبات المجتمع ونظرته للأمر.",
+      "poster_path": "/vZf499ws730mRyAAWz3nxM3pzo1.jpg",
+      "season_number": 2,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2023-06-22",
+      "episode_count": 15,
+      "id": 324206,
+      "name": "الموسم 3",
+      "overview": "(شيري) أم مطلقة تتمتع بعلاقة خاصة مع ابنها (ياسين)، ولكن عندما تقع في الحب من جديد، تشكل غيرة (ياسين) عليها عقبة يتوجب عليهما تجاوزها سويًا.",
+      "poster_path": "/as93NT7yCzqJE8pdqNQ1VCpFGbn.jpg",
+      "season_number": 3,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Returning Series",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 7.0,
+  "vote_count": 2,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226912,
+        "known_for_department": "Acting",
+        "name": "نيللى كريم",
+        "original_name": "نيللى كريم",
+        "popularity": 0.9081,
+        "profile_path": "/6URqCTsDW1bPTCRGfyIKUtavDJY.jpg",
+        "character": "شيريهان محمود - شيري",
+        "credit_id": "63c1d3b017b5ef00a0574e95",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3544849,
+        "known_for_department": "Acting",
+        "name": "أحمد طارق",
+        "original_name": "Ahmed Tarek",
+        "popularity": 0.2331,
+        "profile_path": "/f5XjqY5yttE3NHBwoZmxvBaXzRr.jpg",
+        "character": "كريم",
+        "credit_id": "63c1d3d3a5743d007d11f02a",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3547498,
+        "known_for_department": "Acting",
+        "name": "معتز هشام",
+        "original_name": "Moataz Hesham",
+        "popularity": 0.8675,
+        "profile_path": "/mMawNSQ0Rf4f7b04XfStcdSldbM.jpg",
+        "character": "ياسين",
+        "credit_id": "63c1d3e4a5743d00b0bf8431",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140839,
+        "known_for_department": "Acting",
+        "name": "صلاح عبدالله",
+        "original_name": "صلاح عبدالله",
+        "popularity": 1.2277,
+        "profile_path": "/dlpv6csuikKoRAhOQQEdkvmZwUX.jpg",
+        "character": "محمود",
+        "credit_id": "63c1d3bf05a5330094ef8aa1",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 145436,
+        "known_for_department": "Acting",
+        "name": "عايدة رياض",
+        "original_name": "Aaidah Riyadh",
+        "popularity": 1.1101,
+        "profile_path": "/68kUd6yuCLUaIGy1PbBwYsPYPji.jpg",
+        "character": "درية / دودو",
+        "credit_id": "63c1d3cce16e5a0081922fe5",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2670231,
+        "known_for_department": "Acting",
+        "name": "نادين",
+        "original_name": "Nadine",
+        "popularity": 0.1276,
+        "profile_path": "/hru8vQzmpQUbZwQInTxevKX7peS.jpg",
+        "character": "نوشكا",
+        "credit_id": "63c1d3f4a5743d00961eb26c",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3911997,
+        "known_for_department": "Acting",
+        "name": "Angie Ali",
+        "original_name": "Angie Ali",
+        "popularity": 0.3514,
+        "profile_path": "/z4SGwEOsVYYY3SR8buqWWBhAxeV.jpg",
+        "character": "رانيا",
+        "credit_id": "63f77fc569c70f007d2a9bf8",
+        "order": 39
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4611668,
+        "known_for_department": "Acting",
+        "name": "Amir Salah",
+        "original_name": "Amir Salah",
+        "popularity": 0.284,
+        "profile_path": null,
+        "character": "حمزة",
+        "credit_id": "65ffde6362f335017d52428c",
+        "order": 40
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1920537,
+        "known_for_department": "Acting",
+        "name": "حازم سمير",
+        "original_name": "Hazem Samir",
+        "popularity": 0.3833,
+        "profile_path": "/7hIOvylfbK5KLDiVYnk7XU0LtF6.jpg",
+        "character": "وائل",
+        "credit_id": "65ffe130459ad60187f92d36",
+        "order": 41
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3506746,
+        "known_for_department": "Acting",
+        "name": "حنين سعيد",
+        "original_name": "Haneen Saeed",
+        "popularity": 0.1805,
+        "profile_path": "/pm8Wud912gCrt1PPOL4AJHCMyES.jpg",
+        "character": "ندى)",
+        "credit_id": "65ffe3227f6c8d01636f2035",
+        "order": 42
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2555051,
+        "known_for_department": "Acting",
+        "name": "كمال أدهم",
+        "original_name": "Kamal Adham",
+        "popularity": 0.3802,
+        "profile_path": "/eYj1pBJRVlTeyfKcIwIPaZ9A4o6.jpg",
+        "character": "عميد الكلية",
+        "credit_id": "65ffe3713520e8017ed863fb",
+        "order": 43
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4471399,
+        "known_for_department": "Acting",
+        "name": "Farida Ragab",
+        "original_name": "Farida Ragab",
+        "popularity": 0.3074,
+        "profile_path": "/rwLxGq2y4rbEjxD4TGmMMA29PMu.jpg",
+        "character": "ياسمين",
+        "credit_id": "65ffe51a04733f0164ea15b1",
+        "order": 44
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4611677,
+        "known_for_department": "Acting",
+        "name": "چيدا منصور",
+        "original_name": "Jayda Mansour",
+        "popularity": 0.3793,
+        "profile_path": "/59j944S2aqvf9vKt889q2ZSSuVT.jpg",
+        "character": "",
+        "credit_id": "65ffe6e160620a017c2c5f4c",
+        "order": 45
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4611679,
+        "known_for_department": "Acting",
+        "name": "ريم عامر",
+        "original_name": "Reem Amer",
+        "popularity": 0.1091,
+        "profile_path": "/982bziJkKeIL0IX2XnTS7TI74vg.jpg",
+        "character": "كارما",
+        "credit_id": "65ffe8277f6c8d01496d3557",
+        "order": 46
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4611681,
+        "known_for_department": "Acting",
+        "name": "Lara Taki",
+        "original_name": "Lara Taki",
+        "popularity": 0.0914,
+        "profile_path": null,
+        "character": "سلمى",
+        "credit_id": "65ffe883197de4018619712c",
+        "order": 47
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4611683,
+        "known_for_department": "Acting",
+        "name": "يوسف وهبي",
+        "original_name": "Youssef Wahby",
+        "popularity": 0.3154,
+        "profile_path": "/8eJ0lAOWPWSru1TsSJuEny4PCCB.jpg",
+        "character": "",
+        "credit_id": "65ffe8cc0929f6017e9c9028",
+        "order": 48
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4584797,
+        "known_for_department": "Acting",
+        "name": "يوسف عمر",
+        "original_name": "Youssef Omar",
+        "popularity": 0.3997,
+        "profile_path": "/8gFoUQbHRFHMuQievHjVIB4zezR.jpg",
+        "character": "شربيني",
+        "credit_id": "65ffe90404733f017ded7f2e",
+        "order": 49
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3325281,
+        "known_for_department": "Acting",
+        "name": "هديل حسن",
+        "original_name": "Hadil Hassan",
+        "popularity": 0.7373,
+        "profile_path": "/5GRRtnVic7uOyX3WvBNmysOTNPy.jpg",
+        "character": "منة",
+        "credit_id": "65ffe9d4459ad60187f93461",
+        "order": 50
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226113,
+        "known_for_department": "Sound",
+        "name": "نبيل علي ماهر",
+        "original_name": "نبيل علي ماهر",
+        "popularity": 0.5473,
+        "profile_path": "/dKA4ledyf9ffjfs3HH7sYGQZHcS.jpg",
+        "character": "منير عبدالله",
+        "credit_id": "65ffea5d197de401861972d0",
+        "order": 51
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4611688,
+        "known_for_department": "Acting",
+        "name": "انجي سلامة",
+        "original_name": "Engy Salama",
+        "popularity": 0.4595,
+        "profile_path": "/A3cLAy5xqX5KjJGxDU0WAjPwhsj.jpg",
+        "character": "سهيلة",
+        "credit_id": "65ffeac5b84cdd017df529bd",
+        "order": 52
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1320599,
+        "known_for_department": "Acting",
+        "name": "Samia Asaad",
+        "original_name": "Samia Asaad",
+        "popularity": 0.6681,
+        "profile_path": "/2qIbDfYU4f1OeIHa94jzrbhsgEg.jpg",
+        "character": "ليلى",
+        "credit_id": "65ffeb1260620a017c2c62a3",
+        "order": 53
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3548255,
+        "known_for_department": "Acting",
+        "name": "Alaa Sinan",
+        "original_name": "Alaa Sinan",
+        "popularity": 0.5707,
+        "profile_path": "/pcaCds2BaiZZakdVYc3KghU8YCR.jpg",
+        "character": "أفنان",
+        "credit_id": "65ffeb5a0c1255017e0f70ff",
+        "order": 54
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3726196,
+        "known_for_department": "Acting",
+        "name": "Faten Wasel",
+        "original_name": "Faten Wasel",
+        "popularity": 0.1854,
+        "profile_path": "/2uowv2KlGkFISrQ90wUg8xM9S0A.jpg",
+        "character": "سعاد",
+        "credit_id": "65ffebae3780620162394ae0",
+        "order": 55
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3701916,
+        "known_for_department": "Acting",
+        "name": "Marwan Walid",
+        "original_name": "Marwan Walid",
+        "popularity": 0.256,
+        "profile_path": "/koe82YFZ4enkJR3bdptBXjGdpds.jpg",
+        "character": "",
+        "credit_id": "69c7c354c0e428f2dec595cc",
+        "order": 59
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1130954,
+        "known_for_department": "Directing",
+        "name": "نادين خان",
+        "original_name": "Nadine Khan",
+        "popularity": 0.3016,
+        "profile_path": "/z0aaQMIrK3gE7F9HBITMWXpB8Cw.jpg",
+        "credit_id": "63c1d41323be4600d960ceb6",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226910,
+        "known_for_department": "Writing",
+        "name": "مريم نعوم",
+        "original_name": "Mariam Naoum",
+        "popularity": 0.7823,
+        "profile_path": "/igP1jRI8Patj8KLXV2jtOBbA8u2.jpg",
+        "credit_id": "60959a98b7abb5003d58e72d",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3072774,
+        "known_for_department": "Production",
+        "name": "عبدالله أبو الفتوح",
+        "original_name": "Abdullah Abu Al Foutouh",
+        "popularity": 0.2416,
+        "profile_path": "/1pgfNbYvey90fxoF2uWkiBYb2bT.jpg",
+        "credit_id": "63f77eec3d745400f0abd55c",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/5xTyLTO8pTIiQ8ssUlR6mrvAMH5.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/m24CgFMjUJVzlbvmndG8ammqsG7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/uThe6z20IkRqlcJJvzZHSqZHKkW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tMYSonYXVeuaCclvbQWM2KOiNlx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/imui8pGE8e9a5cUF2TQJkbhVPMO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2048
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 1.735,
+        "height": 249,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/y0IElPOjyvGdS8sUZSJbTMqP6wl.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 432
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/pXdH0tJDhcMSZnx9ehJgGcSBTv1.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.7,
+        "height": 914,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/wYRplbLbuO6m1RV3WU8s9UBYdxb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/x76mEhAAMGd9yiWi4szaNBkK1P3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/g1kF3NitdHrcQufwgJyFjz8t0Ur.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt13646582",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

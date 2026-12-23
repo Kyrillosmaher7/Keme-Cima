@@ -1,0 +1,310 @@
+{
+  "adult": false,
+  "backdrop_path": "/38XUSf4LCV0CGQXLkLr7IVCAfFp.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "حركة"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 746800,
+  "imdb_id": "tt12757266",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "زنزانة ٧",
+  "overview": "حربي يقضي فترة عقوبة بالسجن، نتيجة ﻷزمة تعرض لها بسبب حبيبته شجن، وهناك يتعرف على منصور، وتنشأ بينهما صداقة قوية، وعندما يخرجان من السجن يصبحان اسمان قويان في عالم الجريمة، يتمكن أحد المنافسين الإيقاع بينهما، وينشأ صراع بينهما، وتنقلب حياتهما رأسًا على عقب.",
+  "popularity": 1.1311,
+  "poster_path": "/uyKtesW2lPI8zN5mS5TQd5dIRcv.jpg",
+  "production_companies": [
+    {
+      "id": 109554,
+      "logo_path": "/nOzxSGmkRcOmG65NM3vc2SZDOJY.png",
+      "name": "Elgozour Film Production",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2020-09-16",
+  "revenue": 0,
+  "runtime": 115,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "زنزانة ٧",
+  "video": false,
+  "vote_average": 5.7,
+  "vote_count": 3,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164724,
+        "known_for_department": "Acting",
+        "name": "أحمد زاهر",
+        "original_name": "أحمد زاهر",
+        "popularity": 0.6659,
+        "profile_path": "/hbhHnt2G2FBFS3HNfwjGc0klL5O.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "5f6e586989b5610038213f4c",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164342,
+        "known_for_department": "Acting",
+        "name": "نضال الشافعي",
+        "original_name": "Nedal Al Shafey",
+        "popularity": 1.4458,
+        "profile_path": "/8p85jHxtltLqMrerHvP1nHxJfZS.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "5f6e587e7aecc60038ce4219",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 140999,
+        "known_for_department": "Acting",
+        "name": "مايا نصرى",
+        "original_name": "مايا نصرى",
+        "popularity": 0.7582,
+        "profile_path": "/299TsGUcMY1CYMmu03EbBTlZ7KW.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "5fbcc43fd9f4a600409902fe",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1162373,
+        "known_for_department": "Acting",
+        "name": "منة فضالي",
+        "original_name": "Menna Fadali",
+        "popularity": 0.7606,
+        "profile_path": "/a8OIUvT0f7lTQUrBNo6W2HBT4SD.jpg",
+        "cast_id": 4,
+        "character": "شجن",
+        "credit_id": "5fbcc4578c7b0f004008385c",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226889,
+        "known_for_department": "Acting",
+        "name": "إيهاب فهمي",
+        "original_name": "Ehab Fahmy",
+        "popularity": 0.928,
+        "profile_path": "/upDuaN9GI86Ch5spYI9iAqj5hqt.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "5fbcc4772dc9dc00413c97b9",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226123,
+        "known_for_department": "Acting",
+        "name": "عبير صبري",
+        "original_name": "Abeer Sabry",
+        "popularity": 0.4813,
+        "profile_path": "/sEX1mAUVltS8Lt0Wv0IbaxisYt.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "5fbcc480263462003c0eb604",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2529415,
+        "known_for_department": "Acting",
+        "name": "أحمد التهامي",
+        "original_name": "Ahmed El Tohami",
+        "popularity": 0.3101,
+        "profile_path": "/jOz7cX1kM82ej0UmhJICF2283ab.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "5fbcc48fb422420041eda5ba",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2134568,
+        "known_for_department": "Acting",
+        "name": "مدحت إسماعيل",
+        "original_name": "Medhat Tekha",
+        "popularity": 0.2828,
+        "profile_path": "/vYn3SZ2eZm6onNCwqzemQiCDj6o.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "63644d7b9d6e33007d7b8899",
+        "order": 7
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3769647,
+        "known_for_department": "Production",
+        "name": "Awad Maher",
+        "original_name": "Awad Maher",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "63644dbfa0f1a2007a30e9f4",
+        "department": "Production",
+        "job": "Production Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2385147,
+        "known_for_department": "Directing",
+        "name": "إبرام نشأت",
+        "original_name": "إبرام نشأت",
+        "popularity": 0.5831,
+        "profile_path": "/eL2cF0lb0YQZhpap066ZYr6qdQF.jpg",
+        "credit_id": "5fbcc4c735c30a003e54276d",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2385164,
+        "known_for_department": "Writing",
+        "name": "حسام موسى",
+        "original_name": "Hossam Mousa",
+        "popularity": 0.1826,
+        "profile_path": "/rokWbVnx3JUxw0scAN3QLHOqgFS.jpg",
+        "credit_id": "5fbcc4e39c97bd003e9de51d",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/38XUSf4LCV0CGQXLkLr7IVCAfFp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/rTKh1QGXGBqzRycNRYPJev8hB6q.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xtZw2JlOTsGaSCK0SxGo3Ny80wV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/mFLaJFwA19BuVe2sRUOFr3sYapA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/oKpk5kSM9kHpLjuzrqdk7W70EcL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 1.455,
+        "height": 725,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/odupcZZ1ahfaV6dAvCBaZEqZo6X.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1055
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/uyKtesW2lPI8zN5mS5TQd5dIRcv.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/etkc4MV1OhZMbnLUG8dVmzHvlSy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt12757266",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "رامي وحيد",
+    "رامي سمير وحيد"
+  ],
+  "biography": "ممثل مصري. بدأ حبه للفن منذ الصغر حينما كان والده يشارك في بعض المسرحيات، وكان هو يشارك بالتمثيل فيها، وعندما التحق بالجامعة قام بتكوين فريق تمثيل على مستوي الجامعات. كانت بدايته الفنية الفعلية من خلال فيلم (الجراج) مع الفنانة نجلاء فتحي والفنان فاروق الفيشاوي، ولأنه كان على علاقة بصديق والده المخرج محمد النجار رشحه للمشاركة في فيلم (قلب جريء)، وقام بعد ذلك بالمشاركة في العديد من الأفلام، منها (عمر وسلمي، حلم العمر).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1162788,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "رامي وحيد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3305,
+  "profile_path": "/1ufbSbG1Lh2YSvL1pvOJH6OXfbg.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "TheRamiWahid",
+    "instagram_id": "TheRamiWahid",
+    "tiktok_id": null,
+    "twitter_id": "ramiwahid",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1622,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1ufbSbG1Lh2YSvL1pvOJH6OXfbg.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

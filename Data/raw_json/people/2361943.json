@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "باسم ياخور"
+  ],
+  "biography": "",
+  "birthday": "1971-08-16",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2361943,
+  "imdb_id": "nm4771572",
+  "known_for_department": "Acting",
+  "name": "باسم ياخور",
+  "place_of_birth": "Syria",
+  "popularity": 0.4979,
+  "profile_path": "/bGH42YnqKpvcoNi4Q9ENoZtSs2I.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4771572",
+    "tvrage_id": null,
+    "wikidata_id": "Q2887394",
+    "facebook_id": null,
+    "instagram_id": "bassemyakhour",
+    "tiktok_id": null,
+    "twitter_id": "bassemyakhour",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bGH42YnqKpvcoNi4Q9ENoZtSs2I.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 612,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6TN8HSAsKv6aNcucuoi3qozQBFz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 408
+      }
+    ]
+  }
+}

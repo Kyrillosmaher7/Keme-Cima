@@ -1,0 +1,57 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "حجاج عبدالعظيم",
+    "Hajaj Abdel Azim",
+    " Hagag Abdel Azem",
+    "Hajjaj Abdul Azim"
+  ],
+  "biography": "ممثل كوميدي مصري، ولد في يوم ١٦ أغسطس من عام ١٩٦٠م بالقاهرة، شارك في العديد من الأعمال السينمائية والمسرحية والتليفزيونية التي ترك على كل منها بصمته الخاصة، ومن أبرز أعماله التلفزيونية: (محمود المصري) و(يوميات ونيس) و(مبروك جالك قلق)، كما قدم العديد من مسرحيات ومنها (مراتي زعيمة عصابة) و(حكيم عيون) و(الجميلة والوحشين)، بينما من الأعمال السينمائية التي شارك بها (فرحان ملازم آدم) و(٩٠ دقيقة) و(الإرهاب والكباب) و(عليا الطرب بالثلاثة) و( اللمبي) و(ابن عز) و(فول الصين العظيم) و(محامي خلع) و(عبده مواسم) و(ميدو مشاكل) و(الأولة في الغرام).",
+  "birthday": "1960-08-16",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1162871,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "حجاج عبدالعظيم",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.7272,
+  "profile_path": "/7jCaw613wGCWGvTSJp0YDeSwVmI.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "hagag.elazim",
+    "instagram_id": "hagagabdelazim",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1536,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7jCaw613wGCWGvTSJp0YDeSwVmI.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1024
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 624,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lLBTym7h3nquUxw8O8u7d2VPcRg.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 416
+      }
+    ]
+  }
+}

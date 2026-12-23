@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Majdy Bader",
+    "مجدي بدر"
+  ],
+  "biography": "ممثل مصري، كانت بدايته في منتصف التسعينيات من خلال التلفزيون حيث شارك في مسلسل (ساكن قصادي)، ومن بعدها توالت أعماله ما بين السينما والتلفزيون، من أبرز أعماله (سرايا عابدين، خاتم سليمان، الرقص على سلالم متحركة)",
+  "birthday": "1970-10-14",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 226456,
+  "imdb_id": "nm7737710",
+  "known_for_department": "Acting",
+  "name": "مجدي بدر",
+  "place_of_birth": "Egypt",
+  "popularity": 0.7987,
+  "profile_path": "/awpExPopvvOBm35TETQlt4JUjQc.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7737710",
+    "tvrage_id": null,
+    "wikidata_id": "Q39523830",
+    "facebook_id": null,
+    "instagram_id": "magdi.badr",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/awpExPopvvOBm35TETQlt4JUjQc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

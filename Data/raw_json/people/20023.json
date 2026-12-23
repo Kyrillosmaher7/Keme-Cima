@@ -1,0 +1,76 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "يوسف شاهين",
+    "Юсеф Шахин",
+    "Youssef Chahine"
+  ],
+  "biography": "مخرج مصري، ولد في مدينة الإسكندرية في أسرة متوسطة لمحام كاثوليكي هاجر إلى مصر من رحلة من لبنان في القرن 19، وأم مسيحية من أصل يوناني. وكان بيت أسرته يتحدث أربعة لغات، وتربّى على المذهب الكاثوليكي. بدأ دراسته في كلية (سان مارك) الفرنسية بالإسكندرية ومنها إلى (كلية فيكتوريا) الإنجليزية في مرحلته الثانوية. عام 1946 وبعد أن أقنع عائلته سافر إلى الولايات المتحدة حيث درس الفنون التمثيلية بكلية (مسرح باسادينا) بكاليفورنيا. وبعد عودته لمصر قرر أن يتحول للإخراج، وساعده المصور (ألفايس أورفانيلّي) في البدء بالعمل في السينما. أخرج أول فيلم له (بابا أمين) عام 1950 في سن 23. وتلاه بفيلم (ابن النيل) الذي دُعي فيه لمهرجان (كان) السينمائي للمرة الأولى. قدم العديد من الأعمال الخالدة مثل (المهاجر) و(المصير) و(إسكندريه ليه؟) و(هي فوضى). توفى عام 2008 بعد إصابته بجلطة في المخ.",
+  "birthday": "1926-01-25",
+  "deathday": "2008-07-27",
+  "gender": 2,
+  "homepage": null,
+  "id": 20023,
+  "imdb_id": "nm0149631",
+  "known_for_department": "Directing",
+  "name": "يوسف شاهين",
+  "place_of_birth": "Alexandria, Egypt",
+  "popularity": 0.6235,
+  "profile_path": "/eISYmf4YgY39B6ss0jbwwi2gJhz.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/01dcdz",
+    "freebase_id": null,
+    "imdb_id": "nm0149631",
+    "tvrage_id": null,
+    "wikidata_id": "Q312611",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 771,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eISYmf4YgY39B6ss0jbwwi2gJhz.jpg",
+        "vote_average": 6.722,
+        "vote_count": 6,
+        "width": 514
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 570,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iMj4zYDHDIt2WiBefBm8EMSYYbl.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 380
+      },
+      {
+        "aspect_ratio": 0.671,
+        "height": 800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dYdqsRYiooiI8KhKRPTxBwbChAt.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 537
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1242,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/a4ctXum9YIp0s1FdrkP9dDL8ofM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 828
+      }
+    ]
+  }
+}

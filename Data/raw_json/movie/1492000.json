@@ -1,0 +1,160 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1492000,
+  "imdb_id": null,
+  "origin_country": [
+    "EG",
+    "DE"
+  ],
+  "original_language": "ar",
+  "original_title": "Hoda - Mother on Hold",
+  "overview": "",
+  "popularity": 0.3315,
+  "poster_path": "/k27JNmvRcGKHkG0EymlnCYxQTVr.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2025-07-22",
+  "revenue": 0,
+  "runtime": 30,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "Hoda - Mother on Hold",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5480489,
+        "known_for_department": "Acting",
+        "name": "Hoda Stefanos",
+        "original_name": "Hoda Stefanos",
+        "popularity": 0.0826,
+        "profile_path": null,
+        "cast_id": 1,
+        "character": "Self",
+        "credit_id": "683ec87148f69b58cfad85d7",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5480490,
+        "known_for_department": "Acting",
+        "name": "Mariam Sami",
+        "original_name": "Mariam Sami",
+        "popularity": 0.1045,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "Self",
+        "credit_id": "683ec883b290d5d2c028957f",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5480491,
+        "known_for_department": "Acting",
+        "name": "Laila Nicholas",
+        "original_name": "Laila Nicholas",
+        "popularity": 0.1437,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "Self",
+        "credit_id": "683ec88eb4893aa2b468a4a7",
+        "order": 2
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5480492,
+        "known_for_department": "Directing",
+        "name": "Rabelle Ramez Erian",
+        "original_name": "Rabelle Ramez Erian",
+        "popularity": 0.1747,
+        "profile_path": null,
+        "credit_id": "683ec89ee9b8d21fc268a3cb",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3945871,
+        "known_for_department": "Directing",
+        "name": "Felizitas Hoffman",
+        "original_name": "Felizitas Hoffman",
+        "popularity": 0.0826,
+        "profile_path": null,
+        "credit_id": "683ec8beb38c79449efcad17",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2966941,
+        "known_for_department": "Camera",
+        "name": "Rita Hajjar",
+        "original_name": "Rita Hajjar",
+        "popularity": 0.1031,
+        "profile_path": null,
+        "credit_id": "683ec8c89b8791bc335389fd",
+        "department": "Crew",
+        "job": "Cinematography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3218791,
+        "known_for_department": "Directing",
+        "name": "Ahmed Abdel Mohsen",
+        "original_name": "Ahmed Abdel Mohsen",
+        "popularity": 0.2624,
+        "profile_path": null,
+        "credit_id": "683ec8d6e1842d6cf4fdbb8d",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 842,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/k27JNmvRcGKHkG0EymlnCYxQTVr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 561
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

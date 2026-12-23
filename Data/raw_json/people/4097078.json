@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد رفعت",
+    "Ahmad Refaat"
+  ],
+  "biography": "ممثل مصري، ولد في 19 مارس 1979، تخرج في قسم محاسبة بكلية التجارة جامعة الزقازيق، وكانت هوايته التمثيل حيث قام بتمثيل أكثر من 12 مسرحية، كانت بدايته الحقيقية في عام 1999 من خلال فيلم (فتاة من إسرائيل)، وشارك في مسلسلات (رجل غني فقير جدًا، خيبر، كاريوكا، نابليون والمحروسة).",
+  "birthday": "1979-03-19",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4097078,
+  "imdb_id": "nm9790256",
+  "known_for_department": "Acting",
+  "name": "أحمد رفعت",
+  "place_of_birth": null,
+  "popularity": 0.4694,
+  "profile_path": "/wmVsIsfFIZggGMgnCPtGYsIMlNF.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm9790256",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ahmed.refaat.906",
+    "instagram_id": "ahmedrefaat_official1",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wmVsIsfFIZggGMgnCPtGYsIMlNF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

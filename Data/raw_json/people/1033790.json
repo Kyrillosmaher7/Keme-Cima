@@ -1,0 +1,48 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "هادي الباجورى",
+    "هادى الباجوري",
+    "هادى الباجورى",
+    "هادي الباجوري",
+    "Hady El Bagoury "
+  ],
+  "biography": "",
+  "birthday": "1973-08-04",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1033790,
+  "imdb_id": "nm5048826",
+  "known_for_department": "Directing",
+  "name": "هادى الباجورى",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4694,
+  "profile_path": "/2VLWcdabozA4ALoqNojLx7SNfZi.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm5048826",
+    "tvrage_id": null,
+    "wikidata_id": "Q22928578",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2VLWcdabozA4ALoqNojLx7SNfZi.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 933
+      }
+    ]
+  }
+}

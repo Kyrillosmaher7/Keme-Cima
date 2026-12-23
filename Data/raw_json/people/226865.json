@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "جرجس جبارة",
+    "Jerjes Jbara",
+    "Gerges Gabbara",
+    "Gerges Gabara"
+  ],
+  "biography": "",
+  "birthday": "1945-01-21",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 226865,
+  "imdb_id": "nm4772209",
+  "known_for_department": "Acting",
+  "name": "جرجس جبارة",
+  "place_of_birth": "Syria",
+  "popularity": 0.6386,
+  "profile_path": "/jYCVtZMXwAm1h2kq0nlX8Sa5WJ4.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4772209",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jYCVtZMXwAm1h2kq0nlX8Sa5WJ4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

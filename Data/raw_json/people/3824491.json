@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "MajsaM"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3824491,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "Majed Z. Samman",
+  "place_of_birth": "Riyadh, Saudi Arabia",
+  "popularity": 0.1401,
+  "profile_path": "/hDbE6JBxK4ohYoEIJjYNPDRd1P0.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1813,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hDbE6JBxK4ohYoEIJjYNPDRd1P0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1208
+      }
+    ]
+  }
+}

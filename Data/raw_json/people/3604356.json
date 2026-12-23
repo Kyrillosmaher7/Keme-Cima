@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد النحاس"
+  ],
+  "biography": "مخرج وكاتب سيناريو مصري، ولد في عام 1950، وحصل على درجة البكالوريوس من قسم السيناريو بالمعهد العالي للسينما في عام 1977. بدأ كمساعد مخرج مع عدد من المخرجين أثناء فترة الدراسة بالمعهد منذ عام 1975، ومنهم كمال الشيخ وأحمد فؤاد ومحمد راضي.\n\nأخرج أحمد النحاس أول فيلم طويل له في عام 1984 وهو (الطائرة المفقودة)، ثم تلاه بأفلام (الأوغاد، السجينتان، الشيطانة, القلب وما يعشق)\n\nمنذ منتصف حقبة التسعينات تفرغ أحمد النحاس ﻹخراج المسلسلات التليفزيونية، ومن أبرز أعماله: (الوتد، سلمى يا سلامة، حكايات المدندش، الخفافيش).",
+  "birthday": "1950-01-10",
+  "deathday": "2023-09-25",
+  "gender": 2,
+  "homepage": null,
+  "id": 3604356,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "أحمد النحاس",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6197,
+  "profile_path": "/aLlBfVUA2YLy5TJs6R2ngqHBJIn.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 676,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aLlBfVUA2YLy5TJs6R2ngqHBJIn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 451
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zKTJmWUMpRjr0huGPTSypJFFnVO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

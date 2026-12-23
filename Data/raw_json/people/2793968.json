@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد خميس",
+    "Mohamed Khamis"
+  ],
+  "biography": "ممثل ومخرج مصري، ولد في مدينة دمنهور التابعة لمحافظة البحيرة عام ١٩٧٦، شارك في العمل مع العديد من الفرق المسرحية، منها فرقة الفنون المسرحية بكلية طب الأسنان وفرقة مركز الاسكندرية للإبداع وفرقة الإسكندرية المستقلة للفنون المسرحية. شارك محمد خميس في عدد من الأفلام السينمائية بأدوار قصيرة، منها (١٠٠٠ مبروك، عسل أسود، الكبير قوي، فاصل ونعود، ميكروفون).",
+  "birthday": "1976-04-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2793968,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد خميس",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5463,
+  "profile_path": "/lsBgu69Ta7MJ8fVNC7ulKGZfdRZ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "abosamia",
+    "instagram_id": "mohamedkhamis.artist",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": "MohamedKhamischannel"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 768,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lsBgu69Ta7MJ8fVNC7ulKGZfdRZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 512
+      }
+    ]
+  }
+}

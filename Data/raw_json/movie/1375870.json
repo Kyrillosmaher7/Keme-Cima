@@ -1,0 +1,244 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1375870,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "كيلو 64",
+  "overview": "",
+  "popularity": 0.8486,
+  "poster_path": "/w4yXySrFROnq63bk02Fvh8AgtJT.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2018-11-22",
+  "revenue": 0,
+  "runtime": 61,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "كيلو 64",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6047287,
+        "known_for_department": "Acting",
+        "name": "Wael El-Shenawy",
+        "original_name": "Wael El-Shenawy",
+        "popularity": 0.4826,
+        "profile_path": null,
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "69a72bfccc793e39cb080371",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6047289,
+        "known_for_department": "Acting",
+        "name": "Hazem El-Shenawy",
+        "original_name": "Hazem El-Shenawy",
+        "popularity": 0.5291,
+        "profile_path": null,
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "69a72c0b0623ceb562db1832",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6047290,
+        "known_for_department": "Acting",
+        "name": "Nadia Halawa",
+        "original_name": "Nadia Halawa",
+        "popularity": 0.1655,
+        "profile_path": null,
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "69a72c1c42f11c7984db184a",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3758843,
+        "known_for_department": "Directing",
+        "name": "Amir El-Shenawy",
+        "original_name": "Amir El-Shenawy",
+        "popularity": 0.3807,
+        "profile_path": "/rq0yy0SVptNOeUdWsUY7snaNp8Y.jpg",
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "69a72c27a9b2dfe9a3b6d025",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1869427,
+        "known_for_department": "Directing",
+        "name": "كريم الشناوي",
+        "original_name": "كريم الشناوي",
+        "popularity": 0.5364,
+        "profile_path": "/2VlNOCynkRKOlaAZssmKONTzAbx.jpg",
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "69a72c32e143d2cde2080372",
+        "order": 4
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3758843,
+        "known_for_department": "Directing",
+        "name": "Amir El-Shenawy",
+        "original_name": "Amir El-Shenawy",
+        "popularity": 0.3807,
+        "profile_path": "/rq0yy0SVptNOeUdWsUY7snaNp8Y.jpg",
+        "credit_id": "6719294e4542e371fe0a2da5",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3758843,
+        "known_for_department": "Directing",
+        "name": "Amir El-Shenawy",
+        "original_name": "Amir El-Shenawy",
+        "popularity": 0.3807,
+        "profile_path": "/rq0yy0SVptNOeUdWsUY7snaNp8Y.jpg",
+        "credit_id": "6719295d5be9e8759da6ba7d",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3019030,
+        "known_for_department": "Editing",
+        "name": "Badr Dahi",
+        "original_name": "Badr Dahi",
+        "popularity": 0.098,
+        "profile_path": null,
+        "credit_id": "671929864542e371fe0a2dc4",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5882387,
+        "known_for_department": "Directing",
+        "name": "محمد طاهر",
+        "original_name": "Mohamed Taher",
+        "popularity": 0.463,
+        "profile_path": null,
+        "credit_id": "69a72b598261e74cb7c6c839",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5882387,
+        "known_for_department": "Directing",
+        "name": "محمد طاهر",
+        "original_name": "Mohamed Taher",
+        "popularity": 0.463,
+        "profile_path": null,
+        "credit_id": "69a72b770f43b771c3db188d",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1869427,
+        "known_for_department": "Directing",
+        "name": "كريم الشناوي",
+        "original_name": "كريم الشناوي",
+        "popularity": 0.5364,
+        "profile_path": "/2VlNOCynkRKOlaAZssmKONTzAbx.jpg",
+        "credit_id": "69a72b8dac40c96b619647a8",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3758843,
+        "known_for_department": "Directing",
+        "name": "Amir El-Shenawy",
+        "original_name": "Amir El-Shenawy",
+        "popularity": 0.3807,
+        "profile_path": "/rq0yy0SVptNOeUdWsUY7snaNp8Y.jpg",
+        "credit_id": "69a72b99e48f10745f3d1361",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2029598,
+        "known_for_department": "Sound",
+        "name": "Karim Younis",
+        "original_name": "Karim Younis",
+        "popularity": 0.1089,
+        "profile_path": "/iiL2cfLL5Tc1f25P9gkZDAIyRV3.jpg",
+        "credit_id": "69a72bb3ac40c96b619647ae",
+        "department": "Sound",
+        "job": "Music"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2048,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/w4yXySrFROnq63bk02Fvh8AgtJT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1365
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

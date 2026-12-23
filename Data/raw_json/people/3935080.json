@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "نورا السباعي"
+  ],
+  "biography": "ممثلة مصرية، من مواليد القاهرة، شاركت في العديد من الأعمال الفنية المتنوعة، ومن أبرز أفلامها (خلطة فوزية، اثنين على الرصيف، السيد أبو العربي وصل)، ومن مسرحياتها (مرسي عاوز كرسي، مراتي زعيمة عصابة).",
+  "birthday": "1975-05-05",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3935080,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "نورا السباعي",
+  "place_of_birth": "Egypt",
+  "popularity": 1.0579,
+  "profile_path": "/rTU2flUwRt2Ug7w1mYe1G3jhvup.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rTU2flUwRt2Ug7w1mYe1G3jhvup.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/soq8Na2L3fOGOJljUruGDFj15IV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sbHjOUIVCaSabSk1SA9p3RK0fCf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

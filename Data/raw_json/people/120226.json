@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1957-05-29",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 120226,
+  "imdb_id": "nm0538532",
+  "known_for_department": "Directing",
+  "name": "محسن مخملباف",
+  "place_of_birth": "Tehran, Iran",
+  "popularity": 1.917,
+  "profile_path": "/4QvsWx8DkKnomRfnfbSQRocRBEQ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0538532",
+    "tvrage_id": null,
+    "wikidata_id": "Q55211",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4QvsWx8DkKnomRfnfbSQRocRBEQ.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nM9GbPg5CyrtA9FkP2PcVyb71sv.jpg",
+        "vote_average": 1.75,
+        "vote_count": 3,
+        "width": 2000
+      }
+    ]
+  }
+}

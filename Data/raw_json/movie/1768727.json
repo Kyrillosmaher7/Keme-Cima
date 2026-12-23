@@ -1,0 +1,204 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 10770,
+      "name": "فيلم تلفازي"
+    }
+  ],
+  "homepage": "",
+  "id": 1768727,
+  "imdb_id": "tt45670313",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "يموت الزمار",
+  "overview": "رامز عبدالبديع صحفي شغوف بالثقافة يبتعد عن أسرته بسبب عمله، بينما يختار زميله أحمد موضوعات مثيرة للجدل تجلب له المتاعب. سرعان ما يجد الاثنان نفسيهما أمام تحديات غير متوقعة تغير مجرى حياتهما.",
+  "popularity": 1.4006,
+  "poster_path": "/5jC3A8OEEX8Ta80jXoVgwmQjMf0.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2000-01-01",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "يموت الزمار",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164914,
+        "known_for_department": "Acting",
+        "name": "ليلى طاهر",
+        "original_name": "Laila Taher",
+        "popularity": 0.5523,
+        "profile_path": "/5fod7Cs6hlquA0LwJwf3se8qtJk.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "6aa472dbd499d652f44a6f10",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1811097,
+        "known_for_department": "Acting",
+        "name": "محمد الدفراوي",
+        "original_name": "محمد الدفراوي",
+        "popularity": 0.3539,
+        "profile_path": "/4CGr65FeV7mSZEytzZ8uKYf4TX6.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "6aa47316047967cbd68cf2e5",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1162383,
+        "known_for_department": "Acting",
+        "name": "سعيد عبدالغني",
+        "original_name": "Saeed Abdel Ghani",
+        "popularity": 0.3861,
+        "profile_path": "/hoNSmqeI0igfjA7njBriJY9uRzj.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "6aa4732048598656b97ab122",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1324543,
+        "known_for_department": "Acting",
+        "name": "محمد خيري",
+        "original_name": "Mohamed Khairy",
+        "popularity": 0.3812,
+        "profile_path": "/fiz2KQXZbO5Q0zhGyzWPM5Lf0Vf.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "6aa473295e3d484fb6e9d001",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3533873,
+        "known_for_department": "Acting",
+        "name": "عادل برهام",
+        "original_name": "Adel Borham",
+        "popularity": 0.4757,
+        "profile_path": "/mvHLi2e9Sun55HQJM04j3jfwvq3.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "6aa4732f6261aef18313988b",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6465793,
+        "known_for_department": "Writing",
+        "name": "إمام الصفطاوي",
+        "original_name": "Imam Al Saftawy",
+        "popularity": 0.4828,
+        "profile_path": null,
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "6aa4733e74a19a2b14c4e461",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1163620,
+        "known_for_department": "Acting",
+        "name": "أحمد سعيد عبدالغني",
+        "original_name": "أحمد سعيد عبدالغني",
+        "popularity": 0.8551,
+        "profile_path": "/xNK32PrpCGpaIjjB3cjI9wNvnuW.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "6aa4736df8dfe2bb76289fe4",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1165726,
+        "known_for_department": "Acting",
+        "name": "Yasmine Al Jilany",
+        "original_name": "Yasmine Al Jilany",
+        "popularity": 0.7797,
+        "profile_path": "/hl9I4LWQ2fHC0rQ6CEYOrysOsGf.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "6aa473ac24bd4df55a61e715",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4717058,
+        "known_for_department": "Acting",
+        "name": "سيد عبدالفتاح",
+        "original_name": "Sayed Abdel Fattah",
+        "popularity": 0.4389,
+        "profile_path": "/1RNuk9ChsZdAyFpmapxw1xTz0L9.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "6aa473bea5211524fbe9cfd0",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2229151,
+        "known_for_department": "Acting",
+        "name": "صالح العويل",
+        "original_name": "Saleh El Aweil",
+        "popularity": 0.5298,
+        "profile_path": "/erMDH8xmgadyVilpI8KKT2ipKSp.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "6aa473c5751af2a2b67ab14f",
+        "order": 9
+      }
+    ],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/5jC3A8OEEX8Ta80jXoVgwmQjMf0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt45670313",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

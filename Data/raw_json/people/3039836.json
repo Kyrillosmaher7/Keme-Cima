@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمود مسعود"
+  ],
+  "biography": "ممثل مصري، ولد في عام 1952، حصل على درجة البكالوريوس من المعهد العالي للفنون المسرحية في عام 1975، وعمل عقب التخرج في مسرح الطليعة، ثم شارك في بطولة عدد كبير من الأفلام السينمائية، منها (مجانينو، المتمرد، الشرسة، حكاية تو)، ثم شارك بالعديد من الدوار في التليفزيون، ومن المسلسلات التي عمل بها: (اللقاء الثاني، مغامرات زكية هانم، جمهورية زفتى، أكتوبر الآخر)",
+  "birthday": "1952-09-03",
+  "deathday": "2020-06-11",
+  "gender": 2,
+  "homepage": null,
+  "id": 3039836,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمود مسعود",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4058,
+  "profile_path": "/1n5hZGU9rIagydYynph11WwLJx7.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1n5hZGU9rIagydYynph11WwLJx7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

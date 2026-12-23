@@ -1,0 +1,469 @@
+{
+  "adult": false,
+  "backdrop_path": "/536vkVNUB7fAacf9sioixxTvR66.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1462060,
+  "imdb_id": "tt41986848",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "إذما",
+  "overview": "يتلقى شاب ثلاثيني هدية غامضة في عيد ميلاده من شخص غير متوقع، فتتغير حياته بعدها تمامًا ويدخل في العديد من التجارب، ويبدأ في إعادة النظر إلى ماضيه ومحاولة اكتشاف ذاته، والسعي نحو إصلاح حياته المحطمة.",
+  "popularity": 0.7773,
+  "poster_path": "/DNIz9Zqg3fOtrzJVcacrMpQoKX.jpg",
+  "production_companies": [
+    {
+      "id": 146222,
+      "logo_path": "/aYGbncSrMXxOu7GMfJv74kw3sEj.png",
+      "name": "The Producers",
+      "origin_country": "EG"
+    },
+    {
+      "id": 233576,
+      "logo_path": "/nMkA2jqXOQNLiWNcDf3eS5XSiM5.png",
+      "name": "Shofha",
+      "origin_country": "EG"
+    },
+    {
+      "id": 34320,
+      "logo_path": "/wiYuQiEr15YGdedQP1h9vzsGXVf.png",
+      "name": "Film Clinic",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2026-05-26",
+  "revenue": 0,
+  "runtime": 110,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "إذما",
+  "video": false,
+  "vote_average": 1.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1301937,
+        "known_for_department": "Acting",
+        "name": "أحمد داود",
+        "original_name": "أحمد داود",
+        "popularity": 0.799,
+        "profile_path": "/a7p4iWp2i5yymtdRmGMtyPHGZHh.jpg",
+        "cast_id": 1,
+        "character": "عيسى الشواف (كبيراً)",
+        "credit_id": "67f6c3006c3583c97599db03",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1963368,
+        "known_for_department": "Acting",
+        "name": "سلمى أبو ضيف",
+        "original_name": "Salma Abu Deif",
+        "popularity": 1.2513,
+        "profile_path": "/lCFxbfKTnWObrOjU5LdsIBJxXpx.jpg",
+        "cast_id": 6,
+        "character": "سيرا (كبيرة)",
+        "credit_id": "6835f774b457cf5dd1055c95",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1832148,
+        "known_for_department": "Acting",
+        "name": "بسنت شوقي",
+        "original_name": "Bassant Shawqi",
+        "popularity": 1.0192,
+        "profile_path": "/vEtZuVBEQllyLyb4p3ZgVlAAqRv.jpg",
+        "cast_id": 9,
+        "character": "أسماء",
+        "credit_id": "69b96cfd57c3f7537a0207c7",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4284203,
+        "known_for_department": "Acting",
+        "name": "حمزة دياب",
+        "original_name": "Hamza Diab",
+        "popularity": 2.4176,
+        "profile_path": "/zGH3eExDM4wJPqixEoN3VwqB6Am.jpg",
+        "cast_id": 8,
+        "character": "عيسى الشواف (صغيراً)",
+        "credit_id": "6885089b2e48947adff78885",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4541309,
+        "known_for_department": "Acting",
+        "name": "جاسيكا حسام الدين",
+        "original_name": "Jassica Hosam El Din",
+        "popularity": 0.9099,
+        "profile_path": "/znQy16z016Z8yrDtY7HNoVvq7SX.jpg",
+        "cast_id": 7,
+        "character": "سيرا (مراهقة)",
+        "credit_id": "6835f78fe5b8d06413055e22",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2963473,
+        "known_for_department": "Acting",
+        "name": "غفران محمد",
+        "original_name": "Ghofran Mohamed",
+        "popularity": 0.1316,
+        "profile_path": "/gTlOJCJM9EUNzqASbjdCfROg8jF.jpg",
+        "cast_id": 18,
+        "character": "رنا (مراهقة)",
+        "credit_id": "6a2544b1d0b88858eec0fb6e",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 233479,
+        "known_for_department": "Acting",
+        "name": "محمد فراج",
+        "original_name": "محمد فراج",
+        "popularity": 1.2138,
+        "profile_path": "/hjMAlmyVRbZe9mRrhjO0l5EpsAn.jpg",
+        "cast_id": 19,
+        "character": "مصطفى - ضيف شرف",
+        "credit_id": "6a2544c15d196f61a9b242ae",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 213343,
+        "known_for_department": "Acting",
+        "name": "سوسن بدر",
+        "original_name": "Sawsan Badr",
+        "popularity": 1.1892,
+        "profile_path": "/yHgnipZ0bDUjjdf1Pu9S7bEhcun.jpg",
+        "cast_id": 20,
+        "character": "جدة عيسى - ضيف شرف",
+        "credit_id": "6a2544cb86775b9cdec0fcbd",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4138793,
+        "known_for_department": "Acting",
+        "name": "ميران عبدالوارث",
+        "original_name": "Miran Abdelwareth",
+        "popularity": 0.6692,
+        "profile_path": "/uZqh3HPoHBRVXS1bZJJHt5wI0VD.jpg",
+        "cast_id": 21,
+        "character": "",
+        "credit_id": "6a2544d3026774b32e631131",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2495473,
+        "known_for_department": "Acting",
+        "name": "لبنى ونس",
+        "original_name": "Lobna Wanas",
+        "popularity": 0.7152,
+        "profile_path": "/nG3TOOaWYsBpLEWjo12VrydCaMQ.jpg",
+        "cast_id": 22,
+        "character": "أم عيسي",
+        "credit_id": "6a2544de421163aa83b24611",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1167782,
+        "known_for_department": "Acting",
+        "name": "إسماعيل فرغلي",
+        "original_name": "إسماعيل فرغلي",
+        "popularity": 0.731,
+        "profile_path": "/hfmGFbC0j7opRY4PFDrVlEKbAzk.jpg",
+        "cast_id": 23,
+        "character": "أبو عيسي",
+        "credit_id": "6a2544e9fe71c7a3f8ec6285",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 6269505,
+        "known_for_department": "Acting",
+        "name": "جولي سليم",
+        "original_name": "Jolie salim",
+        "popularity": 0.0848,
+        "profile_path": "/ehX31IkvmtinEdMrjXundeStnpC.jpg",
+        "cast_id": 24,
+        "character": "",
+        "credit_id": "6a25450ef7111e66ac5d1833",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4624252,
+        "known_for_department": "Acting",
+        "name": "أمير عبدالواحد",
+        "original_name": "Amir Abdul Wahid",
+        "popularity": 0.3464,
+        "profile_path": "/pTczf6KFTBsJMEgoQjqH846BbTw.jpg",
+        "cast_id": 25,
+        "character": "هيثم",
+        "credit_id": "6a25460ff7111e66ac5d183e",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1165518,
+        "known_for_department": "Acting",
+        "name": "منى هلا",
+        "original_name": "Mona Hala",
+        "popularity": 0.4632,
+        "profile_path": "/2965rscx0mfz2rYA8BKSLvTFE4I.jpg",
+        "cast_id": 26,
+        "character": "ندى",
+        "credit_id": "6a25461dc1da33263e5d19f8",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2477720,
+        "known_for_department": "Acting",
+        "name": "زهرة رامي",
+        "original_name": "Zahra Ramy",
+        "popularity": 0.1871,
+        "profile_path": "/nYL339M30Ik7qGnL0wKVshj9gFm.jpg",
+        "cast_id": 27,
+        "character": "رنا",
+        "credit_id": "6a254628c1da33263e5d19fd",
+        "order": 14
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1614519,
+        "known_for_department": "Writing",
+        "name": "محمد صادق",
+        "original_name": "محمد صادق",
+        "popularity": 1.0037,
+        "profile_path": "/iL5ZW3wXnw29nf4l6mP2fLhQSXJ.jpg",
+        "credit_id": "67f6c3227b43bdce20ade769",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1614519,
+        "known_for_department": "Writing",
+        "name": "محمد صادق",
+        "original_name": "محمد صادق",
+        "popularity": 1.0037,
+        "profile_path": "/iL5ZW3wXnw29nf4l6mP2fLhQSXJ.jpg",
+        "credit_id": "67f6c3391bc639566ad938e1",
+        "department": "Writing",
+        "job": "Novel"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1614519,
+        "known_for_department": "Writing",
+        "name": "محمد صادق",
+        "original_name": "محمد صادق",
+        "popularity": 1.0037,
+        "profile_path": "/iL5ZW3wXnw29nf4l6mP2fLhQSXJ.jpg",
+        "credit_id": "67f6c3441bc639566ad938ee",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2806472,
+        "known_for_department": "Production",
+        "name": "هاني أسامة",
+        "original_name": "Hani Osama",
+        "popularity": 0.1757,
+        "profile_path": "/zR491VleJrYx2LGtgzyqVvrHnqL.jpg",
+        "credit_id": "69b96d6ee796f94bed9605e3",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4710127,
+        "known_for_department": "Camera",
+        "name": "محمود غسان",
+        "original_name": "Mahmoud Ghassan",
+        "popularity": 0.0809,
+        "profile_path": null,
+        "credit_id": "69b96da4837926c05957cb39",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2712724,
+        "known_for_department": "Art",
+        "name": "Asem Ali",
+        "original_name": "Asem Ali",
+        "popularity": 0.0834,
+        "profile_path": null,
+        "credit_id": "69b9be68837926c05957cdf4",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3660645,
+        "known_for_department": "Editing",
+        "name": "Mohamed Eid",
+        "original_name": "Mohamed Eid",
+        "popularity": 0.0886,
+        "profile_path": null,
+        "credit_id": "69b9be8d3d21e1ea023ba74a",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2712726,
+        "known_for_department": "Sound",
+        "name": "Alaa Atef",
+        "original_name": "Alaa Atef",
+        "popularity": 0.0944,
+        "profile_path": "/s6jIEHOLSSBY4Va6cduPn749Vgr.jpg",
+        "credit_id": "69b9beccba0cd59c782c8e26",
+        "department": "Sound",
+        "job": "Sound Engineer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4074441,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Monia Fath El Bab",
+        "original_name": "Monia Fath El Bab",
+        "popularity": 0.171,
+        "profile_path": "/f570xBzWwk42yU008TyBpsVQdZJ.jpg",
+        "credit_id": "69b9bedd00218d68fe3bca6e",
+        "department": "Costume & Make-Up",
+        "job": "Costume Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5099620,
+        "known_for_department": "Sound",
+        "name": "Mina Samy",
+        "original_name": "Mina Samy",
+        "popularity": 0.3335,
+        "profile_path": null,
+        "credit_id": "6a2209a7a0f3766e80ff55fc",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2963473,
+        "known_for_department": "Acting",
+        "name": "غفران محمد",
+        "original_name": "Ghofran Mohamed",
+        "popularity": 0.1316,
+        "profile_path": "/gTlOJCJM9EUNzqASbjdCfROg8jF.jpg",
+        "credit_id": "6a25469f5d196f61a9b242b6",
+        "department": "Sound",
+        "job": "Songs"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1053,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/536vkVNUB7fAacf9sioixxTvR66.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1872
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/DNIz9Zqg3fOtrzJVcacrMpQoKX.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2976,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/mZojcSOJkMLnaEhpK9ojBU9k9W3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1984
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt41986848",
+    "wikidata_id": "Q139822698",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

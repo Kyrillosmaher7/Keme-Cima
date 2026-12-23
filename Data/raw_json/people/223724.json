@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "شريف منير",
+    "Sherif Mounir"
+  ],
+  "biography": "ممثل مصري، ولد في مدينة المنصورة التابعة لمحافظة الدقهلية في عام 1959. التحق بالدراسة في قسم التمثيل بالمعهد العالي للفنون المسرحية بناء على نصيحة الشاعر الراحل صلاح جاهين، وبدأ الظهور في عدد من الأعمال الفنية منذ منتصف الثمانينات، حيث شارك في مسلسلات (رحلة المليون، بكيزة وزغلول، ليالي الحلمية)، وفي أفلام (الطوفان، ضربة معلم، أبناء وقتلة). سطع نجمه بشدة في فترة التسعينات من خلال تأديته لشخصية يوسف في فيلم (الكيت كات). ومنذ ذلك الوقت شارك في عدد كبير من الأفلام، منها: (ديسكو ديسكو، رومانتيكا، شورت وفانلة وكاب، سهر الليالي، ولاد العم، هستيريا).",
+  "birthday": "1959-05-14",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 223724,
+  "imdb_id": "nm0609833",
+  "known_for_department": "Acting",
+  "name": "شريف منير",
+  "place_of_birth": "El Mansoura, Egypt",
+  "popularity": 1.3882,
+  "profile_path": "/69ttY5VkABXQeTcFZBkxcxvaXjf.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0609833",
+    "tvrage_id": null,
+    "wikidata_id": "Q12218750",
+    "facebook_id": "sherif.moneer.35",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/69ttY5VkABXQeTcFZBkxcxvaXjf.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1024,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3oAvjg4NS6AGhGRqzOAqQrvyHQX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 683
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cIbuc6kuRXaQuCsx8byu8cDF85W.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "ممثل مصري من مواليد مدينة بورسعيد عام 1985م، وتخرج في كلية اللغات والترجمة بجامعة الأزهر، لم يعمل بالتمثيل بعد تخرجه مباشرة، بل عمل في شركة اتصالات كمسوق، ثم عمل في مجال الكتابة الساخرة وأصبح ضمن فريق الكتابة للبرنامج الساخر الذي يقدمه المذيع أكرم حسنى، ليذيع صيته أكثر وينضم لفريق كتابة برنامج البلاتوه ثم برنامج الشهير أبله فاهيتا، كل هذا قبل ظهوره كممثل، قدم فيديوهات باسم ( الموظف المثالي – نجوم بتحب مصر ) وهي فيديوهات كوميدية، ولاقت نجاحًا كبيرًا، خاصة بعدما بدأ في تصوير فيديوهات تمثيل بنفسه، وليظهر بعدها لأول مرة في برنامج snl بالعربي في موسميه الثالث والرابع حتى عام 2016، ليظهر كممثل حقيقي عام 2018 في مسلسل كلبش 2.",
+  "birthday": "1985-08-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2101027,
+  "imdb_id": "nm9509183",
+  "known_for_department": "Acting",
+  "name": "عمرو وهبة",
+  "place_of_birth": "Port Said, Egypt",
+  "popularity": 0.6352,
+  "profile_path": "/5vWR6lJ6s3pPAaujCQ0KvJBUYmi.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm9509183",
+    "tvrage_id": null,
+    "wikidata_id": "Q111661296",
+    "facebook_id": "amr.waahba",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 709,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5vWR6lJ6s3pPAaujCQ0KvJBUYmi.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 473
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1205,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/byfZdzfvC0kUpF24GpQMyRdEeJr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 803
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "شاهين",
+    "احمد مجدى عبد الفتاح",
+    "Ahmed Magdy Abdel Fattah"
+  ],
+  "biography": "احمد مجدى عبد الفتاح الشهير بشاهين، هو مغني راب وممثل مصري، شارك بالتمثيل في عدد من الأعمال الفنية، ومنها: مسلسل بيمبو عام 2021، ومسلسل سوشيال عام 2022.",
+  "birthday": "1991-10-23",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3350491,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "شاهين",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3364,
+  "profile_path": "/vRkVnIPHQDh3iShb7JYQnuPTcRn.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "theshahyn",
+    "instagram_id": "theshahyn",
+    "tiktok_id": null,
+    "twitter_id": "theshahyn",
+    "youtube_id": "Shahyn"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vRkVnIPHQDh3iShb7JYQnuPTcRn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمود فايز",
+    "Mahmoud Fayez"
+  ],
+  "biography": "شارك بالتمثيل في مسلسل ولاد ناس، إنتاج عام 2021، وشارك في مسلسل إلا أنا ج2، إنتاج عام 2021.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3557727,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمود فايز",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1035,
+  "profile_path": "/AaM8SLol4L19krJMhn8TC6scte9.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mah.fayez",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AaM8SLol4L19krJMhn8TC6scte9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

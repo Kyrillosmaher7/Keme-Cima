@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "جاميكا",
+    "محمود جاميكا"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3521392,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "Mahmoud Jamaica",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1978,
+  "profile_path": "/yj0K1sE9kZgLztn1V9nvX0wfORw.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mahmoud.jamica.7",
+    "instagram_id": "mahmoudjamaicaofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yj0K1sE9kZgLztn1V9nvX0wfORw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

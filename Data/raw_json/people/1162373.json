@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "منة فضالي",
+    "Menna Fadaly"
+  ],
+  "biography": "ممثلة مصرية، ولدت في مدينة القاهرة في عام 1983، بدأت التمثيل منذ عام 2002 من خلال المسلسل التليفزيوني (أين قلبي؟) بعدما قدمتها والدتها إلى المخرج مجدي أبو عميرة، ومن بعده مثلت في عدد كبير من المسلسلات التليفزيونية، منها: (الملك فاروق، الناس في كفر عسكر، آن الأوان، لحظات حرجة، سكة الهلالي، عفاريت السيالة).",
+  "birthday": "1983-09-04",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1162373,
+  "imdb_id": "nm1760084",
+  "known_for_department": "Acting",
+  "name": "منة فضالي",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.7606,
+  "profile_path": "/a8OIUvT0f7lTQUrBNo6W2HBT4SD.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0g9w2yp",
+    "freebase_id": null,
+    "imdb_id": "nm1760084",
+    "tvrage_id": null,
+    "wikidata_id": "Q6817165",
+    "facebook_id": "OfficialMennaFadaly",
+    "instagram_id": "manoushafadali",
+    "tiktok_id": "mennafadaliofficial",
+    "twitter_id": "MennaFadali",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 763,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/a8OIUvT0f7lTQUrBNo6W2HBT4SD.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 508
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 728,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vi1fH6QOI6WvOEu94KfKjfEF1vF.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 485
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sYHvvHn98mAIhWeTqmgP553rhxh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

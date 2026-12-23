@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "نسمة سمير"
+  ],
+  "biography": "صحفية، وسيناريست مصرية، وُلدت في القاهرة. تخرجت من كلية الآداب - قسم الإعلام، وبدأت مسيرتها الصحفية منذ عام ٢٠١١. كتبت النص المسرحي \"كأنك تراه\"، الذي تم عرضه على مسرح الطليعة في عام ٢٠١٧. كما شاركت في كتابة السيناريو والحوار لعدد من المسلسلات مثل \"وصية بدر\"، \"حكايات جروب الدفعة\".",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 5290355,
+  "imdb_id": null,
+  "known_for_department": "Writing",
+  "name": "نسمة سمير",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2019,
+  "profile_path": "/4nFYrAp4GhmH8ezkBEdFVOTTN1o.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4nFYrAp4GhmH8ezkBEdFVOTTN1o.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

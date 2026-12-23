@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "كريم الشناوي"
+  ],
+  "biography": "مخرج مصري من مواليد القاهرة في 28 سبتمبر.\n\nتخرج في كلية (الإعلام) جامعة القاهرة عام 2007.\n\nسافر بعدها لدراسة السينما في لندن.\n\nعمل كمساعد مخرج في الفيلم الوثائقي (تحرير 2011: الطيب والشرس والسياسي)، والفيلم الروائي الطويل (أسماء).\n\nأخرج أول أفلامه (فردي) عام 2013 وهو فيلم روائي قصير، شارك في عدة مهرجانات سينمائية هامة.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1869427,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "كريم الشناوي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5364,
+  "profile_path": "/2VlNOCynkRKOlaAZssmKONTzAbx.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "karim.elshenawy",
+    "instagram_id": "kalshennawy",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2VlNOCynkRKOlaAZssmKONTzAbx.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wcFgZ8fcOBmbIr1BVypmkaSpszW.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 933
+      }
+    ]
+  }
+}

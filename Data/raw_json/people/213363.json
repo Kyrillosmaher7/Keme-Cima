@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "علاء مرسي",
+    "Alaa Moursy"
+  ],
+  "biography": "علاء محمد مرسي الدمراوي، ولد في مدينة دسوق التابعة لمحافظة كفر الشيخ في عام ١٩٦٥، عاش لفترة من حياته مع العائلة في المدينة المنورة بالمملكة العربية السعودية، ثم عاد إلى مصر وواصل الدراسة حتى حاز على درجة البكالوريوس من المعهد العالي للفنون المسرحية، وشارك طيلة مسيرته الفنية في عدد كبير من الأدوار المساعدة بين السينما والتليفزيون، فقدم للسينما أفلام (الفرح، كباريه، هستيريا، الطريق إلى إيلات، الحرب العالمية الثالثة)، وشارك في مسلسلات (أبو ضحكة جنان، من الذي لا يحب فاطمة، حلم الجنوبي، ليالي الحلمية)",
+  "birthday": "1965-07-03",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 213363,
+  "imdb_id": "nm3429745",
+  "known_for_department": "Acting",
+  "name": "علاء مرسي",
+  "place_of_birth": "Kafr El Sheikh, Egypt",
+  "popularity": 0.7787,
+  "profile_path": "/wE5NLHpCy3iJa77wDbZmFKhoHsR.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3429745",
+    "tvrage_id": null,
+    "wikidata_id": "Q12227559",
+    "facebook_id": "alaamorsyoff",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": "AlaaMorsy"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 730,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wE5NLHpCy3iJa77wDbZmFKhoHsR.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 487
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 496,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AgmYeDvYUfjJeoAPaoicW6YQR6M.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 331
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 765,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/Mp6SrmSd5Q8qA564StRGt6fom8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 510
+      }
+    ]
+  }
+}

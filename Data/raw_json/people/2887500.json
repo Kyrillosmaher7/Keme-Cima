@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "هدى الإتربي",
+    "Hoda Eletreby"
+  ],
+  "biography": "ممثلة مصرية درست الحقوق بجامعة القاهرة، بدأت مشوارها الفني في مصر بفيلم علي بابا عام ٢٠١٨ ثم توالت الأعمال بعده منها مسلسل \"الزوجة الـ١٨\"، والجزء الثالث من مسلسل \"كلبش ٣\"، ومسلسل طلعت روحي غيرها",
+  "birthday": "1988-04-18",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2887500,
+  "imdb_id": "nm10862240",
+  "known_for_department": "Acting",
+  "name": "هدى الإتربي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.9097,
+  "profile_path": "/drvoyKGqgHPDc5fyfIkj9YriHgL.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm10862240",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "hodaeletrebyofficial",
+    "instagram_id": "hodaeletreby",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1290,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/drvoyKGqgHPDc5fyfIkj9YriHgL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 860
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1290,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/15IJLM0teXoJkXWZCITkeeaycG4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 860
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1290,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lsPlhhdnly3PeN6fVUhRjS5V23J.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 860
+      }
+    ]
+  }
+}

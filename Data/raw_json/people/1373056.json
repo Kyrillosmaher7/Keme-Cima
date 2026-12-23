@@ -1,0 +1,33 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Lisa Nishamura"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1373056,
+  "imdb_id": "nm2591941",
+  "known_for_department": "Production",
+  "name": "Lisa Nishimura",
+  "place_of_birth": null,
+  "popularity": 0.2007,
+  "profile_path": null,
+  "external_ids": {
+    "freebase_mid": "/m/0_f0rts",
+    "freebase_id": null,
+    "imdb_id": "nm2591941",
+    "tvrage_id": null,
+    "wikidata_id": "Q71139589",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": []
+  }
+}

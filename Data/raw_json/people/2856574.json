@@ -1,0 +1,69 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ياسر أوتاكا",
+    "ياسر فيصل",
+    "Yaser Outaka",
+    "Yaser Fisal",
+    "محمد أوتاكا",
+    "ياسر محمد فيصل"
+  ],
+  "biography": "ممثل وكاتب ومخرج مصري.\n\nولد في ١٠ ديسمبر ١٩٨٢.\n\nعمل والده ووالدته في مجال التدريس.\n\nأُطلق عليه لقب \"أوتاكا\" على إسم (جون أوتاكا) لاعب نادي الإسماعيلي الأسبق.\n\nكانت بدايته في مسرح مدرسة أحمد لطفي السيد في حي الهرم، ثم واصل التمثيل من خلال مسرح كلية التجارة - جامعة القاهرة، حيث زاملة عدة ممثلين من أبناء جيله، أبرزهم:( محمد شاهين، أحمد سعد ميشو، محمد فراج، محمد سلام، حسام داغر ومحمد فهيم).\n\nظهر لأول مرة على الشاشة من خلال مشاركته في فيلم (الرهينة) عام ٢٠٠٦ وتوالت بعدها الأعمال، كما قام بعمل إخراج مسرحي لعدة مسرحيات.",
+  "birthday": "1982-12-10",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2856574,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد أوتاكا",
+  "place_of_birth": "Egypt",
+  "popularity": 0.837,
+  "profile_path": "/XyVpD2tp4x8wGlMjePtg5dhyGZ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mohamed.outaka.5",
+    "instagram_id": "mohamed_outaka",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/XyVpD2tp4x8wGlMjePtg5dhyGZ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/skC4bOszsIVoj6ao5WIhNx4LRTy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hVvp3hpXkEyC1OAoc1Y1QuICJL3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

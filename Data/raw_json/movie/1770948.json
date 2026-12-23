@@ -1,0 +1,271 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1770948,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "الناس اللي في التالت",
+  "overview": "تعيش عائلة في إحدى العمارات القديمة بالقاهرة، ويعود أحد أفرادها من السفر ليكتشف تغييرات جذرية في العائلة، وتنشأ بينهم خلافات وصراعات قوية داخل إطار العائلة الصغير الذي يعكس المجتمع الأكبر.",
+  "popularity": 1.6072,
+  "poster_path": "/uBRJ39ucZjcvNpYsfBzjkGu8nIU.jpg",
+  "production_companies": [
+    {
+      "id": 310804,
+      "logo_path": null,
+      "name": "البيت الفني للمسرح",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2001-01-01",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "الناس اللي في التالت",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2593968,
+        "known_for_department": "Acting",
+        "name": "سميحة أيوب",
+        "original_name": "سميحة أيوب",
+        "popularity": 0.3776,
+        "profile_path": "/v9UWzWFkewvX4ZRnYI7bXy0kII3.jpg",
+        "cast_id": 1,
+        "character": "الأم",
+        "credit_id": "6aa921764fbfaec6c0bf98a7",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1285357,
+        "known_for_department": "Acting",
+        "name": "فاروق الفيشاوي",
+        "original_name": "فاروق الفيشاوي",
+        "popularity": 0.6201,
+        "profile_path": "/kSatrCW9N69Px33OTRzTwc90XmQ.jpg",
+        "cast_id": 2,
+        "character": "الابن",
+        "credit_id": "6aa92181b1f78226cb579971",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3144595,
+        "known_for_department": "Acting",
+        "name": "أشرف يوسف",
+        "original_name": "أشرف يوسف",
+        "popularity": 0.8298,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "البواب",
+        "credit_id": "6aa9218a54a0fc39f45aafee",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2231411,
+        "known_for_department": "Acting",
+        "name": "رشوان توفيق",
+        "original_name": "Rashwan Tawfiq",
+        "popularity": 1.1805,
+        "profile_path": "/8P4492zyvpoBWrdP1VcvyPynS0c.jpg",
+        "cast_id": 4,
+        "character": "الساكن",
+        "credit_id": "6aa921932d8dd01ca464bfc8",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140836,
+        "known_for_department": "Acting",
+        "name": "سامي العدل",
+        "original_name": "Samy ElAdl",
+        "popularity": 0.7126,
+        "profile_path": "/3a866qPfEYhTa4ragVkg1lYnA5e.jpg",
+        "cast_id": 5,
+        "character": "ضابط",
+        "credit_id": "6aa9219cb8f52daf706a0150",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3917695,
+        "known_for_department": "Acting",
+        "name": "رباب ممتاز",
+        "original_name": "رباب ممتاز",
+        "popularity": 0.5102,
+        "profile_path": "/qslelvQrDL8JNaZ2fLRTtmsTHUk.jpg",
+        "cast_id": 6,
+        "character": "العروس",
+        "credit_id": "6aa921a51623261105609e59",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4098992,
+        "known_for_department": "Acting",
+        "name": "عفاف حمدي",
+        "original_name": "Afaf Hamdy",
+        "popularity": 0.8872,
+        "profile_path": "/sesak3F871dFWjiJzk0dEvdz3Ol.jpg",
+        "cast_id": 7,
+        "character": "الابنه",
+        "credit_id": "6aa921ae9b9182ad925781d9",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165452,
+        "known_for_department": "Acting",
+        "name": "ياسر علي ماهر",
+        "original_name": "ياسر علي ماهر",
+        "popularity": 0.9705,
+        "profile_path": "/pw1xQfBznCp6Y2evajOJ6cfj8c7.jpg",
+        "cast_id": 8,
+        "character": "مساعد الضابط 1",
+        "credit_id": "6aa921b9a25dbba196fb2450",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4829086,
+        "known_for_department": "Acting",
+        "name": "نرمين كمال",
+        "original_name": "Nermin Kamal",
+        "popularity": 0.1207,
+        "profile_path": "/Aei30GGidxVfQwLg9u917yomYb3.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "6aa921c8b46ec36e5460b749",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3567537,
+        "known_for_department": "Acting",
+        "name": "صلاح رشوان",
+        "original_name": "Salah Rashwan",
+        "popularity": 0.3374,
+        "profile_path": "/xKl7QkTk7S0MLKwwGDURrXXne7k.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "6aa921cd98bfc22469c1917c",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5845803,
+        "known_for_department": "Acting",
+        "name": "محمد توفيق",
+        "original_name": "محمد توفيق",
+        "popularity": 0.1268,
+        "profile_path": null,
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "6aa921d6b9facbbd836a02be",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6479865,
+        "known_for_department": "Acting",
+        "name": "سيد شفيق",
+        "original_name": "Sayed Shafik",
+        "popularity": 0.1128,
+        "profile_path": null,
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "6aa921ec2ac963ffdb64be42",
+        "order": 11
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6424990,
+        "known_for_department": "Directing",
+        "name": "محمد الشريف",
+        "original_name": "محمد الشريف",
+        "popularity": 0.4278,
+        "profile_path": null,
+        "credit_id": "6aa92231b9facbbd836a02c2",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260317,
+        "known_for_department": "Writing",
+        "name": "أسامة أنور عكاشة",
+        "original_name": "Osama Anwar Okasha",
+        "popularity": 1.6603,
+        "profile_path": "/6sdEuL1h6QsFpunVQNTB8H2qaA2.jpg",
+        "credit_id": "6aa92243b1f78226cb57997b",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uBRJ39ucZjcvNpYsfBzjkGu8nIU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

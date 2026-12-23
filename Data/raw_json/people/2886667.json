@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد الصاوي",
+    "Mohamed El Sawy"
+  ],
+  "biography": "ممثل اشتهر بتقديم الأدوار الكوميدية في العديد من الأعمال التي شارك فيها، وقد تنوعت تلك الأعمال ما بين الدراما التلفزيونية والسينما والمسرح، وشارك أيضا في تقديم الفوازير مع الراحل عبد المنعم مدبولي في (جدو عبده) و(العمدة الآلي).",
+  "birthday": "1956-06-12",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2886667,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد الصاوي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5505,
+  "profile_path": "/yIDRi8UuEnVqUXj1HQ46AV7LQN8.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "100006327075900",
+    "instagram_id": "mohamedalsawi2015",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yIDRi8UuEnVqUXj1HQ46AV7LQN8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

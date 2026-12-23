@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "هلا السعيد",
+    "Hala El-Said"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 5048677,
+  "imdb_id": "nm12096890",
+  "known_for_department": "Acting",
+  "name": "Hala Al Saeed",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3468,
+  "profile_path": "/sdp5UDhb8u0y0p2IQmyN5ZtOlyq.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm12096890",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "halla.elsaied.1",
+    "instagram_id": "hallaelsaied",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sdp5UDhb8u0y0p2IQmyN5ZtOlyq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

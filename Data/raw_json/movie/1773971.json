@@ -1,0 +1,313 @@
+{
+  "adult": false,
+  "backdrop_path": "/99uiit4KAOCN66jfzXGWh1fJrD4.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 12,
+      "name": "مغامرة"
+    }
+  ],
+  "homepage": "",
+  "id": 1773971,
+  "imdb_id": "tt46097872",
+  "origin_country": [
+    "EG",
+    "TZ",
+    "SD"
+  ],
+  "original_language": "en",
+  "original_title": "The Lament of Spice Island",
+  "overview": "",
+  "popularity": 0.9243,
+  "poster_path": "/dryZrJPlSdSGA1VYOJXvfq453i4.jpg",
+  "production_companies": [
+    {
+      "id": 311279,
+      "logo_path": "/dhQnhL0nzLaxj2GzZxniM87VDtk.png",
+      "name": "O25 Films",
+      "origin_country": ""
+    },
+    {
+      "id": 311280,
+      "logo_path": null,
+      "name": "Shoghl Cairo Pictures",
+      "origin_country": ""
+    },
+    {
+      "id": 187033,
+      "logo_path": "/reXWjaxqBejUtfkLKYO5gs3YpWs.png",
+      "name": "Station Films",
+      "origin_country": "SD"
+    }
+  ],
+  "production_countries": [],
+  "release_date": "2026-11-11",
+  "revenue": 0,
+  "runtime": 19,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    },
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Swahili",
+      "iso_639_1": "sw",
+      "name": "Kiswahili"
+    }
+  ],
+  "status": "Post Production",
+  "tagline": "",
+  "title": "The Lament of Spice Island",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4247412,
+        "known_for_department": "Directing",
+        "name": "Ahmed Samir",
+        "original_name": "Ahmed Samir",
+        "popularity": 0.12,
+        "profile_path": null,
+        "cast_id": 1,
+        "character": "Shams",
+        "credit_id": "6aadcd29c1d325692faf25a5",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6488696,
+        "known_for_department": "Acting",
+        "name": "Mahmoud Shendy",
+        "original_name": "Mahmoud Shendy",
+        "popularity": 0.0899,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "Younis",
+        "credit_id": "6aadcd330276cdd25835340d",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6488704,
+        "known_for_department": "Acting",
+        "name": "Bentuma Philippa",
+        "original_name": "Bentuma Philippa",
+        "popularity": 0.2181,
+        "profile_path": null,
+        "cast_id": 13,
+        "character": "Oracle",
+        "credit_id": "6aadcf848873121c28afb1da",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6488705,
+        "known_for_department": "Acting",
+        "name": "Flame",
+        "original_name": "Flame",
+        "popularity": 0.142,
+        "profile_path": null,
+        "cast_id": 14,
+        "character": "Flame",
+        "credit_id": "6aadcf9b6c7de1cd363cac66",
+        "order": 3
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2576845,
+        "known_for_department": "Sound",
+        "name": "خالد الكمار",
+        "original_name": "خالد الكمار",
+        "popularity": 0.5867,
+        "profile_path": "/lrTSrOkvRbRbKKr2Ans1VU9WnW.jpg",
+        "credit_id": "6aadcd5ac22cd4ddc166ed7d",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4518415,
+        "known_for_department": "Acting",
+        "name": "Nohad Nour",
+        "original_name": "Nohad Nour",
+        "popularity": 0.6439,
+        "profile_path": "/ueeaPzIznMyS1tBArQAfyvziPIY.jpg",
+        "credit_id": "6aadcd66f241f6fb5daf2567",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2440173,
+        "known_for_department": "Editing",
+        "name": "هبة عثمان",
+        "original_name": "Heba Othman",
+        "popularity": 0.2859,
+        "profile_path": "/tanxl56IFFQIdz38RQ7cQYx9UaM.jpg",
+        "credit_id": "6aadcd7056ee320dc566ed53",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2132004,
+        "known_for_department": "Sound",
+        "name": "Sara Kaddouri",
+        "original_name": "Sara Kaddouri",
+        "popularity": 0.1505,
+        "profile_path": null,
+        "credit_id": "6aadcd7cac7a3ff97164e13c",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1976232,
+        "known_for_department": "Directing",
+        "name": "Amjad Abu Alala",
+        "original_name": "Amjad Abu Alala",
+        "popularity": 0.3388,
+        "profile_path": "/sKyWayOqv1eWDGUKGfn8WKxlNa5.jpg",
+        "credit_id": "6aadcd8c0872b468c824ffbf",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4366240,
+        "known_for_department": "Directing",
+        "name": "Aya Tallah Yusuf",
+        "original_name": "Aya Tallah Yusuf",
+        "popularity": 0.178,
+        "profile_path": null,
+        "credit_id": "6aadcd9c2b8d08fb503cb904",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2727979,
+        "known_for_department": "Directing",
+        "name": "Naji Ismail",
+        "original_name": "Naji Ismail",
+        "popularity": 0.3872,
+        "profile_path": null,
+        "credit_id": "6aadcda444cd4c86843cabf9",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4247412,
+        "known_for_department": "Directing",
+        "name": "Ahmed Samir",
+        "original_name": "Ahmed Samir",
+        "popularity": 0.12,
+        "profile_path": null,
+        "credit_id": "6aadcf2afe517ef5842a9b68",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4247412,
+        "known_for_department": "Directing",
+        "name": "Ahmed Samir",
+        "original_name": "Ahmed Samir",
+        "popularity": 0.12,
+        "profile_path": null,
+        "credit_id": "6aadcf4e1108ec2119f66942",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4247412,
+        "known_for_department": "Directing",
+        "name": "Ahmed Samir",
+        "original_name": "Ahmed Samir",
+        "popularity": 0.12,
+        "profile_path": null,
+        "credit_id": "6aadcf5ae1846219d5b6662e",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/99uiit4KAOCN66jfzXGWh1fJrD4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vpe0z3Bev1eIPWC0LDMkaiH89ST.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dryZrJPlSdSGA1VYOJXvfq453i4.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt46097872",
+    "wikidata_id": null,
+    "facebook_id": "profile.php",
+    "instagram_id": "o25films",
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 477195,
+  "imdb_id": "tt6772602",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "خمستاشر",
+  "overview": "",
+  "popularity": 0.5777,
+  "poster_path": "/19gKSNZcjqpDByeeRDirZjiytpt.jpg",
+  "production_companies": [
+    {
+      "id": 41834,
+      "logo_path": null,
+      "name": "Bekke Films",
+      "origin_country": "BE"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    },
+    {
+      "iso_3166_1": "BE",
+      "name": "Belgium"
+    }
+  ],
+  "release_date": "2017-09-09",
+  "revenue": 0,
+  "runtime": 11,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "خمستاشر",
+  "video": false,
+  "vote_average": 8.0,
+  "vote_count": 3,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1898470,
+        "known_for_department": "Directing",
+        "name": "سامح علاء",
+        "original_name": "Sameh Alaa",
+        "popularity": 0.5484,
+        "profile_path": "/eBmuN6SRFQtZV3624cjqJOnVwoh.jpg",
+        "credit_id": "59d1dd19c3a3687929038f46",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1898470,
+        "known_for_department": "Directing",
+        "name": "سامح علاء",
+        "original_name": "Sameh Alaa",
+        "popularity": 0.5484,
+        "profile_path": "/eBmuN6SRFQtZV3624cjqJOnVwoh.jpg",
+        "credit_id": "5a92b266925141417a01c4ad",
+        "department": "Writing",
+        "job": "Screenplay"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.675,
+        "height": 1000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/19gKSNZcjqpDByeeRDirZjiytpt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 675
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt6772602",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

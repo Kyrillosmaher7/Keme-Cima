@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "هاني أسامة",
+    "\t Hany Osama"
+  ],
+  "biography": "بدأ هاني رحلته في عالم الإعلانات والأغنيات المصورة منذ أن كان طالباً يدرس في كلية الهنسة بجامعة القاهرة، وفي منتصف التسعينات عمل كمخرج مساعد في أعمال المخرج هاني الباجوري، وفي العام 2001 أسس شركته الإنتاجية the producers في شراكة مع المخرج هادي الباجوري.وإضافة إلى عمله في الإنتاج عمل هاني أسامة كمخرج لعدد من أغنيات المغني البريطاني الشهير سامي يوسف ومن بينها أغنية \"المعلم\"، وأغنية \"حسبي ربي\" التي تم تصويرها في بريطانيا وتركيا والهند ومصر.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2806472,
+  "imdb_id": "nm6353446",
+  "known_for_department": "Production",
+  "name": "هاني أسامة",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1757,
+  "profile_path": "/zR491VleJrYx2LGtgzyqVvrHnqL.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6353446",
+    "tvrage_id": null,
+    "wikidata_id": "Q123738645",
+    "facebook_id": null,
+    "instagram_id": "haniosama",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 709,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zR491VleJrYx2LGtgzyqVvrHnqL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 472
+      }
+    ]
+  }
+}

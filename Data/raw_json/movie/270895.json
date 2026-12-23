@@ -1,0 +1,474 @@
+{
+  "adult": false,
+  "backdrop_path": "/6ybp72ZEoTTi8UJ39QZCuCSGMAd.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 10749,
+      "name": "رومنسية"
+    },
+    {
+      "id": 14,
+      "name": "فانتازيا"
+    }
+  ],
+  "homepage": "",
+  "id": 270895,
+  "imdb_id": "tt3399454",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "هاتولي راجل",
+  "overview": "يتناول الفيلم في إطار كوميدي شكل العلاقات الخاصة بين الرجال والنساء بشكل معكوس، حيث يظهر الرجل في صورة المقهور والمظلوم دائما، بينما تبدو المرأة متجبرة ومتسلطة، وتستخدم الرجل كوسيلة للمتعة فقط.",
+  "popularity": 0.7292,
+  "poster_path": "/jX9un9hR16p3MvlngaC2ibH3jhx.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2013-10-13",
+  "revenue": 0,
+  "runtime": 100,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "هاتولي راجل",
+  "video": false,
+  "vote_average": 4.9,
+  "vote_count": 10,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226080,
+        "known_for_department": "Acting",
+        "name": "أحمد الفيشاوي",
+        "original_name": "Ahmed Al Fishawy",
+        "popularity": 1.0128,
+        "profile_path": "/4bmLaXHBRZi6Sn6XE1eCAM6KDs0.jpg",
+        "cast_id": 0,
+        "character": "",
+        "credit_id": "537c2bd20e0a262a970009de",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 564923,
+        "known_for_department": "Acting",
+        "name": "شريف رمزي",
+        "original_name": "شريف رمزي",
+        "popularity": 0.878,
+        "profile_path": "/eOqRO7oZsAEqxcTeLxR8kCPZt7V.jpg",
+        "cast_id": 3,
+        "character": "Ali",
+        "credit_id": "537c2c1e0e0a262a9c0009b8",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226439,
+        "known_for_department": "Acting",
+        "name": "يسرا اللوزي",
+        "original_name": "يسرا اللوزي",
+        "popularity": 0.7483,
+        "profile_path": "/2glB9fdsojFGY4uronEqPb8tpjj.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "537c2bef0e0a262a910009ca",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226836,
+        "known_for_department": "Acting",
+        "name": "إيمي سمير غانم",
+        "original_name": "Amy Samir Ghanem",
+        "popularity": 0.7324,
+        "profile_path": "/ugym5uaaNM0xeAOQBPe1LtLq7XD.jpg",
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "645402a0cc968300ff26a38f",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3003198,
+        "known_for_department": "Acting",
+        "name": "Merritt",
+        "original_name": "Merritt",
+        "popularity": 0.2832,
+        "profile_path": "/1QBodm6HJ7FBMwUNOWkZQGk7CAC.jpg",
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "645402c5d8f44e0db323d18d",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1167812,
+        "known_for_department": "Writing",
+        "name": "كريم فهمي",
+        "original_name": "كريم فهمي",
+        "popularity": 1.2691,
+        "profile_path": "/gKuTifbzLsaA7HBcrIjBtXUwwgX.jpg",
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "645402e2091e6201653155fd",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1197253,
+        "known_for_department": "Acting",
+        "name": "كريم محمود عبدالعزيز",
+        "original_name": "Karim Mahmoud Abdel Aziz",
+        "popularity": 0.7651,
+        "profile_path": "/lIIiYr9DUWFoBIMVwX10gM7XpuV.jpg",
+        "cast_id": 18,
+        "character": "",
+        "credit_id": "6454035fd8f44e0db323d1b9",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223715,
+        "known_for_department": "Acting",
+        "name": "أحمد راتب",
+        "original_name": "أحمد راتب",
+        "popularity": 0.8256,
+        "profile_path": "/nJr6S2q3hdXZlffPRNp9Mldl34U.jpg",
+        "cast_id": 19,
+        "character": "",
+        "credit_id": "64540371cc9683013981ca44",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 129487,
+        "known_for_department": "Acting",
+        "name": "عزت أبو عوف",
+        "original_name": "عزت أبو عوف",
+        "popularity": 0.7541,
+        "profile_path": "/b4YIsca9urhYbAUWf1ftW440gcd.jpg",
+        "cast_id": 16,
+        "character": "",
+        "credit_id": "6454032f091e620102782cc6",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 571641,
+        "known_for_department": "Acting",
+        "name": "رجاء الجداوي",
+        "original_name": "Ragaa Al-Giddawy",
+        "popularity": 1.6762,
+        "profile_path": "/mgZFyKbzxEbT0PZbDSZ2Ue0rAXo.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "537c2c050e0a262a880009a2",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1034381,
+        "known_for_department": "Acting",
+        "name": "نيكول سابا",
+        "original_name": "Nicole Saba",
+        "popularity": 0.3712,
+        "profile_path": "/qpPzWzoP3X7W6iwYwXhByCBZwXU.jpg",
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "5a545e050e0a2607e80092f9",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226107,
+        "known_for_department": "Acting",
+        "name": "دينا",
+        "original_name": "Dina",
+        "popularity": 0.4081,
+        "profile_path": "/o5PJosMXLhe7gfmxpWmcp6fZxYP.jpg",
+        "cast_id": 15,
+        "character": "",
+        "credit_id": "64540323d8f44e0db19fd467",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1169317,
+        "known_for_department": "Acting",
+        "name": "شيرين",
+        "original_name": "Sherine",
+        "popularity": 0.7145,
+        "profile_path": "/cWrLR7cg9ldnoGo0pDtPfD0em59.jpg",
+        "cast_id": 20,
+        "character": "",
+        "credit_id": "6454038c091e6200e4cdabcb",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 232318,
+        "known_for_department": "Acting",
+        "name": "أحمد عز",
+        "original_name": "Ahmed Ezz",
+        "popularity": 0.8447,
+        "profile_path": "/mgQhox7AbzVsQ8xeTZvkK5Gvkd4.jpg",
+        "cast_id": 17,
+        "character": "",
+        "credit_id": "6454033c091e620102782ccb",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2842618,
+        "known_for_department": "Acting",
+        "name": "Reham Ayman",
+        "original_name": "Reham Ayman",
+        "popularity": 0.6372,
+        "profile_path": "/4zZjjyPVnvffZ2nVnTzw2Jv6YET.jpg",
+        "cast_id": 22,
+        "character": "",
+        "credit_id": "6619bcfd93db92017d0af4f0",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2491259,
+        "known_for_department": "Acting",
+        "name": "أحمد سعد",
+        "original_name": "Ahmed Saad",
+        "popularity": 0.445,
+        "profile_path": "/wLwBARa7gzeuR0XqGoaQBygX1cp.jpg",
+        "cast_id": 23,
+        "character": "",
+        "credit_id": "6619bd07daf57c017c3ed2fa",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2278185,
+        "known_for_department": "Acting",
+        "name": "Amany Kamal",
+        "original_name": "Amany Kamal",
+        "popularity": 1.0478,
+        "profile_path": "/rfExBDvS9MyjAmJMitjVqV6eAWc.jpg",
+        "cast_id": 24,
+        "character": "",
+        "credit_id": "6619bd0cd363e501495e546c",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4842582,
+        "known_for_department": "Acting",
+        "name": "Sanaa Fouad",
+        "original_name": "Sanaa Fouad",
+        "popularity": 0.2936,
+        "profile_path": "/wLgY5S7Sv4rIBV3Pq6zn32YIRvY.jpg",
+        "cast_id": 32,
+        "character": "والدة فادي",
+        "credit_id": "694b29a63d913349771561a7",
+        "order": 17
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1321994,
+        "known_for_department": "Directing",
+        "name": "محمد شاكر خضير",
+        "original_name": "Mohammad Shaker Khodeir",
+        "popularity": 0.225,
+        "profile_path": "/pUFtRwrdbq9Ev14BsY3XJl03zrM.jpg",
+        "credit_id": "537c2d110e0a262a8b0009da",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1167812,
+        "known_for_department": "Writing",
+        "name": "كريم فهمي",
+        "original_name": "كريم فهمي",
+        "popularity": 1.2691,
+        "profile_path": "/gKuTifbzLsaA7HBcrIjBtXUwwgX.jpg",
+        "credit_id": "537c2cad0e0a262a970009f0",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4024756,
+        "known_for_department": "Production",
+        "name": "Hussein Maher",
+        "original_name": "Hussein Maher",
+        "popularity": 0.1188,
+        "profile_path": null,
+        "credit_id": "6619bd40d0b434017d88a91c",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4650037,
+        "known_for_department": "Production",
+        "name": "Hussin Aly Maher",
+        "original_name": "Hussin Aly Maher",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "6619bd375ff34e017c589261",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3071178,
+        "known_for_department": "Camera",
+        "name": "نزار شاكر",
+        "original_name": "Nezar Shaker",
+        "popularity": 0.1204,
+        "profile_path": "/f2EellxmchUO1e8RoPkoPwq1wbh.jpg",
+        "credit_id": "6619bd6015c636016543c970",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1940651,
+        "known_for_department": "Editing",
+        "name": "وائل فرج",
+        "original_name": "Wael Farag",
+        "popularity": 0.4069,
+        "profile_path": "/kWzUJ9dOB6Q09DfUG3ek0sT1zDe.jpg",
+        "credit_id": "6619bd6caf6e940131ec9b7a",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226440,
+        "known_for_department": "Acting",
+        "name": "هاني عادل",
+        "original_name": "هاني عادل",
+        "popularity": 0.6899,
+        "profile_path": "/zXqqM0ZbK5fcWD9d1VpqLtkx4sZ.jpg",
+        "credit_id": "661beda2a4af8f017c36fafb",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3911973,
+        "known_for_department": "Acting",
+        "name": "أمينة",
+        "original_name": "Amina",
+        "popularity": 0.1272,
+        "profile_path": "/gjBdZxizT8V8UdkQO7q5W1MM2dh.jpg",
+        "credit_id": "661bee9d57530e01656b6b5f",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4048506,
+        "known_for_department": "Sound",
+        "name": "مصطفى الحلواني",
+        "original_name": "مصطفى الحلواني",
+        "popularity": 0.1526,
+        "profile_path": null,
+        "credit_id": "695fbf537c7a4a18bc390643",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6ybp72ZEoTTi8UJ39QZCuCSGMAd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.7,
+        "height": 914,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jX9un9hR16p3MvlngaC2ibH3jhx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/srDJZFKuCGOS7HApM6TodK0H9rV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt3399454",
+    "wikidata_id": "Q15949894",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

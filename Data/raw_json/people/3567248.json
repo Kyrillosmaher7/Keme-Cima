@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "فؤاد شرف الدين",
+    "Fouad Sharaf El Den"
+  ],
+  "biography": "",
+  "birthday": "1941-04-12",
+  "deathday": "2024-05-28",
+  "gender": 2,
+  "homepage": null,
+  "id": 3567248,
+  "imdb_id": "nm8436933",
+  "known_for_department": "Acting",
+  "name": "Fouad Sharaf ElDein",
+  "place_of_birth": "Lebanon",
+  "popularity": 0.1724,
+  "profile_path": "/qJwC6pjSuXEz4bHpoML4CfaXr7x.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm8436933",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1290,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qJwC6pjSuXEz4bHpoML4CfaXr7x.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 860
+      }
+    ]
+  }
+}

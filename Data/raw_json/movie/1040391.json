@@ -1,0 +1,179 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1040391,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "إدريس",
+  "overview": "",
+  "popularity": 1.1284,
+  "poster_path": "/ga9RaqPHPPZHZAqisD6a7wRsP8O.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2022-11-01",
+  "revenue": 0,
+  "runtime": 17,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "إدريس",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3758843,
+        "known_for_department": "Directing",
+        "name": "Amir El-Shenawy",
+        "original_name": "Amir El-Shenawy",
+        "popularity": 0.3807,
+        "profile_path": "/rq0yy0SVptNOeUdWsUY7snaNp8Y.jpg",
+        "credit_id": "63594104a13533008184d507",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3758843,
+        "known_for_department": "Directing",
+        "name": "Amir El-Shenawy",
+        "original_name": "Amir El-Shenawy",
+        "popularity": 0.3807,
+        "profile_path": "/rq0yy0SVptNOeUdWsUY7snaNp8Y.jpg",
+        "credit_id": "69a72cb95e82396b2ab6d03f",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3758843,
+        "known_for_department": "Directing",
+        "name": "Amir El-Shenawy",
+        "original_name": "Amir El-Shenawy",
+        "popularity": 0.3807,
+        "profile_path": "/rq0yy0SVptNOeUdWsUY7snaNp8Y.jpg",
+        "credit_id": "69a72cd0ea41b121a5b6d06f",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5882387,
+        "known_for_department": "Directing",
+        "name": "محمد طاهر",
+        "original_name": "Mohamed Taher",
+        "popularity": 0.463,
+        "profile_path": null,
+        "credit_id": "69a72ce0058e3b51d1db187b",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1869427,
+        "known_for_department": "Directing",
+        "name": "كريم الشناوي",
+        "original_name": "كريم الشناوي",
+        "popularity": 0.5364,
+        "profile_path": "/2VlNOCynkRKOlaAZssmKONTzAbx.jpg",
+        "credit_id": "69a72cf6e48f10745f3d136d",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4635773,
+        "known_for_department": "Sound",
+        "name": "أشرف الزفتاوي",
+        "original_name": "أشرف الزفتاوي",
+        "popularity": 0.1419,
+        "profile_path": null,
+        "credit_id": "69a72d0e99e7b505ad74fbb6",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6047299,
+        "known_for_department": "Camera",
+        "name": "Joseph Raouf",
+        "original_name": "Joseph Raouf",
+        "popularity": 0.0836,
+        "profile_path": null,
+        "credit_id": "69a72d30e246783a8c964745",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6047301,
+        "known_for_department": "Editing",
+        "name": "Ahmed Nabil",
+        "original_name": "Ahmed Nabil",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "69a72d6bcc793e39cb08037b",
+        "department": "Editing",
+        "job": "Editor"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 929,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ga9RaqPHPPZHZAqisD6a7wRsP8O.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 619
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

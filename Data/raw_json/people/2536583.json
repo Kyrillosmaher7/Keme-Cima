@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عمرو القاضي",
+    "عمرو القاضى"
+  ],
+  "biography": "ممثل مصري، تخرج من كلية إدارة الفنادق عام 1992م، درس بأكاديمية الفنون حتى حاز شهادة الإخراج والتمثيل عام 2003، وكان أول ظهور لعمرو من خلال برنامج (يالا شباب) بمشاركة الفنان أحمد الفيشاوي،\n\nوبعدها اتجه عمرو للسينما بمشاركته بطولة فيلم (الحاسة السابعة) مع الفنان أحمد الفيشاوي في عام 2005، وقدم عددًا من الأدوار المختلفة بين مسلسل الملك فاروق، والدالي، وشارع عبد العزيز، نابليون والمحروسة.",
+  "birthday": "1974-09-12",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2536583,
+  "imdb_id": "nm8230000",
+  "known_for_department": "Acting",
+  "name": "عمرو القاضي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.7463,
+  "profile_path": "/gQv8xBq5z2O9ent14RWzteEM4JL.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm8230000",
+    "tvrage_id": null,
+    "wikidata_id": "Q22929959",
+    "facebook_id": "amr.elkady.5",
+    "instagram_id": "amrelkadyofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.665,
+        "height": 451,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gQv8xBq5z2O9ent14RWzteEM4JL.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/a62PbwDywK8PXipEj14ggrmOmH7.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 933
+      }
+    ]
+  }
+}

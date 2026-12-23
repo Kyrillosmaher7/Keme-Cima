@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "نسرين طافش"
+  ],
+  "biography": "ممثلة سورية، ولدت في مدينة حلب، انتقلت للعيش في العاصمة السورية دمشق في عام 1999، وتخرجت في المعهد العالي للفنون المسرحية بدمشق في عام 2008. بدأت التمثيل في مسلسل (ربيع قرطبة)، لتشارك بعد ذلك في العديد من المسلسلات مثل: (رجال تحت الطربوش، ربيع قرطبة، أهل الغرام، صدى الروح، السراب، صبايا، تحالف الصبار)، أيضًا لها العديد من المسرحيات مثل (العرس، التيه، كذا انقلاب).",
+  "birthday": "1982-02-15",
+  "deathday": null,
+  "gender": 1,
+  "homepage": "https://nesreentafesh.com/",
+  "id": 1259305,
+  "imdb_id": "nm5864496",
+  "known_for_department": "Acting",
+  "name": "نسرين طافش",
+  "place_of_birth": "Aleppo, Syria",
+  "popularity": 0.6484,
+  "profile_path": "/bFCRd1JKIYdgUzY5u58wyQEwLTE.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0vx3j21",
+    "freebase_id": null,
+    "imdb_id": "nm5864496",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "NesreenTafesh",
+    "instagram_id": "nesreentafesh",
+    "tiktok_id": null,
+    "twitter_id": "nesreentafesh",
+    "youtube_id": "@nesreentafesh"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bFCRd1JKIYdgUzY5u58wyQEwLTE.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 640,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lbV5shsaJQfDTJmYhhvTCHZ9yj3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 427
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "جهاد سعد",
+    "Gehad Saad",
+    "Jehad Saad"
+  ],
+  "biography": "",
+  "birthday": "1953-11-20",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1259100,
+  "imdb_id": "nm5595362",
+  "known_for_department": "Acting",
+  "name": "جهاد سعد",
+  "place_of_birth": null,
+  "popularity": 0.4673,
+  "profile_path": "/8gJID88l7heUPIzBOuE9dULxv8V.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0vtk1th",
+    "freebase_id": null,
+    "imdb_id": "nm5595362",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.668,
+        "height": 722,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8gJID88l7heUPIzBOuE9dULxv8V.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 482
+      }
+    ]
+  }
+}

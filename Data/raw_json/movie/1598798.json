@@ -1,0 +1,279 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1598798,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "بحر",
+  "overview": "",
+  "popularity": 1.2804,
+  "poster_path": null,
+  "production_companies": [
+    {
+      "id": 104901,
+      "logo_path": "/nVRc9pHIxHT0n9PUwJqXYaLJShR.png",
+      "name": "Square Media production",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2026-12-02",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Planned",
+  "tagline": "",
+  "title": "بحر",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3462256,
+        "known_for_department": "Acting",
+        "name": "عصام عمر",
+        "original_name": "عصام عمر",
+        "popularity": 1.3176,
+        "profile_path": "/bpOORNk7UudRmwuiyVXp0n6c9Ph.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "6940529e87f63a2b6deeca34",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3235165,
+        "known_for_department": "Acting",
+        "name": "جيهان الشماشرجي",
+        "original_name": "جيهان الشماشرجي",
+        "popularity": 1.0341,
+        "profile_path": "/be7ZkPwz7yeozbPqYRtWuQjWzYU.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "69d240797297dbaa17e53a99",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4909404,
+        "known_for_department": "Acting",
+        "name": "فليكس",
+        "original_name": "فليكس",
+        "popularity": 0.4375,
+        "profile_path": "/8ZpKpBcDL8414lanUH6LROXhRqF.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "69d23fbbd41e305808e53a57",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3542895,
+        "known_for_department": "Acting",
+        "name": "أحمد عبدالحميد",
+        "original_name": "Ahmed Abdelhamid",
+        "popularity": 0.4693,
+        "profile_path": "/4Zyn9sywEAOcYtyinKmj26YXPCr.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "69d23fca87a7dbceb3788b42",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4621842,
+        "known_for_department": "Acting",
+        "name": "محمد عبده",
+        "original_name": "Mohamed Abduo",
+        "popularity": 0.6736,
+        "profile_path": "/BhU2wZu8updrJnPJEGl4ujZuKl.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "69d23fda203e5e22d809238e",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3533812,
+        "known_for_department": "Acting",
+        "name": "حاتم صلاح",
+        "original_name": "Hatim Salah",
+        "popularity": 0.7463,
+        "profile_path": "/oMKk9Z3Jbmk5JLpLBP3Nsnd5JNc.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "69d3de805ed0aac924070d00",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1320598,
+        "known_for_department": "Acting",
+        "name": "بيومي فؤاد",
+        "original_name": "بيومي فؤاد",
+        "popularity": 1.5369,
+        "profile_path": "/79rD72T50i6tohSW9OLrahNExjP.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "69d4db24e7f722e0ab6ae163",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3533786,
+        "known_for_department": "Acting",
+        "name": "رحمة أحمد فرج",
+        "original_name": "Rahma Ahmed Farag",
+        "popularity": 0.7966,
+        "profile_path": "/fGXxmZ2BVf2B6nbBAurJCaalCRU.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "6ae52b81d58e290b12c8a465",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1941638,
+        "known_for_department": "Acting",
+        "name": "آية سماحة",
+        "original_name": "آية سماحة",
+        "popularity": 1.2342,
+        "profile_path": "/93WzP9m0wO0R57vMa0c92oRL5wX.jpg",
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "6ae52b9565a77ac6003eace2",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141004,
+        "known_for_department": "Acting",
+        "name": "باسم سمرة",
+        "original_name": "باسم سمرة",
+        "popularity": 0.9566,
+        "profile_path": "/tKhneTl9BL6W1jIgTV43o5duFPx.jpg",
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "6ae52b9bb6cd24dbc832098b",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2059005,
+        "known_for_department": "Acting",
+        "name": "خالد كمال",
+        "original_name": "Khaled Kamal",
+        "popularity": 0.5584,
+        "profile_path": "/hFLJEGbDpTfly0ffYXPNDAJX4ch.jpg",
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "6ae52ba6501bb927eccb4c65",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1574798,
+        "known_for_department": "Acting",
+        "name": "علي صبحي",
+        "original_name": "Aly Sobhy",
+        "popularity": 0.7223,
+        "profile_path": "/rdfCcZOwbfA1tgOilGfzfelBtHv.jpg",
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "6ae52bac10d8b45b0ff185ea",
+        "order": 11
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2568898,
+        "known_for_department": "Directing",
+        "name": "Ahmad Alaa Aldeeb",
+        "original_name": "Ahmad Alaa Aldeeb",
+        "popularity": 0.547,
+        "profile_path": "/xEqBXrQ9YUnJco09BoOwcjTzgWo.jpg",
+        "credit_id": "694053626b05cd3106816ab6",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1715912,
+        "known_for_department": "Writing",
+        "name": "هيثم دبور",
+        "original_name": "Haitham Dabbour",
+        "popularity": 0.2224,
+        "profile_path": "/jhllKKyZ5AjOfhSDEuI9hdF7hxd.jpg",
+        "credit_id": "6940549d8763bf146b0eefc2",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2975917,
+        "known_for_department": "Production",
+        "name": "أحمد بدوي",
+        "original_name": "Ahmed Badawy",
+        "popularity": 0.1819,
+        "profile_path": "/17CtmKXOCoUJN0j7J9BtqmQ4E0s.jpg",
+        "credit_id": "6ae52bc1cb7ac46090cd8b61",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

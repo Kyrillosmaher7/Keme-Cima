@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد السويسي",
+    "محمد السويسى"
+  ],
+  "biography": "ممثل مصري، ومن أشهر أعماله، مسلسل ونوس في عام ٢٠١٦، ومسلسل الحساب يجمع في عام ٢٠١٧، ومسلسل سابع جار في عام ٢٠١٧، ومسلسل الاختيار في عام ٢٠٢٠، ومسلسل نجيب زاهي زركش في عام ٢٠٢١، ومسلسل ضد الكسر في عام ٢٠٢١.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2527537,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد السويسي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5244,
+  "profile_path": "/akB16VkJdKT5WsdVWNkRdB2Trtc.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mohamed.sewasi",
+    "instagram_id": "elsewisy_official",
+    "tiktok_id": null,
+    "twitter_id": "elsewisymohamed",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/akB16VkJdKT5WsdVWNkRdB2Trtc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 933
+      }
+    ]
+  }
+}

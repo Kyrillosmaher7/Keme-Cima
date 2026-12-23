@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "هانم محمد",
+    "Hanem Mohamed"
+  ],
+  "biography": "ممثلة مصرية، كانت بدايتها في فترة السبعينيات من القرن الماضي، حيث شاركت في عشرات الأعمال ما بين السينما و التلفزيون و المسرح، اشتهرت بأداء دور الأم، من أبرز أعمالها (إمبراطورية ميم، الحفيد، الحريف). وافتها المنية في عام 2007.",
+  "birthday": "1932-05-19",
+  "deathday": "2007-10-15",
+  "gender": 1,
+  "homepage": null,
+  "id": 1919760,
+  "imdb_id": "nm4905454",
+  "known_for_department": "Acting",
+  "name": "هانم محمد",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.5345,
+  "profile_path": "/3XHMHUQ5UsL6fhgsXFUOp8xKrL.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4905454",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3XHMHUQ5UsL6fhgsXFUOp8xKrL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سلمى الديب"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 5059695,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "Salma Al Deeb",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2788,
+  "profile_path": "/9BV9UeILb8c81cUSP3K4Y2NW58T.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "salma.eldeeb1",
+    "instagram_id": "eldeebsalma",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9BV9UeILb8c81cUSP3K4Y2NW58T.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

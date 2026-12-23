@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Mohamed El Shawaf",
+    "محمد الشواف"
+  ],
+  "biography": "مؤلف ومُعد برامج مصري، تولى رئاسة عدد من البرامج الشهيرة، ومنها، برنامج (شيخ الحارة 3)، وكتب سيناريو مسلسل (بركة) 2019.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3040989,
+  "imdb_id": null,
+  "known_for_department": "Creator",
+  "name": "محمد الشواف",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5492,
+  "profile_path": "/cBADrI913p02Zac8UAe2hPQaE8X.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "MohamedAlshawaaf",
+    "instagram_id": "alshawaf_mohamed",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cBADrI913p02Zac8UAe2hPQaE8X.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

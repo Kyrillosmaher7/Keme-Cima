@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 0,
+  "homepage": null,
+  "id": 1648524,
+  "imdb_id": "nm4190629",
+  "known_for_department": "Editing",
+  "name": "Vincent Tricon",
+  "place_of_birth": null,
+  "popularity": 0.2484,
+  "profile_path": "/6CA6Yl1phEMCPw709bsKmhgWIN1.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4190629",
+    "tvrage_id": null,
+    "wikidata_id": "Q55600171",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6CA6Yl1phEMCPw709bsKmhgWIN1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

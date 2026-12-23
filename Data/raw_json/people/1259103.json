@@ -1,0 +1,82 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "ممثل ومخرج سوري. درس الفلسفة ثم التمثيل في المعهد العالي للفنون المسرحية بدمشق وتخرج منه عام ١٩٨٦. عمل ممثلاً في العديد من المسلسلات ثم اتجه للإخراج في منتصف تسعينيات القرن العشرين، وكان قبلها قد كتب سيناريو فيلم (آخر الليل) ثم قام بإخراجه، وقد حصل الفيلم على ذهبية مهرجان القاهرة للإذاعة والتلفزيون. قدم العديد من المسلسلات كمخرج منها (فارس في المدينة، مرايا ٩٨، مرايا ٩٩، الفصول الأربعة، الزير سالم، صلاح الدين الأيوبي، التغريبة الفلسطينية)، كما قدم للسينما ثلاثة أفلام هي (العشاق، سيلينا، الليل الطويل). أسس شركة إنتاج فني حملت اسم (صورة) قدم من خلالها عدد من الأعمال التلفزيونية",
+  "birthday": "1962-06-02",
+  "deathday": "2020-12-29",
+  "gender": 2,
+  "homepage": null,
+  "id": 1259103,
+  "imdb_id": "nm3377111",
+  "known_for_department": "Directing",
+  "name": "حاتم علي",
+  "place_of_birth": "Syria",
+  "popularity": 0.6719,
+  "profile_path": "/6ge72M1P9Pq3hMa4qYP7m2rxWBw.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/04jm8r7",
+    "freebase_id": "/en/hatem_ali",
+    "imdb_id": "nm3377111",
+    "tvrage_id": null,
+    "wikidata_id": "Q4119326",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1452,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6ge72M1P9Pq3hMa4qYP7m2rxWBw.jpg",
+        "vote_average": 3.334,
+        "vote_count": 3,
+        "width": 968
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9mLYslpwz017hODKWqWO5DKxCno.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 854
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 926,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/n0Csso4gXoJovkPMChMvAgWrhd5.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 618
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1321,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2c8DHcXnalS4hPJLPxCIXQqUZNR.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 881
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 792,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nZAfjajjLidDeGuZzpCaj7jGcV4.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 528
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد هشام عبية"
+  ],
+  "biography": "صحفي وكاتب وسيناريست، احترف الصحافة منذ عام 2004 وعمل في مناصب عدة من بينها مساعد رئيس تحرير جريدة التحرير، ورئيس تحرير جريدة اليوم الجديد الأسبوعية. فاز بجائزة نقابة الصحفيين ثلاث مرات، وأصدر عدة كتب في الأدب الساخر وأدب الرحلات. شارك في تأليف مسلسل رحيم، وكتابة حوار مسلسل سقوط حر، وعدة حلقات في مسلسل طلعت روحي",
+  "birthday": "1980-05-27",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3067370,
+  "imdb_id": null,
+  "known_for_department": "Writing",
+  "name": "محمد هشام عبية",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8421,
+  "profile_path": "/apaRyNQiC6oVFeX6tNVTnV5D2M3.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/apaRyNQiC6oVFeX6tNVTnV5D2M3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  }
+}

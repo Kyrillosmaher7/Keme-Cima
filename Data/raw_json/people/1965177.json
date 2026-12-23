@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد عبدالله محمود",
+    "Ahmed Abdallah Mahmoud"
+  ],
+  "biography": "ممثل مصري، بدأ حياته الفنية مطربًا ثم تفرغ للتمثيل منذ عام 2005 بعد وفاة والده الفنان عبدالله محمود، وقد عمل بالسينما والتلفزيون، وأدى عددًا من الأدوار المساعدة، ومن أفلامه: (كباريه، الفرح، صرخة نملة، حديد)، ومن أعماله التلفزيونية: (احنا الطلبة، الركين، الحارة).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1965177,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد عبدالله محمود",
+  "place_of_birth": "Egypt",
+  "popularity": 0.362,
+  "profile_path": "/n2xBVEhFimmgP92MrKNn7N9lNhu.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ahmed.a.mahmoud.771",
+    "instagram_id": "a.abdallah.mahmoud",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/n2xBVEhFimmgP92MrKNn7N9lNhu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ساره طيبه"
+  ],
+  "biography": "ممثلة وفنانة سعودية وُلدت في جدة 1989.\n\nحصلت على الماجستير في الرسوم الحرة وفن الطباعة من أكاديمية الفنون في سان فرانسيسكو. في 2015 أسست ستوديو “رسمة وكلمة” للرسوم والتصاميم صاحبة مشروع “مرسال” رسائل غير مرسلة من قلوب مكسورة.\n\nشاركت بالتمثيل في مسلسل نمرة اتنين وفيلم رولم.",
+  "birthday": "1989-05-08",
+  "deathday": null,
+  "gender": 1,
+  "homepage": "http://www.sarahtaibah.com/",
+  "id": 2266120,
+  "imdb_id": "nm7920660",
+  "known_for_department": "Acting",
+  "name": "سارة طيبة",
+  "place_of_birth": "Jeddah, Saudi Arabia",
+  "popularity": 0.6958,
+  "profile_path": "/yEMKpGnw1Awtv6vbpyxFnIpaoev.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7920660",
+    "tvrage_id": null,
+    "wikidata_id": "Q139771515",
+    "facebook_id": null,
+    "instagram_id": "sarahtaibah",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yEMKpGnw1Awtv6vbpyxFnIpaoev.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1537,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pdy17B8cSaBiurn9bXMAMjfmziS.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1024
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/auhqKlxcsWtM3TsKFrfHSgjddQY.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      }
+    ]
+  }
+}

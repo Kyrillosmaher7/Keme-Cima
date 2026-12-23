@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ديانا هشام"
+  ],
+  "biography": "ممثلة مصرية درست في المعهد العالي للفنون المسرحية تم اختيارها لتؤدي دور هنا الابنة الصغرى لنعيمة (يسرا) فى المسلسل الحساب يجمع. كذلك شاركت مسلسل ولاد تسعة فيلم عطل فني",
+  "birthday": "1999-07-01",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2049302,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "ديانا هشام",
+  "place_of_birth": "Kampar, Perak, Malaysia",
+  "popularity": 0.625,
+  "profile_path": "/lfpQxFUlHlAG5CBCp5AM4PjPIfI.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "DayanaHesham.Official1",
+    "instagram_id": "dayanahesham.official",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 627,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lfpQxFUlHlAG5CBCp5AM4PjPIfI.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 418
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 831,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jWcqNOD8p0qRl793tsuOJmkPPoV.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 554
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 525,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iquSu9cFElra3oBYJ8uLbbQWYux.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 350
+      }
+    ]
+  }
+}

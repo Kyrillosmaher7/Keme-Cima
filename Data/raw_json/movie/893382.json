@@ -1,0 +1,104 @@
+{
+  "adult": false,
+  "backdrop_path": "/my4S28CD0VvwXRDThew1eSnmZKE.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 893382,
+  "imdb_id": null,
+  "origin_country": [
+    "SY",
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "حكايا بيتية",
+  "overview": "",
+  "popularity": 1.1066,
+  "poster_path": "/i22qMyPwT3tuGll7nsc0jMOzN8I.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2021-11-20",
+  "revenue": 0,
+  "runtime": 69,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "حكايا بيتية",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1733896,
+        "known_for_department": "Directing",
+        "name": "Nidal Al-Dibs",
+        "original_name": "Nidal Al-Dibs",
+        "popularity": 0.6017,
+        "profile_path": "/mHupjfMFurt8jAdm6xbfry2xIRy.jpg",
+        "credit_id": "6181a31613a3880044e65f9a",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1406,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/my4S28CD0VvwXRDThew1eSnmZKE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2500
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/i22qMyPwT3tuGll7nsc0jMOzN8I.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.714,
+        "height": 1400,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jcyzBq2Pen3OPJS8aqCAScXmYVt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

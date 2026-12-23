@@ -1,0 +1,360 @@
+{
+  "adult": false,
+  "backdrop_path": "/eZSZk03H8vEM34sEy3C8UhIhdP4.jpg",
+  "created_by": [
+    {
+      "id": 2089731,
+      "credit_id": "643ddca46af9dd053f8081e5",
+      "name": "باهر دويدار",
+      "original_name": "Baher Dewidar",
+      "gender": 2,
+      "profile_path": "/t2CwiRgMulXcd1GcLQccU0K2TXr.jpg"
+    }
+  ],
+  "episode_run_time": [
+    45
+  ],
+  "first_air_date": "2012-07-20",
+  "genres": [],
+  "homepage": "",
+  "id": 90496,
+  "in_production": true,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2020-11-01",
+  "last_episode_to_air": {
+    "id": 2490079,
+    "name": "الحلقة 30",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2020-11-01",
+    "episode_number": 30,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 5,
+    "show_id": 90496,
+    "still_path": null
+  },
+  "name": "حكايات بنات",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 1928,
+      "logo_path": "/bMjDKMox1AgY8byELQIgrMdw4r9.png",
+      "name": "ON",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 151,
+  "number_of_seasons": 5,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "حكايات بنات",
+  "overview": "يتناول العمل حياة أربع فتيات، ملقيًا الضوء على علاقتهن بأهاليهن وحياتهم الخاصة وأحلامهن وطموحاتهن العملية والشخصية.",
+  "popularity": 5.9706,
+  "poster_path": "/3kShsWqRQeB1GFLv5xm49XcYwZX.jpg",
+  "production_companies": [
+    {
+      "id": 127387,
+      "logo_path": "/iAjxfCikzFbEYqnaxAoe9n6XmXV.png",
+      "name": "Synergy",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [],
+  "seasons": [
+    {
+      "air_date": "2012-07-20",
+      "episode_count": 30,
+      "id": 126233,
+      "name": "الموسم 1",
+      "overview": "",
+      "poster_path": "/kA8hX8oXCZvY8nzfybvtO4mdk0D.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2017-03-05",
+      "episode_count": 30,
+      "id": 126234,
+      "name": "الموسم 2",
+      "overview": "",
+      "poster_path": "/9airnJrgrysoBaYdy0hhLbpc67g.jpg",
+      "season_number": 2,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2017-04-16",
+      "episode_count": 30,
+      "id": 126235,
+      "name": "الموسم 3",
+      "overview": "",
+      "poster_path": "/m7kZh34Jbb4NepTfLUq9xJ9fZCt.jpg",
+      "season_number": 3,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2020-03-21",
+      "episode_count": 31,
+      "id": 146786,
+      "name": "الموسم 4",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 4,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2020-09-21",
+      "episode_count": 30,
+      "id": 167541,
+      "name": "الموسم 5",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 5,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Returning Series",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 6.5,
+  "vote_count": 2,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1951965,
+        "known_for_department": "Acting",
+        "name": "ميرنا نور الدين",
+        "original_name": "Myrna Nour El Din",
+        "popularity": 0.4665,
+        "profile_path": "/eYxas9rfxnjzEvaOGOGwjvEnE9D.jpg",
+        "character": "",
+        "credit_id": "5fa1676b8d77c40037aab8c2",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2599343,
+        "known_for_department": "Acting",
+        "name": "هند عبدالحليم",
+        "original_name": "Hind Abdulhaleem",
+        "popularity": 0.4896,
+        "profile_path": "/faeKDZpFYeULFwC668XDnQhKQgu.jpg",
+        "character": "",
+        "credit_id": "5fa1678abcf8c900373be2e1",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1941633,
+        "known_for_department": "Acting",
+        "name": "هاجر أحمد",
+        "original_name": "Hagar Ahmad",
+        "popularity": 0.9557,
+        "profile_path": "/zy8bAGxBy14ktb3d4BsmK71R1XV.jpg",
+        "character": "",
+        "credit_id": "5fa167a15a5ed000384cb27f",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2059012,
+        "known_for_department": "Acting",
+        "name": "أسماء جلال",
+        "original_name": "Asmaa Galal",
+        "popularity": 0.8996,
+        "profile_path": "/7693taWWq3QkNjImgoZtt0idO1h.jpg",
+        "character": "",
+        "credit_id": "5fa167b55a5ed000384cb2a7",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1729596,
+        "known_for_department": "Acting",
+        "name": "Mohamed Yousry",
+        "original_name": "Mohamed Yousry",
+        "popularity": 0.2911,
+        "profile_path": null,
+        "character": "",
+        "credit_id": "6110ec0a0b5fd60074e53c87",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1753085,
+        "known_for_department": "Acting",
+        "name": "ياسمين جمال",
+        "original_name": "Yasmine Gamal",
+        "popularity": 0.2825,
+        "profile_path": "/soWf59SuzPkUaZcL04fKzP5392w.jpg",
+        "character": "",
+        "credit_id": "6a4c3331bea87544c0e742ee",
+        "order": 29
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2526767,
+        "known_for_department": "Directing",
+        "name": "مصطفى أبو سيف",
+        "original_name": "Mostafa Abou Seif",
+        "popularity": 0.22,
+        "profile_path": "/aNaSSHeQ4hWwFIofx2YM2BWXbgx.jpg",
+        "credit_id": "6978e4bc92afc4166fa3945a",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3391052,
+        "known_for_department": "Production",
+        "name": "طارق الجنايني",
+        "original_name": "Tarek El Ganainy",
+        "popularity": 0.2207,
+        "profile_path": "/ffzrMx05sQK063xlhafmq3DiDHH.jpg",
+        "credit_id": "65fb03250bc5290162ae1a04",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1155067,
+        "known_for_department": "Writing",
+        "name": "أيمن بهجت قمر",
+        "original_name": "Ayman Bahgat Amar",
+        "popularity": 0.4187,
+        "profile_path": "/1RXoHo8H3TT0E3Adbvi7zkEwcOA.jpg",
+        "credit_id": "65fb03c060620a017c259e3a",
+        "department": "Writing",
+        "job": "Lyricist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3578485,
+        "known_for_department": "Sound",
+        "name": "Walid Saad",
+        "original_name": "Walid Saad",
+        "popularity": 0.1117,
+        "profile_path": null,
+        "credit_id": "65fb03ccbf31f2014bfd2213",
+        "department": "Sound",
+        "job": "Songs"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eZSZk03H8vEM34sEy3C8UhIhdP4.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1280
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 1.42,
+        "height": 536,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/1eq64OURhqGFk3r81CIdgT4F16.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 761
+      },
+      {
+        "aspect_ratio": 1.718,
+        "height": 262,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jKQ8eAAX9DJwx3x5uGmQV1kVVX8.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 450
+      },
+      {
+        "aspect_ratio": 1.731,
+        "height": 260,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/zv2EktyKscxenE5VOoADUuxYIwP.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 450
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.68,
+        "height": 1000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/3kShsWqRQeB1GFLv5xm49XcYwZX.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 680
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/9qANFuM0TtukC4zjl9PaK1unsm9.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kSZUKAptHe3YEUBZQkRveCf4lf3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt09778765",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": "Q12208490",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

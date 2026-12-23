@@ -1,0 +1,78 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "علا غانم",
+    "Ula Ghanem",
+    "Ola Ghanem",
+    "Ola Ghanim",
+    "Ula Ghanim"
+  ],
+  "biography": "ممثلة مصرية ولدت في الكويت. تخرجت في قسم التصوير بكلية الفنون الجميلة عام 1994، ثم توجهت للدراسة بالمعهد العالي للفنون المسرحية لكنها لم تكمل دراستها به. بدأت حياتها الفنية بالعمل في الأغاني المصورة والإعلانات التليفزيونية، وكان أشهر ظهور لها على اﻹطلاق في أغنية (حنساك) مع الفنان محمد فؤاد. بدأت التمثيل من خلال التلفزيون، حيث ظهرت للمرة الأولى كوجه جديد من خلال مسلسل (زيزينيا: الولي والخواجة)، وعرفت بعدها الطريق إلى السينما وقدمت العديد من الأفلام، منها (سهر الليالي، حريم كريم، أحاسيس، بدون رقابة).",
+  "birthday": "1971-11-26",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 140892,
+  "imdb_id": "nm1216534",
+  "known_for_department": "Acting",
+  "name": "علا غانم",
+  "place_of_birth": "Kuwait",
+  "popularity": 0.3175,
+  "profile_path": "/u5crUAuOlylo0yFq0dCzZyZv9Om.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1216534",
+    "tvrage_id": null,
+    "wikidata_id": "Q7082847",
+    "facebook_id": "olaghanemofficial1",
+    "instagram_id": "olaghanemofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.665,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/u5crUAuOlylo0yFq0dCzZyZv9Om.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 499
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 2000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jWLqyQXkBdjURGq76q5cNjvR2HT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1333
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wTjPsve3VOGbdtkWxRYV99WmXq3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 2000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/c7HhtrxTmi8ZuHcBqfmXxv9iwmi.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1333
+      }
+    ]
+  }
+}

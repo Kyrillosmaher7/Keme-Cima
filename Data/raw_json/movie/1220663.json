@@ -1,0 +1,262 @@
+{
+  "adult": false,
+  "backdrop_path": "/s7Vz3v0ZQNPe8dbPv9UK12gkb1l.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1220663,
+  "imdb_id": "tt30521429",
+  "origin_country": [
+    "JO",
+    "EG",
+    "PS"
+  ],
+  "original_language": "ar",
+  "original_title": "سكون",
+  "overview": "",
+  "popularity": 0.6363,
+  "poster_path": "/1ZaYW61JWoki7hRapb0TIkxHQao.jpg",
+  "production_companies": [
+    {
+      "id": 124666,
+      "logo_path": "/jpf9WuvF1SBZ9SMFAQiAnQVa9wv.png",
+      "name": "Red Star Films",
+      "origin_country": "EG"
+    },
+    {
+      "id": 221597,
+      "logo_path": "/fIY1cYVYkbvvYLZFOiVBQtPMobK.png",
+      "name": "Slate Film Services",
+      "origin_country": "JO"
+    },
+    {
+      "id": 221598,
+      "logo_path": null,
+      "name": "Thirty Ten Films",
+      "origin_country": "AE"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    },
+    {
+      "iso_3166_1": "JO",
+      "name": "Jordan"
+    },
+    {
+      "iso_3166_1": "PS",
+      "name": "Palestinian Territory"
+    }
+  ],
+  "release_date": "2024-02-24",
+  "revenue": 0,
+  "runtime": 19,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    },
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "سكون",
+  "video": false,
+  "vote_average": 6.0,
+  "vote_count": 2,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4463702,
+        "known_for_department": "Acting",
+        "name": "Malak Nassar",
+        "original_name": "Malak Nassar",
+        "popularity": 0.1855,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "Hind",
+        "credit_id": "65969ca260c51d541f97886f",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4463703,
+        "known_for_department": "Acting",
+        "name": "Suhad Khatib",
+        "original_name": "Suhad Khatib",
+        "popularity": 0.2104,
+        "profile_path": null,
+        "cast_id": 4,
+        "character": "Nada (Mother)",
+        "credit_id": "65969ca6a698cf649b439fda",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2768322,
+        "known_for_department": "Acting",
+        "name": "Nadeem Rimawi",
+        "original_name": "Nadeem Rimawi",
+        "popularity": 0.3915,
+        "profile_path": "/jAcUfiTqUQBgkUhkCv3DxfttHRt.jpg",
+        "cast_id": 2,
+        "character": "Karate Coach",
+        "credit_id": "65969c9e60c51d58099787f7",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4553650,
+        "known_for_department": "Acting",
+        "name": "Hanna George Sakkab",
+        "original_name": "Hanna George Sakkab",
+        "popularity": 0.2406,
+        "profile_path": null,
+        "cast_id": 6,
+        "character": "Ali (Hind’s Friend)",
+        "credit_id": "65d91d383520e80163d63a19",
+        "order": 3
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2178925,
+        "known_for_department": "Directing",
+        "name": "Dina Naser",
+        "original_name": "Dina Naser",
+        "popularity": 0.0809,
+        "profile_path": null,
+        "credit_id": "65835570f1759c3f5110f4fc",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2178925,
+        "known_for_department": "Directing",
+        "name": "Dina Naser",
+        "original_name": "Dina Naser",
+        "popularity": 0.0809,
+        "profile_path": null,
+        "credit_id": "65e3d84ca672540185aa2bea",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2178925,
+        "known_for_department": "Directing",
+        "name": "Dina Naser",
+        "original_name": "Dina Naser",
+        "popularity": 0.0809,
+        "profile_path": null,
+        "credit_id": "65e3d857498ef90187ee41ab",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3960350,
+        "known_for_department": "Directing",
+        "name": "Islam Kamal",
+        "original_name": "Islam Kamal",
+        "popularity": 0.0972,
+        "profile_path": null,
+        "credit_id": "65e3d87d20e6a501865192d9",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1688007,
+        "known_for_department": "Camera",
+        "name": "Éric Devin",
+        "original_name": "Éric Devin",
+        "popularity": 0.2193,
+        "profile_path": null,
+        "credit_id": "65e3d8bbb7a15401637871ae",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.777,
+        "height": 971,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/s7Vz3v0ZQNPe8dbPv9UK12gkb1l.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1725
+      },
+      {
+        "aspect_ratio": 1.776,
+        "height": 994,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nBGsOI3WLI9l2CEoncmO3ujFqbZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1765
+      },
+      {
+        "aspect_ratio": 1.781,
+        "height": 1078,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cRYxbwA7hWw46Bfq20fKaNXHUqr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1ZaYW61JWoki7hRapb0TIkxHQao.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt30521429",
+    "wikidata_id": "Q124054609",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

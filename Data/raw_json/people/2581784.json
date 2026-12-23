@@ -1,0 +1,74 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "علاء عوض"
+  ],
+  "biography": "ممثل مصري، ولد في عام 1960، شارك بالتمثيل في العديد من الأدوار المساعدة، منها أدواره في أفلام (حدوتة مصرية، الاحتياط واجب، حالة تلبس، مستر كاراتيه، المولد).",
+  "birthday": "1960-01-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2581784,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "علاء عوض",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3077,
+  "profile_path": "/4neYg1kykq4KfMeYItacuUZxeZf.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "alaa.awad.10297",
+    "instagram_id": "alaa_awad2013",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4neYg1kykq4KfMeYItacuUZxeZf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iEHQOpRY2ixsAwik1eF8KwFvftW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xQgZM5aldORN2U0UvewjPO9LKeT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aBRmFcJI8x2ulZSj6xlNu0n9cZm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      }
+    ]
+  }
+}

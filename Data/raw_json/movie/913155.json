@@ -1,0 +1,195 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 10749,
+      "name": "رومنسية"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 913155,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "كان لك معايا",
+  "overview": "",
+  "popularity": 0.9031,
+  "poster_path": "/8RNOAUKGgDwlHNnU3tRgQXXG6Iz.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2020-12-01",
+  "revenue": 0,
+  "runtime": 37,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "كان لك معايا",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1011075,
+        "known_for_department": "Acting",
+        "name": "صفية العمري",
+        "original_name": "Safia ElEmary",
+        "popularity": 0.6798,
+        "profile_path": "/rrixVov0m0g6M0l4lCOD3XnacPv.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "664fb3be8099a69b7418ce25",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2380715,
+        "known_for_department": "Acting",
+        "name": "عائشة بن أحمد",
+        "original_name": "Aïcha Ben Ahmed",
+        "popularity": 0.9595,
+        "profile_path": "/jrViFEKQsMSELJd3yoqW6wbL9rB.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "664fb3d0dd35d1e2b7caf406",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3546759,
+        "known_for_department": "Acting",
+        "name": "أسامة أسعد",
+        "original_name": "أسامة أسعد",
+        "popularity": 0.473,
+        "profile_path": null,
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "664fb3d858771766799b09dd",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2495490,
+        "known_for_department": "Acting",
+        "name": "Menna Galal",
+        "original_name": "Menna Galal",
+        "popularity": 0.1263,
+        "profile_path": null,
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "664fb3e35eae79f4fa859d4a",
+        "order": 3
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3340215,
+        "known_for_department": "Directing",
+        "name": "Rogina Bassaly",
+        "original_name": "Rogina Bassaly",
+        "popularity": 0.1859,
+        "profile_path": null,
+        "credit_id": "61b0929ef706de001e2fe423",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3340215,
+        "known_for_department": "Directing",
+        "name": "Rogina Bassaly",
+        "original_name": "Rogina Bassaly",
+        "popularity": 0.1859,
+        "profile_path": null,
+        "credit_id": "664fb3fc48791d4e2d859d5a",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3943078,
+        "known_for_department": "Writing",
+        "name": "Youssef Wageh",
+        "original_name": "Youssef Wageh",
+        "popularity": 0.1669,
+        "profile_path": null,
+        "credit_id": "664fb4048bd9107fa118c905",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1863343,
+        "known_for_department": "Sound",
+        "name": "راجح داوود",
+        "original_name": "Rageh Daoud",
+        "popularity": 0.1927,
+        "profile_path": "/2awBUCn3cKhBughlKLV2N0067Kv.jpg",
+        "credit_id": "664fb417691dda35fb0662ca",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226100,
+        "known_for_department": "Editing",
+        "name": "مها رشدي",
+        "original_name": "Maha Roshdy",
+        "popularity": 0.1209,
+        "profile_path": "/oRhSQ2CAF2LyYqwtX36Ef0EmzNa.jpg",
+        "credit_id": "664fb4215d189ce4f1caf2cf",
+        "department": "Editing",
+        "job": "Editor"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2880,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8RNOAUKGgDwlHNnU3tRgQXXG6Iz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

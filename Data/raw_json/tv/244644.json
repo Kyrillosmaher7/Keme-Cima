@@ -1,0 +1,618 @@
+{
+  "adult": false,
+  "backdrop_path": "/6migs4HciLIa37QhCyJrNX7IlO2.jpg",
+  "created_by": [
+    {
+      "id": 1897853,
+      "credit_id": "65eeb5281b722c0130d45b06",
+      "name": "هشام هلال",
+      "original_name": "Hisham Hilal",
+      "gender": 2,
+      "profile_path": "/xnL29VNGmuAfxaWOapPIJUjy5r1.jpg"
+    }
+  ],
+  "episode_run_time": [
+    45
+  ],
+  "first_air_date": "2024-03-11",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "https://shahid.mbc.net/en/series/El-Atawla-season-1/season-1014501-1014502",
+  "id": 244644,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2025-03-29",
+  "last_episode_to_air": {
+    "id": 6038287,
+    "name": "الحلقة 30",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2025-03-29",
+    "episode_number": 30,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": 45,
+    "season_number": 2,
+    "show_id": 244644,
+    "still_path": null
+  },
+  "name": "العتاولة",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 1054,
+      "logo_path": "/32tQMhkKVygMWt5C7WhW8c5fywN.png",
+      "name": "MBC MASR",
+      "origin_country": "EG"
+    },
+    {
+      "id": 3626,
+      "logo_path": "/fPku7XI2slnF3LDaL5Tmiajjmke.png",
+      "name": "MBC Shahid",
+      "origin_country": "SA"
+    }
+  ],
+  "number_of_episodes": 60,
+  "number_of_seasons": 2,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "العتاولة",
+  "overview": "بعد وقوعه في الحب، يعزم نصار، وهو سارق محترف، على الخروج من عالم الاجرام. لكنه سرعان ما يجد نفسه وسط حرب شرسة تخوضها ضده الجهات المتضررة من قراره.",
+  "popularity": 6.2965,
+  "poster_path": "/iShiXPsBLiB3mK0pKptYkXuUSx4.jpg",
+  "production_companies": [
+    {
+      "id": 113683,
+      "logo_path": "/uZdNSJsqITbNXQap4fWSxUG3dmE.png",
+      "name": "Cedars Art Production",
+      "origin_country": "LB"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2024-03-11",
+      "episode_count": 30,
+      "id": 376053,
+      "name": "العتاولة",
+      "overview": "في إطار من التشويق والإثارة، يتبع العمل قصة الشقيقان (خضر) و(نصار)، واللذان يعملا في مجال النصب والجريمة، مما يضعهما في العديد من العقبات والمخاطر.",
+      "poster_path": "/2CcM09XueaMjJtXAbZ8udLeFccf.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2025-03-01",
+      "episode_count": 30,
+      "id": 405337,
+      "name": "العتاولة 2",
+      "overview": "في إطار من التشويق والإثارة، بعد أن غسل يديه من الماضي، يجد نصار نفسه بين المطرقة والسندان عندما يكتشف أن ابنته تعاني من مرض قاتل يكلف علاجه الملايين.",
+      "poster_path": "/7TrBYMUgoBtvVRwUrP9Cy30k1v6.jpg",
+      "season_number": 2,
+      "vote_average": 1.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 7.0,
+  "vote_count": 3,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 230703,
+        "known_for_department": "Acting",
+        "name": "أحمد السقا",
+        "original_name": "Ahmed El Sakka",
+        "popularity": 0.9428,
+        "profile_path": "/4UhDFNeJ7UVjcyNfMINdHLSqA7q.jpg",
+        "character": "",
+        "credit_id": "66db4f3ada34861b60edff77",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226137,
+        "known_for_department": "Acting",
+        "name": "طارق لطفي",
+        "original_name": "Tarek Lotfy",
+        "popularity": 0.5133,
+        "profile_path": "/2O7gt6p3zr4OWC308Sfc5i2Ch1x.jpg",
+        "character": "",
+        "credit_id": "66db4f47892b872103ec2b29",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 223939,
+        "known_for_department": "Acting",
+        "name": "زينة",
+        "original_name": "Zeina",
+        "popularity": 0.4939,
+        "profile_path": "/rzViYmGwblIdvKbIqhr1t56MSO9.jpg",
+        "character": "",
+        "credit_id": "66db4f61ab1814fd8f96357d",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2139787,
+        "known_for_department": "Acting",
+        "name": "مصطفى أبو سريع",
+        "original_name": "مصطفى أبو سريع",
+        "popularity": 0.7543,
+        "profile_path": "/2zTPCaxAS0LzA2Zovwp94BcYIgC.jpg",
+        "character": "",
+        "credit_id": "66db4fdf08a0ea854e3879c3",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141004,
+        "known_for_department": "Acting",
+        "name": "باسم سمرة",
+        "original_name": "باسم سمرة",
+        "popularity": 0.9566,
+        "profile_path": "/tKhneTl9BL6W1jIgTV43o5duFPx.jpg",
+        "character": "",
+        "credit_id": "66db4fb9cfd64982a4cce74c",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1259156,
+        "known_for_department": "Acting",
+        "name": "فيفي عبده",
+        "original_name": "فيفي عبده",
+        "popularity": 0.8233,
+        "profile_path": "/6sxWWWXVEbBm14YUlkgEtx6Ab5F.jpg",
+        "character": "",
+        "credit_id": "66db500cedf15f725eee001b",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3964943,
+        "known_for_department": "Acting",
+        "name": "مريم الجندي",
+        "original_name": "Mariam El Gendy",
+        "popularity": 0.6006,
+        "profile_path": "/zTVLSYAuZ5G14Ml3TYZ5TdkBfex.jpg",
+        "character": "",
+        "credit_id": "66db501d09495d0d2e64354b",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2887500,
+        "known_for_department": "Acting",
+        "name": "هدى الإتربي",
+        "original_name": "هدى الإتربي",
+        "popularity": 0.9097,
+        "profile_path": "/drvoyKGqgHPDc5fyfIkj9YriHgL.jpg",
+        "character": "Dina",
+        "credit_id": "65f93943391b9c017bc8a9c1",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140839,
+        "known_for_department": "Acting",
+        "name": "صلاح عبدالله",
+        "original_name": "صلاح عبدالله",
+        "popularity": 1.2277,
+        "profile_path": "/dlpv6csuikKoRAhOQQEdkvmZwUX.jpg",
+        "character": "خميس",
+        "credit_id": "65f93930abdec001866b24a9",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1723887,
+        "known_for_department": "Acting",
+        "name": "نسرين أمين",
+        "original_name": "Nesreen Amin",
+        "popularity": 0.5967,
+        "profile_path": "/xOqnEsfAEgZrAXS3MzgKDVGmywS.jpg",
+        "character": "",
+        "credit_id": "66e41568f467c2ad62f9780b",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4977160,
+        "known_for_department": "Acting",
+        "name": "يسرا الجديدي",
+        "original_name": "Yosra Al-Jedidi",
+        "popularity": 0.1236,
+        "profile_path": "/uCodrmp8KUanNfyVKbSS85Jow6h.jpg",
+        "character": "",
+        "credit_id": "6733119f79a32e4a6a500d9c",
+        "order": 29
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1259156,
+        "known_for_department": "Acting",
+        "name": "فيفي عبده",
+        "original_name": "فيفي عبده",
+        "popularity": 0.8233,
+        "profile_path": "/6sxWWWXVEbBm14YUlkgEtx6Ab5F.jpg",
+        "character": "Shedida",
+        "credit_id": "67a761ddbf0a9f6f54e06d3f",
+        "order": 30
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1723887,
+        "known_for_department": "Acting",
+        "name": "نسرين أمين",
+        "original_name": "Nesreen Amin",
+        "popularity": 0.5967,
+        "profile_path": "/xOqnEsfAEgZrAXS3MzgKDVGmywS.jpg",
+        "character": "Adoula",
+        "credit_id": "67a76205269f0bc4f5f11b50",
+        "order": 31
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2536595,
+        "known_for_department": "Acting",
+        "name": "مي القاضي",
+        "original_name": "Mai Elkady",
+        "popularity": 0.3443,
+        "profile_path": "/3vJ9tqCgl0vztpJbzeN8o3nzstw.jpg",
+        "character": "شوق",
+        "credit_id": "67a7620e31001bec13c8b4d6",
+        "order": 32
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165454,
+        "known_for_department": "Acting",
+        "name": "سامي مغاوري",
+        "original_name": "سامي مغاوري",
+        "popularity": 0.7677,
+        "profile_path": "/675TmIEoWDqpHYF5BCe0moimtXr.jpg",
+        "character": "ضيف شرف",
+        "credit_id": "67a7624cbf0a9f6f54e06d5f",
+        "order": 33
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3338326,
+        "known_for_department": "Acting",
+        "name": "مي دياب",
+        "original_name": "Mai Diab",
+        "popularity": 0.5022,
+        "profile_path": "/fOtTvhdSNnHnzz58PvNQGeoX4OH.jpg",
+        "character": "Nehmedoh",
+        "credit_id": "67a7625c269f0bc4f5f11b6a",
+        "order": 34
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2523471,
+        "known_for_department": "Acting",
+        "name": "ثراء جبيل",
+        "original_name": "Tharaa Goubail",
+        "popularity": 0.5744,
+        "profile_path": "/ue4iMHRcDzw2jo5LkDEjE59SThD.jpg",
+        "character": "",
+        "credit_id": "67a76262269f0bc4f5f11b6d",
+        "order": 35
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3480524,
+        "known_for_department": "Acting",
+        "name": "لمى كتكت",
+        "original_name": "Lama Kutkut",
+        "popularity": 0.4288,
+        "profile_path": "/kYvZGjE8eqZrCETYo3wPVavh2Yv.jpg",
+        "character": "Rasha",
+        "credit_id": "67a7640bdf55e8f213f11348",
+        "order": 36
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5233721,
+        "known_for_department": "Acting",
+        "name": "كريم محجوب",
+        "original_name": "Karim Mahgoub",
+        "popularity": 0.1045,
+        "profile_path": "/uuTZzCc3WK91S94HHQkMebijFVQ.jpg",
+        "character": "",
+        "credit_id": "67a76453269f0bc4f5f11bf7",
+        "order": 37
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 5233725,
+        "known_for_department": "Acting",
+        "name": "وفاء شوقي",
+        "original_name": "Wafaa Shawky",
+        "popularity": 0.5774,
+        "profile_path": "/xvO1WGfV3mb3h68UwCieJyHGE1I.jpg",
+        "character": "فُتنة",
+        "credit_id": "67a764ea269f0bc4f5f11c2a",
+        "order": 38
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4951613,
+        "known_for_department": "Acting",
+        "name": "السيد أسامة",
+        "original_name": "Sayed Osama",
+        "popularity": 0.1356,
+        "profile_path": "/of413WWfd4WehTliU7NWKgn2Yxv.jpg",
+        "character": "نطاط",
+        "credit_id": "67fd98457c29ae5bc3d979b8",
+        "order": 39
+      }
+    ],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6migs4HciLIa37QhCyJrNX7IlO2.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bsMYCdiRHQG9rsUeZrFYGacldNr.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1CPmKI54vwwWTGbYLDkb9VQcrB6.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/okWuZzlLxx5P8mKuzkztLE2k3aV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 1.939,
+        "height": 359,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/7OSytvnfhHyrTUcpDo9wAi1JCuL.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 696
+      },
+      {
+        "aspect_ratio": 1.94,
+        "height": 496,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/nzfii8ZvNnlG657DvHYIvja3hoJ.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 962
+      },
+      {
+        "aspect_ratio": 2.103,
+        "height": 477,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/3j5SoyLoe32xf8lJHuO23Vx5X36.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1003
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.675,
+        "height": 1920,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/iShiXPsBLiB3mK0pKptYkXuUSx4.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1296
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/zTWpvIpKyOR2LUchIdKDYJGfjB6.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/nhzYSKl5LH9fVzGNyJN45giO6AO.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/yx44NXhvMiursBlravC6iuMdd0s.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/xr1HpWzcxuyG3RQVKn6rRqQWK4C.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/oLkHNYoUkOc64hPHsVaWHd7Bd5u.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/luGTLL2Pl9wmwDoDIdY2n0XuV1b.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ltHtNYYRBAQq1Dwzd0I79SIkSEj.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/ek4QLIrf34TkiZT4UG1E74coNNi.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3Ix9Oxp68YhNuAoOZjZhXmruOLb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.68,
+        "height": 1000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/dq7Gv0KOlmy9OOIMmZHhJMYpRUg.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 680
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/hx8PUOn0WgALhjwgsD5wwWx8Dax.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hpsrhhnlA0g5Jka1U6AVMynQqSU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt32022957",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 445173,
+    "tvrage_id": null,
+    "wikidata_id": "Q124832241",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

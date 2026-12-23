@@ -1,0 +1,194 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1184187,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "ألوان الحب",
+  "overview": "",
+  "popularity": 0.7525,
+  "poster_path": null,
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2004-06-09",
+  "revenue": 0,
+  "runtime": 40,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "ألوان الحب",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 236353,
+        "known_for_department": "Acting",
+        "name": "خالد صالح",
+        "original_name": "خالد صالح",
+        "popularity": 1.4787,
+        "profile_path": "/704KztEDhJn437IwVeJI0PNPQ9M.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "6513c9edcadb6b02bdeb97a6",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3049974,
+        "known_for_department": "Acting",
+        "name": "Mona Mokhtar",
+        "original_name": "Mona Mokhtar",
+        "popularity": 0.1575,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "6513c9f50499f200abbcdef1",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2049300,
+        "known_for_department": "Acting",
+        "name": "كارولين خليل",
+        "original_name": "Caroline Khalil",
+        "popularity": 0.2939,
+        "profile_path": "/lk0vwB9jxdAxkTENnD7CHRMG5uk.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "6513c9ffea84c700aee7ce29",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3075032,
+        "known_for_department": "Acting",
+        "name": "نهير أمين",
+        "original_name": "نهير أمين",
+        "popularity": 1.0703,
+        "profile_path": "/8ZsS9STjUQNbVxHI6CQrfGkz1e3.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "6513ca06ea84c7012d656f68",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4293329,
+        "known_for_department": "Acting",
+        "name": "Ahmed El Hawary",
+        "original_name": "Ahmed El Hawary",
+        "popularity": 0.3092,
+        "profile_path": null,
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "6513ca11a199a600fe74208c",
+        "order": 4
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3479255,
+        "known_for_department": "Editing",
+        "name": "Ahmed Dawoud",
+        "original_name": "Ahmed Dawoud",
+        "popularity": 0.13,
+        "profile_path": "/2XGO1a1iLb2gOUiQwvEYr05Ptpj.jpg",
+        "credit_id": "6513ca95cadb6b02c051381f",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4293330,
+        "known_for_department": "Directing",
+        "name": "Ahmed Ghanem",
+        "original_name": "Ahmed Ghanem",
+        "popularity": 0.2063,
+        "profile_path": null,
+        "credit_id": "6513ca63ea84c7014ef9a309",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3968386,
+        "known_for_department": "Camera",
+        "name": "أحمد عبد العزيز",
+        "original_name": "أحمد عبد العزيز",
+        "popularity": 0.1338,
+        "profile_path": "/lMTdExhRzg42XsdXcgtTvLA61wY.jpg",
+        "credit_id": "6513ca78cadb6b02bdeb97fd",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 213354,
+        "known_for_department": "Sound",
+        "name": "تامر كروان",
+        "original_name": "Tamer Karawan",
+        "popularity": 0.2095,
+        "profile_path": "/6qPAXitsSWkSaLPWLJLjuFY0WZ9.jpg",
+        "credit_id": "6513ca80ea84c700aee7ce74",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4293330,
+        "known_for_department": "Directing",
+        "name": "Ahmed Ghanem",
+        "original_name": "Ahmed Ghanem",
+        "popularity": 0.2063,
+        "profile_path": null,
+        "credit_id": "6513ca250499f200c44e1bfb",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

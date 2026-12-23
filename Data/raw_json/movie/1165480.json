@@ -1,0 +1,174 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 10749,
+      "name": "رومنسية"
+    }
+  ],
+  "homepage": "",
+  "id": 1165480,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "قطط بلدي",
+  "overview": "",
+  "popularity": 1.1147,
+  "poster_path": "/yykccdt1ThuO2eowgt4vkX7KFe4.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2005-01-08",
+  "revenue": 0,
+  "runtime": 18,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "قطط بلدي",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 76309,
+        "known_for_department": "Acting",
+        "name": "خالد أبو النجا",
+        "original_name": "Khaled Abol Naga",
+        "popularity": 0.482,
+        "profile_path": "/kmT9Wpzy0Y1m1jmUgCy7VqMzgSS.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "64dbd4f659e8a900ac077ef7",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1343386,
+        "known_for_department": "Acting",
+        "name": "رولا محمود",
+        "original_name": "Rolla Mahmoud",
+        "popularity": 0.4189,
+        "profile_path": "/xushhuc5WdSOGILerAt2nLmQV7m.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "64dbd4fb001bbd041af351e3",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1605387,
+        "known_for_department": "Acting",
+        "name": "أحمد كمال",
+        "original_name": "Ahmed Kamal",
+        "popularity": 0.4424,
+        "profile_path": "/uAPid7JIyxd3fj7O35X8lOjTCyT.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "64df91ced100b614b5f826b3",
+        "order": 2
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1201853,
+        "known_for_department": "Writing",
+        "name": "نجيب محفوظ",
+        "original_name": "Naguib Mahfouz",
+        "popularity": 0.8641,
+        "profile_path": "/2TCjMYewOk0madZAZH5i4u0Vds1.jpg",
+        "credit_id": "64dbd510f495ee029251047b",
+        "department": "Writing",
+        "job": "Novel"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4217257,
+        "known_for_department": "Writing",
+        "name": "Tamer El Boustany",
+        "original_name": "Tamer El Boustany",
+        "popularity": 0.1403,
+        "profile_path": null,
+        "credit_id": "64dbd51ed100b600ff0cfb37",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4217257,
+        "known_for_department": "Writing",
+        "name": "Tamer El Boustany",
+        "original_name": "Tamer El Boustany",
+        "popularity": 0.1403,
+        "profile_path": null,
+        "credit_id": "64dbd530d100b600ff0cfb43",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 931867,
+        "known_for_department": "Directing",
+        "name": "أحمد عبدالله",
+        "original_name": "Ahmed Abdullah",
+        "popularity": 0.2574,
+        "profile_path": "/ri1JuxuR5hSlAZjRdn4sswPZQwt.jpg",
+        "credit_id": "64dbd54df495ee029251048c",
+        "department": "Editing",
+        "job": "Editor"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yykccdt1ThuO2eowgt4vkX7KFe4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

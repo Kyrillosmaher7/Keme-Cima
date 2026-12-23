@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "نعمات عبدالناصر",
+    "نعمات عبد الناصر"
+  ],
+  "biography": "ممثلة مصرية بدأت مشوارها الفني في منتصف سبعينيات القرن العشرين ككومبارس مع المجاميع، وتوالت مشاركاتها في أعمال تليفزيونية وحصلت على أدواراً صغيرة مساعدة وهى دائماً أم أو زوجة تمثل طبقة الكادحين.",
+  "birthday": null,
+  "deathday": "2020-04-30",
+  "gender": 1,
+  "homepage": null,
+  "id": 2541914,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "نعمات عبدالناصر",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1859,
+  "profile_path": "/dsyuI8uXqLCHKstFitB8NSYoLPl.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.668,
+        "height": 488,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dsyuI8uXqLCHKstFitB8NSYoLPl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 326
+      }
+    ]
+  }
+}

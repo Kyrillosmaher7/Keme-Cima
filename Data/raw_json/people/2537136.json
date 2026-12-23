@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "بطرس غالي"
+  ],
+  "biography": "ممثل مصري، شارك في العديد من الأعمال الفنية المتنوعة، ومن أبرز أفلامه (سمير وشهير وبهير، الديلر، عين شمس)، ومن مسلسلاته (فرح ليلى، حارة اليهود، عرفة البحر).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2537136,
+  "imdb_id": "nm4203341",
+  "known_for_department": "Acting",
+  "name": "بطرس غالي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4457,
+  "profile_path": "/94c95omDKeCEyBe1YOu9ASAfUGp.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4203341",
+    "tvrage_id": null,
+    "wikidata_id": "Q35585793",
+    "facebook_id": "pisso.boutrosghali",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/94c95omDKeCEyBe1YOu9ASAfUGp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

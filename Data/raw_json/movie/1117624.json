@@ -1,0 +1,232 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1117624,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "احمد سالم : الاسطورة",
+  "overview": "",
+  "popularity": 0.4864,
+  "poster_path": "/bAdpGsKURSJtWdLtb2T9VZ8UhUS.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2023-04-23",
+  "revenue": 0,
+  "runtime": 65,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "احمد سالم : الاسطورة",
+  "video": false,
+  "vote_average": 1.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1446222,
+        "known_for_department": "Acting",
+        "name": "أحمد سالم",
+        "original_name": "Ahmed Salem",
+        "popularity": 0.1642,
+        "profile_path": "/lQnbfrAVC47vCf30GDuqpeILSC2.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "64471f6d21118f04b9f2f5e3",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4027315,
+        "known_for_department": "Acting",
+        "name": "Ashraf Gharib",
+        "original_name": "Ashraf Gharib",
+        "popularity": 0.1324,
+        "profile_path": null,
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "6447235def9d720553a64b87",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4027318,
+        "known_for_department": "Acting",
+        "name": "Adam Mekewi",
+        "original_name": "Adam Mekewi",
+        "popularity": 0.3058,
+        "profile_path": null,
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "64472412e18b9705065abaa0",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3982196,
+        "known_for_department": "Acting",
+        "name": "Tareq Al Shennawy",
+        "original_name": "Tareq Al Shennawy",
+        "popularity": 0.143,
+        "profile_path": null,
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "644725b5397df004404ba533",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4027322,
+        "known_for_department": "Acting",
+        "name": "Zain Khairy Shalaby",
+        "original_name": "Zain Khairy Shalaby",
+        "popularity": 0.0826,
+        "profile_path": null,
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "6447261902576404fc270d0e",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4027323,
+        "known_for_department": "Acting",
+        "name": "Mostafa Elkilany",
+        "original_name": "Mostafa Elkilany",
+        "popularity": 0.0867,
+        "profile_path": null,
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "6447265b02576404a4270c53",
+        "order": 5
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4027296,
+        "known_for_department": "Production",
+        "name": "Osama El Shazly",
+        "original_name": "Osama El Shazly",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "6447209435818f02fdf8b9ed",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4027297,
+        "known_for_department": "Production",
+        "name": "Rasha Al-Shami",
+        "original_name": "Rasha Al-Shami",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "644720b9397df002fb4ba10e",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4027301,
+        "known_for_department": "Sound",
+        "name": "Akram Murad",
+        "original_name": "Akram Murad",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "6447213402576402fd270704",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3987912,
+        "known_for_department": "Writing",
+        "name": "Mohamed Harby",
+        "original_name": "Mohamed Harby",
+        "popularity": 0.1832,
+        "profile_path": null,
+        "credit_id": "64471fce02576404fc2706cd",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4027298,
+        "known_for_department": "Production",
+        "name": "Inas Darwish",
+        "original_name": "Inas Darwish",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "6447210221118f04e3f2f7fc",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4027305,
+        "known_for_department": "Directing",
+        "name": "Ahmed Hosny",
+        "original_name": "Ahmed Hosny",
+        "popularity": 0.0826,
+        "profile_path": null,
+        "credit_id": "6447219502576402fd270777",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bAdpGsKURSJtWdLtb2T9VZ8UhUS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 27,
+      "name": "رعب"
+    },
+    {
+      "id": 53,
+      "name": "إثارة"
+    }
+  ],
+  "homepage": "",
+  "id": 1597154,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "en",
+  "original_title": "Strange Encounters",
+  "overview": "",
+  "popularity": 0.6357,
+  "poster_path": "/lnMjjW77aDGA5uejpcM1434qKhY.jpg",
+  "production_companies": [
+    {
+      "id": 252204,
+      "logo_path": null,
+      "name": "Rhacotis Film Studio",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2026-04-15",
+  "revenue": 0,
+  "runtime": 1,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "No Language",
+      "iso_639_1": "xx",
+      "name": "No Language"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Strange Encounters",
+  "video": false,
+  "vote_average": 5.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4952883,
+        "known_for_department": "Directing",
+        "name": "Youssef Askar",
+        "original_name": "Youssef Askar",
+        "popularity": 0.3758,
+        "profile_path": "/jVcBalHdxa3jmD8pAmVGgvvxrmy.jpg",
+        "credit_id": "693bc5a6ff8839a396cafec7",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4952883,
+        "known_for_department": "Directing",
+        "name": "Youssef Askar",
+        "original_name": "Youssef Askar",
+        "popularity": 0.3758,
+        "profile_path": "/jVcBalHdxa3jmD8pAmVGgvvxrmy.jpg",
+        "credit_id": "693bc5c808c3b60b45013108",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4952883,
+        "known_for_department": "Directing",
+        "name": "Youssef Askar",
+        "original_name": "Youssef Askar",
+        "popularity": 0.3758,
+        "profile_path": "/jVcBalHdxa3jmD8pAmVGgvvxrmy.jpg",
+        "credit_id": "69ddfb96146093481b0284e1",
+        "department": "Crew",
+        "job": "Cinematography"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lnMjjW77aDGA5uejpcM1434qKhY.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8NoYQK536DUangWwz0GpQBBPRIh.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9a67yVzXV88uwQPmy7hKeItmlpY.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wnRaFpTrdexCJo7kGaueWb72UeY.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mwt4kHmW1ZC49a6yCfw5hKIs3uf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

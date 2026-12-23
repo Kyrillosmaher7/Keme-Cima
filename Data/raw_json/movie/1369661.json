@@ -1,0 +1,666 @@
+{
+  "adult": false,
+  "backdrop_path": "/qpyvvF4X4HIYniXqYaWi743PCCS.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 53,
+      "name": "إثارة"
+    }
+  ],
+  "homepage": "",
+  "id": 1369661,
+  "imdb_id": "tt38629478",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "كولونيا",
+  "overview": "تدور الأحداث خلال ليلة واحدة طويلة تجمع بين أب وابنه، حيث يكتشف كل منهما العديد من الأسرار عن الآخر، ويحاولان معًا تجاوز كافة خلافات الماضي والمضي قدمًا.",
+  "popularity": 0.9311,
+  "poster_path": "/vX33QkMNErYXisALNoz81UFG2VS.jpg",
+  "production_companies": [
+    {
+      "id": 34320,
+      "logo_path": "/wiYuQiEr15YGdedQP1h9vzsGXVf.png",
+      "name": "Film Clinic",
+      "origin_country": "EG"
+    },
+    {
+      "id": 182771,
+      "logo_path": "/3jQnukS3LyTyD8vz06QJvEnrr8u.png",
+      "name": "ArtKhana Corporation",
+      "origin_country": "EG"
+    },
+    {
+      "id": 285796,
+      "logo_path": "/ksLr68muf2wHsEGYusvh85DJhct.png",
+      "name": "Siam Films",
+      "origin_country": "US"
+    },
+    {
+      "id": 121107,
+      "logo_path": "/rabWiUD1dEtoLPXP8rgEAMKDcfe.png",
+      "name": "DUOFilm",
+      "origin_country": "NO"
+    },
+    {
+      "id": 87271,
+      "logo_path": "/tXxU8K5C9HoApztCgBb7OgmxTPd.png",
+      "name": "Arizona Productions",
+      "origin_country": "FR"
+    },
+    {
+      "id": 280772,
+      "logo_path": "/94Qjbf4Xn5n7fy0Te8my1hISKg7.png",
+      "name": "B-retta Film",
+      "origin_country": "SE"
+    },
+    {
+      "id": 285798,
+      "logo_path": "/b0mPxu7yBdIf6rlT2DaGqTnyVWT.png",
+      "name": "Good Vibes Production",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    },
+    {
+      "iso_3166_1": "NO",
+      "name": "Norway"
+    },
+    {
+      "iso_3166_1": "FR",
+      "name": "France"
+    },
+    {
+      "iso_3166_1": "SA",
+      "name": "Saudi Arabia"
+    },
+    {
+      "iso_3166_1": "SE",
+      "name": "Sweden"
+    },
+    {
+      "iso_3166_1": "QA",
+      "name": "Qatar"
+    }
+  ],
+  "release_date": "2026-01-07",
+  "revenue": 0,
+  "runtime": 96,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "كولونيا",
+  "video": false,
+  "vote_average": 5.857,
+  "vote_count": 7,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1614501,
+        "known_for_department": "Acting",
+        "name": "أحمد مالك",
+        "original_name": "أحمد مالك",
+        "popularity": 1.0209,
+        "profile_path": "/rXLI7Q1Lhf01V5CA870H34NRQnA.jpg",
+        "cast_id": 1,
+        "character": "Farouk",
+        "credit_id": "67090977ee9614858724c540",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1585765,
+        "known_for_department": "Acting",
+        "name": "كامل الباشا",
+        "original_name": "Kamel El Basha",
+        "popularity": 0.6408,
+        "profile_path": "/k1U16QD78Kn0JsvPsPKJn4dP18S.jpg",
+        "cast_id": 2,
+        "character": "Omar",
+        "credit_id": "6709098f6adf662021302b2a",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2502187,
+        "known_for_department": "Acting",
+        "name": "مايان السيد",
+        "original_name": "Mayan ElSayed",
+        "popularity": 0.4687,
+        "profile_path": "/9C0D8kzaaQUHzHBCFONQXbY0cOR.jpg",
+        "cast_id": 3,
+        "character": "Sarah",
+        "credit_id": "67090a0cc5fcf5a1634f67ce",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1277982,
+        "known_for_department": "Acting",
+        "name": "دنيا ماهر",
+        "original_name": "Donia Maher",
+        "popularity": 0.6286,
+        "profile_path": "/y4lVAb0EBl5M1sCIeATftZzbi2G.jpg",
+        "cast_id": 5,
+        "character": "Maggie",
+        "credit_id": "67090a808d487f65412880d8",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3003455,
+        "known_for_department": "Acting",
+        "name": "عابد عناني",
+        "original_name": "Abed Anany",
+        "popularity": 0.8632,
+        "profile_path": "/tfNEcxykNBJEMqJoXuQUPtPh7Hj.jpg",
+        "cast_id": 4,
+        "character": "Ali",
+        "credit_id": "67090a25265a5f8bc570ac4b",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3075017,
+        "known_for_department": "Acting",
+        "name": "Hala Marzouk",
+        "original_name": "Hala Marzouk",
+        "popularity": 0.294,
+        "profile_path": "/rLXhQW3ptW5zLTbPEgquphLWca3.jpg",
+        "cast_id": 18,
+        "character": "",
+        "credit_id": "68f2c5923d6f73c56374fa5f",
+        "order": 5
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1726443,
+        "known_for_department": "Directing",
+        "name": "Mohamed Siam",
+        "original_name": "Mohamed Siam",
+        "popularity": 0.6006,
+        "profile_path": "/jqbXOZHsPO5QBSlG4sSGWTnirg8.jpg",
+        "credit_id": "67090ad28d487f6541288124",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1115945,
+        "known_for_department": "Production",
+        "name": "محمد حفظي",
+        "original_name": "Mohamed Hefzy",
+        "popularity": 0.2682,
+        "profile_path": "/lHIeWkPanABjWpE7dXHMWCx6gQJ.jpg",
+        "credit_id": "67090b3dee9614858724c65f",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1726443,
+        "known_for_department": "Directing",
+        "name": "Mohamed Siam",
+        "original_name": "Mohamed Siam",
+        "popularity": 0.6006,
+        "profile_path": "/jqbXOZHsPO5QBSlG4sSGWTnirg8.jpg",
+        "credit_id": "68f2c4c1cece3c126259143b",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1719425,
+        "known_for_department": "Writing",
+        "name": "أحمد عامر",
+        "original_name": "أحمد عامر",
+        "popularity": 0.5683,
+        "profile_path": "/DZYAGtpFvRdMIyxwZ7kHs23NFT.jpg",
+        "credit_id": "68f2c4cd3c425bd2ceb23485",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1726443,
+        "known_for_department": "Directing",
+        "name": "Mohamed Siam",
+        "original_name": "Mohamed Siam",
+        "popularity": 0.6006,
+        "profile_path": "/jqbXOZHsPO5QBSlG4sSGWTnirg8.jpg",
+        "credit_id": "68f2c4df585df8abb5b2359d",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 936370,
+        "known_for_department": "Editing",
+        "name": "Ahmed Hafez",
+        "original_name": "Ahmed Hafez",
+        "popularity": 0.2696,
+        "profile_path": "/48Kx7fBBrUDEJWaJtpZ6Z8Wze0T.jpg",
+        "credit_id": "68f2c4e5f408ea52205a572a",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3469853,
+        "known_for_department": "Camera",
+        "name": "Omar Abou Doma",
+        "original_name": "Omar Abou Doma",
+        "popularity": 0.1167,
+        "profile_path": null,
+        "credit_id": "68f2c5073f2aa07e594d22c4",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5001681,
+        "known_for_department": "Production",
+        "name": "Fady Gamal Atallah",
+        "original_name": "Fady Gamal Atallah",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "68f2c512bd8e74583b5a564c",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2244414,
+        "known_for_department": "Directing",
+        "name": "Brent Kinetz",
+        "original_name": "Brent Kinetz",
+        "popularity": 0.0983,
+        "profile_path": null,
+        "credit_id": "68f2c51a78853a87634d2243",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2712724,
+        "known_for_department": "Art",
+        "name": "Asem Ali",
+        "original_name": "Asem Ali",
+        "popularity": 0.0834,
+        "profile_path": null,
+        "credit_id": "6962bbc3656831ed71171c5c",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4898181,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Nayera El Dahshoury",
+        "original_name": "Nayera El Dahshoury",
+        "popularity": 0.1222,
+        "profile_path": null,
+        "credit_id": "6962bbd9ee833fb68bb553ae",
+        "department": "Costume & Make-Up",
+        "job": "Costume Designer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2369390,
+        "known_for_department": "Production",
+        "name": "Ingrid Lill Högtun",
+        "original_name": "Ingrid Lill Högtun",
+        "popularity": 0.2845,
+        "profile_path": "/zLbhLJYZlsPL27BKSqfnmha04f8.jpg",
+        "credit_id": "6962bbf350a20b1e74d1505a",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 118675,
+        "known_for_department": "Production",
+        "name": "Guillaume de Seille",
+        "original_name": "Guillaume de Seille",
+        "popularity": 0.5933,
+        "profile_path": null,
+        "credit_id": "6962bc04d6ab46862cb55149",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1780594,
+        "known_for_department": "Sound",
+        "name": "ليال وطفة",
+        "original_name": "Layal Watfeh",
+        "popularity": 0.3433,
+        "profile_path": "/fBjHIAgJSeF15cwAq3qMPn3w3LC.jpg",
+        "credit_id": "6962bc12a59314c17ebd3a82",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5543902,
+        "known_for_department": "Sound",
+        "name": "Sameh Gamal",
+        "original_name": "Sameh Gamal",
+        "popularity": 0.1229,
+        "profile_path": "/sFZIv1ZT33e9G5cX14GUNv9kxD0.jpg",
+        "credit_id": "6962bc2b0ccd9e2746364a79",
+        "department": "Sound",
+        "job": "Sound Engineer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2653290,
+        "known_for_department": "Sound",
+        "name": "Matteo Grassi",
+        "original_name": "Matteo Grassi",
+        "popularity": 0.1121,
+        "profile_path": null,
+        "credit_id": "6962bc5c2b62bc5b57171952",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1599038,
+        "known_for_department": "Sound",
+        "name": "Jocelyn Robert",
+        "original_name": "Jocelyn Robert",
+        "popularity": 0.1486,
+        "profile_path": null,
+        "credit_id": "6962bc6a441bbb8dccb550f0",
+        "department": "Sound",
+        "job": "Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5930662,
+        "known_for_department": "Visual Effects",
+        "name": "Annalisa Castelli",
+        "original_name": "Annalisa Castelli",
+        "popularity": 0.1034,
+        "profile_path": null,
+        "credit_id": "6962bc7ac78aae806fd14fa8",
+        "department": "Visual Effects",
+        "job": "Visual Effects Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5787574,
+        "known_for_department": "Editing",
+        "name": "Elena Sacchi",
+        "original_name": "Elena Sacchi",
+        "popularity": 0.085,
+        "profile_path": null,
+        "credit_id": "6962bc8246ab56abaed14dfc",
+        "department": "Editing",
+        "job": "Colorist"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qpyvvF4X4HIYniXqYaWi743PCCS.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 852,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/30VU3rmsT8p042cKuErpBlUZTiW.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1515
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/av65oQagIbZ1hXyIOKhsZvV1oWW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fnbxSd3BY6caWQ5uDA7EwRMzexm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ttzSZYGim8KJ0eITVrECM6eu6sd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6Ru7Tx7OOwr2dpHrrZ8hGKGbe5d.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pxNBFzCTvRTIVo3xZzkxd9Khupp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gAFzGqbEW1ZXmzw0I4kOLRmzjqW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qkQGh1qGFKdDUOglDCqT4ohQO4m.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5YlSNBy94GuWzjlJTAHqB0rqA2K.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ie4La5etE77nFWz3u3IoTcqtdm0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/erb9kM0DRlXxaPgRlYAD9VG8pUW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/8MdEWvCK8NfuscQ5LQxTGJ56upM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 1.822,
+        "height": 247,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/9sUIlqaltzC2xwispOhdtjvtGzR.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 450
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "AE",
+        "iso_639_1": "ar",
+        "file_path": "/vX33QkMNErYXisALNoz81UFG2VS.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hHBlZn0BCesJ6zN68koxOpncwnC.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/skBYIpsHv2b1czSrcvZs7JrQkun.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1492,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/sZ1W1al2NXF9vXJfzl2tWcJmDjJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 994
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4t0LREvelsCQz9NLtLCU7PdtAot.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oEeHXjhBwjDVdHB8a5RBKa5R5bc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt38629478",
+    "wikidata_id": "Q137944355",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 570519,
+  "imdb_id": "tt1776201",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "حاوي",
+  "overview": "",
+  "popularity": 0.9205,
+  "poster_path": "/mZGESnKoVwGZHEe7VvozO9ZFcrE.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2010-10-28",
+  "revenue": 0,
+  "runtime": 110,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "حاوي",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1196486,
+        "known_for_department": "Acting",
+        "name": "حنان يوسف",
+        "original_name": "حنان يوسف",
+        "popularity": 0.5843,
+        "profile_path": "/3VwLYLFNDDLI26lWrxWEt5FXZfD.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "663219369590e3012cba2f94",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2113892,
+        "known_for_department": "Acting",
+        "name": "شريف دسوقي",
+        "original_name": "شريف دسوقي",
+        "popularity": 0.5982,
+        "profile_path": "/dT4V6FdpobWJQMFz575t4On5hXl.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "663219512a09bc01235831f0",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1106620,
+        "known_for_department": "Directing",
+        "name": "Ibrahim El Batout",
+        "original_name": "Ibrahim El Batout",
+        "popularity": 0.651,
+        "profile_path": "/AcwRkJ2E7M2ufTAXpSr2MOcbLlU.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "66321956a3770a01235bd1a4",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3558985,
+        "known_for_department": "Acting",
+        "name": "Hani El Dakkak",
+        "original_name": "Hani El Dakkak",
+        "popularity": 0.4466,
+        "profile_path": null,
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "66321965c0442901238dc468",
+        "order": 3
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3558985,
+        "known_for_department": "Acting",
+        "name": "Hani El Dakkak",
+        "original_name": "Hani El Dakkak",
+        "popularity": 0.4466,
+        "profile_path": null,
+        "credit_id": "663219ac358da70124542858",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4656797,
+        "known_for_department": "Production",
+        "name": "Hossam Elwan",
+        "original_name": "Hossam Elwan",
+        "popularity": 0.0884,
+        "profile_path": null,
+        "credit_id": "66321982c0442901268db7fc",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1106620,
+        "known_for_department": "Directing",
+        "name": "Ibrahim El Batout",
+        "original_name": "Ibrahim El Batout",
+        "popularity": 0.651,
+        "profile_path": "/AcwRkJ2E7M2ufTAXpSr2MOcbLlU.jpg",
+        "credit_id": "663219cb813cb601278663e4",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4686659,
+        "known_for_department": "Editing",
+        "name": "Berry Moataz",
+        "original_name": "Berry Moataz",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "663219c02a09bc0123583207",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1106620,
+        "known_for_department": "Directing",
+        "name": "Ibrahim El Batout",
+        "original_name": "Ibrahim El Batout",
+        "popularity": 0.651,
+        "profile_path": "/AcwRkJ2E7M2ufTAXpSr2MOcbLlU.jpg",
+        "credit_id": "5d31df7ccaab6d1dfc992c3f",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1106620,
+        "known_for_department": "Directing",
+        "name": "Ibrahim El Batout",
+        "original_name": "Ibrahim El Batout",
+        "popularity": 0.651,
+        "profile_path": "/AcwRkJ2E7M2ufTAXpSr2MOcbLlU.jpg",
+        "credit_id": "5d31df6a6a300b11afa2e231",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.694,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mZGESnKoVwGZHEe7VvozO9ZFcrE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 694
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt1776201",
+    "wikidata_id": "Q5573100",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

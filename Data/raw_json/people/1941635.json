@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Huda El Mufti"
+  ],
+  "biography": "ممثلة مصرية، لفتت إليها الأنظار كوجه جديد يحمل ملامح مصرية، في أول ظهور تلفزيوني لها بشخصية نادين في مسلسل هذا المساء للمخرج تامر محسن في رمضان 2017، ليتوالى بعد ذلك ظهورها في العديد من الأعمال، سواء التلفزيونية أو السينمائية،.",
+  "birthday": "1994-12-06",
+  "deathday": null,
+  "gender": 1,
+  "homepage": "http://www.creativearabtalent.com/en/talent/72/huda-el-mufti",
+  "id": 1941635,
+  "imdb_id": "nm11207129",
+  "known_for_department": "Acting",
+  "name": "هدى المفتي",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.856,
+  "profile_path": "/10DwFNpOmGj3rU4wjeY86FuHjo9.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm11207129",
+    "tvrage_id": null,
+    "wikidata_id": "Q97279740",
+    "facebook_id": "Hudaelmuftiofficial",
+    "instagram_id": "hudaelmufti",
+    "tiktok_id": "hudaelmuftii",
+    "twitter_id": "Hudaelmufti",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 615,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/10DwFNpOmGj3rU4wjeY86FuHjo9.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 410
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/v6CWrSkfzPubvYm7dqYKQTig2yd.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iHHTqBfXy1IEyJUPW0j4fsVq89s.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  }
+}

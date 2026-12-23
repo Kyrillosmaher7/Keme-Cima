@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سحر حسن"
+  ],
+  "biography": "ممثلة مصرية شابة كانت بدايتها في فيلم (شعبان الفارس) عام 2008، و بعدها إتجهت للدراما التلفزيونية حيث قدمت، مسلسلات (قانون المراغي) 2009، (طوق نجاة) 2010، (القطة العميا) 2010، (أخت تريز) 2012، (ميراث الريح) 2013، و(السبع وصايا) 2014، و بالنسبة للسينما شاركت أيضًا في فيلم (بنتين من مصر) 2010.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4624283,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "سحر حسن",
+  "place_of_birth": "Egypt",
+  "popularity": 0.48,
+  "profile_path": "/AlJjbfUBX9oTtLuorvwof2d7erJ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "sahar.hassan.965",
+    "instagram_id": "saharhassan7",
+    "tiktok_id": null,
+    "twitter_id": "Batattess",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AlJjbfUBX9oTtLuorvwof2d7erJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

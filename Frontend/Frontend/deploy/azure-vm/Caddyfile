@@ -1,0 +1,6 @@
+# DOMAIN comes from .env. A hostname (e.g. keme-cima.westeurope.cloudapp.azure.com) gets a free Let's Encrypt
+# certificate automatically. DOMAIN=:80 serves plain HTTP on the VM's IP (testing only; Facebook login needs HTTPS).
+{$DOMAIN} {
+	encode zstd gzip
+	reverse_proxy web:8080
+}

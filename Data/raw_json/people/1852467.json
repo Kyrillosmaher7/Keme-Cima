@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد سامي"
+  ],
+  "biography": "مخرج مصري، ولد في عام 1983، عرف كمخرج للأغاني المصورة والتي لاقت بعضها نجاحًا ملفتًا، منها أغاني الفنانة هيفاء وهبي (80 مليون إحساس) و(أنت تاني)، ولم يكتفِ المخرج محمد سامي بالعمل في مجال إخراج الأغاني المصورة، وإنما امتد نشاطه لتتنوع أعماله بين السينما والتليفزيون، فقدم مسلسلات (آدم، مع سبق اﻹصرار، حكاية حياة) وفيلم (عمر وسلمى 3).",
+  "birthday": "1983-08-26",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1852467,
+  "imdb_id": "nm4920270",
+  "known_for_department": "Directing",
+  "name": "محمد سامي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5569,
+  "profile_path": "/rPrHjmTDoN00PS2aHRJqhzgBeec.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4920270",
+    "tvrage_id": null,
+    "wikidata_id": "Q20422996",
+    "facebook_id": "directormohamedsami",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": "directormohsami",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 825,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rPrHjmTDoN00PS2aHRJqhzgBeec.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 550
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/23v5h9o7YAbaxBJLo2zFD3aLvmh.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      }
+    ]
+  }
+}

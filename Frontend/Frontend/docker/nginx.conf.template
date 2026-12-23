@@ -1,0 +1,95 @@
+# Rendered at container start by the nginx image (envsubst) from the environment, see k8s/configmap.yaml.
+# Serves the React app and reverse-proxies the EyeScene API on the SAME origin (no CORS needed), with per-IP rate limits.
+
+map $http_x_forwarded_proto $fwd_proto { default $http_x_forwarded_proto; '' $scheme; }
+
+# Rate-limit zones (one counter per client IP)
+limit_req_zone  $binary_remote_addr zone=api:10m  rate=${API_RATE_LIMIT};    # every API call
+limit_req_zone  $binary_remote_addr zone=auth:10m rate=${AUTH_RATE_LIMIT};   # login, reset code, change password, refresh
+limit_req_zone  $binary_remote_addr zone=tut:10m  rate=${TUT_RATE_LIMIT};    # TUT / semantic search (expensive)
+limit_conn_zone $binary_remote_addr zone=conn:10m;
+limit_req_status  429;
+limit_conn_status 429;
+
+server {
+  listen 8080;
+  server_name _;
+  root /usr/share/nginx/html;
+  index index.html;
+  server_tokens off;
+  client_max_body_size 1m;
+
+  # Real client IP when running behind an ingress / load balancer (so limits are per user, not per ingress pod).
+  set_real_ip_from ${TRUSTED_PROXY_CIDR};
+  real_ip_header   X-Forwarded-For;
+  real_ip_recursive on;
+
+  # Upstream is resolved at request time, so nginx starts even if the API is not up yet.
+  include /etc/nginx/conf.d/resolver.inc;   # written at start by 15-resolver.sh
+  set $api_upstream ${API_UPSTREAM};
+
+  gzip on;
+  gzip_comp_level 5;
+  gzip_min_length 1024;
+  gzip_types text/css application/javascript application/json image/svg+xml text/plain;
+
+  error_page 429 = @too_many;
+  location @too_many {
+    default_type application/json;
+    add_header Retry-After 2 always;
+    return 429 '{"succeeded":false,"statusCode":429,"message":"Too many requests","errors":["Too many requests"]}';
+  }
+
+  # ---- health probe -------------------------------------------------------------------------------------------
+  location = /healthz { access_log off; default_type text/plain; return 200 "ok\n"; }
+
+  # ---- API (same-origin reverse proxy) ------------------------------------------------------------------------
+  # Authentication endpoints: strictest limit (brute-force protection).
+  location /EyeSceneAPI/Authentication/ {
+    limit_req zone=auth burst=${AUTH_BURST} nodelay;
+    limit_conn conn 20;
+    proxy_read_timeout 30s;
+    include /etc/nginx/conf.d/proxy.inc;
+    proxy_pass $api_upstream;
+  }
+  # TUT: natural-language / semantic search.
+  location ~* ^/EyeSceneAPI/(digitalcontent|digitalcontents)/semantic-search {
+    limit_req zone=tut burst=${TUT_BURST} nodelay;
+    limit_conn conn 20;
+    proxy_read_timeout 60s;
+    include /etc/nginx/conf.d/proxy.inc;
+    proxy_pass $api_upstream;
+  }
+  # Everything else under the API prefix.
+  location /EyeSceneAPI/ {
+    limit_req zone=api burst=${API_BURST} nodelay;
+    limit_conn conn 60;
+    proxy_read_timeout 30s;
+    include /etc/nginx/conf.d/proxy.inc;
+    proxy_pass $api_upstream;
+  }
+  # Privacy settings route lives at the API host root in the current backend.
+  location = /UpdatePrivacySettings {
+    limit_req zone=api burst=${API_BURST} nodelay;
+    proxy_read_timeout 30s;
+    include /etc/nginx/conf.d/proxy.inc;
+    proxy_pass $api_upstream;
+  }
+  # Images/files the API serves from its own web root (set API_ASSET_REGEX to your paths, or leave the default).
+  location ~* ${API_ASSET_REGEX} {
+    limit_req zone=api burst=${API_BURST} nodelay;
+    proxy_read_timeout 30s;
+    include /etc/nginx/conf.d/proxy.inc;
+    proxy_pass $api_upstream;
+  }
+
+  # ---- Single-page app ----------------------------------------------------------------------------------------
+  location = /env-config.js { include /etc/nginx/snippets/security.conf; add_header Cache-Control "no-store" always; }
+  location = /index.html    { include /etc/nginx/snippets/security.conf; add_header Cache-Control "no-cache" always; }
+  location /assets/         { include /etc/nginx/snippets/security.conf; add_header Cache-Control "public, max-age=31536000, immutable" always; try_files $uri =404; }
+  location / {
+    include /etc/nginx/snippets/security.conf;
+    add_header Cache-Control "no-cache" always;
+    try_files $uri $uri/ /index.html;
+  }
+}

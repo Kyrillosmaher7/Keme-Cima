@@ -1,0 +1,34 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد سليم",
+    "Ahmed Selim"
+  ],
+  "biography": "",
+  "birthday": "1985-01-08",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3874074,
+  "imdb_id": "nm5269328",
+  "known_for_department": "Acting",
+  "name": "Ahmed Seleem",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1251,
+  "profile_path": null,
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm5269328",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": []
+  }
+}

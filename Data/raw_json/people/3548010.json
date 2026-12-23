@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد كشك"
+  ],
+  "biography": "ممثل مصري خريج المعهد الفنون المسرح شارك في العديد من المسرحيات منها «ليلي والمجهول»، وشارك أيضا في عرض مسرحي لعبد الرحمن الأبنودي بعنوان «سكت الكلام من أعماله فيلم الخلية، ومسلسل أيوب ولمس أكتاف",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3548010,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد كشك",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2228,
+  "profile_path": "/69DsYR6x7JAgBS2pXu292U6MbQq.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "Ahmmedkashk",
+    "instagram_id": "kishkofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/69DsYR6x7JAgBS2pXu292U6MbQq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

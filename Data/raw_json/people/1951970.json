@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمود حجازي"
+  ],
+  "biography": "محمود حجازي، ممثل مصري. ولد في 16 ديسمبر 1989، درس في أكاديمية الفنون. قدم عدة أعمال في التلفزيون والمسرح، ومنها: مسلسل كفر دلهاب عام 2017، ومسلسل ونوس عام 2016، وعمل مخرجا مساعدا في مسلسل سرايا عابدين ج1 عام 2014.",
+  "birthday": "1989-12-16",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1951970,
+  "imdb_id": "nm11652207",
+  "known_for_department": "Acting",
+  "name": "محمود حجازي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5577,
+  "profile_path": "/7wd5VukHLz4mbCVd4rb3wzxnMD8.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm11652207",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mahmoud.hegazy.fulham",
+    "instagram_id": "mahmoudhegazy",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7wd5VukHLz4mbCVd4rb3wzxnMD8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

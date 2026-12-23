@@ -1,0 +1,68 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Patty Clarkson",
+    "Patricia Davies Clarkson",
+    "Патриша Кларксон ",
+    "派翠西亞·克拉克森",
+    "پاتریشا کلارکسون"
+  ],
+  "biography": "",
+  "birthday": "1959-12-29",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1276,
+  "imdb_id": "nm0165101",
+  "known_for_department": "Acting",
+  "name": "باتريشيا كلاركسون",
+  "place_of_birth": "New Orleans, Louisiana, USA",
+  "popularity": 3.1844,
+  "profile_path": "/rHHM9G83fpBAcFathbSyV4Tot5j.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/02d4ct",
+    "freebase_id": "/en/patricia_clarkson",
+    "imdb_id": "nm0165101",
+    "tvrage_id": 28414,
+    "wikidata_id": "Q229268",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 514,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rHHM9G83fpBAcFathbSyV4Tot5j.jpg",
+        "vote_average": 7.542,
+        "vote_count": 8,
+        "width": 343
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1776,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gQwOxRXkmmAhu1urnLtHVPhN2O2.jpg",
+        "vote_average": 1.434,
+        "vote_count": 6,
+        "width": 1184
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 889,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qnLnN92pqqBDexj8WoTaY0kSqHO.jpg",
+        "vote_average": 1.066,
+        "vote_count": 5,
+        "width": 593
+      }
+    ]
+  }
+}

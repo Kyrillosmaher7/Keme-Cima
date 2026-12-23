@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "تامر نادي"
+  ],
+  "biography": "مؤلف، ومخرج مصري، عمل في البداية في مجال الاعلانات فقد ابتكر واخرج الكثير من الحملات الاعلانية.. ثم عمل كمؤلف، في مسلسل الكبير أوي بدايتاً من الجزء الاول عام 2010 والثاني والثالث والرابع وحتي الجزء الخامس في عام 2015، ومسلسل العملية مسي في عام 2014. ومخرج، في برنامج آخر الليل في عام 2017، وبرنامج كريزي ماركت في عام 2018. وكانت اول اعمالة الاخراجية الطويلة هو مسلسل المتهمة عام 2022 والذي قام بتأليفه ايضاً.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3578894,
+  "imdb_id": "nm3988356",
+  "known_for_department": "Directing",
+  "name": "تامر نادي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1527,
+  "profile_path": "/8rROejrgBFHZPOJqR7zPYzW2opv.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3988356",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": "UCXVLYF3sAA4Jnm-LlLXRg6A"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 640,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8rROejrgBFHZPOJqR7zPYzW2opv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 427
+      }
+    ]
+  }
+}

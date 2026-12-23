@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "دينا محسن",
+    "ويزو",
+    "Wezo"
+  ],
+  "biography": "",
+  "birthday": "1991-04-20",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2017178,
+  "imdb_id": "nm7599085",
+  "known_for_department": "Acting",
+  "name": "Dina Mohsen",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3022,
+  "profile_path": "/5d6WvClOPREq164sIYJlyaCbVIv.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7599085",
+    "tvrage_id": null,
+    "wikidata_id": "Q22928869",
+    "facebook_id": null,
+    "instagram_id": "wezawizo",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5d6WvClOPREq164sIYJlyaCbVIv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

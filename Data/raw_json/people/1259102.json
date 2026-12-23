@@ -1,0 +1,66 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Taim Hassan",
+    "تيم حسن",
+    "Taim Hasan"
+  ],
+  "biography": "ممثل سوري. ولد في مدينة طرطوس الساحلية في منطقة تدعى الشيخ بدر، عمل والده مدرسًا للغة الألمانية. و في الرابعة من عمره انتقل مع عائلته للعيش في العاصمة دمشق. درس القانون لمدة عامين بالمراسله في لبنان، ثم تقدم للالتحاق بالمعهد العالي للفنون المسرحية في قسم التمثيل، تم رفضه في المرة الأولى، ثم تقدم مرة أخرى فقُبل. كان حينها الفنان جمال سليمان رئيساً للجنة القبول، تخرج في سنة 2001، وكان مشروع تخرجه مسرحية كلاسيك من إخراج جهاد سعد. أول ظهور له كان في مسلسل (الزير سالم) عام 2000 بدور الجرو أو هجرس، كان هذا قبل تخرجه في المعهد العالي للفنون المسرحية، و حقق المسلسل نجاحَا منقطع النظير و صار المسلسل كالظاهرة في الوطن العربي. توالت بعدها أدواره التلفزيونية و التي من أبرزها (التغريبة الفلسطينية، نزار قباني، صقر قريش، ربيع قرطبة، ملوك الطوائف)، كما شارك أيضا في عدد من الأعمال الاجتماعية أبرزها مسلسل (الانتظار). دخل إلى عالم الدراما المصرية من خلال قيامه بدور الملك فاروق في المسلسل الذي حمل نفس الاسم، و اشتهر بعدها في مصر حيث قام بعدة أدوار في السينما والتلفزيون.",
+  "birthday": "1976-02-17",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1259102,
+  "imdb_id": "nm3378404",
+  "known_for_department": "Acting",
+  "name": "تيم حسن",
+  "place_of_birth": "Tartus, Syria",
+  "popularity": 0.701,
+  "profile_path": "/kevv0iiLWYDCXkB9KKH3liuOaQL.jpg",
+  "external_ids": {
+    "freebase_mid": "",
+    "freebase_id": "",
+    "imdb_id": "nm3378404",
+    "tvrage_id": null,
+    "wikidata_id": "Q7676148",
+    "facebook_id": "actortaimhassan",
+    "instagram_id": "taimhasan",
+    "tiktok_id": null,
+    "twitter_id": "actortaim",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kevv0iiLWYDCXkB9KKH3liuOaQL.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oGC38NQXSMfUJIJ5CapFZI1xCZq.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tjkZJbMyxsTwGm1NgAsmbpjEK6z.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ثراء جبيل"
+  ],
+  "biography": "ممثلة وكاتبة مصرية. تخرجت في المعهد العالي للسينما، وحصلت على دبلوم الدراسات العليا في مجال السيناريو. شاركت في بطولة عدد من الأفلام الروائية القصيرة وفي عدد من مشاريع تخرج المعهد العالي للسينما.",
+  "birthday": "1991-01-05",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2523471,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "ثراء جبيل",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5744,
+  "profile_path": "/ue4iMHRcDzw2jo5LkDEjE59SThD.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "TharaaGoubailOfficial",
+    "instagram_id": "tharaa.goubail",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 588,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ue4iMHRcDzw2jo5LkDEjE59SThD.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 392
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kqRuXm6QchRSn8dgiri16vbmSxY.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cpMBo6lTzKaKq4GqyP0hyVbb5eO.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 933
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vDQ5CyPOv1LagTxI4k7cY4qPWbE.jpg",
+        "vote_average": 0.166,
+        "vote_count": 3,
+        "width": 800
+      }
+    ]
+  }
+}

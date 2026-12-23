@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عبدالحميد المنير",
+    "Abd Elhameed Almonier"
+  ],
+  "biography": "ممثل مصري، شارك في العديد من الأعمال الفنية سواء سينما أو مسرح أو تلفزيون، ومن أهم الأفلام التي شارك فيها (بلطية العايمة، فيلم هندي، مهما طال الزمن)، ومن مسلسلاته (أوان الورد، حضرة المحترم، حكايات مجنونة)، ومن مسرحياته (دستور يا أسيادنا، حب في التخشيبة، أنا والنظام وهواك).",
+  "birthday": null,
+  "deathday": "2016-10-26",
+  "gender": 2,
+  "homepage": null,
+  "id": 3599137,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "عبدالحميد المنير",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5038,
+  "profile_path": "/pA48HxZFntaXK0srSUEzLJzrTuy.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pA48HxZFntaXK0srSUEzLJzrTuy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

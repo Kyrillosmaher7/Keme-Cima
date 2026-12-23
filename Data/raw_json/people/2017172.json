@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سارة درزاوي"
+  ],
+  "biography": "",
+  "birthday": "1992-03-30",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2017172,
+  "imdb_id": "nm7599084",
+  "known_for_department": "Acting",
+  "name": "Sara Derzawy",
+  "place_of_birth": "Egypt",
+  "popularity": 0.7609,
+  "profile_path": "/ex1OlrWUXryDT03leHVm8GmSw86.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7599084",
+    "tvrage_id": null,
+    "wikidata_id": "Q35369629",
+    "facebook_id": "sara.derzawy",
+    "instagram_id": "sara.derzawyy",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ex1OlrWUXryDT03leHVm8GmSw86.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      }
+    ]
+  }
+}

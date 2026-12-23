@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "نبيل نور الدين"
+  ],
+  "biography": "ممثل مصري، ولد في المنوفية في عام 1951. التحق بعد تخرجه في المدرسة الثانوية بالمعهد العالي للفنون المسرحية. عمل بعد التخرج في العديد من الأعمال السينمائية و التليفزيونية، لكن اهتمامه الأكبر كان بالدراما التليفزيونية. من أعماله (عائلة الأستاذ شلش، رأفت الهجان، العصيان).",
+  "birthday": "1951-01-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2534285,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "نبيل نور الدين",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8366,
+  "profile_path": "/xEAd4rMVzpfo5q1Or1Q99pQGYLY.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "nabil.noreldeen",
+    "instagram_id": "nabilnoreldin",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xEAd4rMVzpfo5q1Or1Q99pQGYLY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

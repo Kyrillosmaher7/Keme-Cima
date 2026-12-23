@@ -1,0 +1,72 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "ممثلة مصرية، ولدت لأم لبنانية وأب مصري بالأسكندرية عام 1979، كانت بداية مسيرتها الفنية عام 1997 من خلال مشاركتها بمسلسل (نسر الشرق) عام 1997، ثم كانت نقطة إنطلاقها الحقيقية حين شاركت بمسلسل (الرجل الآخر) عام 1999، لتقتحم مجال السينما بالعام التالي من خلال المشاركة بفيلم (ليه خلتني أحبك) عام 2000، توالت بعدها أعمالها والتي من أبرزها (عريس من جهة أمنية، السلم والثعبان)، وكانت آخر أعمالها فيلم (كامل الأوصاف) والذي قامت بتمثيله وهي ترتدي الحجاب، قبل أن تعتزل تماماَ وتبتعد عن الساحة الفنية.",
+  "birthday": "1979-02-23",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1864242,
+  "imdb_id": "nm1407910",
+  "known_for_department": "Acting",
+  "name": "حلا شيحة",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4191,
+  "profile_path": "/fXcS9eioNf6X5au9yx3XU4SLm3U.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1407910",
+    "tvrage_id": null,
+    "wikidata_id": "Q432164",
+    "facebook_id": null,
+    "instagram_id": "halashihanew",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fXcS9eioNf6X5au9yx3XU4SLm3U.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wspb47ce7GST4L7CEuxIJDGUuDb.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yKw6mFlDbNpOTyk6JbnqBX2SZ6t.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 908,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2lYXMaJrPKPJQzZmBXYSdcFHu7c.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 606
+      }
+    ]
+  }
+}

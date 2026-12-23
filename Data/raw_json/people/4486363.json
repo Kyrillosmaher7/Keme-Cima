@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سامر المنياوي",
+    "Samer El Menyawi",
+    "Samer Elminyawi",
+    "Samer Elminyawy"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 0,
+  "homepage": null,
+  "id": 4486363,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "Samer El Minyawi",
+  "place_of_birth": null,
+  "popularity": 0.2383,
+  "profile_path": "/zGPLU3Bg3ZSppXIeFZzOg3gKYf7.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zGPLU3Bg3ZSppXIeFZzOg3gKYf7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

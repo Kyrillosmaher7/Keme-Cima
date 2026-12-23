@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "A.T. Ragheb"
+  ],
+  "biography": "",
+  "birthday": "1996-02-22",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3264690,
+  "imdb_id": "nm11457593",
+  "known_for_department": "Directing",
+  "name": "Ahmed T. Ragheb",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.126,
+  "profile_path": "/tahJjYoymTBYaUrjlOUl4TwCc5R.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm11457593",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": "atragheb",
+    "tiktok_id": null,
+    "twitter_id": "at_ragheb",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1555,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tahJjYoymTBYaUrjlOUl4TwCc5R.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1037
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 743,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9lTCOWEbmS9z5ngdktIoNUei7lr.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 495
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "دنيا مسعود",
+    "Donia Masoud"
+  ],
+  "biography": "ممثلة ومطربة مصرية من مواليد الإسكندرية عام 1979، درست المسرح في جامعة مصر بالإسكندرية، ظهرت لأول مرة على مسرح الأوبرا كمغنية عام 2001 مع فرقة شرقيات ثم أسست فرقة خاصة أسمتها (فيونكات دنيا) بمصاحبة آلة الإيقاع وآلة الكولة، ومن أغانيها (بتناديني تاني ليه) و (ع اللي إتغرب) و (روق الأناني) و (نعناع الجنينة) و (ببيع ياسمين) و (مش عيب عليكي)، وكانت بدايتها مع التمثيل عام 2001 من خلال فيلم (خلي الدماغ صاحي)، لتتوالى بعدها أعمالها والتي من أبرزها (جعلتني مجرماً، أهل كايرو)، تزوجت عام 2011 لتقيم وتواصل عروضها الغنائية في باريس.",
+  "birthday": "1979-05-07",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1458457,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "دنيا مسعود",
+  "place_of_birth": "Alexandria, Egypt",
+  "popularity": 0.4478,
+  "profile_path": "/wK8WiuDWPETNnj8UDG3kF0ZQCKp.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "DoniaMasoud",
+    "instagram_id": "donia.nadin",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wK8WiuDWPETNnj8UDG3kF0ZQCKp.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/snnaOADrhD0QNlZ6Sfixb9QkOFH.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1l7t72uXAtqLucgTr3cdd7Ulj4f.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 600
+      }
+    ]
+  }
+}

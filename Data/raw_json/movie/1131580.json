@@ -1,0 +1,211 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [],
+  "homepage": "",
+  "id": 1131580,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "الراجل اللي بلع الراديو",
+  "overview": "",
+  "popularity": 0.6965,
+  "poster_path": "/sGse419Iv3hQq9kQ4TNZ3sFp9u2.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2022-05-04",
+  "revenue": 0,
+  "runtime": 15,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "الراجل اللي بلع الراديو",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3794901,
+        "known_for_department": "Acting",
+        "name": "Magdy Atwan",
+        "original_name": "Magdy Atwan",
+        "popularity": 0.3293,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "646fea2513a32000bf51ac4f",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4080831,
+        "known_for_department": "Acting",
+        "name": "Hala Omar",
+        "original_name": "Hala Omar",
+        "popularity": 0.3154,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "646fea7ec5ada501358382e9",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3433199,
+        "known_for_department": "Acting",
+        "name": "Sarah Shedid",
+        "original_name": "Sarah Shedid",
+        "popularity": 0.363,
+        "profile_path": null,
+        "cast_id": 11,
+        "character": "Nurse",
+        "credit_id": "6a441f8cc4a0f125b8df080f",
+        "order": 2
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3950255,
+        "known_for_department": "Directing",
+        "name": "ياسر شفيعي",
+        "original_name": "Yasser Shafiey",
+        "popularity": 0.2022,
+        "profile_path": "/v8f9EqKnaJT7vtnjM1mCQNjiLck.jpg",
+        "credit_id": "646fe9ee77070001367eba70",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2576845,
+        "known_for_department": "Sound",
+        "name": "خالد الكمار",
+        "original_name": "خالد الكمار",
+        "popularity": 0.5867,
+        "profile_path": "/lrTSrOkvRbRbKKr2Ans1VU9WnW.jpg",
+        "credit_id": "646feb2677070000a9478911",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4080833,
+        "known_for_department": "Camera",
+        "name": "Fady Hesham",
+        "original_name": "Fady Hesham",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "646feaf577070000fc020590",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3950255,
+        "known_for_department": "Directing",
+        "name": "ياسر شفيعي",
+        "original_name": "Yasser Shafiey",
+        "popularity": 0.2022,
+        "profile_path": "/v8f9EqKnaJT7vtnjM1mCQNjiLck.jpg",
+        "credit_id": "646feac95437f500a90737cc",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4080832,
+        "known_for_department": "Camera",
+        "name": "أحمد طارق بيومي",
+        "original_name": "أحمد طارق بيومي",
+        "popularity": 0.1002,
+        "profile_path": null,
+        "credit_id": "646feae2c5ada50118656a26",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2712723,
+        "known_for_department": "Editing",
+        "name": "Sara Abdallah",
+        "original_name": "Sara Abdallah",
+        "popularity": 0.1161,
+        "profile_path": null,
+        "credit_id": "646feb12c5ada500a82d9a29",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3950255,
+        "known_for_department": "Directing",
+        "name": "ياسر شفيعي",
+        "original_name": "Yasser Shafiey",
+        "popularity": 0.2022,
+        "profile_path": "/v8f9EqKnaJT7vtnjM1mCQNjiLck.jpg",
+        "credit_id": "6a441f2ac1c203ea73e71b1b",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5808108,
+        "known_for_department": "Production",
+        "name": "Marwa Tammam",
+        "original_name": "Marwa Tammam",
+        "popularity": 0.1666,
+        "profile_path": null,
+        "credit_id": "6a441f56321ab56a9bdf085c",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sGse419Iv3hQq9kQ4TNZ3sFp9u2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

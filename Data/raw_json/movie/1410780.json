@@ -1,0 +1,256 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1410780,
+  "imdb_id": "tt38689981",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "جرانيتا",
+  "overview": "",
+  "popularity": 1.4583,
+  "poster_path": "/9GsRlqyDjCFB8vKHjZ0iMl18yyh.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2001-01-01",
+  "revenue": 0,
+  "runtime": 99,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "جرانيتا",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1079524,
+        "known_for_department": "Acting",
+        "name": "عزت العلايلي",
+        "original_name": "Ezzat Al Alaily",
+        "popularity": 0.4791,
+        "profile_path": "/noiZR9ty9cPCHRYQJzfH2bX8Elm.jpg",
+        "cast_id": 1,
+        "character": "Abo Hassan",
+        "credit_id": "6775c3e71bd56c23e3927b69",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226082,
+        "known_for_department": "Acting",
+        "name": "هشام سليم",
+        "original_name": "Hesham Selim",
+        "popularity": 0.4279,
+        "profile_path": "/mEsLAwETgrWHGwLviulP8TlXclb.jpg",
+        "cast_id": 2,
+        "character": "Hassan",
+        "credit_id": "6775c3f9194b5816d7614514",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 223935,
+        "known_for_department": "Acting",
+        "name": "زيزي البدراوي",
+        "original_name": "Zizi El-Badrawy",
+        "popularity": 0.39,
+        "profile_path": "/z9IMoZF6fPboPN6IxwhFO3nH7xZ.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "68ef5985395f4764b82be934",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 213363,
+        "known_for_department": "Acting",
+        "name": "علاء مرسي",
+        "original_name": "علاء مرسي",
+        "popularity": 0.7787,
+        "profile_path": "/wE5NLHpCy3iJa77wDbZmFKhoHsR.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "68ef598f871608bc872be982",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4228504,
+        "known_for_department": "Acting",
+        "name": "farah (Fedra)",
+        "original_name": "farah (Fedra)",
+        "popularity": 0.2255,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "6775c4215b8f422b6012d51a",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2581792,
+        "known_for_department": "Acting",
+        "name": "ليلى شعير",
+        "original_name": "Laila Sheir",
+        "popularity": 0.2259,
+        "profile_path": "/ptdxQqTNXzBatYua7XoFT60dE18.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "68ef59c0830f37f52e8a22b7",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3542991,
+        "known_for_department": "Acting",
+        "name": "عمرو مهدي",
+        "original_name": "Amr Mahdi",
+        "popularity": 0.6511,
+        "profile_path": "/x6vGEygBgf0jBNQ7hpfpk2mXlY5.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "68ef59e3c670ce8949aeddb5",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164297,
+        "known_for_department": "Acting",
+        "name": "أميرة العايدي",
+        "original_name": "Amira El Aidy",
+        "popularity": 0.7893,
+        "profile_path": "/7uSZt1tWte09BqA767riHCyCQqu.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "68ef5a2eb137f4507cf96b2e",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2740835,
+        "known_for_department": "Acting",
+        "name": "مصطفى درويش",
+        "original_name": "Mostafa Darwish",
+        "popularity": 0.3153,
+        "profile_path": "/12zSd7KklZBqocy3FZJFesbUeFi.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "68ef5a745cb49d65e34aded8",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1412374,
+        "known_for_department": "Acting",
+        "name": "فكري أباظة",
+        "original_name": "Fekry Abaza",
+        "popularity": 0.2972,
+        "profile_path": "/rOEuqAFLYQbIEzm7OJsFXRbTbXV.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "68ef5a8aaa340ee469f96b72",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226098,
+        "known_for_department": "Acting",
+        "name": "سعيد طرابيك",
+        "original_name": "سعيد طرابيك",
+        "popularity": 0.6153,
+        "profile_path": "/4oFrjTGPqio4pOxmEDD1RBYLfwV.jpg",
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "68ef5abfaad8c30fd2075094",
+        "order": 10
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1259019,
+        "known_for_department": "Directing",
+        "name": "عمر عبدالعزيز",
+        "original_name": "عمر عبد العزيز",
+        "popularity": 0.4201,
+        "profile_path": "/zKMuFV1zYVCzCd0Hkn3yM5nRNar.jpg",
+        "credit_id": "68ef5addec9f4c64ea4addb1",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 141002,
+        "known_for_department": "Writing",
+        "name": "Nasser Abdulrahman",
+        "original_name": "Nasser Abdulrahman",
+        "popularity": 0.499,
+        "profile_path": null,
+        "credit_id": "68ef5b19d4e1c168404ade64",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.68,
+        "height": 1000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/9GsRlqyDjCFB8vKHjZ0iMl18yyh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 680
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt38689981",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

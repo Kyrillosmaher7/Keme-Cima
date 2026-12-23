@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أيمن إسماعيل",
+    "Ayman Ismail"
+  ],
+  "biography": "ممثل مصري، أثرى الحياة الفنية بمجموعة متنوعة من الأعمال الفنية من دراما وسينما ومسرح، ومن أبرز الأفلام التي شارك فيها (على واحدة ونص، محترم إلا ربع، واحد صفر)، ومن مسلسلاته (مسألة كرامة، حدف بحر، لا أحد ينام في الإسكندرية).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1885396,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أيمن إسماعيل",
+  "place_of_birth": "Egypt",
+  "popularity": 0.525,
+  "profile_path": "/kgi7y7oCNvybGDJZEZDGa6IdEhZ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ayman.esmael1",
+    "instagram_id": "aymanesmael2000",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kgi7y7oCNvybGDJZEZDGa6IdEhZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

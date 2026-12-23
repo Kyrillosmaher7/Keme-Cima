@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ريم مصطفى",
+    "Reem Mostafa"
+  ],
+  "biography": "ريم مصطفى كامل محمد يونس، ممثلة مصرية. خريجة كلية الإعلام قسم الإذاعة والتلفزيون، عملت في بداية حياتها بالتسويق، ثم بدأت حياتها الفنية عندما نصحتها صديقة لها خلال عزاء بالتوجه لتجربة أداء تابعة لقنوات (أوربت). بدأت العمل في الدراما التلفزيونية منذ عام ٢٠١٣ من خلال مسلسل (فض اشتباك)، والمسلسل الكوميدي (هبة رجل الغراب).",
+  "birthday": "1986-06-25",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2058874,
+  "imdb_id": "nm9169880",
+  "known_for_department": "Acting",
+  "name": "ريم مصطفى",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8714,
+  "profile_path": "/vCl2SFZ5bOCYEMI1hr9iPdRreQ0.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm9169880",
+    "tvrage_id": null,
+    "wikidata_id": "Q28716317",
+    "facebook_id": "Roura25",
+    "instagram_id": "reemmoustafaofficial",
+    "tiktok_id": null,
+    "twitter_id": "ReemMoustafa",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 799,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vCl2SFZ5bOCYEMI1hr9iPdRreQ0.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 533
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9GitN8uapvgWZMa7m9wC7uifimS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

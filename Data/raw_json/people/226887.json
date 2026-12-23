@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ألفت سكر",
+    "Olfat Sokar",
+    "Olfat Sokkar",
+    "Olfat Sukkar"
+  ],
+  "biography": "ممثلة سورية الأصل، ولدت في عام 1942. شقيقة الممثلة (ملك سكر).\n\nجسدت الأدوار الثانية في الأفلام، تنوعت أدوارها بين المسرح و التليفزيون و على شاشة السينما. من أعمالها (أهل الهوى، العراف، فرقة ناجي عطا الله).",
+  "birthday": "1942-12-27",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 226887,
+  "imdb_id": "nm4001414",
+  "known_for_department": "Acting",
+  "name": "ألفت سكر",
+  "place_of_birth": "سوريا",
+  "popularity": 0.4409,
+  "profile_path": "/lCGoHUdPWZVYLEJojRiehNy37wQ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4001414",
+    "tvrage_id": null,
+    "wikidata_id": "Q16121832",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 567,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lCGoHUdPWZVYLEJojRiehNy37wQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 378
+      }
+    ]
+  }
+}

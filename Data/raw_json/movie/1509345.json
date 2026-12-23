@@ -1,0 +1,235 @@
+{
+  "adult": false,
+  "backdrop_path": "/jnkLI9lfvX2bjpuTGesbszoNDPT.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 10749,
+      "name": "رومنسية"
+    }
+  ],
+  "homepage": "",
+  "id": 1509345,
+  "imdb_id": "tt42281488",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "الكراش",
+  "overview": "تدور الأحداث حول عمر، وهو محاسب في الثلاثينيات من عمره، يتسم بالخجل الشديد والالتزام بالتقاليد القديمة، ويعيش مع خاله فؤاد، الرجل العازب الجذاب الذي يعيش حياة منطلقة.",
+  "popularity": 0.5347,
+  "poster_path": "/1CSqaUaCzHywN3FHXSMkY9fu9hA.jpg",
+  "production_companies": [
+    {
+      "id": 98982,
+      "logo_path": "/THaGtAgks7GCcMsE4UZCTCJw2j.png",
+      "name": "New Century Art Production",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2026-06-11",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "الكراش",
+  "video": false,
+  "vote_average": 4.0,
+  "vote_count": 3,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1301937,
+        "known_for_department": "Acting",
+        "name": "أحمد داود",
+        "original_name": "أحمد داود",
+        "popularity": 0.799,
+        "profile_path": "/a7p4iWp2i5yymtdRmGMtyPHGZHh.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "686ac201adbf23ebc9a95623",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141004,
+        "known_for_department": "Acting",
+        "name": "باسم سمرة",
+        "original_name": "باسم سمرة",
+        "popularity": 0.9566,
+        "profile_path": "/tKhneTl9BL6W1jIgTV43o5duFPx.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "69bb564a1891c1cbe6501cae",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2536481,
+        "known_for_department": "Acting",
+        "name": "ميرنا جميل",
+        "original_name": "Merna Gamel",
+        "popularity": 0.4904,
+        "profile_path": "/ZN5cXOyNrHq0oR7FmXnxNWdfBy.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "686ac20bfc7d856bb6a95c04",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226131,
+        "known_for_department": "Acting",
+        "name": "شيرين رضا",
+        "original_name": "شيرين رضا",
+        "popularity": 1.1287,
+        "profile_path": "/smzfB8fQ8M4kEA5YKpUlvIBN6tB.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "686fd97632fe6c4e7fe80b0e",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4759503,
+        "known_for_department": "Acting",
+        "name": "حسن أبو الروس",
+        "original_name": "حسن أبو الروس",
+        "popularity": 0.5159,
+        "profile_path": "/tqmBAxJUSKLDBCGDorYG7KBdl0A.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "69bb565ee87446e58d052587",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3964943,
+        "known_for_department": "Acting",
+        "name": "مريم الجندي",
+        "original_name": "Mariam El Gendy",
+        "popularity": 0.6006,
+        "profile_path": "/zTVLSYAuZ5G14Ml3TYZ5TdkBfex.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "69bb5668b242aacc8d052566",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3947437,
+        "known_for_department": "Acting",
+        "name": "جوهرة",
+        "original_name": "Johara",
+        "popularity": 0.5237,
+        "profile_path": "/qSkvAMxM3vQpgeHCuv4YJYaBOx3.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "69bb5681684d8b3f413bb671",
+        "order": 6
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226875,
+        "known_for_department": "Writing",
+        "name": "لؤي السيد",
+        "original_name": "Loay El Sayed",
+        "popularity": 0.525,
+        "profile_path": "/uJ0Lvch4Y2sWx1ES3B65wyxApuC.jpg",
+        "credit_id": "686ac227f2cd5874466e811b",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1903906,
+        "known_for_department": "Directing",
+        "name": "محمود كريم",
+        "original_name": "Mahmoud Karim",
+        "popularity": 0.2953,
+        "profile_path": "/5WDauME2xGhmHVYfdFW5APjuFm4.jpg",
+        "credit_id": "686ac2380ad7681110ed5692",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4928676,
+        "known_for_department": "Production",
+        "name": "Zaid Al Kurdi",
+        "original_name": "Zaid Al Kurdi",
+        "popularity": 0.0948,
+        "profile_path": null,
+        "credit_id": "686ac2722fd1232682702ade",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.777,
+        "height": 1120,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jnkLI9lfvX2bjpuTGesbszoNDPT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1990
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2222,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1CSqaUaCzHywN3FHXSMkY9fu9hA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1481
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt42281488",
+    "wikidata_id": "Q140290627",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

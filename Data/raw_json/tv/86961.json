@@ -1,0 +1,169 @@
+{
+  "adult": false,
+  "backdrop_path": "/90nG8EpVsfV5v3DIAwkhIXQzdsv.jpg",
+  "created_by": [],
+  "episode_run_time": [],
+  "first_air_date": "2018-02-17",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 86961,
+  "in_production": true,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2020-03-31",
+  "last_episode_to_air": {
+    "id": 5702677,
+    "name": "الحلقة 60",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2020-03-31",
+    "episode_number": 60,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 3,
+    "show_id": 86961,
+    "still_path": null
+  },
+  "name": "البيت الكبير",
+  "next_episode_to_air": null,
+  "networks": [],
+  "number_of_episodes": 180,
+  "number_of_seasons": 3,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "البيت الكبير",
+  "overview": "تدور أحداث العمل في إطار درامي تشويقي يرصد قضايا المرأة في الصعيد، فيما يتعلق بالإرث وتسلط الرجال والثأر وغيرها من المشاكل الاجتماعية التي لاتزال تفرض نفسها بقوة على محافظات الوجه القبلي.",
+  "popularity": 3.6683,
+  "poster_path": "/6lix62FPJzyD3dBpBUqVIjPjKr9.jpg",
+  "production_companies": [
+    {
+      "id": 223688,
+      "logo_path": "/uCQ8YtO8YUITgBgfJ2up2MdVMN8.png",
+      "name": "شركة أم جي آر",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2018-02-17",
+      "episode_count": 60,
+      "id": 119150,
+      "name": "الموسم 1",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2019-01-17",
+      "episode_count": 60,
+      "id": 119151,
+      "name": "الموسم 2",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 2,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2020-02-01",
+      "episode_count": 60,
+      "id": 425445,
+      "name": "الموسم 3",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 3,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Returning Series",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/90nG8EpVsfV5v3DIAwkhIXQzdsv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/j8gfvR2yNx0wWMAL10SLtd1elLx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/g5YX2S6ydnAoP2Vz1UdHkYDJVbz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2160,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/6lix62FPJzyD3dBpBUqVIjPjKr9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1440
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt10851574",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 456348,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

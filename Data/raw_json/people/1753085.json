@@ -1,0 +1,57 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ياسمين جمال",
+    "Yasmine Gamal",
+    "ياسمين عبدالناصر",
+    "ياسمين جمال عبدالناصر"
+  ],
+  "biography": "ممثلة مصرية. عندما كان عمرها 9 سنوات مارست الغناء في حفلات المدرسة، واكتشفها فيما بعد الفنان هاني شنودة، وعملت معه ومع نور قدري في فريق الأحلام، والتحقت بالتمثيل وقدمت العديد من الأدوار، وبدأت من خلال مسلسلات (أم كلثوم، أين قلبي)، وقدمت للسينما فيما بعد أفلام (بدون رقابة، كامب، عسكر في المعسكر)، وقدمت للتليفزيون مسلسلات (دلع البنات، الصيف الماضي).",
+  "birthday": "1984-06-15",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1753085,
+  "imdb_id": "nm7067429",
+  "known_for_department": "Acting",
+  "name": "ياسمين جمال",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2825,
+  "profile_path": "/soWf59SuzPkUaZcL04fKzP5392w.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7067429",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "yasmine.gamal.908",
+    "instagram_id": "yasminegamal_official",
+    "tiktok_id": "yasminegamalofficial",
+    "twitter_id": null,
+    "youtube_id": "@YasmineGamalOfficial"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/soWf59SuzPkUaZcL04fKzP5392w.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/q6LhWMPSFKdjAFKZgFWz42PLxMy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

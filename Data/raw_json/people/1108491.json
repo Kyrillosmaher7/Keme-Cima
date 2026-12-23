@@ -1,0 +1,31 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1108491,
+  "imdb_id": "nm1109901",
+  "known_for_department": "Production",
+  "name": "Beth Levison",
+  "place_of_birth": null,
+  "popularity": 0.8464,
+  "profile_path": null,
+  "external_ids": {
+    "freebase_mid": "/m/0pl2vd0",
+    "freebase_id": null,
+    "imdb_id": "nm1109901",
+    "tvrage_id": null,
+    "wikidata_id": "Q113642496",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": []
+  }
+}

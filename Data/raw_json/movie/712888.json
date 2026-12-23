@@ -1,0 +1,366 @@
+{
+  "adult": false,
+  "backdrop_path": "/gsbYlQyyFA7kCquPBS4bkceENhL.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 712888,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "غزل البنات",
+  "overview": "إعادة مسرحية لفيلم غزل البنات آخر أعمال العبقري الراحل نجيب الريحاني عام 1949، والذي شاركته البطولة كوكبة من نجوم ذلك الزمن منهم ليلى مراد وأنور وجدي ويوسف وهبي والموسيقار محمد عبدالوهاب، ويتناول قصة وقوع المدرس الفقير في حب بنت الباشا المستهترة، وما يحدث من تحولات إنسانية أثناء رحلته بقصر أبيها.",
+  "popularity": 0.7378,
+  "poster_path": "/yV2TH91Pe3o5q2IG7976aafMbV0.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2017-11-02",
+  "revenue": 0,
+  "runtime": 155,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "غزل البنات",
+  "video": false,
+  "vote_average": 7.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260743,
+        "known_for_department": "Acting",
+        "name": "محمد صبحي",
+        "original_name": "محمد صبحي",
+        "popularity": 0.9123,
+        "profile_path": "/elWUufkz6FsANx773tzAo7dKUmD.jpg",
+        "cast_id": 1,
+        "character": "أستاذ حمام",
+        "credit_id": "5edacd5e1dcb77001e007d81",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2995030,
+        "known_for_department": "Acting",
+        "name": "عبدالرحيم حسن",
+        "original_name": "عبد الرحيم حسن",
+        "popularity": 0.4487,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "مراد باشا",
+        "credit_id": "6585d70ee295b41cd857e9a5",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3090235,
+        "known_for_department": "Acting",
+        "name": "مصطفى يوسف",
+        "original_name": "مصطفى يوسف",
+        "popularity": 0.5368,
+        "profile_path": "/oY5u29EkPQbhhT6CT5nSJaSonNg.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "6585d72422e48020f2c0b767",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5864538,
+        "known_for_department": "Acting",
+        "name": "أركان فؤاد",
+        "original_name": "Arkan Fouad",
+        "popularity": 0.3106,
+        "profile_path": "/ePBVXJUExjHqUIptYfMbHi7nNvK.jpg",
+        "cast_id": 7,
+        "character": "رفيق",
+        "credit_id": "6936b95dfc039cd353b719b3",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4604415,
+        "known_for_department": "Acting",
+        "name": "Nada Maher",
+        "original_name": "Nada Maher",
+        "popularity": 0.2576,
+        "profile_path": "/mWTxykZdKZvy2QLN26HDsBIM9xJ.jpg",
+        "cast_id": 12,
+        "character": "ليلى",
+        "credit_id": "6936c25a0b8e1c8de805d954",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2500818,
+        "known_for_department": "Acting",
+        "name": "عبير فاروق",
+        "original_name": "Abeer Farouq",
+        "popularity": 0.461,
+        "profile_path": "/cYjrdlWq217ELbnap6S2bY7fXRq.jpg",
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "6936c272f7208738464e52b8",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3572087,
+        "known_for_department": "Acting",
+        "name": "شوقي طنطاوي",
+        "original_name": "Shawky Tantawy",
+        "popularity": 0.5141,
+        "profile_path": "/1KP0jMmskYRBAP1Y5W0KnKmCdW1.jpg",
+        "cast_id": 14,
+        "character": "ياسين السفرجي",
+        "credit_id": "6936c28ce440f514c04e53cf",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5593590,
+        "known_for_department": "Acting",
+        "name": "Hazem Al Kadi",
+        "original_name": "Hazem Al Kadi",
+        "popularity": 0.4976,
+        "profile_path": null,
+        "cast_id": 15,
+        "character": "أنور المحتال",
+        "credit_id": "6936c2a8f7208738464e52bb",
+        "order": 7
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260743,
+        "known_for_department": "Acting",
+        "name": "محمد صبحي",
+        "original_name": "محمد صبحي",
+        "popularity": 0.9123,
+        "profile_path": "/elWUufkz6FsANx773tzAo7dKUmD.jpg",
+        "credit_id": "6585d754e295b41d0d57e972",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1302781,
+        "known_for_department": "Acting",
+        "name": "أنور وجدي",
+        "original_name": "Anwar Wagdi",
+        "popularity": 0.5118,
+        "profile_path": "/aVbL8O1vZqEnphiuVEsCEd1px3I.jpg",
+        "credit_id": "6585d7432dffd81b7d44b38c",
+        "department": "Writing",
+        "job": "Original Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260743,
+        "known_for_department": "Acting",
+        "name": "محمد صبحي",
+        "original_name": "محمد صبحي",
+        "popularity": 0.9123,
+        "profile_path": "/elWUufkz6FsANx773tzAo7dKUmD.jpg",
+        "credit_id": "6585d74d2dffd81b7d44b391",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164279,
+        "known_for_department": "Writing",
+        "name": "بديع خيري",
+        "original_name": "Badie' Khayri",
+        "popularity": 0.3536,
+        "profile_path": "/sj5phHQtIT4jsgyx5yujHz4J45e.jpg",
+        "credit_id": "6936c1f6a1a21707a4c1fb5f",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1307524,
+        "known_for_department": "Writing",
+        "name": "نجيب الريحاني",
+        "original_name": "Naguib ElRihani",
+        "popularity": 0.4566,
+        "profile_path": "/d5hSpQI3YzSjb93IND3uO6hrBxL.jpg",
+        "credit_id": "6936c205f7208738464e52b3",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1302781,
+        "known_for_department": "Acting",
+        "name": "أنور وجدي",
+        "original_name": "Anwar Wagdi",
+        "popularity": 0.5118,
+        "profile_path": "/aVbL8O1vZqEnphiuVEsCEd1px3I.jpg",
+        "credit_id": "6936c2250fa192e17e244033",
+        "department": "Writing",
+        "job": "Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1302781,
+        "known_for_department": "Acting",
+        "name": "أنور وجدي",
+        "original_name": "Anwar Wagdi",
+        "popularity": 0.5118,
+        "profile_path": "/aVbL8O1vZqEnphiuVEsCEd1px3I.jpg",
+        "credit_id": "6936c2357ac0c6bfe624436b",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3307683,
+        "known_for_department": "Acting",
+        "name": "سماح السعيد",
+        "original_name": "سماح السعيد",
+        "popularity": 0.413,
+        "profile_path": "/g2EFIKldfPld3z84oAVVUS5IYMV.jpg",
+        "credit_id": "6936c30cd7abbe40af17b9a0",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4847272,
+        "known_for_department": "Crew",
+        "name": "جمال صبحي",
+        "original_name": "جمال صبحي",
+        "popularity": 0.1266,
+        "profile_path": null,
+        "credit_id": "6936c34408827f406d70b266",
+        "department": "Crew",
+        "job": "Production Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164279,
+        "known_for_department": "Writing",
+        "name": "بديع خيري",
+        "original_name": "Badie' Khayri",
+        "popularity": 0.3536,
+        "profile_path": "/sj5phHQtIT4jsgyx5yujHz4J45e.jpg",
+        "credit_id": "6936c41f7ac0c6bfe6244378",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1307524,
+        "known_for_department": "Writing",
+        "name": "نجيب الريحاني",
+        "original_name": "Naguib ElRihani",
+        "popularity": 0.4566,
+        "profile_path": "/d5hSpQI3YzSjb93IND3uO6hrBxL.jpg",
+        "credit_id": "6936c42dc9e4cedd804e51fd",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gsbYlQyyFA7kCquPBS4bkceENhL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.699,
+        "height": 915,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yV2TH91Pe3o5q2IG7976aafMbV0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vM8oWeiBASHH9TNRhiCtxsz8o3y.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1f43wjTw1vykKiHvtbZafCb0XaZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

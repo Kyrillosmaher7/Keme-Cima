@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سليم مصطفى",
+    "Selim Mostafa"
+  ],
+  "biography": "ممثل مصري، بدأ بالظهور في مجال الإعلانات التلفزيونية، ثم خاض أول تجربة تمثيل بعمر السابعة من خلال مسلسل (ليه لأ؟! 2).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3463623,
+  "imdb_id": "nm14230651",
+  "known_for_department": "Acting",
+  "name": "سليم مصطفى",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2282,
+  "profile_path": "/uyWg8f8cB84JiDvZgdACGMf02ge.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm14230651",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "selim.mostafa.1840",
+    "instagram_id": "selim.mostafa.official",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uyWg8f8cB84JiDvZgdACGMf02ge.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

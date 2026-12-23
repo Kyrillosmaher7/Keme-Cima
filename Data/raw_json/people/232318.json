@@ -1,0 +1,84 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد عز"
+  ],
+  "biography": "ممثل مصري، ولد في القاهرة في عام 1971. درس اللغة الانجليزية في كلية الآداب بجامعة عين شمس. عمل بعدها في مجال الفنادق، ثم عمل في عروض الأزياء. تردد في تلك الفترة على مكاتب الإنتاج أملاً في العثور على فرصة للعمل بالسينما حتى قابل المخرجة (إيناس الدغيدي) و أعطته دوراً صغيراً في فيلم (كلام الليل). توجه بعدها لدراسة التمثيل بشكل جدي في عدة ورش عمل، قدم أول بطولة سينمائية له أمام الفنانة (هند صبري) في فيلم (مذكرات مراهقة). توالت البطولات السينمائية التي حققت له جماهيرية كبيرة من خلال أفلام مثل (ملاكي إسكندرية، الرهينة، الشبح، مسجون ترانزيت).",
+  "birthday": "1971-07-23",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 232318,
+  "imdb_id": "nm1432852",
+  "known_for_department": "Acting",
+  "name": "أحمد عز",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.8447,
+  "profile_path": "/mgQhox7AbzVsQ8xeTZvkK5Gvkd4.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0gfjklw",
+    "freebase_id": null,
+    "imdb_id": "nm1432852",
+    "tvrage_id": null,
+    "wikidata_id": "Q4695807",
+    "facebook_id": null,
+    "instagram_id": "ahmed.ezz.offical",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mgQhox7AbzVsQ8xeTZvkK5Gvkd4.jpg",
+        "vote_average": 3.334,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 2000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xCJRd5V4T6vF8LfrTqitkq0Asqq.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 1333
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/os6VqoWzFgIjq8RRvcp9SoF6mfZ.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 2000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bFGhz5cnjJvwm2zmbIhqKtxs2wk.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1333
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 2000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9aOeARQPUPiGZfeBsHvLuIqzuox.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1333
+      }
+    ]
+  }
+}

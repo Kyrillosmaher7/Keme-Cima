@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "مصطفى شحاتة",
+    "مصطفى شحاته"
+  ],
+  "biography": "ممثل سوداني ذو أصول مصرية من جهة الأب. من أشهر أعماله المشاركة في فيلم (ستموت في العشرين) 2019 وفيلم (سلمى وقمر) 2024.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 0,
+  "homepage": null,
+  "id": 2556658,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "مصطفى شحاتة",
+  "place_of_birth": "Sudan",
+  "popularity": 0.2066,
+  "profile_path": "/mkZtECmBKVFrgqMjCrxIwyscEWJ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mkZtECmBKVFrgqMjCrxIwyscEWJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  }
+}

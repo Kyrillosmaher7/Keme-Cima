@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عمار صبري"
+  ],
+  "biography": "مؤلف مصري، ولد في 19 يناير 1991، قام بالمشاركة في كتابة عدد من الأعمال الفنية ومنها: مسلسل قواعد الطلاق ال 45 عام 2021.",
+  "birthday": "1991-01-19",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3584893,
+  "imdb_id": null,
+  "known_for_department": "Writing",
+  "name": "عمار صبري",
+  "place_of_birth": "مصر",
+  "popularity": 0.2453,
+  "profile_path": "/cfWiQnotoP1zHIkuyjyWcSSe0qR.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ammar.sabry.7",
+    "instagram_id": "ammar.sabry.7",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cfWiQnotoP1zHIkuyjyWcSSe0qR.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

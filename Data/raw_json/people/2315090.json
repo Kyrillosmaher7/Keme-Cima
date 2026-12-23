@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "ممثل مصري، شارك في بعض الأعمال التلفزيونية أشهرها مسلسل \"آوان الورد\" عام 2000 وأعمال سينمائية أهمها \"ولاد العم\" في 2009،",
+  "birthday": "1954-01-01",
+  "deathday": "2024-03-04",
+  "gender": 2,
+  "homepage": null,
+  "id": 2315090,
+  "imdb_id": "nm8161603",
+  "known_for_department": "Acting",
+  "name": "جميل برسوم",
+  "place_of_birth": "مصر",
+  "popularity": 0.3781,
+  "profile_path": "/cWGdhU31qxhEccoiymzyLnTfxNC.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm8161603",
+    "tvrage_id": null,
+    "wikidata_id": "Q110993581",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cWGdhU31qxhEccoiymzyLnTfxNC.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      }
+    ]
+  }
+}

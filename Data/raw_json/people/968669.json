@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1983-08-14",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 968669,
+  "imdb_id": "nm1357740",
+  "known_for_department": "Acting",
+  "name": "Marimar Vega",
+  "place_of_birth": "Mexico City, Mexico",
+  "popularity": 0.5371,
+  "profile_path": "/rxjKuHV0POOovzngMX1sQ6UbUak.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1357740",
+    "tvrage_id": null,
+    "wikidata_id": "Q1165261",
+    "facebook_id": null,
+    "instagram_id": "marimarvega",
+    "tiktok_id": null,
+    "twitter_id": "marimarvega",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1738,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rxjKuHV0POOovzngMX1sQ6UbUak.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1160
+      },
+      {
+        "aspect_ratio": 0.665,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3639VKHT8xkO7wbWkpzKVcFSc6k.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 499
+      }
+    ]
+  }
+}

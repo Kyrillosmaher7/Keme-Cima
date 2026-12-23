@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "غريب محمود",
+    "غريب محمد"
+  ],
+  "biography": "ممثل مصري، ولد في منطقة العباسية بمدينة القاهرة في عام 1945، وعمل على مدار حياته الفنية بين المسرح والسينما والتليفزيون، فقدم للمسرح (جحا يحكم المدينة، علشان خاطر عيونك، أنا ومراتي ومونيكا، شارع محمد علي)، وشارك في السينما في أفلام (المولد، دماء على الأسفلت، بوحة، التجربة الدنماركية، بخيت وعديلة). توفى في عام 2008 خلال تأديته لبروفات إحدى العروض المسرحية على مسرح فيصل ندا.",
+  "birthday": "1945-05-10",
+  "deathday": "2008-12-10",
+  "gender": 2,
+  "homepage": null,
+  "id": 2455186,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "غريب محمود",
+  "place_of_birth": "Egypt",
+  "popularity": 0.9857,
+  "profile_path": "/iZHretO2sRfl9VuzKFcq8xedh4p.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iZHretO2sRfl9VuzKFcq8xedh4p.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

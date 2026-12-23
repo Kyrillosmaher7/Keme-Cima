@@ -1,0 +1,165 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "",
+  "id": 1221421,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "نجوم الظهر",
+  "overview": "",
+  "popularity": 0.6887,
+  "poster_path": "/wbSFmdchc1xviPbkXT9Ir0ekxqH.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2021-10-07",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "نجوم الظهر",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260743,
+        "known_for_department": "Acting",
+        "name": "محمد صبحي",
+        "original_name": "محمد صبحي",
+        "popularity": 0.9123,
+        "profile_path": "/elWUufkz6FsANx773tzAo7dKUmD.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "6585d319b344090c68c8c085",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226913,
+        "known_for_department": "Acting",
+        "name": "سميرة عبدالعزيز",
+        "original_name": "Samira Abdulaziz",
+        "popularity": 0.2902,
+        "profile_path": "/cmEucxcuYVZAdmYNgHlUxT3rhXT.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "6585d3268813e40a9c8e5af0",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2995030,
+        "known_for_department": "Acting",
+        "name": "عبدالرحيم حسن",
+        "original_name": "عبد الرحيم حسن",
+        "popularity": 0.4487,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "6585d37f596a91189240057d",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1165725,
+        "known_for_department": "Acting",
+        "name": "جيهان قمري",
+        "original_name": "جيهان قمري",
+        "popularity": 0.583,
+        "profile_path": "/fT6HAO9rQ203dtHKlzOF997ROwp.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "6585d384fad8e91a818d2888",
+        "order": 3
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4443862,
+        "known_for_department": "Writing",
+        "name": "Ayman Fetiha",
+        "original_name": "Ayman Fetiha",
+        "popularity": 0.0899,
+        "profile_path": null,
+        "credit_id": "6585d3bdea7b0e0c2a8f31b9",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260743,
+        "known_for_department": "Acting",
+        "name": "محمد صبحي",
+        "original_name": "محمد صبحي",
+        "popularity": 0.9123,
+        "profile_path": "/elWUufkz6FsANx773tzAo7dKUmD.jpg",
+        "credit_id": "6585d3b24fd1410c9e5f3510",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260743,
+        "known_for_department": "Acting",
+        "name": "محمد صبحي",
+        "original_name": "محمد صبحي",
+        "popularity": 0.9123,
+        "profile_path": "/elWUufkz6FsANx773tzAo7dKUmD.jpg",
+        "credit_id": "6585d3a8688cd0159483ceb6",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wbSFmdchc1xviPbkXT9Ir0ekxqH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

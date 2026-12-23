@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Waleed F. Zuaiter",
+    "웨일드 주아터"
+  ],
+  "biography": "",
+  "birthday": "1971-01-19",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 94431,
+  "imdb_id": "nm0958206",
+  "known_for_department": "Acting",
+  "name": "Waleed Zuaiter",
+  "place_of_birth": "Sacramento, California, USA",
+  "popularity": 0.9993,
+  "profile_path": "/tQwaOBIEKnFxTjfTFKrMdSkdSUz.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0958206",
+    "tvrage_id": null,
+    "wikidata_id": "Q59361",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1024,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tQwaOBIEKnFxTjfTFKrMdSkdSUz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 683
+      }
+    ]
+  }
+}

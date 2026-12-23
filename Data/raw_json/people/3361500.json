@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "ممثل مصري، مواليد 12 يونيو 2010.\n\nشارك بالتمثيل منذ طفولته في عدد من الأعمال الفنية، ومنها: فيلم برا المنهج عام 2021، ومسلسل البحث عن علا عام 2022.\n\nحصل على عدة جوائز منها دوره في فيلم (برا المنهج) جائزة الإبداع الفني من مهرجان السينما الكاثوليكي.\n\nوجائزة أفضل ممثل صاعد في مهرجان القاهرة للدراما 2023. وتكريم من المجلس القومي للمرأة. - وأفضل ممثل طفل بتصويت الجمهور في كاس انرجي للدراما عن دوره بمسلسل تحت الوصاية.",
+  "birthday": "2010-06-12",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3361500,
+  "imdb_id": "nm13244109",
+  "known_for_department": "Acting",
+  "name": "عمر شريف",
+  "place_of_birth": "Egypt",
+  "popularity": 0.728,
+  "profile_path": "/iSiOazDKO0tIChVnn79oJJGYTHp.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm13244109",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "OmarSherifActor",
+    "instagram_id": "omarsherifoffical",
+    "tiktok_id": "omar.sherif.official",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1920,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iSiOazDKO0tIChVnn79oJJGYTHp.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/c9wZTRS5sIOb4lH9xl1pkmHLKMj.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

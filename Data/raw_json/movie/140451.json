@@ -1,0 +1,325 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 10749,
+      "name": "رومنسية"
+    }
+  ],
+  "homepage": "",
+  "id": 140451,
+  "imdb_id": "tt2144550",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "الحياة منتهى اللذة",
+  "overview": "رجل أعمال له جذور لبنانية والده مصري من حي شبرا ووالدته لبنانية، يمتلك محل ملابس جاهزة، متزوج تعاني زوجته من صدمة بسبب وفاة والدها الأمر الذي يشعره بإهمالها له، فيبحث عن الحب من خلال بعض العلاقات العاطفية، وعلى الجانب الآخر يعاني دكتور الفلسفة الجاد جداً في حياته من إهمال زوجته له هو وإبنه بسبب انشغالها بعملها، وتسير حياتهما نحو الانفصال، تتوالي الأحداث في قالب فلسفي ممتع",
+  "popularity": 0.5127,
+  "poster_path": "/zIOaaEJDn6rUQQ0AK4hB0idHZv5.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2005-06-20",
+  "revenue": 0,
+  "runtime": 145,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "الحياة منتهى اللذة",
+  "video": false,
+  "vote_average": 7.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 236354,
+        "known_for_department": "Acting",
+        "name": "حنان ترك",
+        "original_name": "Hanan Turk",
+        "popularity": 0.4664,
+        "profile_path": "/xwt3vXxlnn3ACC3pNAPVtffxYSP.jpg",
+        "cast_id": 1,
+        "character": "Hanan",
+        "credit_id": "52fe4a8f9251416c750e646b",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 223939,
+        "known_for_department": "Acting",
+        "name": "زينة",
+        "original_name": "Zeina",
+        "popularity": 0.4939,
+        "profile_path": "/rzViYmGwblIdvKbIqhr1t56MSO9.jpg",
+        "cast_id": 3,
+        "character": "Ghada",
+        "credit_id": "52fe4a8f9251416c750e6473",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 129501,
+        "known_for_department": "Acting",
+        "name": "منة شلبي",
+        "original_name": "Menna Shalabi",
+        "popularity": 0.6584,
+        "profile_path": "/oxX093z8VFpDUTDTR0T0WFaMIos.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "52fe4a8f9251416c750e6477",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 127784,
+        "known_for_department": "Acting",
+        "name": "مجدي كامل",
+        "original_name": "Magdy Kamel",
+        "popularity": 1.0585,
+        "profile_path": "/y149S0WfKcbYrIqekzw6qo3JWTH.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "52fe4a8f9251416c750e647b",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1172376,
+        "known_for_department": "Acting",
+        "name": "أروى جودة",
+        "original_name": "أروى جودة",
+        "popularity": 0.8355,
+        "profile_path": "/j4G85Ddx2E0Lr6zXNcviCx9jkFs.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "52fe4a909251416c750e648d",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223715,
+        "known_for_department": "Acting",
+        "name": "أحمد راتب",
+        "original_name": "أحمد راتب",
+        "popularity": 0.8256,
+        "profile_path": "/nJr6S2q3hdXZlffPRNp9Mldl34U.jpg",
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "585b07f2925141594102e633",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1163621,
+        "known_for_department": "Acting",
+        "name": "أشرف مصيلحي",
+        "original_name": "Ashraf Meslehi",
+        "popularity": 0.3683,
+        "profile_path": "/eI2wWB1RT1DHikO5mgLpGf6YHJq.jpg",
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "5b0aad56c3a3684b2500a56e",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2392747,
+        "known_for_department": "Acting",
+        "name": "سعاد نصر",
+        "original_name": "Souad Nasr",
+        "popularity": 0.8468,
+        "profile_path": "/nT6VHDAuqFDE5WWEzQ5807kDuW0.jpg",
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "63933bf4e19de9007c51014c",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1112536,
+        "known_for_department": "Acting",
+        "name": "Youry Markady",
+        "original_name": "Youry Markady",
+        "popularity": 0.1519,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "52fe4a8f9251416c750e646f",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 564922,
+        "known_for_department": "Acting",
+        "name": "محمود العزازي",
+        "original_name": "محمود العزازي",
+        "popularity": 0.42,
+        "profile_path": "/kDwfgFiZnIgoBy1K1g3dXZB72GI.jpg",
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "6588a5c4325a5157bb01dd9d",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3543072,
+        "known_for_department": "Acting",
+        "name": "Youssef Ashraf Moselhy",
+        "original_name": "Youssef Ashraf Moselhy",
+        "popularity": 0.1312,
+        "profile_path": "/jCjH4W1103KP1aGuto56iuEP0ZF.jpg",
+        "cast_id": 15,
+        "character": "",
+        "credit_id": "6588a5d122e4806404c0ce10",
+        "order": 10
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1172374,
+        "known_for_department": "Directing",
+        "name": "Manal El Seify",
+        "original_name": "Manal El Seify",
+        "popularity": 0.2255,
+        "profile_path": null,
+        "credit_id": "52fe4a8f9251416c750e6481",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2902869,
+        "known_for_department": "Editing",
+        "name": "Rabab Abdel Latif",
+        "original_name": "Rabab Abdel Latif",
+        "popularity": 0.1258,
+        "profile_path": null,
+        "credit_id": "6588a5f3c613ce6324dca88a",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2540507,
+        "known_for_department": "Directing",
+        "name": "شادي علي",
+        "original_name": "Shadi Ali",
+        "popularity": 0.4488,
+        "profile_path": "/oDrzkTx9LOyqL2qtXflJeE1B9fG.jpg",
+        "credit_id": "6588a5fec613ce63c9dca1b0",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4447010,
+        "known_for_department": "Writing",
+        "name": "Shahira Sallam",
+        "original_name": "Shahira Sallam",
+        "popularity": 0.1398,
+        "profile_path": null,
+        "credit_id": "6588a619c613ce6324dca8a2",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3026438,
+        "known_for_department": "Writing",
+        "name": "Bahaa Al-Din Mohamed",
+        "original_name": "Bahaa Al-Din Mohamed",
+        "popularity": 0.5719,
+        "profile_path": "/l5sxBetHVHYj01Tt3XA4DSyaLTK.jpg",
+        "credit_id": "6588a6214772155a6a439351",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3572032,
+        "known_for_department": "Writing",
+        "name": "Nihad Abdel Aziz Mahmoud",
+        "original_name": "Nihad Abdel Aziz Mahmoud",
+        "popularity": 0.4259,
+        "profile_path": null,
+        "credit_id": "6588a64a4da3d463f54209a4",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1397669,
+        "known_for_department": "Camera",
+        "name": "Wael Nabil",
+        "original_name": "Wael Nabil",
+        "popularity": 0.1196,
+        "profile_path": null,
+        "credit_id": "6588a65cb0cd2052f657f693",
+        "department": "Production",
+        "job": "Co-Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zIOaaEJDn6rUQQ0AK4hB0idHZv5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt2144550",
+    "wikidata_id": "Q12186871",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

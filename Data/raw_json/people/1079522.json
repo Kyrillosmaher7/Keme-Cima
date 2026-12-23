@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "حمدى أحمد"
+  ],
+  "biography": "ممثل مصري، تخرج من معهد الفنون المسرحية عام 1961، إلتحق بفرقة التليفزيون المسرحي، وكان أول عرض يشترك فيه شئ فى صدرى إخراج نور الدمرداش، ثم قدم مسرحيات (الأرض، الشيخ رجب، الشوارع الخلفية، قلوب خالية، الحصاد، أدهم الشرقاوي، الرجل الذي فقد ظله، أربعة في زنزانة)، قدم للتليفزيون مسلسلات (الظاهر بيبرس، وبعد العاصفة، وكلام رجالة، والوسية، ومملوك فى الحارة، وشارع المواردي، وبوابة المتولى)، فاز بجائزة أحسن وجه عام 1966، مارس السياسة ودخل مجلس الشعب عام 1979 عن دائرة بولاق وشغل منصب مدير المسرح الكوميدي عام 1985، من أبرز أعماله أيضاً (صرخة نملة، سوق المتعة، أبناء الصمت)",
+  "birthday": "1933-11-09",
+  "deathday": "2016-01-08",
+  "gender": 2,
+  "homepage": null,
+  "id": 1079522,
+  "imdb_id": "nm0014148",
+  "known_for_department": "Acting",
+  "name": "حمدي أحمد",
+  "place_of_birth": "Suhaj, Egypt",
+  "popularity": 0.5701,
+  "profile_path": "/1TGdCegYfRRmy7axH09WH3igIzj.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0x2898r",
+    "freebase_id": null,
+    "imdb_id": "nm0014148",
+    "tvrage_id": null,
+    "wikidata_id": "Q12208796",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1TGdCegYfRRmy7axH09WH3igIzj.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8gcG44X8lCeJmfiKbLeP5mwOjCR.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.67,
+        "height": 896,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cDYOg2vRAYeOQnw8doAHh2ZpxrL.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 600
+      }
+    ]
+  }
+}

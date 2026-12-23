@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد الشرنوبي"
+  ],
+  "biography": "ممثل ومغني مصري. بدأ العمل في المسلسلات التلفزيونية منذ عام 2008 من خلال مسلسل (وكالة عطية)، أما ظهوره السينمائي الأول فكان في العام التالي من خلال فيلم (السفاح)، لكنه ركز أكثر على الدراما التلفزيونية منذ ذلك الحين. شارك في فيلم (الممر) 2019، فيلم (تراب الماس) 2018، مسلسل (أفراح القبة) 2016، مسلسل العهد (الكلام المباح) 2015.",
+  "birthday": "1995-01-04",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://www.sharnouby.com/",
+  "id": 2437567,
+  "imdb_id": "nm4931694",
+  "known_for_department": "Acting",
+  "name": "محمد الشرنوبي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.7461,
+  "profile_path": "/3a4tELBMzRpbUR7rrvnz3vQOZCu.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4931694",
+    "tvrage_id": null,
+    "wikidata_id": "Q22689599",
+    "facebook_id": "MohamedSharnoubyOfficial",
+    "instagram_id": "sharnouby",
+    "tiktok_id": "sharnouby",
+    "twitter_id": "Sharnouby",
+    "youtube_id": "@sharnoubyy"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3a4tELBMzRpbUR7rrvnz3vQOZCu.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      }
+    ]
+  }
+}

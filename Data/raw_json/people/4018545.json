@@ -1,0 +1,62 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1985-02-19",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4018545,
+  "imdb_id": "nm6036550",
+  "known_for_department": "Sound",
+  "name": "Amal Maher",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.1183,
+  "profile_path": "/9AkFpkxG3hx0aJkN3qqscHvd9Xw.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6036550",
+    "tvrage_id": null,
+    "wikidata_id": "Q4739199",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1242,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9AkFpkxG3hx0aJkN3qqscHvd9Xw.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 828
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 1073,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pQyqCP2vqvPmwTSXGuZxNtHiitA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 717
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 828,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/b2nhP43b5Qxlkn6ulnjKu9Gus06.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 553
+      }
+    ]
+  }
+}

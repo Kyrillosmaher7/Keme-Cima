@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1978-09-29",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1210054,
+  "imdb_id": "nm2968402",
+  "known_for_department": "Directing",
+  "name": "Sherif El Bendary",
+  "place_of_birth": null,
+  "popularity": 0.3603,
+  "profile_path": "/jFLl3VXaZI7d1EP1zEN42aL3CYC.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm2968402",
+    "tvrage_id": null,
+    "wikidata_id": "Q67823146",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jFLl3VXaZI7d1EP1zEN42aL3CYC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 933
+      }
+    ]
+  }
+}

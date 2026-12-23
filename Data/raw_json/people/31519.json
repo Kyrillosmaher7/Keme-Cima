@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1965-01-16",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://skoll.org/",
+  "id": 31519,
+  "imdb_id": "nm1568142",
+  "known_for_department": "Production",
+  "name": "Jeff Skoll",
+  "place_of_birth": "Montreal, Québec, Canada",
+  "popularity": 0.4879,
+  "profile_path": "/8uzX6fSe5L6LafGVl8RYLlLavtx.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1568142",
+    "tvrage_id": null,
+    "wikidata_id": "Q710924",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8uzX6fSe5L6LafGVl8RYLlLavtx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 960
+      }
+    ]
+  }
+}

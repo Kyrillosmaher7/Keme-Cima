@@ -1,0 +1,62 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1976-01-01",
+  "deathday": null,
+  "gender": 1,
+  "homepage": "https://www.almaharel.com",
+  "id": 930012,
+  "imdb_id": "nm2776774",
+  "known_for_department": "Directing",
+  "name": "ألما هاريل",
+  "place_of_birth": "Tel Aviv, Israel",
+  "popularity": 0.8476,
+  "profile_path": "/eGdF6ScqizFIKBzG7zHu3RzzsKa.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/04mncwf",
+    "freebase_id": null,
+    "imdb_id": "nm2776774",
+    "tvrage_id": null,
+    "wikidata_id": "Q4733549",
+    "facebook_id": null,
+    "instagram_id": "alma.harel",
+    "tiktok_id": null,
+    "twitter_id": "Almaharel",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2570,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eGdF6ScqizFIKBzG7zHu3RzzsKa.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1713
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1197,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bdNoOOPlrJzFNdI8BW5RBEcr65z.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 798
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2048,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jTzaQQeI6czD0axNMItaofI9dzq.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1365
+      }
+    ]
+  }
+}

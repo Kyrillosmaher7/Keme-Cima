@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Hidy Karam",
+    "هيدي كرم"
+  ],
+  "biography": "ممثلة مصرية. درست في القسم الفرنسي بكلية التجارة التابعة لجامعة عين شمس، ثم عملت كعارضة في عدد كبير من اﻹعلانات وأغاني الفيديو كليب، ثم اقتحمت مجال التمثيل منذ مطلع الألفية الجديدة من خلال الدراما التلفزيونية، حيث شاركت في مسلسلات (بنت من شبرا، مصر الجديدة، أصحاب المقام الرفيع، العميل 1001)، كما قامت كذلك ببطولة عدد من الأفلام السينمائية، منها (كان يوم حبك، ملك وكتابة، البلياتشو، نقطة رجوع).",
+  "birthday": "1980-08-27",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1926546,
+  "imdb_id": "nm2589333",
+  "known_for_department": "Acting",
+  "name": "هيدي كرم",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4696,
+  "profile_path": "/oAKSE5MRo0SwWmgoHbn0t3UnSzE.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm2589333",
+    "tvrage_id": null,
+    "wikidata_id": "Q12250334",
+    "facebook_id": null,
+    "instagram_id": "heidykaram",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 2500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oAKSE5MRo0SwWmgoHbn0t3UnSzE.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1666
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/feg4OJlYuWQ5w5KGRR9CYrxXdcP.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      }
+    ]
+  }
+}

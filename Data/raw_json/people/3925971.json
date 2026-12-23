@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سيف يوسف",
+    "Saif Yusuf"
+  ],
+  "biography": "منتج ومخرج منفذ مصري، قام بالمشاركة في إنتاج بعض الأعمال مثل: فيلم (الوعد) عام 2008، ومسلسل (طريقي) عام 2015، كما تولى الإخراج التنفيذي لبعض الأعمال التليفزيونية مثل: (مدرسة الاستاذ بهجت)، (الكبير أوي 1)، ومسلسل (فيرتيجو).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3925971,
+  "imdb_id": "nm16070159",
+  "known_for_department": "Production",
+  "name": "سيف يوسف",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1263,
+  "profile_path": "/8kq2PuZ83Q0xRfziShBm8uJw8fa.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm16070159",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8kq2PuZ83Q0xRfziShBm8uJw8fa.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oQ0oQ3ZHa4l5zxDCsPb0UiW8QHk.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

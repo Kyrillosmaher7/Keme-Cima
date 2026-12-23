@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أنغام",
+    "Angham",
+    "أنغام محمد علي سليمان"
+  ],
+  "biography": "مغنية مصرية ولدت في محافظة الإسكندرية لعائلة فنية أشهرهم والدها الموسيقار الكبير محمد علي سليمان. بدأت في المجال الفني منذ الصغر حيث كانت تشارك والدها بعض الحفلات وتقدم أشهر أغاني الفنانين الكبار كأم كلثوم وليلى مراد وغيرهم، وصدر ألبومها الأول (الركن البعيد الهادي) عام1987، ومن بعده توالت ألبوماتها منها (أول جواب) عام 1988، (لا ليلي لالي) عام 1989،(:راح تذكرني) عام 2018، (حالة خاصة جدا) عام 2019 وغيرهم.\n\nقامت ببطولة مسلسل (في غمضة عين) مع داليا البحيري.",
+  "birthday": "1972-01-19",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3700925,
+  "imdb_id": null,
+  "known_for_department": "Sound",
+  "name": "أنغام",
+  "place_of_birth": "Egypt",
+  "popularity": 0.217,
+  "profile_path": "/5DB6Zmeb5rKVrLvdRAEm7it3MTc.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "Angham",
+    "instagram_id": "anghamofficial",
+    "tiktok_id": null,
+    "twitter_id": "Angham",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 756,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5DB6Zmeb5rKVrLvdRAEm7it3MTc.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 504
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1zcxmqTu0fxZEgr4LoVdKUYOJvS.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 800
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد فتحي",
+    "أحمد فتحى",
+    "احمد فتحي",
+    "احمد فتحى",
+    "Ahmed Fathy"
+  ],
+  "biography": "تخرج في قسم المسرح بكلية الآداب في جامعة حلوان، شارك بعد التخرج فى العديد من الأعمال المسرحية أهمها (يا مسافر وحدك، الشبكة، الإسكافي ملكًا)، ومن أعماله التليفزيونية (صاحب السعادة، بدون ذكر أسماء، الرجل العناب)، كما شارك في السينما من خلال أفلام (حلاوة روح، بنات العم، سمير أبو النيل، الحرب العالمية الثالثة).",
+  "birthday": "1974-05-05",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2082117,
+  "imdb_id": "nm2929018",
+  "known_for_department": "Acting",
+  "name": "أحمد فتحي",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.4893,
+  "profile_path": "/mZtqVj2TP0qyrdsRZB8WwYeFKrq.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm2929018",
+    "tvrage_id": null,
+    "wikidata_id": "Q20386029",
+    "facebook_id": "AhmedFathiActor",
+    "instagram_id": "ahmedfathy1974",
+    "tiktok_id": "ahmedfathyactor",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mZtqVj2TP0qyrdsRZB8WwYeFKrq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1290,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/w8w3QuAvcxE1rivsAEzPsAv53Oy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 860
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1290,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aYrAVLO9FbcSkVqG1nNAt6G9KTm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 860
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1290,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gqFIPnyQ56rzF6oX3m7dQLnn5Iw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 860
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1290,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uO6s3FwMA48ex0S3vM5dZWSTHWN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 860
+      }
+    ]
+  }
+}

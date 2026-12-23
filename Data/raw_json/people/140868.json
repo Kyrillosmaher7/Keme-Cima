@@ -1,0 +1,94 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "غادة عادل"
+  ],
+  "biography": "ممثلة مصرية. درست المحاسبة بمعهد في ليبيا التي ولدت فيها، ثم عادت إلى مصر و بدأت مشوارها الفني من خلال الإعلانات والأغاني المصورة. ثم عملت في مجال التمثيل من خلال فوازير (أبيض وأسود) و الجزء الأول من مسلسل (زيزينيا)، ثم اتجهت إلى السينما عندما شاركت الفنان (محمد هنيدي) بطولة الفيلم الكوميدي (صعيدي في الجامعة الأمريكية)، شاركت بعدها في بطولة العديد من الأعمال السينمائية، منها (55 إسعاف، الباشا تلميذ، ملاكي اسكندرية، في شقة مصر الجديدة، الوتر). كما قامت ببطولة عدد كبير من المسلسلات التليفزيونية، منها: (مبروك جالك قلق، المصراوية الجزء الأول، قلب ميت، فرح العمدة، مكان في القصر، سرايا عابدين).",
+  "birthday": "1974-12-25",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 140868,
+  "imdb_id": "nm0011775",
+  "known_for_department": "Acting",
+  "name": "غادة عادل",
+  "place_of_birth": "Libya",
+  "popularity": 1.0775,
+  "profile_path": "/z2bEbhdv3gRKPeZ9aASshDgWDEP.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0011775",
+    "tvrage_id": null,
+    "wikidata_id": "Q11042198",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/z2bEbhdv3gRKPeZ9aASshDgWDEP.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 2000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zA4OaupdMjiFwgXmrxMRsiz5PJS.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1333
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 2000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1reAG6eqAVdvZmjdYt7x1y8vnhN.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1333
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3ICw9Ed7DjTnze7de9FjQknMOHF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xZhhiBu9S0IUUQEap8RlYUobEET.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6hPUEDNRxmtJhCf0imDtOuXAiw4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

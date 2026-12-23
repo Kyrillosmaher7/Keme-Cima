@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Mohamed Abo Seif",
+    "Mohamed Salah Abo Seif",
+    "محمد صلاح أبو سيف",
+    "محمد أبو سيف"
+  ],
+  "biography": "مخرج ومؤلف مصري، ولد لأب مخرج مشهور وهو صلاح أبو سيف. خريج الجامعة الأمريكية قسم علم نفس عام 1972، درس الإخراج بالمعهد العالى للسينما وتخرج منه عام 1976، عمل في بدايته مساعد مخرج مع عدة مخرجين منهم والده صلاح أبو سيف في فيلم (حمام الملاطيلى) عام 1973، ثم تحول لصناعة اﻹعلانات التجارية، ومنها لأول أعماله الفنية فيلم (التفاحة والجمجمة) عام 1986.",
+  "birthday": "1950-10-09",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1650685,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "محمد صلاح أبو سيف",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2974,
+  "profile_path": "/xwHtE2ozXlaSzzBSC4PbrCpFMcl.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mohamed.abouseif.98",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xwHtE2ozXlaSzzBSC4PbrCpFMcl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

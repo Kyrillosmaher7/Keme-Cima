@@ -1,0 +1,95 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [],
+  "homepage": "",
+  "id": 630918,
+  "imdb_id": "tt8334126",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "en",
+  "original_title": "El-Khuroog an el-Nass",
+  "overview": "",
+  "popularity": 0.6095,
+  "poster_path": null,
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2018-09-18",
+  "revenue": 0,
+  "runtime": 86,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "El-Khuroog an el-Nass",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1622832,
+        "known_for_department": "Acting",
+        "name": "تارا عماد",
+        "original_name": "تارا عماد",
+        "popularity": 1.4334,
+        "profile_path": "/oNS3ui8NT6VWPIDERi2igvN82Tf.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "5d7b912e069f0e066f32cf01",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2410007,
+        "known_for_department": "Acting",
+        "name": "Muhammad Nagati",
+        "original_name": "Muhammad Nagati",
+        "popularity": 0.6053,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "5d7b9138af4324521a98e02f",
+        "order": 1
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2410006,
+        "known_for_department": "Directing",
+        "name": "Hasan El-Sayyed",
+        "original_name": "Hasan El-Sayyed",
+        "popularity": 0.5636,
+        "profile_path": null,
+        "credit_id": "5d7b9119069f0e147033ded5",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": "tt8334126",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

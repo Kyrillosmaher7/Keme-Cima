@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "هشام فتحي"
+  ],
+  "biography": "مخرج مصري قدم برامجًا ومسلسلات مثل برنامج \"الفرنجة\" الذي قدمه هشام ماجد وشيكو وأحمد فهمي، ومسلسل \"خلصانة بشياكة\" مسلسل \"صد رد يقوم بأعمال المونتاج والمكساج",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3377778,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "هشام فتحي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3158,
+  "profile_path": "/6aPI3McCanFKX8qKRA7CSxZPS7y.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "hisham.fathy.10",
+    "instagram_id": "hishamfathy",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6aPI3McCanFKX8qKRA7CSxZPS7y.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

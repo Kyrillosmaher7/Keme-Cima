@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Raouf Moustafa",
+    "رؤوف مصطفى"
+  ],
+  "biography": "ممثل مصري، ولد في القاهرة في 1 أكتوبر من عام 1940. تخرج في المعهد العالي للسينما. عمل كمذيع في هيئة الإذاعة البريطانية (بي بي سي) قبل أن يقرر العودة لمصر والعمل كممثل.\n\nمن أهم أفلامه السينمائية: (القاهرة 30) 1966، (معالي الوزير) 2002، (ديل السمكة) 2003. كما شارك في العديد من المسلسلات التليفزيونية، مثل: (على هامش السيرة) 1978، (الوسية) 1990، (العائلة) 1994،",
+  "birthday": "1940-10-01",
+  "deathday": "2017-10-01",
+  "gender": 2,
+  "homepage": null,
+  "id": 3035756,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "رؤوف مصطفى",
+  "place_of_birth": "Egypt",
+  "popularity": 0.7648,
+  "profile_path": "/3RphWpGX9NKvnRvTnVhUXjNguQf.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3RphWpGX9NKvnRvTnVhUXjNguQf.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9Jsaq6cyFojlMbhZs1JiS78Xcy7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/smMuysUQDgl9bo0nsWi1V3N9uBm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

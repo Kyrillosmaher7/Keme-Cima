@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد عصام"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4319263,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد عصام",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2054,
+  "profile_path": "/xXgC1Xhxd5xCZUKZ4hQKVlQvYSP.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 959,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xXgC1Xhxd5xCZUKZ4hQKVlQvYSP.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 639
+      },
+      {
+        "aspect_ratio": 0.669,
+        "height": 1615,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/l0DLzHptzlOBL2nOnGxfO7GVjHn.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1080
+      }
+    ]
+  }
+}

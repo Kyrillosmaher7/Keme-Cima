@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "فاتن شعبان",
+    "Faten Shabbaan"
+  ],
+  "biography": "ممثلة مصرية عملت في السينما والمسرح والتليفزيون، بدأت حياتها الفنية كممثلة إعلانات، لتنتقل بعدها للعمل في السينما في أدوار صغيرة ثم اتجهت للتليفزيون وإشتركت في العديد من المسلسلات، من أبرز أعمالها (شجيع السيما، مزاج الخير، مهمة صعبة).",
+  "birthday": "1966-01-18",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3917698,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "فاتن شعبان",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1183,
+  "profile_path": "/vm7wYEZVi6cNqPfV2pE6s4o3dls.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "100002032619516",
+    "instagram_id": "faten.shaban777",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 630,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vm7wYEZVi6cNqPfV2pE6s4o3dls.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 420
+      }
+    ]
+  }
+}

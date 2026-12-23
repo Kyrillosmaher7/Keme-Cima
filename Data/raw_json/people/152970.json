@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Nameer El-Kadi"
+  ],
+  "biography": "",
+  "birthday": "1952-09-22",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 152970,
+  "imdb_id": "nm0252832",
+  "known_for_department": "Acting",
+  "name": "Nicholas Kadi",
+  "place_of_birth": "Istanbul, Turkey",
+  "popularity": 0.5708,
+  "profile_path": "/4U8S1C8WWB5pALkZiDNWbtrVjE9.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/04jjmc1",
+    "freebase_id": "/en/nicholas_kadi",
+    "imdb_id": "nm0252832",
+    "tvrage_id": 1386,
+    "wikidata_id": "Q7025690",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4U8S1C8WWB5pALkZiDNWbtrVjE9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

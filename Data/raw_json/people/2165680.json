@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ريم أحمد"
+  ],
+  "biography": "ممثلة مصرية. اكتشفها الفنان محمد صبحي وهي في سن الرابعة، وقدمها من خلال مسرحية (ماما أمريكا)، ثم إستعان بها ثانية لتؤدى دور (هدى) ابنة ونيس الصغرى فى مسلسله الشهير (يوميات ونيس) عام 1994، حيث تعرف عليها الجمهور وأصبح الدور الأكثر شهرة لها حتى الآن، واشتركت فى جميع أجزاء المسلسل. كما شاركت فى عدة أعمال أخرى منها (عفوًا أيتها الأم، حمزة وبناته الخمسة) وغيرها. شاركت أيضًا في عدة مسرحيات منها (كوكب ميكي، لص بغداد، روميو وجولييت). وهي حاصلة على بكالوريوس تمثيل من المعهد العالي للفنون المسرحية دفعة 2011 / 2012.",
+  "birthday": "1989-01-23",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2165680,
+  "imdb_id": "nm4851473",
+  "known_for_department": "Acting",
+  "name": "ريم أحمد",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.2137,
+  "profile_path": "/sDJ1QOkCDZsuZTA3GI1jG8cCLJs.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4851473",
+    "tvrage_id": null,
+    "wikidata_id": "Q12214092",
+    "facebook_id": "ReemAhmed",
+    "instagram_id": "reem_ahmedofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 697,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sDJ1QOkCDZsuZTA3GI1jG8cCLJs.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 465
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dvXt3mZID6TLFNI9Wv3wYllVK6D.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

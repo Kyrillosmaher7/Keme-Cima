@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "وائل علاء",
+    "Wael Alaa"
+  ],
+  "biography": "",
+  "birthday": "1976-10-03",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1167778,
+  "imdb_id": "nm3993901",
+  "known_for_department": "Acting",
+  "name": "Wael Alaa",
+  "place_of_birth": "مصر",
+  "popularity": 0.7476,
+  "profile_path": "/p0g8s2kBOSnVnMkpARIOQfmroCY.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3993901",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "wael.alaa.12",
+    "instagram_id": "waelaalaa",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/p0g8s2kBOSnVnMkpARIOQfmroCY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد صادق"
+  ],
+  "biography": "كاتب روائي مصري، ولد في مدينة القاهرة ٢٤ ابريل ١٩٨٧، صدرت روايته الأولى بعنوان (طه الغريب) في عام ٢٠١٠، ثم أعقبها برواية (بضع ساعات في يوٍم ما) عام ٢٠١٢، وبعدها روايته (هيبتا) عام ٢٠١٤، والتي حققت له نجاحًا باهرًا، حيث احتلت قوائم الأكثر مبيعًا، وتم تحويلها لفيلم سينمائي، بينما في عام ٢٠١٥ صدرت روايته الرابعة بعنوان (أنستا_حياة)، وبعدها رواية (أنت..فليبدأ العبث).",
+  "birthday": "1987-04-24",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1614519,
+  "imdb_id": null,
+  "known_for_department": "Writing",
+  "name": "محمد صادق",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 1.0037,
+  "profile_path": "/iL5ZW3wXnw29nf4l6mP2fLhQSXJ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mohamed.sadek25",
+    "instagram_id": "_mohamedsadek",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 663,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iL5ZW3wXnw29nf4l6mP2fLhQSXJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 442
+      }
+    ]
+  }
+}

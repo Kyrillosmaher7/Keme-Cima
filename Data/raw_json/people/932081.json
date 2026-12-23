@@ -1,0 +1,75 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ماجد الكدواني",
+    "Maged Al Kedwany "
+  ],
+  "biography": "ممثل مصري، ولد في حي شبرا وقضى عمره منذ الطفولة وحتى ١٨ عاما في دولة الكويت، وقد تخصص ماجد في بداية حياته في دراسة الديكور، وحصل على البكالريوس فيه من كلية الفنون الجميلة، إلا أن طموحه كان أعلى من ذلك، لذا التحق بالمعهد العالي للفنون المسرحية، وحصل أيضا على البكالريوس فيه، وتخرج منه عام ١٩٩٥. قبل تخرجه شارك في العديد من مسرحيات الهواة، وقد كانت أول مسرحية له هي (الإسكافي ملكا)، في حين يعد فيلم (عفاريت الأسفلت) عام ١٩٩٦ هو أول أفلامه. كما شارك أيضا في مسلسل الرسوم المتحركة (افهمني شكرا) عام ٢٠٠٩. ونتيجة لبراعته وتميزه في دنيا الفن تم تكريمه في مهرجان جمعية الفيلم عام ٢٠١٣ وحصل على جائزة التمثيل، كما حصل على جائزة مهرجان المركز الكاثوليكي للسينما.",
+  "birthday": "1967-12-10",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 932081,
+  "imdb_id": "nm0444324",
+  "known_for_department": "Acting",
+  "name": "ماجد الكدواني",
+  "place_of_birth": "Egypt",
+  "popularity": 1.025,
+  "profile_path": "/iBOBl5XrufQr67yqUU7YOUXoY54.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0444324",
+    "tvrage_id": null,
+    "wikidata_id": "Q5290057",
+    "facebook_id": "MagedElKedwany.0",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2040,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iBOBl5XrufQr67yqUU7YOUXoY54.jpg",
+        "vote_average": 3.334,
+        "vote_count": 3,
+        "width": 1360
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/f2HeG6xVaWCj903tVHY8GBP5gmZ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1489,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zNfC4ciYO3x5ISrz0btP80Gx5lA.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 992
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nyMQOmX0Y4ElbtsLDRuOWCdMoAB.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 300
+      }
+    ]
+  }
+}

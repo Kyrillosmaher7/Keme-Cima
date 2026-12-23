@@ -1,0 +1,30 @@
+# All deployment settings live here. After editing: kubectl apply -k k8s/ && kubectl -n keme-cima rollout restart deploy/keme-cima
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: keme-cima-config
+data:
+  # --- Where nginx forwards API calls (EDIT) ------------------------------------------------------------------
+  # In-cluster API:  http://<service>.<namespace>.svc.cluster.local:<port>   (Host header = the service name)
+  # External API:    https://api.example.com                                (Host header = api.example.com)
+  API_UPSTREAM: "http://eyescene-api.default.svc.cluster.local:8080"
+  API_UPSTREAM_HOST: "eyescene-api.default.svc.cluster.local"
+  # DNS server nginx uses to find the API. "auto" = the pod's own cluster DNS (recommended).
+  API_RESOLVER: "auto"
+  # Paths the API serves files/images from (proxied to the API). Match your backend's static folders.
+  API_ASSET_REGEX: "^/(images|uploads|files)/"
+
+  # --- Rate limits, per client IP ------------------------------------------------------------------------------
+  API_RATE_LIMIT: "10r/s"     # sustained rate for all API calls
+  API_BURST: "30"             # short bursts allowed above the rate
+  AUTH_RATE_LIMIT: "30r/m"    # login / reset code / change password / refresh
+  AUTH_BURST: "10"
+  TUT_RATE_LIMIT: "20r/m"     # TUT semantic search
+  TUT_BURST: "5"
+  # Source range of the ingress/load balancer pods, so limits use the real visitor IP from X-Forwarded-For.
+  TRUSTED_PROXY_CIDR: "10.0.0.0/8"
+
+  # --- Frontend runtime settings (written to /env-config.js at start) --------------------------------------------
+  VITE_API_HOST: ""           # empty = same origin (nginx proxies /EyeSceneAPI). Set a full URL only to bypass the proxy.
+  VITE_API_PREFIX: "EyeSceneAPI"
+  VITE_FACEBOOK_APP_ID: ""    # Facebook App ID (leave empty to disable the Facebook button)

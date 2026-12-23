@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "حسام الشربيني"
+  ],
+  "biography": "ممثل مصري، قام بالاشتراك بالتمثيل في عدد من الأعمال الفنية، ومنها: مسلسل ساكن قصادي ج1 عام 1995، ومسلسل البخيل وأنا عام 1990.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4420142,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "حسام الشربيني",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2454,
+  "profile_path": "/mkQwFr4h0QDdI3qljONXnfIoe9G.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "hossam.elshrbiny",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mkQwFr4h0QDdI3qljONXnfIoe9G.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

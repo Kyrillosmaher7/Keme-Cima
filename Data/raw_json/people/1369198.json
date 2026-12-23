@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمود عزت"
+  ],
+  "biography": "كاتب مصري، مواليد ٢ ابريل ١٩٧٤ تخرج من كلية الطب جامعة القاهرة عام ٢٠٠٧، عمل بعدها في مجال إنتاج وإخراج الأفلام الوثائقية، ثم في كتابة البرامج التلفزيونية والدراما، ترأس فريق كتابة برنامج \"أبلة فاهيتا\"، شارك في كتابة فيلم \"فيلا ٦٩\"، كذلك صدر له ثلاثة دواوين شعرية وحصل على عدد من الجوائز الأدبية في شعر العامية.",
+  "birthday": "1984-04-02",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1369198,
+  "imdb_id": "nm6039268",
+  "known_for_department": "Writing",
+  "name": "محمود عزت",
+  "place_of_birth": "Egypt",
+  "popularity": 0.7256,
+  "profile_path": "/h3KXqLAHdzE3wI21rxUtxL1luhv.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6039268",
+    "tvrage_id": null,
+    "wikidata_id": "Q110255126",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/h3KXqLAHdzE3wI21rxUtxL1luhv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 933
+      }
+    ]
+  }
+}

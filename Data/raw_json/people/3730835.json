@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "وليد عبدالغني"
+  ],
+  "biography": "ممثل مصري تخرج من كلية تجارة عين شمس اشترك في فيلم “أشتباك” وهو أول تجربة فيلم روائي طويل وفي فيلم فوتوكوبي مع الفنان محمود حميدة",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3730835,
+  "imdb_id": "nm8229995",
+  "known_for_department": "Acting",
+  "name": "وليد عبدالغني",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5664,
+  "profile_path": "/ldpLu0hebuReHOmjQw5uFAyIbX2.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm8229995",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "walidabdelghany",
+    "instagram_id": "walid_abdelghany",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ldpLu0hebuReHOmjQw5uFAyIbX2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "شيكو",
+    "Chico",
+    "هشام محمد"
+  ],
+  "biography": "ممثل و كاتب مصري، ولد في عام 1980. شارك مع أصدقائه (أحمد فهمي، و هشام ماجد) في تكوين فرقة فنية خلال فترة الدراسة الجامعية عرفت باسم (تمر هندي للإنتاج الفني)، و التي قدموا من خلالها عدة أفلام ساخرة منخفضة التكلفة، كان أشهرها على الإطلاق و أكثرها صيتًا هو فيلم (رجال لا تعرف المستحيل). اكتشفهم الكاتب و المنتج (محمد حفظي) و قدمهم من خلال مسلسل (أفيش وتشبيه) و فيلم (ورقة شفرة). قدم شيكو بعد ذلك مع شريكيه فيلمين آخرين لاقا الكثير من النجاح وهما: (سمير و شهير و بهير) و (بنات العم)، كما قدموا كذلك المسلسل الكوميدي (الرجل العناب).",
+  "birthday": "1980-04-07",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 564921,
+  "imdb_id": "nm6674612",
+  "known_for_department": "Acting",
+  "name": "شيكو",
+  "place_of_birth": "Egypt",
+  "popularity": 1.0227,
+  "profile_path": "/gurvnsbru3btbeENF3HANKw2VM8.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6674612",
+    "tvrage_id": null,
+    "wikidata_id": "Q12219427",
+    "facebook_id": "Chico.Chico80",
+    "instagram_id": "chico_1980",
+    "tiktok_id": null,
+    "twitter_id": "Chicochico1980",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.665,
+        "height": 526,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gurvnsbru3btbeENF3HANKw2VM8.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 350
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xwNP6idPVDKdro9YxpptDsYush3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

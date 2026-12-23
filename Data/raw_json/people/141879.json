@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عمر شرقاوي",
+    "Omar Sharqawi"
+  ],
+  "biography": "",
+  "birthday": "1974-01-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 141879,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "Omar Shargawi",
+  "place_of_birth": "Odense, Danmark",
+  "popularity": 0.3205,
+  "profile_path": "/j5Xnyp7BMJC5kJTtsoAmkkN4xhp.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j5Xnyp7BMJC5kJTtsoAmkkN4xhp.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oUByeBtnGOjy71fGNKoPJ00T5hu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  }
+}

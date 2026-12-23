@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "لمياء عادل",
+    "Lamya Adel"
+  ],
+  "biography": "مخرجة مصرية، عملت مساعدا للإخراج في عدد من الأفلام والمسلسلات التلفزيونية ومنها: مسلسل إسود فاتح عام 2020، وفيلم المحكمة عام 2021.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4074434,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "لمياء عادل",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1083,
+  "profile_path": "/qQQDBxNMIWdZWA04U7jghcqBQ98.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.669,
+        "height": 957,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qQQDBxNMIWdZWA04U7jghcqBQ98.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  }
+}

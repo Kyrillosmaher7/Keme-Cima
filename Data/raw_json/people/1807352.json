@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد رياض"
+  ],
+  "biography": "ممثل مصري، ولد في عام ١٩٧٠. درس في قسم الكيمياء بكلية العلوم وفي المعهد العالي للفنون المسرحية، وكان غالبية نشاطه الفني متركزًا في الدراما التليفزيونية الذي نال من خلاله جماهيرية كبيرة، خاصة في حقبة التسعينيات، ومن أبرز مشاركاته التليفزيونية: (لن أعيش في جلباب أبي، الضوء الشارد، الإمام ابن حزم، عصر الأئمة)، ومقارنة بالتليفزيون، كان نشاطه السينمائي محدودًا للغاية، من أفلامه (٤٨ ساعة في اسرائيل، العشق والدم، يوم الكرامة، حفل زفاف).",
+  "birthday": "1970-04-25",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1807352,
+  "imdb_id": "nm1235454",
+  "known_for_department": "Acting",
+  "name": "محمد رياض",
+  "place_of_birth": "مصر",
+  "popularity": 1.0663,
+  "profile_path": "/jWlapjartKDV1RmTzIaQnnvGvsq.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1235454",
+    "tvrage_id": null,
+    "wikidata_id": "Q12240520",
+    "facebook_id": "MohamedReyad.Official",
+    "instagram_id": "mohamedreyad1212",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jWlapjartKDV1RmTzIaQnnvGvsq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمود عبدالغفار",
+    "محمود عبد الغفار",
+    "Mahmoud Abdelghaffar"
+  ],
+  "biography": "ممثل مصري، من مواليد الجيزة عام 1961، قام بالتمثيل في العديد من الأعمال السينمائية والتليفزيونية، من أهم أدواره: دور جواني في فيلم (رشة جريئة) ولولو النحس في فيلم (بلية و دماغة العالية)، وصلاح جاهين في مسلسل (العندليب)",
+  "birthday": "1961-01-20",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3046421,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمود عبدالغفار",
+  "place_of_birth": "Giza, Egypt",
+  "popularity": 0.4268,
+  "profile_path": "/fOF6vuSTJvMo7qN1ylHh0jw79px.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mahmo000oud",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 850,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fOF6vuSTJvMo7qN1ylHh0jw79px.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 566
+      }
+    ]
+  }
+}

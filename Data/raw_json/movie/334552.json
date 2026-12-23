@@ -1,0 +1,185 @@
+{
+  "adult": false,
+  "backdrop_path": "/7XzDCdVrjA2SLoT3cV75uQ0FTJl.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "حركة"
+    },
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 334552,
+  "imdb_id": "tt5837152",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "واحد صعيدي",
+  "overview": "(فالح) شاب صعيدي تخرج من كلية الحقوق ، توسط والده من أجل مساعدته في البحث عن عمل ، ليتم تعيينه في أحد المنتجعات السياحية كفرد أمن ، أثناء إحدى جولاته في المكان يسمع بالصدفة أحد الوافدين وهو يخطط لقتل نزيلة تدعى (سماح) ، ليجد ثلاث نزيلات في المنتجع يدعين (سماح)، فمن منهن هي المقصودة ؟",
+  "popularity": 0.5601,
+  "poster_path": "/mqowIBdMdvxtff0WpUPL2jeTcK7.jpg",
+  "production_companies": [
+    {
+      "id": 91997,
+      "logo_path": "/rV3en6jMB6cAWNggmi7RBUVAEsV.png",
+      "name": "United Bros. Studios",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2014-02-10",
+  "revenue": 0,
+  "runtime": 85,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "واحد صعيدي",
+  "video": false,
+  "vote_average": 2.8,
+  "vote_count": 10,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164337,
+        "known_for_department": "Acting",
+        "name": "محمد رمضان",
+        "original_name": "محمد رمضان",
+        "popularity": 0.8005,
+        "profile_path": "/2UlMUlVJqW59dvXQ0NOQPPnlPWc.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "5521f54bc3a36812ee003b92",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1326677,
+        "known_for_department": "Acting",
+        "name": "نرمين ماهر",
+        "original_name": "Nermin Maher",
+        "popularity": 0.4177,
+        "profile_path": "/uEs67igsrz7oZFITAvhBrcVLpWH.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "5d681324a27502000faf71e7",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164725,
+        "known_for_department": "Acting",
+        "name": "Mayar El Ghity",
+        "original_name": "Mayar El Ghity",
+        "popularity": 0.6353,
+        "profile_path": "/25zujPIYkb83lKFdLB3iG3SVF8p.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "5d8c8a3e109cd0000f3e168c",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1544250,
+        "known_for_department": "Acting",
+        "name": "ريهام حجاج",
+        "original_name": "Riham Hagag",
+        "popularity": 0.975,
+        "profile_path": "/xCbVOGEiJg7rIjcpY76Q5wyZ5B4.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "5d46c0792d1e403b46c1a21e",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 140923,
+        "known_for_department": "Acting",
+        "name": "إيناس النجار",
+        "original_name": "Inaas ElNaggar",
+        "popularity": 0.2379,
+        "profile_path": "/3e7ENmr3GzDb0xIIkCjxa4NceTa.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "638a6f8fe93e9501bc7acd91",
+        "order": 4
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1450370,
+        "known_for_department": "Directing",
+        "name": "إسماعيل فاروق",
+        "original_name": "إسماعيل فاروق",
+        "popularity": 0.0843,
+        "profile_path": null,
+        "credit_id": "5521f52b9251417be2003995",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7XzDCdVrjA2SLoT3cV75uQ0FTJl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1z1rGRDkXOkok7BUoAi80X3PrhN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt5837152",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

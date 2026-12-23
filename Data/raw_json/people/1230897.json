@@ -1,0 +1,85 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Sameh Sheik ",
+    "سامي الشيخ"
+  ],
+  "biography": "ممثل مصري، مقيم ما بين لوس أنجلوس والقاهرة، كانت بدايته الفنية عام 2007 حين شارك في المسلسل الشهير (The Big Bang Theory)، شارك بعدها في العديد من الأعمال الأمريكية، والتي من أبرزها فيلم (Transformers : Dark of the Moon) عام 2011، قبل أن يأتي إلى مصر ويشارك في مسلسل (حكايات بنات) عام 2012، ثم مسلسل (ستائر الخوف) عام 2014",
+  "birthday": "1981-11-05",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1230897,
+  "imdb_id": "nm1879133",
+  "known_for_department": "Acting",
+  "name": "سامي الشيخ",
+  "place_of_birth": "Alexandria, Egypt",
+  "popularity": 0.707,
+  "profile_path": "/gQ67uMJsn8V8iSdC3XXFd4LjoCm.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/09gpfsl",
+    "freebase_id": "/en/sammy_sheik",
+    "imdb_id": "nm1879133",
+    "tvrage_id": 113849,
+    "wikidata_id": "Q7409827",
+    "facebook_id": "sammy.sheik.official.page",
+    "instagram_id": "sammysheikog",
+    "tiktok_id": null,
+    "twitter_id": "sheik_sammy",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gQ67uMJsn8V8iSdC3XXFd4LjoCm.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/higmoGu1Ug08IS6Wpzb89eDUXYE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 480,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/m6uZrGARlcWlKZdt8Yur5zQw3DW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 320
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/q3KhrxigMnI9xZFjnWWbpuGAtqO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oOkjvEhzLx9Cf5zPxOxAyKGG2se.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  }
+}

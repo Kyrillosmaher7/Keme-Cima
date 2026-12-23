@@ -1,0 +1,67 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Youssef Dawood",
+    "يوسف داوود",
+    "Youssef Daoud",
+    "يوسف صليب"
+  ],
+  "biography": "ممثل مصري، ولد بمحافظة الإسكندرية، وتخرج في كلية الهندسة قسم الكهرباء عام ١٩٦٠، وعمل مهندسًا في البداية ولكن بعد ذلك تفرغ للفن، وكانت بدايته في مسرحية (زقاق المدق). وبرع في تقديم العديد من الأدوار الكوميدية، وقد تعددت أعماله بين الدراما التلفزيونية والسينما والمسرح لتصل إلى أكثر من مائة عمل، حيث شارك في أفلام (كراكون في الشارع، النمر والأنثى، السادة الرجال، اﻹرهاب والكباب، سيداتي آنساتي، أمير الظلام، عسل أسود، عمارة يعقوبيان)، وفي التلفزيون (أنا وأنت وبابا في المشمش، حكايات زوج معاصر، يوميات ونيس، تامر وشوقية)، وفي المسرح (الواد سيد الشغال، الزعيم، بودي جارد). توفي بعد صراع طويل مع المرض عن عمر يناهز ٧٤ عامًا.",
+  "birthday": "1933-03-10",
+  "deathday": "2012-06-24",
+  "gender": 2,
+  "homepage": null,
+  "id": 224914,
+  "imdb_id": "nm0200810",
+  "known_for_department": "Acting",
+  "name": "يوسف داود",
+  "place_of_birth": "Alexandria, Egypt",
+  "popularity": 1.1688,
+  "profile_path": "/uTz8sNPGcTMzwNaPdkTcsiDsQPo.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0200810",
+    "tvrage_id": null,
+    "wikidata_id": "Q4119499",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uTz8sNPGcTMzwNaPdkTcsiDsQPo.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xHplE3iuMDmA6kVvIakezH2ZEfD.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qPKwPOZzHj0rD5vbtqmswGcbzVX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 400
+      }
+    ]
+  }
+}

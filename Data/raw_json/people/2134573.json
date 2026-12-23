@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Nour Ehab",
+    "نور إيهاب"
+  ],
+  "biography": "ممثلة مصرية، كان أول ظهرو لها بمسلسل يوميات زوجة مفروسة ج١، ثم شاركت في عدة أعمال من ضمنها أبو البنات، إلا أنا.",
+  "birthday": "2003-02-06",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2134573,
+  "imdb_id": "nm12908835",
+  "known_for_department": "Acting",
+  "name": "نور إيهاب",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5914,
+  "profile_path": "/91D3udpz16PWZzvH0nlCVf66bm2.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm12908835",
+    "tvrage_id": null,
+    "wikidata_id": "Q42331333",
+    "facebook_id": "nour.ehab.net",
+    "instagram_id": "er_nouur",
+    "tiktok_id": "nouurehabb1",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/91D3udpz16PWZzvH0nlCVf66bm2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/b3Rf5y4sQ1b26vT5z06gZ0KTAjS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

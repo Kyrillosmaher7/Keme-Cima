@@ -1,0 +1,164 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1645818,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "متلازمة القاهرة",
+  "overview": "",
+  "popularity": 0.5493,
+  "poster_path": null,
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2017-04-30",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "متلازمة القاهرة",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6047285,
+        "known_for_department": "Acting",
+        "name": "Nour Nasreldin",
+        "original_name": "Nour Nasreldin",
+        "popularity": 0.0784,
+        "profile_path": "/i1kvpqlnv8p0sDR7A0u1iGRpKUf.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "69a72ace0f43b771c3db1880",
+        "order": 0
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3758843,
+        "known_for_department": "Directing",
+        "name": "Amir El-Shenawy",
+        "original_name": "Amir El-Shenawy",
+        "popularity": 0.3807,
+        "profile_path": "/rq0yy0SVptNOeUdWsUY7snaNp8Y.jpg",
+        "credit_id": "69a72a2d0f43b771c3db1865",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3758843,
+        "known_for_department": "Directing",
+        "name": "Amir El-Shenawy",
+        "original_name": "Amir El-Shenawy",
+        "popularity": 0.3807,
+        "profile_path": "/rq0yy0SVptNOeUdWsUY7snaNp8Y.jpg",
+        "credit_id": "69a72a3991e109b8d8c6c88d",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5882387,
+        "known_for_department": "Directing",
+        "name": "محمد طاهر",
+        "original_name": "Mohamed Taher",
+        "popularity": 0.463,
+        "profile_path": null,
+        "credit_id": "69a72a52550c1d63cc662cb8",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2576845,
+        "known_for_department": "Sound",
+        "name": "خالد الكمار",
+        "original_name": "خالد الكمار",
+        "popularity": 0.5867,
+        "profile_path": "/lrTSrOkvRbRbKKr2Ans1VU9WnW.jpg",
+        "credit_id": "69a72a6aa25ba7c1e3b6d051",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3758843,
+        "known_for_department": "Directing",
+        "name": "Amir El-Shenawy",
+        "original_name": "Amir El-Shenawy",
+        "popularity": 0.3807,
+        "profile_path": "/rq0yy0SVptNOeUdWsUY7snaNp8Y.jpg",
+        "credit_id": "69a72a7e668845eaecdb186b",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5882387,
+        "known_for_department": "Directing",
+        "name": "محمد طاهر",
+        "original_name": "Mohamed Taher",
+        "popularity": 0.463,
+        "profile_path": null,
+        "credit_id": "69a72a8aa0078a64e0db1842",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3019030,
+        "known_for_department": "Editing",
+        "name": "Badr Dahi",
+        "original_name": "Badr Dahi",
+        "popularity": 0.098,
+        "profile_path": null,
+        "credit_id": "69a72aa0a0078a64e0db1849",
+        "department": "Editing",
+        "job": "Editor"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

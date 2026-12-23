@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Frédérique Dumas"
+  ],
+  "biography": "",
+  "birthday": "1963-05-18",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 64890,
+  "imdb_id": "nm0241496",
+  "known_for_department": "Production",
+  "name": "Frédérique Dumas-Zajdela",
+  "place_of_birth": "Paris, France",
+  "popularity": 0.1778,
+  "profile_path": "/9feDDeBVFfx7VmnCtF9HYF0Zaxg.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0241496",
+    "tvrage_id": null,
+    "wikidata_id": "Q3090377",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9feDDeBVFfx7VmnCtF9HYF0Zaxg.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 852,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5YL7LbaWOJwANZI7jABTALq8QnK.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 568
+      }
+    ]
+  }
+}

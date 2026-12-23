@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "2004-06-06",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4462531,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "ahmed tarek",
+  "place_of_birth": "Alexandria, Egypt",
+  "popularity": 0.0877,
+  "profile_path": "/sNUOVIzDPHpYKjXZYslyfDh4dn2.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 854,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sNUOVIzDPHpYKjXZYslyfDh4dn2.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 570
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8wC9eF0RRQKNp9Bzo3SSHOK8JHe.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 720
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد نبيل"
+  ],
+  "biography": "ممثل مصري، شارك بالتمثيل في عدد من الأعمال الفنية، نذكر منها، فيلم جواب اعتقال عام 2017، ومسلسل إلا أنا ج2 عام 2021.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4824410,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد نبيل",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1381,
+  "profile_path": "/mL0n9VCjbLnRGoLLVxdPXY5klJx.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "moh.usa.90",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mL0n9VCjbLnRGoLLVxdPXY5klJx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

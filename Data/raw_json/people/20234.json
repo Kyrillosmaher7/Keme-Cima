@@ -1,0 +1,94 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Fanny Marguerite Judith Ardant"
+  ],
+  "biography": "",
+  "birthday": "1949-03-22",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 20234,
+  "imdb_id": "nm0000272",
+  "known_for_department": "Acting",
+  "name": "فاني اردانت",
+  "place_of_birth": "Saumur, Maine-et-Loire, France",
+  "popularity": 1.2175,
+  "profile_path": "/q8Hj88E3ME5z795haGMqVDwFDjp.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/014jxq",
+    "freebase_id": "/en/fanny_ardant",
+    "imdb_id": "nm0000272",
+    "tvrage_id": null,
+    "wikidata_id": "Q106349",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1808,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/q8Hj88E3ME5z795haGMqVDwFDjp.jpg",
+        "vote_average": 3.334,
+        "vote_count": 3,
+        "width": 1205
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1024,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9JQB8r7D2pSiRD4TQCKdW3dhQsK.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 683
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1738,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aBC52NP3VpCavgOAuS73shod1fM.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 1159
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 801,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zR3tnt2gJn607FMHl7hXAsHTAPI.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 534
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 820,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/72G0pwVxNq2dzwaNWXYl3sei12Y.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 548
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 660,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AqKW0X2HUCa1Hwwaa1yBmYISvUq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 440
+      }
+    ]
+  }
+}

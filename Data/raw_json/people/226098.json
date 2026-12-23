@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Said Tarabik",
+    "Saeed Tarabeek"
+  ],
+  "biography": "من مواليد عام ١٩٤١ بالقاهرة، بدأ مشواره الفني في أواخر ستينيات القرن العشرين، عمل بالمسرح والتلفزيون والسينما. أرتبط الفنان سعيد طرابيك بالفنان عادل إمام حيث مثل معه بالعديد من الأفلام والمسرحيات من أهمها مسرحية (شاهد ما شفش حاجة) عام ١٩٧٦، شارك أيضاً بأدوار ثانوية في كثير من الأعمال منها مسلسل (الكبير أوي) وفيلم (جزيرة الشيطان) عام ١٩٩٠، وفيلم (وش إجرم) عام ٢٠٠٦.",
+  "birthday": "1941-04-17",
+  "deathday": "2015-11-15",
+  "gender": 2,
+  "homepage": null,
+  "id": 226098,
+  "imdb_id": "nm2021674",
+  "known_for_department": "Acting",
+  "name": "سعيد طرابيك",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.6153,
+  "profile_path": "/4oFrjTGPqio4pOxmEDD1RBYLfwV.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm2021674",
+    "tvrage_id": null,
+    "wikidata_id": "Q11018075",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4oFrjTGPqio4pOxmEDD1RBYLfwV.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      }
+    ]
+  }
+}

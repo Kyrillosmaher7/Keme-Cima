@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عمرو هاشم"
+  ],
+  "biography": "ممثل مصري أبرز الأعمال الدرامية التي شارك فيها الممثل المصري عمرو هاشم هي \"كناريا وشاركاه، وعفاريت السيالة، ولا إله إلا الله، وأوراق مصرية، وشارع المواردي، والصمت، وتعالى نحلم ببكره\"، كما شارك أيضاً في فيلمي \"الناظر\"، و\"اشتباه\" توفي الأربعاء، 10 فبراير 2007.",
+  "birthday": null,
+  "deathday": "2007-02-10",
+  "gender": 2,
+  "homepage": null,
+  "id": 2541918,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "عمرو هاشم",
+  "place_of_birth": "Egypt",
+  "popularity": 0.0972,
+  "profile_path": "/lB5rXUsJB2U4FbJXyQEhuxNZKTn.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lB5rXUsJB2U4FbJXyQEhuxNZKTn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

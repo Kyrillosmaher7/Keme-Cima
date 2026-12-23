@@ -1,0 +1,378 @@
+{
+  "adult": false,
+  "backdrop_path": "/zklT8LHUVeNFv1m6YAVpHEYxWCm.jpg",
+  "created_by": [
+    {
+      "id": 2476329,
+      "credit_id": "643a1a483123450518d815e6",
+      "name": "غادة عبدالعال",
+      "original_name": "Ghada Abdel Aal",
+      "gender": 1,
+      "profile_path": "/35P0pTg5VW43B6yiTuAfgevyQOX.jpg"
+    }
+  ],
+  "episode_run_time": [
+    38
+  ],
+  "first_air_date": "2010-08-10",
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 53979,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2010-09-08",
+  "last_episode_to_air": {
+    "id": 2068341,
+    "name": "الحلقة 30",
+    "overview": "يذهب هشام لطلب يد علا، ولكن تساهل سهير في كافة الأمر يدفع والدته للشك في الأمر، وتزيد الخلافات بين سهير ووالدة هشام فتتعقد العلاقة، وتمر علا بأزمة نفسية، ولكن يقرر حازم تحضير مفاجأة ويتصالح الأهلين، وفي فرح علا وهشام يكتشف هشام أن حازم قام بنشر خبر الزواج في الجريدة، فيخبر هشام علا أن عليه ثأر في بلده ويهرب، بينما تركض علا خلفه للحاق به.",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2010-09-08",
+    "episode_number": 30,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 44,
+    "season_number": 1,
+    "show_id": 53979,
+    "still_path": null
+  },
+  "name": "عايزة أتجوز",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 963,
+      "logo_path": "/oG6DMW1SajkvYpbMAZ9m2LZURYx.png",
+      "name": "MBC 1",
+      "origin_country": "AE"
+    },
+    {
+      "id": 6756,
+      "logo_path": "/z4eBrRsWNGzcJiZR7TGkO7QUfZF.png",
+      "name": "Nile Drama",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 30,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "عايزة أتجوز",
+  "overview": "صيدلانية ترغب في الاستقرار، وتسعي جاهدة للحاق بقطار الزواج قبل وصولها الي الثلاثين من العمر، فضلًا عن ضغوط عائلتها عليها لقبول أول عريس يطرق بابها مما يعرضها للعديد من المواقف الكوميدية، وتحكي طوال الوقت عن معاناتها مع الرجال الذين يتقدمون لخطبتها.",
+  "popularity": 5.051,
+  "poster_path": "/1aXNDhFYoyvW1nNE1BMuiVU8YO.jpg",
+  "production_companies": [
+    {
+      "id": 84610,
+      "logo_path": "/t8LHK5k1Or1GSLCDyHiSXAwRJoE.png",
+      "name": "الشروق للإنتاج الإعلامي",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2010-08-10",
+      "episode_count": 30,
+      "id": 142577,
+      "name": "الموسم 1",
+      "overview": "صيدلانية ترغب في الاستقرار، وتسعي جاهدة للحاق بقطار الزواج قبل وصولها الي الثلاثين من العمر، فضلًا عن ضغوط عائلتها عليها لقبول أول عريس يطرق بابها مما يعرضها للعديد من المواقف الكوميدية، وتحكي طوال الوقت عن معاناتها مع الرجال الذين يتقدمون لخطبتها.",
+      "poster_path": "/3weief1Psz4DNY2q3GkhMon1CFW.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 7.9,
+  "vote_count": 16,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226438,
+        "known_for_department": "Acting",
+        "name": "هند صبري",
+        "original_name": "هند صبري",
+        "popularity": 1.3645,
+        "profile_path": "/o8Cn0nzoUpsA6d8dORsZJWGVTCB.jpg",
+        "character": "Ola",
+        "credit_id": "5e37152a0c271000157210e6",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 936413,
+        "known_for_department": "Acting",
+        "name": "أحمد فؤاد سليم",
+        "original_name": "Ahmed Fouad Selim",
+        "popularity": 0.3566,
+        "profile_path": "/q1NbI2PzKHoF1AxCHgMju9we4qP.jpg",
+        "character": "Abdelsabour",
+        "credit_id": "5e37164a98f1f10012055bf9",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 213343,
+        "known_for_department": "Acting",
+        "name": "سوسن بدر",
+        "original_name": "Sawsan Badr",
+        "popularity": 1.1892,
+        "profile_path": "/yHgnipZ0bDUjjdf1Pu9S7bEhcun.jpg",
+        "character": "Suhair",
+        "credit_id": "5e3715caac8e6b0015c57387",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164915,
+        "known_for_department": "Acting",
+        "name": "طارق الإبياري",
+        "original_name": "طارق الإبياري",
+        "popularity": 0.7624,
+        "profile_path": "/taB8S1Md1zoUJCJV0IBrRJTbh4t.jpg",
+        "character": "Hazem",
+        "credit_id": "5e37167eac8e6b0011c5de20",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2292327,
+        "known_for_department": "Acting",
+        "name": "رجاء حسين",
+        "original_name": "Ragaa Hussein",
+        "popularity": 0.3967,
+        "profile_path": "/xtcKZphCVDGGXTFk0OWqtOQvnPy.jpg",
+        "character": "Nehmedo",
+        "credit_id": "5e37160098f1f10012055bb3",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2049300,
+        "known_for_department": "Acting",
+        "name": "كارولين خليل",
+        "original_name": "Caroline Khalil",
+        "popularity": 0.2939,
+        "profile_path": "/lk0vwB9jxdAxkTENnD7CHRMG5uk.jpg",
+        "character": "Noha",
+        "credit_id": "629d1ce9caa5081aef7f4e9c",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1188011,
+        "known_for_department": "Acting",
+        "name": "نادية العراقية",
+        "original_name": "Nadia Al Iraqiya",
+        "popularity": 0.3398,
+        "profile_path": "/v8yagaxDygUXmPkahYSwZmK2P5J.jpg",
+        "character": "Sondos",
+        "credit_id": "629d1cf75507e93226174ae7",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2587239,
+        "known_for_department": "Acting",
+        "name": "مريم السكري",
+        "original_name": "Mariam ElSokary",
+        "popularity": 0.4099,
+        "profile_path": "/5ATcNyVay36hibp10G8Ns4f4rZn.jpg",
+        "character": "Neveen",
+        "credit_id": "629d1d087d5db5086be6819e",
+        "order": 13
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3577659,
+        "known_for_department": "Sound",
+        "name": "Hesham Gabr",
+        "original_name": "Hesham Gabr",
+        "popularity": 0.1108,
+        "profile_path": null,
+        "credit_id": "629d1fe49661fc00660d4ef8",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3030044,
+        "known_for_department": "Directing",
+        "name": "Ziad El Weshahy",
+        "original_name": "Ziad El Weshahy",
+        "popularity": 0.1202,
+        "profile_path": null,
+        "credit_id": "629d1fb185005d00aca81c76",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3577664,
+        "known_for_department": "Production",
+        "name": "علي فايز",
+        "original_name": "Ali Fayez",
+        "popularity": 0.1166,
+        "profile_path": "/xxfqjSunEKZ3LZ3zQB8281vPc21.jpg",
+        "credit_id": "629d202bd5ffcb00675d7f43",
+        "department": "Production",
+        "job": "Production Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223961,
+        "known_for_department": "Camera",
+        "name": "هشام سري",
+        "original_name": "Hisham Sirry",
+        "popularity": 0.1579,
+        "profile_path": "/ihaLDEu6idDdS5zpynzvd2Yft3C.jpg",
+        "credit_id": "629d1f82b0460500ab0908ff",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3107872,
+        "known_for_department": "Editing",
+        "name": "Maged Magdy",
+        "original_name": "Maged Magdy",
+        "popularity": 0.1355,
+        "profile_path": null,
+        "credit_id": "629d2001f3e0df0069002075",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3264199,
+        "known_for_department": "Production",
+        "name": "Mohamed Fathy",
+        "original_name": "Mohamed Fathy",
+        "popularity": 0.1134,
+        "profile_path": null,
+        "credit_id": "629d20205507e93225b6fc45",
+        "department": "Production",
+        "job": "Production Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2476329,
+        "known_for_department": "Writing",
+        "name": "غادة عبدالعال",
+        "original_name": "Ghada Abdel Aal",
+        "popularity": 0.8056,
+        "profile_path": "/35P0pTg5VW43B6yiTuAfgevyQOX.jpg",
+        "credit_id": "645f9466ef8b320172d4c390",
+        "department": "Writing",
+        "job": "Novel"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zklT8LHUVeNFv1m6YAVpHEYxWCm.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2560
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 900,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/g9LIG4JcuHPhNLbucymFBk5WLA4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1600
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.711,
+        "height": 1518,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/1aXNDhFYoyvW1nNE1BMuiVU8YO.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.715,
+        "height": 1574,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/3weief1Psz4DNY2q3GkhMon1CFW.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1125
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt2207861",
+    "freebase_mid": "/m/0w2t0q8",
+    "freebase_id": null,
+    "tvdb_id": 286383,
+    "tvrage_id": null,
+    "wikidata_id": "Q12222402",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

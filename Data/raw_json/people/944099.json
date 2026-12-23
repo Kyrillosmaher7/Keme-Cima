@@ -1,0 +1,97 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Quique Arce",
+    "Kike Arce",
+    "Enrique Javier Arce Temple",
+    "Enrique Arce Temple"
+  ],
+  "biography": "",
+  "birthday": "1972-10-08",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 944099,
+  "imdb_id": "nm0033550",
+  "known_for_department": "Acting",
+  "name": "Enrique Arce",
+  "place_of_birth": "Valencia, Spain",
+  "popularity": 1.2549,
+  "profile_path": "/1lACQepfukuZ0l6FnUpMO03WxcJ.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/07z0lhw",
+    "freebase_id": null,
+    "imdb_id": "nm0033550",
+    "tvrage_id": null,
+    "wikidata_id": "Q5807272",
+    "facebook_id": "enrique.arcetemple",
+    "instagram_id": "enriquearceactor",
+    "tiktok_id": null,
+    "twitter_id": "",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 529,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1lACQepfukuZ0l6FnUpMO03WxcJ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 353
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1921,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AtDTmAEatA25QTuvJZhoPNvkLIL.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1282
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4eWsRDiTtYzgg4lL5lq43VIG2td.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1334
+      },
+      {
+        "aspect_ratio": 0.67,
+        "height": 2034,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zO80LX9Nqjuy6PRgqXxh7oxmLYE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1362
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 531,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9OAHwIHmViQ9msv6rJUyGmtB1Uh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 354
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/byqBAShjrnWXKEEe2Ys1T2r9hWZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1600
+      }
+    ]
+  }
+}

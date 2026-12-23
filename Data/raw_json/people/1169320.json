@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد ماهر"
+  ],
+  "biography": "ممثل مصري، ولد في منطقة بولاق أبو العلا بالقاهرة في عام 1946. حصل على درجة البكالوريوس في معهد للفنون المسرحية في عام 1973. عمل أغلب الوقت بين المسرح و التلفزيون، حيث عمل في مراكز الشباب و في قصور الثقافة الجماهيرية، كما تم تعيينه في مسرح الطليعة، و من أشهر المسرحيات التي قدمها (المتزوجون، دول عصابة يا بابا، أجازة ممتعة جدًا). اشتهر في التليفزيون بتأدية العديد من الشخصيات التاريخية، من أعماله (الفرسان، الأبطال، رأفت الهجان، نابليون والمحروسة).",
+  "birthday": "1946-08-13",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1169320,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد ماهر",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.2821,
+  "profile_path": "/tpQq9hoXKlZR6oP1GI7CzMl5SOB.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "100018267610348",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tpQq9hoXKlZR6oP1GI7CzMl5SOB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "طه دسوقي"
+  ],
+  "biography": "ممثل مصري، شارك بالتمثيل في مسلسل بيمبو إنتاج عام ٢٠٢١، ومسلسل في بيتنا روبوت إنتاج عام ٢٠٢١.",
+  "birthday": "1992-09-24",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3261880,
+  "imdb_id": "nm12966932",
+  "known_for_department": "Acting",
+  "name": "طه دسوقي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8711,
+  "profile_path": "/lKkqAQrDKeHkadQIKhWyD7flbxX.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm12966932",
+    "tvrage_id": null,
+    "wikidata_id": "Q111734502",
+    "facebook_id": "taha.desoky",
+    "instagram_id": "tahadesouky",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 844,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lKkqAQrDKeHkadQIKhWyD7flbxX.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 563
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 1616,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fmW18Zw765Cz2mhQJUiLQXBYbEt.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2048,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/w9hrxdPU1QwcH7LwrDzffdutp43.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1366
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ركين سعد"
+  ],
+  "biography": "ممثلة أردنية. بدأت التمثيل في عمر ١٠ سنوات في المسرح عندما كانت طالبة في مركز الفنون الأدائية، وعلى مسرح المدرسة. حصلت على شهادة البكالوريوس بالدراما من جامعة اكستر البريطانية، وشاركت بالعديد من ورشات العمل وكورسات التمثيل في السينما والتلفزيون في مونتريال. وبعد الجامعة عادت إلى عمّان، وكانت أول مشاركة لها في تجربة تمثيل في التلفزيون من خلال مسلسل (بوابة القدس) بعد أن تم ترشيحها من قبل المخرج ألبير حداد، ومن هناك انطلقت بالتعرف على علاقات في الوسط الفني.",
+  "birthday": "1989-09-16",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1520185,
+  "imdb_id": "nm4990902",
+  "known_for_department": "Acting",
+  "name": "ركين سعد",
+  "place_of_birth": "Amman, Jordan",
+  "popularity": 0.6923,
+  "profile_path": "/4yrjD69LBg2cJe5FCTSymTZ0hu9.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4990902",
+    "tvrage_id": null,
+    "wikidata_id": "Q42331353",
+    "facebook_id": "rakeen.silawi",
+    "instagram_id": "rakeensaad",
+    "tiktok_id": null,
+    "twitter_id": "RakeenSaad",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4yrjD69LBg2cJe5FCTSymTZ0hu9.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ddACp6GxrX3QrFoaHVyRvGfCTMX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  }
+}

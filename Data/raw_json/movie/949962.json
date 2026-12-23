@@ -1,0 +1,284 @@
+{
+  "adult": false,
+  "backdrop_path": "/WuozhZH28TNX3GVzs1gtSQjzOt.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 10749,
+      "name": "رومنسية"
+    }
+  ],
+  "homepage": "",
+  "id": 949962,
+  "imdb_id": "tt22393194",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "حدث في ٢ طلعت حرب",
+  "overview": "يعيش أربعة أشخاص في الشقة نفسها خلال فترات زمنية مختلفة، ويحمل كل منهم حكاية تعرض في إطار تأثير الحالة السياسية على المجتمع المحيط بهم",
+  "popularity": 1.6302,
+  "poster_path": "/nEUJO3KSiQnGrFwHqIPV0FsQGa1.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2022-03-07",
+  "revenue": 0,
+  "runtime": 115,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "يعيش أربعة أشخاص في الشقة نفسها خلال فترات زمنية مختلفة، ويحمل كل منهم حكاية تعرض في إطار تأثير الحالة السياسية على المجتمع المحيط بهم",
+  "title": "حدث فى٢ طلعت حرب",
+  "video": false,
+  "vote_average": 8.5,
+  "vote_count": 2,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1326678,
+        "known_for_department": "Acting",
+        "name": "سمير صبري",
+        "original_name": "سمير صبري",
+        "popularity": 0.949,
+        "profile_path": "/qNCXv1BxUdkSov7pOQmaFiWxCzX.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "62321316fcadb40072b79fb2",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226123,
+        "known_for_department": "Acting",
+        "name": "عبير صبري",
+        "original_name": "Abeer Sabry",
+        "popularity": 0.4813,
+        "profile_path": "/sEX1mAUVltS8Lt0Wv0IbaxisYt.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "623213a8676ce200457e1b3f",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1112529,
+        "known_for_department": "Acting",
+        "name": "أحمد وفيق",
+        "original_name": "Ahmed Waiq",
+        "popularity": 0.3852,
+        "profile_path": "/fBYFStyMSTDBZH3egH5j7xpCh3H.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "623213da3c3ab0001ee2b9f5",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226127,
+        "known_for_department": "Acting",
+        "name": "أحمد مجدي",
+        "original_name": "Ahmad Magdy",
+        "popularity": 1.0323,
+        "profile_path": "/kcbZnjkdCZaDm8CHZAhHo5PxgNK.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "6268320d001bbd15493ef975",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2085726,
+        "known_for_department": "Acting",
+        "name": "سهر الصايغ",
+        "original_name": "Sahar Al Sayegh",
+        "popularity": 1.002,
+        "profile_path": "/AlcaJiTiUyBlzSL7GRq2YzaSfjJ.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "62683216158c850050658111",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2113892,
+        "known_for_department": "Acting",
+        "name": "شريف دسوقي",
+        "original_name": "شريف دسوقي",
+        "popularity": 0.5982,
+        "profile_path": "/dT4V6FdpobWJQMFz575t4On5hXl.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "62683224f9253216233355a6",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3524495,
+        "known_for_department": "Acting",
+        "name": "ياسمين الخطيب",
+        "original_name": "Yasmine Al Khatib",
+        "popularity": 0.7829,
+        "profile_path": "/2QxQL6ouFs8JRvlYoK2QCHvPRB3.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "6268322a64f716160e6d41d1",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3524496,
+        "known_for_department": "Acting",
+        "name": "Ahmed Wafiq",
+        "original_name": "Ahmed Wafiq",
+        "popularity": 0.1805,
+        "profile_path": null,
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "62683237156cc700666211ad",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1574798,
+        "known_for_department": "Acting",
+        "name": "علي صبحي",
+        "original_name": "Aly Sobhy",
+        "popularity": 0.7223,
+        "profile_path": "/rdfCcZOwbfA1tgOilGfzfelBtHv.jpg",
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "6268323e7cffda009c30a923",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3026427,
+        "known_for_department": "Acting",
+        "name": "Ashraf Sarhan",
+        "original_name": "Ashraf Sarhan",
+        "popularity": 0.2425,
+        "profile_path": null,
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "6268324d156cc700506088bb",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2789080,
+        "known_for_department": "Acting",
+        "name": "محمود قابيل",
+        "original_name": "Mahmoud Qabil",
+        "popularity": 0.3281,
+        "profile_path": "/wst97l3WhAW0s1BTvS3SaFhBXpH.jpg",
+        "cast_id": 16,
+        "character": "",
+        "credit_id": "63908746105611008c0389bf",
+        "order": 10
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 226120,
+        "known_for_department": "Directing",
+        "name": "مجدى أحمد علي",
+        "original_name": "مجدى أحمد علي",
+        "popularity": 0.1145,
+        "profile_path": null,
+        "credit_id": "62321782c3bffe0046d0c1ad",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1449878,
+        "known_for_department": "Directing",
+        "name": "Magdy Ahmed Aly",
+        "original_name": "Magdy Ahmed Aly",
+        "popularity": 0.851,
+        "profile_path": "/g7N60uuJ637hDDulczsePSsRLGH.jpg",
+        "credit_id": "62683269156cc700666212a3",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3524497,
+        "known_for_department": "Writing",
+        "name": "Hanzada Fekry",
+        "original_name": "Hanzada Fekry",
+        "popularity": 0.481,
+        "profile_path": null,
+        "credit_id": "626832947cffda009c30aaa5",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/WuozhZH28TNX3GVzs1gtSQjzOt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/nEUJO3KSiQnGrFwHqIPV0FsQGa1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 667
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt22393194",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

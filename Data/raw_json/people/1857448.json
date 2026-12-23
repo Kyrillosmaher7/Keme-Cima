@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "روماني سعد",
+    "Romany Saad"
+  ],
+  "biography": "",
+  "birthday": "1974-09-28",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1857448,
+  "imdb_id": "nm4917820",
+  "known_for_department": "Directing",
+  "name": "Romany Saad",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5129,
+  "profile_path": "/5v2BghZCfhmQapshTrXK9BX545v.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4917820",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "romanysa",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": "romanysa",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5v2BghZCfhmQapshTrXK9BX545v.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

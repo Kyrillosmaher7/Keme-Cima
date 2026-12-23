@@ -1,0 +1,171 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 53,
+      "name": "إثارة"
+    }
+  ],
+  "homepage": "",
+  "id": 619677,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "البلد دي فيها حكومة",
+  "overview": "",
+  "popularity": 0.8391,
+  "poster_path": "/qOb3JXVMpQTwL2EidCUHsXtOm7R.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2008-01-01",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "البلد دي فيها حكومة",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1544051,
+        "known_for_department": "Acting",
+        "name": "تامر هجرس",
+        "original_name": "Tamer Hagras",
+        "popularity": 0.3068,
+        "profile_path": "/cErQY0DdLyCmuAkq44K6s6CNzo6.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "5e88d97d24f2ce0016672662",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 140892,
+        "known_for_department": "Acting",
+        "name": "علا غانم",
+        "original_name": "Ola Ghanem",
+        "popularity": 0.3175,
+        "profile_path": "/u5crUAuOlylo0yFq0dCzZyZv9Om.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "65652876b234b9011c871c2c",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1926546,
+        "known_for_department": "Acting",
+        "name": "هيدي كرم",
+        "original_name": "Haidy Karam",
+        "popularity": 0.4696,
+        "profile_path": "/oAKSE5MRo0SwWmgoHbn0t3UnSzE.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "65652881a6c10400e166a681",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 129487,
+        "known_for_department": "Acting",
+        "name": "عزت أبو عوف",
+        "original_name": "عزت أبو عوف",
+        "popularity": 0.7541,
+        "profile_path": "/b4YIsca9urhYbAUWf1ftW440gcd.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "6565288f3679a10976489777",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1326677,
+        "known_for_department": "Acting",
+        "name": "نرمين ماهر",
+        "original_name": "Nermin Maher",
+        "popularity": 0.4177,
+        "profile_path": "/uEs67igsrz7oZFITAvhBrcVLpWH.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "656528a4706e5600fe04c010",
+        "order": 4
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4893044,
+        "known_for_department": "Crew",
+        "name": "Khaled zakaria",
+        "original_name": "Khaled zakaria",
+        "popularity": 0.0875,
+        "profile_path": "/dl5hckdktfxGQMOIO2egzAvcdq2.jpg",
+        "credit_id": "66c2dbcdae8df56d1889c1b6",
+        "department": "Crew",
+        "job": "Visual Effects Art Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2589488,
+        "known_for_department": "Directing",
+        "name": "عبدالعزيز حشاد",
+        "original_name": "Abdul Aziz Hashad",
+        "popularity": 0.6667,
+        "profile_path": "/uumzXZZE5xtyIObNnqQQcmkh3QA.jpg",
+        "credit_id": "5e88d950d207f3001897399d",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qOb3JXVMpQTwL2EidCUHsXtOm7R.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bwN2WD4NbT5D1sZcwvT5vZiIhqR.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 533
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

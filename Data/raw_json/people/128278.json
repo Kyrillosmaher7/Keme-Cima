@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "وليد يوسف"
+  ],
+  "biography": "مؤلف وكاتب مصري بدأ مسيرته منذ نهاية التسعينات ، وقدم فيلم \"ليه خلتني أحبك\" ، ولكنه نال شهرته الحقيقية حين قدم مسلسل \"الدالي\" من بطولة الفنان نور الشريف عام ٢٠٠٧ ، حيث دار المسلسل في أجواء جريمة غامضة ، وحقق نجاحاً كبيراً أدى لوليد بكتابة جزئين ثاني وثالث منه .",
+  "birthday": "1970-01-15",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 128278,
+  "imdb_id": null,
+  "known_for_department": "Writing",
+  "name": "وليد يوسف",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1761,
+  "profile_path": "/xzPxZkEDc9xND0ZKfjoT0mWDzFu.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "waleed.yousif.35",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xzPxZkEDc9xND0ZKfjoT0mWDzFu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "adult": false,
+  "backdrop_path": "/uG7wQNvpSqMRSYq97OdlarPw4h3.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 53,
+      "name": "إثارة"
+    }
+  ],
+  "homepage": "",
+  "id": 924814,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "Scrupulous",
+  "overview": "",
+  "popularity": 0.7388,
+  "poster_path": "/tCaKrihgVYAHHXPlS6rOlfD5S63.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2022-01-09",
+  "revenue": 0,
+  "runtime": 4,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Scrupulous",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3374644,
+        "known_for_department": "Acting",
+        "name": "Youssef Mamdouh",
+        "original_name": "Youssef Mamdouh",
+        "popularity": 0.1572,
+        "profile_path": null,
+        "cast_id": 1,
+        "character": "Marwan",
+        "credit_id": "61da232c4544af006a5018b9",
+        "order": 0
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3374646,
+        "known_for_department": "Directing",
+        "name": "Karim Nada",
+        "original_name": "Karim Nada",
+        "popularity": 0.3236,
+        "profile_path": "/1GUvWHjtKSPTOkiLMxPiKpGF0Y2.jpg",
+        "credit_id": "61da239faf4324006c9c087a",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3374646,
+        "known_for_department": "Directing",
+        "name": "Karim Nada",
+        "original_name": "Karim Nada",
+        "popularity": 0.3236,
+        "profile_path": "/1GUvWHjtKSPTOkiLMxPiKpGF0Y2.jpg",
+        "credit_id": "61da23c705f9cf008af0865e",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3374658,
+        "known_for_department": "Camera",
+        "name": "Marwan Kamal",
+        "original_name": "Marwan Kamal",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "61da241e0bb0760095b4f455",
+        "department": "Camera",
+        "job": "Clapper Loader"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3374646,
+        "known_for_department": "Directing",
+        "name": "Karim Nada",
+        "original_name": "Karim Nada",
+        "popularity": 0.3236,
+        "profile_path": "/1GUvWHjtKSPTOkiLMxPiKpGF0Y2.jpg",
+        "credit_id": "61da23afcffeed00673bd1a2",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3374646,
+        "known_for_department": "Directing",
+        "name": "Karim Nada",
+        "original_name": "Karim Nada",
+        "popularity": 0.3236,
+        "profile_path": "/1GUvWHjtKSPTOkiLMxPiKpGF0Y2.jpg",
+        "credit_id": "61da23674539d00042315657",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3374646,
+        "known_for_department": "Directing",
+        "name": "Karim Nada",
+        "original_name": "Karim Nada",
+        "popularity": 0.3236,
+        "profile_path": "/1GUvWHjtKSPTOkiLMxPiKpGF0Y2.jpg",
+        "credit_id": "61da23424539d0008e410e37",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3374656,
+        "known_for_department": "Lighting",
+        "name": "Zeyad Nosseir",
+        "original_name": "Zeyad Nosseir",
+        "popularity": 0.0836,
+        "profile_path": null,
+        "credit_id": "61da23fbb54002001c3d235b",
+        "department": "Lighting",
+        "job": "Gaffer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4661708,
+        "known_for_department": "Directing",
+        "name": "Martin Elia",
+        "original_name": "Martin Elia",
+        "popularity": 0.2396,
+        "profile_path": "/jwd4aVziVvyJq0FZvcsXHwF7CU9.jpg",
+        "credit_id": "67ef564cede8d82f3bacfcc2",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uG7wQNvpSqMRSYq97OdlarPw4h3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.707,
+        "height": 2245,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tCaKrihgVYAHHXPlS6rOlfD5S63.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1587
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

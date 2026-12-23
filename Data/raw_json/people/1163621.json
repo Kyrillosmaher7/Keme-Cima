@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أشرف مصيلحي"
+  ],
+  "biography": "ممثل مصري، من مواليد القاهرة عام 1974، تخرج من المعهد الفني الصناعي، كانت بداية مشواره الفني ودخوله عالم التمثيل بأول أعماله في فيلم (بونو بونو) وينطلق من بعدها للمشاركة في مجموعة من الأعمال الفنية المتنوعة، ومن أبرز أفلامه (أزمة شرف، الحياة منتهى اللذة، أول مرة تحب يا قلبي)، كما قدم مجموعة كبيرة من المسلسلات ومن أبرزها (نقطة ضعف، تاجر السعادة، قضية رأي عام).",
+  "birthday": "1974-04-23",
+  "deathday": "2023-09-18",
+  "gender": 2,
+  "homepage": null,
+  "id": 1163621,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أشرف مصيلحي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3683,
+  "profile_path": "/eI2wWB1RT1DHikO5mgLpGf6YHJq.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ashraf.meselhi.3",
+    "instagram_id": "ashrafmeselhy_official",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eI2wWB1RT1DHikO5mgLpGf6YHJq.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9Tgat3CQh7eGm39W2lB9glUw5Eo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

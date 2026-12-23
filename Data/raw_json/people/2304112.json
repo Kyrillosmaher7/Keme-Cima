@@ -1,0 +1,125 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "دياب",
+    "Diab"
+  ],
+  "biography": "مطرب مصري.\n\nأشتهر بأداء الأغنيات الشعبية الخفيفة.\n\nأكتشفه المنتج والمخرج (نصر محروس) وقدمه في ألبوم جماعي عام 2004 بأغنية (غمازات) والتي بسببها نال شهرة واسعة.\n\nفي عام 2010 قدم أول ألبوماته المستقلة.",
+  "birthday": "1979-12-07",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2304112,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "دياب",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3268,
+  "profile_path": "/v9VuZM6XfztrsyhghMfVQR3Uu2s.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "diab.ghamazat",
+    "instagram_id": "diabel3aw",
+    "tiktok_id": null,
+    "twitter_id": "diabel3aw",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/v9VuZM6XfztrsyhghMfVQR3Uu2s.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2BFPd5V3MoFWmNzqpCOY2dYhk3m.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1536,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9iQyinwVufcPXPAeDxIE8eaaDIr.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1024
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xMYx2ItbfoRfQ5xHLl6eTegdqVf.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lUuPVqCYk9FD6SDBtFGPFFYuRoc.jpg",
+        "vote_average": 0.166,
+        "vote_count": 3,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aWD3b5xh0dLc9UdSkb3xm0hrM8H.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1536,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jUwW8qVBmSqB5a3DIspEz5TzlLV.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1024
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4d2TQzUnYeZYElHXysaSVeYUwKx.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 667
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1536,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aw1SAGCqadUtJYJWXhMUxdnnd5G.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1024
+      }
+    ]
+  }
+}

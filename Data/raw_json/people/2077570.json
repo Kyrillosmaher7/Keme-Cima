@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "علي قاسم",
+    "على قاسم"
+  ],
+  "biography": "ممثل ومهندس مصري، بدأ مسيرته الفنية عام 2016 عبر فيلم (عشم)، وشارك ضمن أعمال (لا تطفئ الشمس) و(طايع) و(قابيل) و(لعبة النسيان) و(خلي بالك من زيزي).",
+  "birthday": "1986-12-29",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2077570,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "علي قاسم",
+  "place_of_birth": "مصر",
+  "popularity": 0.4511,
+  "profile_path": "/dRMod8vQsb7gTxYGcH3e9nPUfAF.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "alyahmedkassem",
+    "instagram_id": "alykassem_",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dRMod8vQsb7gTxYGcH3e9nPUfAF.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 641,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hP1hr66yMyiX8cFyAf21ZGMirtY.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 427
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Haytham Noor"
+  ],
+  "biography": "",
+  "birthday": "1975-01-14",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1941267,
+  "imdb_id": "nm1821307",
+  "known_for_department": "Acting",
+  "name": "Haythem Noor",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.3027,
+  "profile_path": "/1m6EoZA0fqyEcXgVZRdgICWq7cm.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1821307",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1m6EoZA0fqyEcXgVZRdgICWq7cm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

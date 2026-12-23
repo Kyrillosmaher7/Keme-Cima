@@ -1,0 +1,365 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 191779,
+  "imdb_id": "tt0377727",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "ديل السمكة",
+  "overview": "",
+  "popularity": 0.7003,
+  "poster_path": "/4DdTo2jjpZU3Z7o3TXarWEUMwSo.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2003-01-13",
+  "revenue": 0,
+  "runtime": 108,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "ديل السمكة",
+  "video": false,
+  "vote_average": 5.4,
+  "vote_count": 7,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2960,
+        "known_for_department": "Acting",
+        "name": "عمرو واكد",
+        "original_name": "عمرو واكد",
+        "popularity": 1.6449,
+        "profile_path": "/eRcAC2beUP52lQiejmKQA8jiyld.jpg",
+        "cast_id": 3,
+        "character": "Ahmed",
+        "credit_id": "52fe4c919251416c910f9161",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 236354,
+        "known_for_department": "Acting",
+        "name": "حنان ترك",
+        "original_name": "Hanan Turk",
+        "popularity": 0.4664,
+        "profile_path": "/xwt3vXxlnn3ACC3pNAPVtffxYSP.jpg",
+        "cast_id": 4,
+        "character": "Noor",
+        "credit_id": "52fe4c919251416c910f9165",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3377744,
+        "known_for_department": "Acting",
+        "name": "Serri Al Najjar",
+        "original_name": "Serri Al Najjar",
+        "popularity": 0.7142,
+        "profile_path": "/gm0UN0uhCKjYA6AhusxOK7diFkJ.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "63f0152bcaaca200a19a72cc",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 213343,
+        "known_for_department": "Acting",
+        "name": "سوسن بدر",
+        "original_name": "Sawsan Badr",
+        "popularity": 1.1892,
+        "profile_path": "/yHgnipZ0bDUjjdf1Pu9S7bEhcun.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "52fe4c919251416c910f9169",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1172259,
+        "known_for_department": "Acting",
+        "name": "عبدالرحمن أبو زهرة",
+        "original_name": "Abdul Rahman Abu Zahra",
+        "popularity": 0.3092,
+        "profile_path": "/8IZuTHmfKwnPTxOGPoegE4mCW8r.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "52fe4c919251416c910f916d",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1172260,
+        "known_for_department": "Acting",
+        "name": "أحمد عقل",
+        "original_name": "Ahmed Akl",
+        "popularity": 0.3518,
+        "profile_path": "/qmiZB7kUiocqGOh0IlczQUWnv43.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "52fe4c919251416c910f9171",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1165309,
+        "known_for_department": "Acting",
+        "name": "فريدة سيف النصر",
+        "original_name": "Farida Saif Elnasr",
+        "popularity": 0.714,
+        "profile_path": "/if6OaEDGIf1bX8Uau8v3ocLuqtC.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "52fe4c919251416c910f9175",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1172261,
+        "known_for_department": "Acting",
+        "name": "محسنة توفيق",
+        "original_name": "Mohsena Tawfiq",
+        "popularity": 0.6445,
+        "profile_path": "/zNkm4lw4rSHN48STY67xjQQ3NA5.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "52fe4c919251416c910f9179",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3035756,
+        "known_for_department": "Acting",
+        "name": "رؤوف مصطفى",
+        "original_name": "Raouf Moustafa",
+        "popularity": 0.7648,
+        "profile_path": "/3RphWpGX9NKvnRvTnVhUXjNguQf.jpg",
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "63f015e415376c00cb22604b",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1169321,
+        "known_for_department": "Acting",
+        "name": "محمد التاجي",
+        "original_name": "محمد التاجي",
+        "popularity": 0.6372,
+        "profile_path": "/ohIrXTSigANdYVobCdYSTnJ1tkF.jpg",
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "63f015eea24c5000800b31ae",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2814835,
+        "known_for_department": "Acting",
+        "name": "Farid Al Noqrashi",
+        "original_name": "Farid Al Noqrashi",
+        "popularity": 0.0962,
+        "profile_path": null,
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "63f01629a672540082025a98",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1163070,
+        "known_for_department": "Acting",
+        "name": "رانيا شاهين",
+        "original_name": "Rania Shaheen",
+        "popularity": 0.6622,
+        "profile_path": "/u0Vgb7bSTxZHUI60HYYaHIHQUIj.jpg",
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "63f0163e15376c00cb2260dc",
+        "order": 11
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1259267,
+        "known_for_department": "Directing",
+        "name": "سمير سيف",
+        "original_name": "Samir Seif",
+        "popularity": 0.3293,
+        "profile_path": "/mWUInEToV8wzGE17lA85BiRbmkW.jpg",
+        "credit_id": "52fe4c919251416c910f9157",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 997279,
+        "known_for_department": "Writing",
+        "name": "وحيد حامد",
+        "original_name": "وحيد حامد",
+        "popularity": 0.9028,
+        "profile_path": "/2HwqAZJHI2avt06R6hWixhlEJ66.jpg",
+        "credit_id": "52fe4c919251416c910f915d",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3558689,
+        "known_for_department": "Sound",
+        "name": "عمار الشريعي",
+        "original_name": "Ammaar El Sheraiey",
+        "popularity": 0.168,
+        "profile_path": "/xSrpjQXo8ZTaSAif5BpBTJTVyLc.jpg",
+        "credit_id": "63f01677caaca200892d859b",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3386563,
+        "known_for_department": "Camera",
+        "name": "أيمن أبو المكارم",
+        "original_name": "Ayman Abu El Makarem",
+        "popularity": 0.2292,
+        "profile_path": "/vJss4FWDT1DywKA6M7Lx3yH2BIp.jpg",
+        "credit_id": "63f016694a4bfc00b2f8ba40",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3422013,
+        "known_for_department": "Editing",
+        "name": "سلوى بكير",
+        "original_name": "Salwa Bakir",
+        "popularity": 0.113,
+        "profile_path": "/wUyK7TZ9U6B2OHeE9EfS5Dys69s.jpg",
+        "credit_id": "63f0165ba6725400c9f23a86",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1210055,
+        "known_for_department": "Directing",
+        "name": "مروان حامد",
+        "original_name": "مروان حامد",
+        "popularity": 0.7813,
+        "profile_path": "/43tAN4l0AbIFdI61PfepzxZQlsX.jpg",
+        "credit_id": "6a1a0c964e0af5a13181e7e6",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3048222,
+        "known_for_department": "Production",
+        "name": "Amal Abu Shadi",
+        "original_name": "Amal Abu Shadi",
+        "popularity": 0.1062,
+        "profile_path": null,
+        "credit_id": "6a1a0cae4fa74c95007dd641",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4718440,
+        "known_for_department": "Writing",
+        "name": "بخيت بيومي",
+        "original_name": "Bakhit Bayoumy",
+        "popularity": 0.0906,
+        "profile_path": null,
+        "credit_id": "6a1a0cca5c40f1ee19d7026a",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5169391,
+        "known_for_department": "Production",
+        "name": "Ahmed Tork",
+        "original_name": "Ahmed Tork",
+        "popularity": 0.1172,
+        "profile_path": null,
+        "credit_id": "6a1a0cdbce4a2f0063c6f21c",
+        "department": "Production",
+        "job": "Casting"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4DdTo2jjpZU3Z7o3TXarWEUMwSo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0377727",
+    "wikidata_id": "Q12212498",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

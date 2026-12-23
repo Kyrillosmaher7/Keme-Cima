@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "شريف نجيب"
+  ],
+  "biography": "سيناريست مصري، من مواليد مدينة القاهرة عام ١٩٨١، تخرج من كلية الهندسة بجامعة القاهرة في عام ٢٠٠٣، ثم التحق بمدرسة فانكوفر للسينما في كندا لدراسة المؤثرات البصرية والرسوم المتحركة وتخرج منها في عام ٢٠٠٥، ثم عاد مجددًا إلى القاهرة مكرسًا وقته منذ ذلك الوقت للكتابة. قام شريف بتأليف فيلمي (لا تراجع ولا استسلام: القبضة الدامية) و(سيما علي بابا)، كما قام بكتابة المسلسل التليفزيوني (عرض خاص) الذي عرض في عام ٢٠١٠.",
+  "birthday": "1981-01-19",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1652465,
+  "imdb_id": null,
+  "known_for_department": "Writing",
+  "name": "شريف نجيب",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5653,
+  "profile_path": "/eS0T79F3b0fQybdFNBNnGSo95RS.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": "SherifNagib",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eS0T79F3b0fQybdFNBNnGSo95RS.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/MRqKGZynau2GSNZgLW0n6lkY5X.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1080
+      }
+    ]
+  }
+}

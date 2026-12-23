@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "شادي الرملي",
+    "Shady Al Ramly",
+    "شادي لينين الرملي"
+  ],
+  "biography": "مؤلف ومخرج مصري.\n\nنجل الكاتب الكبير لينين الرملي.\n\nشارك مساعد مخرج في بعض الأعمال من ضمنها (بلية ودماغه العالية)\n\nكما عمل مخرجا لمسلسل (مسلسلات كم).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3976553,
+  "imdb_id": "nm8565031",
+  "known_for_department": "Directing",
+  "name": "شادي الرملي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4195,
+  "profile_path": "/7fC6sn2sgcumLuhBNRzt908NwlH.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm8565031",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7fC6sn2sgcumLuhBNRzt908NwlH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bi7O8Y7l1tMBsyDULmtOA89SlnF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

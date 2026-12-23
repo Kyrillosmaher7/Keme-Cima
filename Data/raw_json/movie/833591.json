@@ -1,0 +1,631 @@
+{
+  "adult": false,
+  "backdrop_path": "/isV94MOHL3BG4GrY2O2DLH2z2pO.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 53,
+      "name": "إثارة"
+    }
+  ],
+  "homepage": "https://www.netflix.com/title/81413645",
+  "id": 833591,
+  "imdb_id": "tt11112784",
+  "origin_country": [
+    "EG",
+    "LB",
+    "AE"
+  ],
+  "original_language": "ar",
+  "original_title": "أصحاب... ولا أعزّ",
+  "overview": "تتكشّف الحقائق في حفل عشاء حين يترك مجموعة من الأصدقاء المقرّبين هواتفهم مفتوحة على الطاولة مما يكشف تفاعلات مثيرة وأسرارًا مظلمة.",
+  "popularity": 0.9221,
+  "poster_path": "/aFoXZV1wY7LykyuZJPV0zoYRTdF.jpg",
+  "production_companies": [
+    {
+      "id": 34320,
+      "logo_path": "/wiYuQiEr15YGdedQP1h9vzsGXVf.png",
+      "name": "Film Clinic",
+      "origin_country": "EG"
+    },
+    {
+      "id": 77941,
+      "logo_path": "/bf4n8o2RNnjxpyMxYtcckoh5oXY.png",
+      "name": "Front Row Filmed Entertainment",
+      "origin_country": "AE"
+    },
+    {
+      "id": 244311,
+      "logo_path": "/dCg0BdFtTZJFoiCVHNzohiTGhWe.png",
+      "name": "إمباير إنترناشونال",
+      "origin_country": "LB"
+    },
+    {
+      "id": 250473,
+      "logo_path": null,
+      "name": "Yalla Yalla",
+      "origin_country": "AE"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    },
+    {
+      "iso_3166_1": "LB",
+      "name": "Lebanon"
+    },
+    {
+      "iso_3166_1": "AE",
+      "name": "United Arab Emirates"
+    }
+  ],
+  "release_date": "2022-01-17",
+  "revenue": 0,
+  "runtime": 99,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "أصحاب... ولا أعزّ",
+  "video": false,
+  "vote_average": 6.0,
+  "vote_count": 84,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 130207,
+        "known_for_department": "Acting",
+        "name": "منى زكي",
+        "original_name": "منى زكي",
+        "popularity": 1.3241,
+        "profile_path": "/qXImbMkrqYpWg2jEerb1RDPr3hN.jpg",
+        "cast_id": 1,
+        "character": "Mariam",
+        "credit_id": "60ae381e05b549005752a035",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 53431,
+        "known_for_department": "Acting",
+        "name": "نادين لبكي",
+        "original_name": "Nadine Labaki",
+        "popularity": 1.4859,
+        "profile_path": "/mV1JAlM4CAdzosSqZs2ch2TPKLS.jpg",
+        "cast_id": 3,
+        "character": "May",
+        "credit_id": "60ae38410f2ae100575614cd",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164334,
+        "known_for_department": "Acting",
+        "name": "إياد نصار",
+        "original_name": "إياد نصار",
+        "popularity": 0.9581,
+        "profile_path": "/1rMMqeDTEWIpEVIEfBYbOTow6kA.jpg",
+        "cast_id": 44,
+        "character": "Sherif",
+        "credit_id": "678ac638ddfb8957e68648d2",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 53445,
+        "known_for_department": "Acting",
+        "name": "عادل كرم",
+        "original_name": "عادل كرم",
+        "popularity": 0.9299,
+        "profile_path": "/vr9nbh7GHuRjQMkkpJPrL6gpYdX.jpg",
+        "cast_id": 4,
+        "character": "Ziad",
+        "credit_id": "60ae385e0f2ae100575614da",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 225885,
+        "known_for_department": "Acting",
+        "name": "دياموند بو عبود",
+        "original_name": "Diamand Abou Abboud",
+        "popularity": 0.3075,
+        "profile_path": "/iLHD5hzoagihN8iMJWG7b13NyTE.jpg",
+        "cast_id": 6,
+        "character": "Jana",
+        "credit_id": "61d71114e194b000649e2303",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 108828,
+        "known_for_department": "Writing",
+        "name": "جورج خباز",
+        "original_name": "Georges Khabbaz",
+        "popularity": 0.3396,
+        "profile_path": "/t3unMEVcXTY1aoZRqUW8DWTh4j5.jpg",
+        "cast_id": 7,
+        "character": "Walid",
+        "credit_id": "61d7113d52dc7f00a4fd1418",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1677141,
+        "known_for_department": "Acting",
+        "name": "Fouad Yammine",
+        "original_name": "Fouad Yammine",
+        "popularity": 0.5264,
+        "profile_path": "/l68nGa3KWWT9AHH9CXKCacPzASe.jpg",
+        "cast_id": 8,
+        "character": "Rabea",
+        "credit_id": "61d7115b2d1e400042555392",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3371832,
+        "known_for_department": "Acting",
+        "name": "Sinead Chaaya",
+        "original_name": "Sinead Chaaya",
+        "popularity": 0.126,
+        "profile_path": null,
+        "cast_id": 10,
+        "character": "Sophie",
+        "credit_id": "61d7118e899da200994bcee6",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3371831,
+        "known_for_department": "Acting",
+        "name": "Raymonde Saade Azar",
+        "original_name": "Raymonde Saade Azar",
+        "popularity": 0.1167,
+        "profile_path": null,
+        "cast_id": 9,
+        "character": "الجدة",
+        "credit_id": "61d71179e194b0008cfc77e8",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4074722,
+        "known_for_department": "Acting",
+        "name": "Abdelrahman Yasser",
+        "original_name": "Abdelrahman Yasser",
+        "popularity": 0.096,
+        "profile_path": null,
+        "cast_id": 49,
+        "character": "Gamal",
+        "credit_id": "681b92c6319d4363b39f0668",
+        "order": 9
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1808075,
+        "known_for_department": "Acting",
+        "name": "Wissam Smayra",
+        "original_name": "Wissam Smayra",
+        "popularity": 0.18,
+        "profile_path": null,
+        "credit_id": "60ae38a7297338007983a7a2",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4250845,
+        "known_for_department": "Sound",
+        "name": "Jean Gibran",
+        "original_name": "Jean Gibran",
+        "popularity": 0.0873,
+        "profile_path": null,
+        "credit_id": "64f46cb59e458600e38b7c16",
+        "department": "Sound",
+        "job": "Sound"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4250515,
+        "known_for_department": "Art",
+        "name": "Rawan Bazerji",
+        "original_name": "Rawan Bazerji",
+        "popularity": 0.1458,
+        "profile_path": null,
+        "credit_id": "64f46c50caa508014c8d29a4",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4250849,
+        "known_for_department": "Sound",
+        "name": "Jad El Asmar",
+        "original_name": "Jad El Asmar",
+        "popularity": 0.0901,
+        "profile_path": null,
+        "credit_id": "64f46cef9e4586010030b6c3",
+        "department": "Sound",
+        "job": "Boom Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1002482,
+        "known_for_department": "Camera",
+        "name": "سفيان الفاني",
+        "original_name": "سفيان الفاني",
+        "popularity": 0.4689,
+        "profile_path": null,
+        "credit_id": "6307e9bf18864b007b18c492",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3371834,
+        "known_for_department": "Production",
+        "name": "Mario Haddad Jr.",
+        "original_name": "Mario Haddad Jr.",
+        "popularity": 0.121,
+        "profile_path": null,
+        "credit_id": "61d711d752dc7f00417e0447",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2475630,
+        "known_for_department": "Production",
+        "name": "Hisham Alghanim",
+        "original_name": "Hisham Alghanim",
+        "popularity": 0.1191,
+        "profile_path": null,
+        "credit_id": "61d711b72d1e400067a47058",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1808075,
+        "known_for_department": "Acting",
+        "name": "Wissam Smayra",
+        "original_name": "Wissam Smayra",
+        "popularity": 0.18,
+        "profile_path": null,
+        "credit_id": "61d7133a49756000422c1640",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1115945,
+        "known_for_department": "Production",
+        "name": "محمد حفظي",
+        "original_name": "Mohamed Hefzy",
+        "popularity": 0.2682,
+        "profile_path": "/lHIeWkPanABjWpE7dXHMWCx6gQJ.jpg",
+        "credit_id": "61d711e9b0040a0042a31a00",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3371839,
+        "known_for_department": "Editing",
+        "name": "Cherine Debs",
+        "original_name": "Cherine Debs",
+        "popularity": 0.1759,
+        "profile_path": null,
+        "credit_id": "61d71295bb2602005b9c25c4",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2475629,
+        "known_for_department": "Production",
+        "name": "Gianluca Chakra",
+        "original_name": "Gianluca Chakra",
+        "popularity": 0.1945,
+        "profile_path": "/dJJHSS9oYjpMWyFovnOKWz79M5E.jpg",
+        "credit_id": "61d711c81b722c5dbb4235d1",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 78133,
+        "known_for_department": "Acting",
+        "name": "Gabriel Yammine",
+        "original_name": "Gabriel Yammine",
+        "popularity": 0.334,
+        "profile_path": null,
+        "credit_id": "61efe1c16d4c97009b7700f2",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 225160,
+        "known_for_department": "Directing",
+        "name": "Paolo Genovese",
+        "original_name": "Paolo Genovese",
+        "popularity": 0.6295,
+        "profile_path": "/inn6owypkGYh8zzGiD7s3HgSCQc.jpg",
+        "credit_id": "61efe17fdf294500e318a487",
+        "department": "Writing",
+        "job": "Original Film Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 53436,
+        "known_for_department": "Sound",
+        "name": "Khaled Mouzannar",
+        "original_name": "Khaled Mouzannar",
+        "popularity": 0.3547,
+        "profile_path": null,
+        "credit_id": "6755cec66f37f6e89adc5e32",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2475629,
+        "known_for_department": "Production",
+        "name": "Gianluca Chakra",
+        "original_name": "Gianluca Chakra",
+        "popularity": 0.1945,
+        "profile_path": "/dJJHSS9oYjpMWyFovnOKWz79M5E.jpg",
+        "credit_id": "67899b5129071c36ac975a94",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3371841,
+        "known_for_department": "Writing",
+        "name": "Samer Akl",
+        "original_name": "Samer Akl",
+        "popularity": 0.1658,
+        "profile_path": null,
+        "credit_id": "67899b835e0fbbe3e9ad35d9",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1269894,
+        "known_for_department": "Writing",
+        "name": "Filippo Bologna",
+        "original_name": "Filippo Bologna",
+        "popularity": 0.4187,
+        "profile_path": "/tpFp0PW2W9PgmnQDuOWnEkt0n6r.jpg",
+        "credit_id": "67dca0e1927d39deb3f2d5f3",
+        "department": "Writing",
+        "job": "Original Film Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 225880,
+        "known_for_department": "Writing",
+        "name": "Paolo Costella",
+        "original_name": "Paolo Costella",
+        "popularity": 0.3133,
+        "profile_path": "/7YbC0wXrgk75kElpWa0E6OLIypr.jpg",
+        "credit_id": "67dca0f1faba16b5bdf2d299",
+        "department": "Writing",
+        "job": "Original Film Writer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1575877,
+        "known_for_department": "Writing",
+        "name": "Paola Mammini",
+        "original_name": "Paola Mammini",
+        "popularity": 0.2264,
+        "profile_path": null,
+        "credit_id": "67dca102d67d7dc3c86bb285",
+        "department": "Writing",
+        "job": "Original Film Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 149349,
+        "known_for_department": "Acting",
+        "name": "Rolando Ravello",
+        "original_name": "Rolando Ravello",
+        "popularity": 0.2849,
+        "profile_path": "/gbs0o5DCN4WyyHL4y1UcXPzs5CM.jpg",
+        "credit_id": "67dca118927d39deb3f2d603",
+        "department": "Writing",
+        "job": "Original Film Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/isV94MOHL3BG4GrY2O2DLH2z2pO.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sB5c3T7qXMpNCLDtQ8NQunUc49e.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nabcRXpLHNziRvkh5Yj64rI7fZh.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jQcu1y0LaKEtvx8ebbPLMlFATHI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 911,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nyJfjFJaqhIjAhBy4O5FRkqHWO3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1620
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6mqbjJIc6G8WXaL6h06IqXi69JF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2048
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 5.796,
+        "height": 137,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/tDGwgyrkEDxXLi73msqYgzNLnq.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 794
+      },
+      {
+        "aspect_ratio": 3.928,
+        "height": 237,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kmNoLi7GziWYXIncvKxNoCOIFBt.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 931
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/aFoXZV1wY7LykyuZJPV0zoYRTdF.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/bogAid9pM9vi1jN02c9MTyebPx0.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1350,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hQ4X5NGOOLlikjfIgMEqnOT1aaR.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 900
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1350,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xanRnnwGExIEXvXlOAls9Hhq54l.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 900
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt11112784",
+    "wikidata_id": "Q110263999",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "adult": false,
+  "backdrop_path": "/fehRD9xMzL5H99XqELXJ13jF5pb.jpg",
+  "created_by": [
+    {
+      "id": 4547822,
+      "credit_id": "65d4eb06e640d60164ec1fff",
+      "name": "أنور عبدالمغيث",
+      "original_name": "Anwar Abdel Moghith",
+      "gender": 2,
+      "profile_path": "/r3ntT5AkHsBPuYbkJKMj886cKVV.jpg"
+    }
+  ],
+  "episode_run_time": [],
+  "first_air_date": "2024-03-26",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 10765,
+      "name": "خيال علمي وفانتازيا"
+    }
+  ],
+  "homepage": "",
+  "id": 246706,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2025-03-15",
+  "last_episode_to_air": {
+    "id": 6035680,
+    "name": "الحلقة 15",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2025-03-15",
+    "episode_number": 15,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 2,
+    "show_id": 246706,
+    "still_path": null
+  },
+  "name": "جودر: ألف ليلة وليلة",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 1928,
+      "logo_path": "/bMjDKMox1AgY8byELQIgrMdw4r9.png",
+      "name": "ON",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 30,
+  "number_of_seasons": 2,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "جودر: ألف ليلة وليلة",
+  "overview": "واحدة من بدائع ألف ليلة وليلة... \"جودر\" الابن المفضل عند أبيه من بين شقيقيه \"سالم\" و\"سليم\". تسيطر عليه قوى شريرة في صراعه مع \"شمعون\" على الكنوز الأربعة للحكيم \"شمردل\". التفاصيل تنسجها شهرزاد كل ليلة.",
+  "popularity": 4.0121,
+  "poster_path": "/uikhndWjzs2KEcdXzyerZOFYra0.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2024-03-26",
+      "episode_count": 15,
+      "id": 379763,
+      "name": "الموسم الأول",
+      "overview": "في إطار الدراما الممزوجة بالخيال، يتبع العمل حياة تاجر ينجب ثلاثة أولاد؛ (سالم) و(سليم) و(جودر)، حيث تتعقد حياة الابن الأخير (جودر)، ويصبح في صراع مع العدو (شمعون) للوصول إلى كنوز الحكيم (شمردل) الأربعة.",
+      "poster_path": "/jLFLyYw4W7fvYE8i4L0lOQhOSA7.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2025-03-01",
+      "episode_count": 15,
+      "id": 435672,
+      "name": "الموسم 2",
+      "overview": "في الموسم الثاني، تستمر معاناة (جودر) مع أعداءه وتستمر المؤامرات التي تحاك ضده، ويواصل الشمعيين جهودهم لاستخدام (جودر) للوصول للكنوز.",
+      "poster_path": "/oVIDdAQro176hf8kAQJ0KJ8UhBD.jpg",
+      "season_number": 2,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Miniseries",
+  "vote_average": 7.0,
+  "vote_count": 3,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 230711,
+        "known_for_department": "Acting",
+        "name": "ياسر جلال",
+        "original_name": "ياسر جلال",
+        "popularity": 0.8455,
+        "profile_path": "/eKv8dyxnnBtUofwzq4VjuvwAoEq.jpg",
+        "character": "شهريار - جودر الصياد",
+        "credit_id": "65d27eb051c01f0148bff98f",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1163328,
+        "known_for_department": "Acting",
+        "name": "ياسمين رئيس",
+        "original_name": "ياسمين رئيس",
+        "popularity": 0.5366,
+        "profile_path": "/h7XIybglVEp3K88DAXS0CWw1eVQ.jpg",
+        "character": "شهرزاد",
+        "credit_id": "67731d665b8f422b6012921a",
+        "order": 30
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 127782,
+        "known_for_department": "Acting",
+        "name": "نور اللبنانية",
+        "original_name": "نور اللبنانية",
+        "popularity": 1.1461,
+        "profile_path": "/3WrMP0CHwi3fPdxtOkbQtMdMHpW.jpg",
+        "character": "شواهي",
+        "credit_id": "67731d7b7d1bc87de7619b24",
+        "order": 31
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1622832,
+        "known_for_department": "Acting",
+        "name": "تارا عماد",
+        "original_name": "تارا عماد",
+        "popularity": 1.4334,
+        "profile_path": "/oNS3ui8NT6VWPIDERi2igvN82Tf.jpg",
+        "character": "جوهرة",
+        "credit_id": "67731d8c4111599e381295ae",
+        "order": 32
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2217436,
+        "known_for_department": "Acting",
+        "name": "وليد فواز",
+        "original_name": "وليد فواز",
+        "popularity": 0.9008,
+        "profile_path": "/gnBcsx6udsgTzJf3zEyoNIBxeC4.jpg",
+        "character": "سالم",
+        "credit_id": "67731d994111599e381295b9",
+        "order": 33
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1167762,
+        "known_for_department": "Acting",
+        "name": "وفاء عامر",
+        "original_name": "وفاء عامر",
+        "popularity": 0.7673,
+        "profile_path": "/dpUrp4IJlujffHZaeIsOIVTIqKd.jpg",
+        "character": "فاطمة ٠ أم جودر",
+        "credit_id": "67731df24111599e381295f0",
+        "order": 34
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226470,
+        "known_for_department": "Acting",
+        "name": "عمرو عبدالجليل",
+        "original_name": "Amr Abdel Gelil",
+        "popularity": 0.4971,
+        "profile_path": "/5H6iU6KXLvfLPzjPIm3DMkOGtf0.jpg",
+        "character": "شمعون",
+        "credit_id": "67731e0e4111599e381295fe",
+        "order": 35
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2082117,
+        "known_for_department": "Acting",
+        "name": "أحمد فتحي",
+        "original_name": "Ahmed Fathy",
+        "popularity": 0.4893,
+        "profile_path": "/mZtqVj2TP0qyrdsRZB8WwYeFKrq.jpg",
+        "character": "مسرور السياف",
+        "credit_id": "67731e224111599e38129609",
+        "order": 36
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1169321,
+        "known_for_department": "Acting",
+        "name": "محمد التاجي",
+        "original_name": "محمد التاجي",
+        "popularity": 0.6372,
+        "profile_path": "/ohIrXTSigANdYVobCdYSTnJ1tkF.jpg",
+        "character": "الوزير قمر الزمان",
+        "credit_id": "67731e364111599e3812961a",
+        "order": 37
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1327855,
+        "known_for_department": "Acting",
+        "name": "عبدالعزيز مخيون",
+        "original_name": "عبدالعزيز مخيون",
+        "popularity": 0.7919,
+        "profile_path": "/bNVEnr8LO2MzDL0XrYVp1GyvTnO.jpg",
+        "character": "عبد الله الحطاب",
+        "credit_id": "67731e4a77e2b6d47892b2a2",
+        "order": 38
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1011074,
+        "known_for_department": "Acting",
+        "name": "أحمد بدير",
+        "original_name": "أحمد بدير",
+        "popularity": 0.6903,
+        "profile_path": "/czumAPB9nIYytuVEELuhnBgqc10.jpg",
+        "character": "عبد الأحد",
+        "credit_id": "67731e5a4111599e38129637",
+        "order": 39
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3235165,
+        "known_for_department": "Acting",
+        "name": "جيهان الشماشرجي",
+        "original_name": "جيهان الشماشرجي",
+        "popularity": 1.0341,
+        "profile_path": "/be7ZkPwz7yeozbPqYRtWuQjWzYU.jpg",
+        "character": "شروق",
+        "credit_id": "67731e706234c1b46f615e79",
+        "order": 40
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1717839,
+        "known_for_department": "Directing",
+        "name": "إسلام خيري",
+        "original_name": "Islam Khairy",
+        "popularity": 0.3144,
+        "profile_path": "/cuDN1hrgGoCfxzkGDtP1CitlveT.jpg",
+        "credit_id": "65d4eb59bbcae0014903c878",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4547822,
+        "known_for_department": "Creator",
+        "name": "أنور عبدالمغيث",
+        "original_name": "Anwar Abdel Moghith",
+        "popularity": 0.5828,
+        "profile_path": "/r3ntT5AkHsBPuYbkJKMj886cKVV.jpg",
+        "credit_id": "66000b1d62f3350164515a8d",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fehRD9xMzL5H99XqELXJ13jF5pb.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mgUAmZJkNNyUlrHQf6z70HCQ5r6.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tEUoHklvfWj3uhuRNF1PD4CTpid.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zdD4Z1uP1IgD7bVikkyk3IZ1zyp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.009,
+        "height": 215,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/nZkbhzIfbhL0zQeFh6oSGRB4IE7.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 432
+      },
+      {
+        "aspect_ratio": 2.035,
+        "height": 460,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4IXfAu9tkZBj33864ujTcIPs6Mm.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 936
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/uikhndWjzs2KEcdXzyerZOFYra0.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 945,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/xbAmd992ubrGuJ8Y7id3QFLctw9.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 630
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/euJQgrZk8rFFNqhVKUbxHsp708k.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/6u8roOkfmiflzO321dr8TtClaUu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.7,
+        "height": 1714,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/qglcgcT7jGkBGCRR8kDvE4NkhTx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/gM3RtAmgN812BMM3hluyocPnXDa.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt32117499",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 445313,
+    "tvrage_id": null,
+    "wikidata_id": "Q131588764",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

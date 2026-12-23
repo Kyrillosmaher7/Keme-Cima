@@ -1,0 +1,13 @@
+# Local test of the production image:  API_UPSTREAM=http://host.docker.internal:5000 docker compose up --build
+# then open http://localhost:8080
+services:
+  web:
+    build: .
+    image: keme-cima:local
+    ports: ["8080:8080"]
+    environment:
+      API_UPSTREAM: ${API_UPSTREAM:-http://host.docker.internal:5000}
+      API_UPSTREAM_HOST: ${API_UPSTREAM_HOST:-host.docker.internal}
+      TRUSTED_PROXY_CIDR: 172.16.0.0/12
+      VITE_FACEBOOK_APP_ID: ${VITE_FACEBOOK_APP_ID:-}
+    extra_hosts: ["host.docker.internal:host-gateway"]

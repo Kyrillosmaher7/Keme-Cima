@@ -1,0 +1,399 @@
+{
+  "adult": false,
+  "backdrop_path": "/7N7JvrtkyOlbRIeZYWeqjTwSNWU.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 10749,
+      "name": "رومنسية"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 364054,
+  "imdb_id": "tt1010373",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "عن العشق والهوى",
+  "overview": "يجمع الحب بين (عمر) و(علياء) حيث يقرر عمر الزواج منها، إلا أنه يكتشف أن شقيقتها (فاطمة) تعمل في أحد البارات وسيئة السمعة، فيقرر الابتعاد عنها، ويتزوج من (قسمت) زواجًا تقليديًا، بينما تتزوج علياء من جارها العاشق لها منذ الطفولة، لكنهما لا يجدا السعادة، لتتصاعد الأحداث.",
+  "popularity": 0.4914,
+  "poster_path": "/A9fKPwMGFNhHxPZgqwrUhc6OdDS.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2006-06-28",
+  "revenue": 0,
+  "runtime": 103,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "عن العشق والهوى",
+  "video": false,
+  "vote_average": 5.5,
+  "vote_count": 18,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 230703,
+        "known_for_department": "Acting",
+        "name": "أحمد السقا",
+        "original_name": "Ahmed El Sakka",
+        "popularity": 0.9428,
+        "profile_path": "/4UhDFNeJ7UVjcyNfMINdHLSqA7q.jpg",
+        "cast_id": 0,
+        "character": "Omar",
+        "credit_id": "5620cd83c3a3680e0e008228",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 130207,
+        "known_for_department": "Acting",
+        "name": "منى زكي",
+        "original_name": "منى زكي",
+        "popularity": 1.3241,
+        "profile_path": "/qXImbMkrqYpWg2jEerb1RDPr3hN.jpg",
+        "cast_id": 1,
+        "character": "Alia",
+        "credit_id": "5620cd939251417f47005b43",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226137,
+        "known_for_department": "Acting",
+        "name": "طارق لطفي",
+        "original_name": "Tarek Lotfy",
+        "popularity": 0.5133,
+        "profile_path": "/2O7gt6p3zr4OWC308Sfc5i2Ch1x.jpg",
+        "cast_id": 6,
+        "character": "Mourad",
+        "credit_id": "598d510892514178a400b40e",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 236353,
+        "known_for_department": "Acting",
+        "name": "خالد صالح",
+        "original_name": "خالد صالح",
+        "popularity": 1.4787,
+        "profile_path": "/704KztEDhJn437IwVeJI0PNPQ9M.jpg",
+        "cast_id": 7,
+        "character": "Magdy",
+        "credit_id": "599530f4c3a368571600c3ba",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 127784,
+        "known_for_department": "Acting",
+        "name": "مجدي كامل",
+        "original_name": "Magdy Kamel",
+        "popularity": 1.0585,
+        "profile_path": "/y149S0WfKcbYrIqekzw6qo3JWTH.jpg",
+        "cast_id": 8,
+        "character": "Ashraf",
+        "credit_id": "5a473f220e0a26171800771a",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 129501,
+        "known_for_department": "Acting",
+        "name": "منة شلبي",
+        "original_name": "Menna Shalabi",
+        "popularity": 0.6584,
+        "profile_path": "/oxX093z8VFpDUTDTR0T0WFaMIos.jpg",
+        "cast_id": 9,
+        "character": "Salma",
+        "credit_id": "5a474e0ac3a3680964007ca5",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226081,
+        "known_for_department": "Acting",
+        "name": "غادة عبدالرازق",
+        "original_name": "Ghada Abdel Razek",
+        "popularity": 1.6095,
+        "profile_path": "/57KpAr5jKo8updReZSqig12LycM.jpg",
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "61db28b80bb07600674dee1c",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 140842,
+        "known_for_department": "Acting",
+        "name": "بشرى",
+        "original_name": "بشرى",
+        "popularity": 0.7056,
+        "profile_path": "/q5tSanaqYG1ko6dR3PMWaFtN6tL.jpg",
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "61db28c863a6950042ddc257",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1661733,
+        "known_for_department": "Acting",
+        "name": "Nasser Abd Allah",
+        "original_name": "Nasser Abd Allah",
+        "popularity": 0.1686,
+        "profile_path": null,
+        "cast_id": 15,
+        "character": "",
+        "credit_id": "61db28f3e19de9001c125cd6",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2740850,
+        "known_for_department": "Acting",
+        "name": "محمد جمعة",
+        "original_name": "محمد جمعة",
+        "popularity": 0.768,
+        "profile_path": "/ufELukh7YOMFOjdCeqAb8kSPe9z.jpg",
+        "cast_id": 16,
+        "character": "",
+        "credit_id": "61db29000bb076001cd8fb4e",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223724,
+        "known_for_department": "Acting",
+        "name": "شريف منير",
+        "original_name": "Sherif Mounir",
+        "popularity": 1.3882,
+        "profile_path": "/69ttY5VkABXQeTcFZBkxcxvaXjf.jpg",
+        "cast_id": 17,
+        "character": "",
+        "credit_id": "61db2921d04d1a009fce6fdb",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3366590,
+        "known_for_department": "Acting",
+        "name": "أحمد عنان",
+        "original_name": "Ahmed Anan",
+        "popularity": 0.282,
+        "profile_path": "/y8yQbOYeiE99PMUjwjwNpE4PcuB.jpg",
+        "cast_id": 18,
+        "character": "",
+        "credit_id": "61db29316818880068285e50",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3798911,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Refaat Abdel Hakeem",
+        "original_name": "Refaat Abdel Hakeem",
+        "popularity": 0.1366,
+        "profile_path": null,
+        "cast_id": 22,
+        "character": "",
+        "credit_id": "693da5c55095af08a8f78376",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5848335,
+        "known_for_department": "Acting",
+        "name": "منى حسين",
+        "original_name": "منى حسين",
+        "popularity": 0.0978,
+        "profile_path": null,
+        "cast_id": 23,
+        "character": "",
+        "credit_id": "693da667d971560a2e5dfd37",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4914308,
+        "known_for_department": "Acting",
+        "name": "Nasser Abdullah",
+        "original_name": "Nasser Abdullah",
+        "popularity": 0.109,
+        "profile_path": "/tDG73VOew9X5BItKqwoUrcJprGo.jpg",
+        "cast_id": 24,
+        "character": "",
+        "credit_id": "693da67b9095057eb2999262",
+        "order": 14
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1033789,
+        "known_for_department": "Writing",
+        "name": "تامر حبيب",
+        "original_name": "Tamer Habib",
+        "popularity": 0.3233,
+        "profile_path": "/ckUOYa5QFEIJzEV8m496QqvfWNA.jpg",
+        "credit_id": "6055103f6af9dd005494833a",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3375481,
+        "known_for_department": "Editing",
+        "name": "Hala Mohey Eldeen",
+        "original_name": "Hala Mohey Eldeen",
+        "popularity": 0.1158,
+        "profile_path": null,
+        "credit_id": "61db29b012197e001c69bcba",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3069321,
+        "known_for_department": "Production",
+        "name": "Hesham Abdelkhalek",
+        "original_name": "Hesham Abdelkhalek",
+        "popularity": 0.1316,
+        "profile_path": "/dXuhgkeIdbyTf1mD3VFkeX54svU.jpg",
+        "credit_id": "61db297daf4324006c9e5aa9",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1716274,
+        "known_for_department": "Sound",
+        "name": "هشام نزيه",
+        "original_name": "هشام نزيه",
+        "popularity": 0.4336,
+        "profile_path": "/y5kE1JD0skTzXUvmV90SaINUFd9.jpg",
+        "credit_id": "5b385f4a9251413ca602dbf9",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1210052,
+        "known_for_department": "Directing",
+        "name": "كاملة أبو ذكري",
+        "original_name": "Kamla Abu Zekry",
+        "popularity": 0.3038,
+        "profile_path": "/hqghbaTxVVAyfokhfw7crPeEXF.jpg",
+        "credit_id": "5ec97b7feb79c2001fa212e9",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1716277,
+        "known_for_department": "Camera",
+        "name": "سامح سليم",
+        "original_name": "سامح سليم",
+        "popularity": 0.3127,
+        "profile_path": null,
+        "credit_id": "693da5960a25a85155f7848e",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7N7JvrtkyOlbRIeZYWeqjTwSNWU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/A9fKPwMGFNhHxPZgqwrUhc6OdDS.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 913,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/9vF0hO6v9sXrdiJRcLEtJIcfWrt.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/ylcIoFu1zqJNIJ8ET8eXBn1nkc8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt1010373",
+    "wikidata_id": "Q12228632",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

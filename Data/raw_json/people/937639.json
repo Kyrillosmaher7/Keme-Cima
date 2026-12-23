@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Emmanuel N'Djoké Manu Dibango"
+  ],
+  "biography": "",
+  "birthday": "1933-12-12",
+  "deathday": "2020-03-24",
+  "gender": 2,
+  "homepage": "http://manudibango.net",
+  "id": 937639,
+  "imdb_id": "nm0225073",
+  "known_for_department": "Sound",
+  "name": "Manu Dibango",
+  "place_of_birth": "Douala, Cameroon",
+  "popularity": 0.6028,
+  "profile_path": "/s9yTndg9iBBH6fpJmMmBdWGLoWL.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0225073",
+    "tvrage_id": null,
+    "wikidata_id": "Q445829",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/s9yTndg9iBBH6fpJmMmBdWGLoWL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  }
+}

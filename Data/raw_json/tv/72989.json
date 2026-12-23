@@ -1,0 +1,243 @@
+{
+  "adult": false,
+  "backdrop_path": "/fXNYEwAme6Mkh6f8P2QufeEqor4.jpg",
+  "created_by": [
+    {
+      "id": 1382661,
+      "credit_id": "59764ab1c3a3685d7f0348fc",
+      "name": "بيتر ميمي",
+      "original_name": "Peter Mimi",
+      "gender": 2,
+      "profile_path": "/zne5y60WZNUD1jEpbcUXRsESQeH.jpg"
+    }
+  ],
+  "episode_run_time": [
+    40
+  ],
+  "first_air_date": "2017-01-15",
+  "genres": [
+    {
+      "id": 10759,
+      "name": "حركة ومغامرة"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 72989,
+  "in_production": true,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2018-06-04",
+  "last_episode_to_air": {
+    "id": 4160984,
+    "name": "الحلقة 48",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2018-06-04",
+    "episode_number": 48,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 2,
+    "show_id": 72989,
+    "still_path": null
+  },
+  "name": "الأب الروحي",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 1939,
+      "logo_path": "/lQjiAmn9ymCWYCheDACCuGQB0Ci.png",
+      "name": "DMC Drama",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 120,
+  "number_of_seasons": 2,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "الأب الروحي",
+  "overview": "تدور أحداث المسلسل عن عائلة كبيرة يسيطر عليها الأب زين العطار (محمود حميدة)، الذي له عدد كبير من الأبناء، حيث يسرد المسلسل علاقة هذا الأب بأبنائه، وكذلك علاقته مع عصابات السلاح والمهربين.",
+  "popularity": 5.5993,
+  "poster_path": "/6lYvsinSgS9YyU1EczN20geewco.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2017-01-15",
+      "episode_count": 60,
+      "id": 90760,
+      "name": "الموسم 1",
+      "overview": "",
+      "poster_path": "/kLBkCuJflWoBtlfCRUcikk1SLJq.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2018-03-31",
+      "episode_count": 60,
+      "id": 120814,
+      "name": "الموسم 2",
+      "overview": "",
+      "poster_path": "/pqNpbWyyiIHbGBOPRPyIZwpkt4b.jpg",
+      "season_number": 2,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Returning Series",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 9.5,
+  "vote_count": 2,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2434670,
+        "known_for_department": "Acting",
+        "name": "Mona Farouk",
+        "original_name": "Mona Farouk",
+        "popularity": 0.6013,
+        "profile_path": "/9xJcQLzPQ7wGzMREf1ySML3NmlG.jpg",
+        "character": "",
+        "credit_id": "5da8250ce6d3cc0013af224e",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 213345,
+        "known_for_department": "Acting",
+        "name": "محمود حميدة",
+        "original_name": "Mahmoud Hemida",
+        "popularity": 0.623,
+        "profile_path": "/8uSJfakEstaPOBqCtn1oIzJm7VZ.jpg",
+        "character": "Zain Al Attar",
+        "credit_id": "59764b5492514106a802d9ca",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 213343,
+        "known_for_department": "Acting",
+        "name": "سوسن بدر",
+        "original_name": "Sawsan Badr",
+        "popularity": 1.1892,
+        "profile_path": "/yHgnipZ0bDUjjdf1Pu9S7bEhcun.jpg",
+        "character": "Jihan al-Fakharani",
+        "credit_id": "59764c26c3a3685ded035aac",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1258972,
+        "known_for_department": "Acting",
+        "name": "أحمد عبدالعزيز",
+        "original_name": "Ahmed Abdelaziz",
+        "popularity": 0.6366,
+        "profile_path": "/1WioRpCGUOqtE02t7Eutj4CNqIH.jpg",
+        "character": "Salim Al Attar",
+        "credit_id": "59764cbd9251417aa401386a",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2077669,
+        "known_for_department": "Acting",
+        "name": "أحمد فلوكس",
+        "original_name": "Ahmed Falawkas",
+        "popularity": 0.5629,
+        "profile_path": "/1P8lxfNmgT05dya9iX8Mm0iLrre.jpg",
+        "character": "",
+        "credit_id": "5f6bb7f5688cd00036244702",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2139787,
+        "known_for_department": "Acting",
+        "name": "مصطفى أبو سريع",
+        "original_name": "مصطفى أبو سريع",
+        "popularity": 0.7543,
+        "profile_path": "/2zTPCaxAS0LzA2Zovwp94BcYIgC.jpg",
+        "character": "",
+        "credit_id": "638d49392dc9dc00d2498d96",
+        "order": 12
+      }
+    ],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fXNYEwAme6Mkh6f8P2QufeEqor4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/wcK775sWenUrXzBpkUWvzoMZgGQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/6lYvsinSgS9YyU1EczN20geewco.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt6439506",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 340357,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

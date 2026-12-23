@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1986-04-22",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1309191,
+  "imdb_id": "nm7126662",
+  "known_for_department": "Acting",
+  "name": "Sandy",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.1447,
+  "profile_path": "/62PShsvpv3ZpoDknevcOl6RyEnI.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7126662",
+    "tvrage_id": null,
+    "wikidata_id": "Q12215259",
+    "facebook_id": "sandyofficial",
+    "instagram_id": "sandyofficial",
+    "tiktok_id": null,
+    "twitter_id": "sandyofficial",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 840,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/62PShsvpv3ZpoDknevcOl6RyEnI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 560
+      }
+    ]
+  }
+}

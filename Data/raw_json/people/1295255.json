@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1962-01-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1295255,
+  "imdb_id": "nm0845326",
+  "known_for_department": "Sound",
+  "name": "Denis Séchaud",
+  "place_of_birth": "Genève, Switzerland",
+  "popularity": 0.1391,
+  "profile_path": "/whhcxP5esvo88FM80QT6qgvK2eR.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0845326",
+    "tvrage_id": null,
+    "wikidata_id": "Q88169061",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/whhcxP5esvo88FM80QT6qgvK2eR.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

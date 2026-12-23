@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1945-12-17",
+  "deathday": "2010-04-07",
+  "gender": 2,
+  "homepage": null,
+  "id": 67567,
+  "imdb_id": "nm0147392",
+  "known_for_department": "Acting",
+  "name": "Christopher Cazenove",
+  "place_of_birth": "Winchester, Hampshire, England, UK",
+  "popularity": 0.9183,
+  "profile_path": "/udS3euC78c8maX5fb1LYZvJFU3W.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/05m_lp",
+    "freebase_id": "/en/christopher_cazenove",
+    "imdb_id": "nm0147392",
+    "tvrage_id": 26621,
+    "wikidata_id": "Q120225",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 481,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/udS3euC78c8maX5fb1LYZvJFU3W.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 321
+      }
+    ]
+  }
+}

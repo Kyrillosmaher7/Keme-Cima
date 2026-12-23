@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Abbas Abo El Hassan",
+    "Abbas Abulhassan"
+  ],
+  "biography": "ممثل مصري. لمع فى دور زعيم العصابة فى فيلم (مافيا)، ولكنه لم يحظى بالشهرة الكافية، ثم عمل بعدها عدة أعمال منها كتابة السيناريو، وقدم أول سيناريو له بصحبة المخرج (مروان وحيد حامد) تحت اسم (إبراهيم الأبيض) وقام ببطوله الفيلم الفنان (أحمد السقا)، وقدم بعد ذلك أول عمل له في التلفزيون وهو (آسيا) بطولة منى زكي وإخراج محمد بكير.",
+  "birthday": "1964-08-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1033742,
+  "imdb_id": "nm3526931",
+  "known_for_department": "Acting",
+  "name": "عباس أبو الحسن",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6541,
+  "profile_path": "/wXbXtPndb6EAaIaOBbDweMufjBD.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3526931",
+    "tvrage_id": null,
+    "wikidata_id": "Q68168060",
+    "facebook_id": "Abbasyz",
+    "instagram_id": "abbasaboelhassanofficial",
+    "tiktok_id": null,
+    "twitter_id": "Abbasyz",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wXbXtPndb6EAaIaOBbDweMufjBD.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 707,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9VmfKNzDUxBaEoy0MVC5ZhKUiUB.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 471
+      }
+    ]
+  }
+}

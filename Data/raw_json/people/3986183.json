@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 0,
+  "homepage": null,
+  "id": 3986183,
+  "imdb_id": null,
+  "known_for_department": "Production",
+  "name": "Adel El Maghraby",
+  "place_of_birth": null,
+  "popularity": 0.1735,
+  "profile_path": "/e1Bko4l4phLW3Q33GG8rZ11VWLZ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.668,
+        "height": 785,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/e1Bko4l4phLW3Q33GG8rZ11VWLZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 524
+      }
+    ]
+  }
+}

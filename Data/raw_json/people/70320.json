@@ -1,0 +1,92 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1974-10-25",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 70320,
+  "imdb_id": "nm1191660",
+  "known_for_department": "Acting",
+  "name": "Stéphane Bissot",
+  "place_of_birth": "Rocourt, Liège, Belgique",
+  "popularity": 0.5274,
+  "profile_path": "/kW12DBz7xnP3hrqQyHqKZAmw8rb.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1191660",
+    "tvrage_id": null,
+    "wikidata_id": "Q2362835",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 981,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kW12DBz7xnP3hrqQyHqKZAmw8rb.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 654
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 667,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cXw2XtD08s50KVj9XCjfYzorwJA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 445
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AprrlNTj9CGpK710Az3jXefQAEC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 667
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cxnOP5BHDsCYOtBv0QhcXeeId7F.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 667
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AugFEmQ34x5qzGCR2HUoHUw2CV5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 667
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xP4b8D3bOVQ0Zl24YKN6S8p6JeZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 667
+      }
+    ]
+  }
+}

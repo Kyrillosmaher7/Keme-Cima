@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "خيري سالم",
+    "Khairy Salem"
+  ],
+  "biography": "مخرج مصري، مواليد 19 مارس 1973 عمل مخرج منفذ في العديد من الأعمال\n\nمنها:\n\nفيلم فاصل ونعود[2011] فيلم فيلم ثقافي[2000] فيلم خلي الدماغ صاحي[2002] فيلم ٤٥ يوم[2007] مسلسل الاختيار[2020]",
+  "birthday": "1973-03-19",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3071593,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "خيري سالم",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1573,
+  "profile_path": "/uRfLFlOX4pcHBJ7sepXtCoIJ9YX.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "khairy.salem",
+    "instagram_id": "khairy_salem",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uRfLFlOX4pcHBJ7sepXtCoIJ9YX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

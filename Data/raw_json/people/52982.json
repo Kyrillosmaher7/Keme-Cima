@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Osvaldo Noé Golijov"
+  ],
+  "biography": "",
+  "birthday": "1960-12-05",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://osvaldogolijov.com/",
+  "id": 52982,
+  "imdb_id": "nm0326497",
+  "known_for_department": "Sound",
+  "name": "Osvaldo Golijov",
+  "place_of_birth": "La Plata, Argentina",
+  "popularity": 0.3167,
+  "profile_path": "/cAP7cSyZUoQvSuRj3lkKMoUvQX9.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0326497",
+    "tvrage_id": null,
+    "wikidata_id": "Q701257",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 883,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cAP7cSyZUoQvSuRj3lkKMoUvQX9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 589
+      }
+    ]
+  }
+}

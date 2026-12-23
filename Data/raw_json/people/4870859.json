@@ -1,0 +1,33 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "بياتريس أورديه"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4870859,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "Beatrice Urdih",
+  "place_of_birth": "Italy",
+  "popularity": 0.0961,
+  "profile_path": null,
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": []
+  }
+}

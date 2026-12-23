@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1986-07-10",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1422252,
+  "imdb_id": "nm5251743",
+  "known_for_department": "Sound",
+  "name": "Amine Bouhafa",
+  "place_of_birth": null,
+  "popularity": 0.7254,
+  "profile_path": "/21hvlXxVdEByncaIANqlmcbwFII.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0qgytzy",
+    "freebase_id": null,
+    "imdb_id": "nm5251743",
+    "tvrage_id": null,
+    "wikidata_id": "Q19543985",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/21hvlXxVdEByncaIANqlmcbwFII.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": true,
+  "also_known_as": [
+    "Maggie Morgan (II)"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2077577,
+  "imdb_id": "nm5582218",
+  "known_for_department": "Directing",
+  "name": "Maggie Morgan",
+  "place_of_birth": null,
+  "popularity": 0.2233,
+  "profile_path": "/5Tn9u7yrIBv8nGwsOr2DiNAfP0j.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm5582218",
+    "tvrage_id": null,
+    "wikidata_id": "Q117859232",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5Tn9u7yrIBv8nGwsOr2DiNAfP0j.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

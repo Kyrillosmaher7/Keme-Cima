@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "إسماعيل فاروق"
+  ],
+  "biography": "",
+  "birthday": "1974-05-03",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1186523,
+  "imdb_id": "nm4416829",
+  "known_for_department": "Directing",
+  "name": "Ismail Farouk",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2329,
+  "profile_path": "/Ao0dtUE3L87Wip3YuA0snyd39aW.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4416829",
+    "tvrage_id": null,
+    "wikidata_id": "Q117810842",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/Ao0dtUE3L87Wip3YuA0snyd39aW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

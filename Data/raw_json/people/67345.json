@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "فادي أبي سمرا"
+  ],
+  "biography": "",
+  "birthday": "1968-01-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 67345,
+  "imdb_id": "nm1885176",
+  "known_for_department": "Acting",
+  "name": "Fadi Abi Samra",
+  "place_of_birth": "Lebanon",
+  "popularity": 0.4912,
+  "profile_path": "/ttYU20sBXUYimLVFPmfVpjRc4o9.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1885176",
+    "tvrage_id": null,
+    "wikidata_id": "Q109258719",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 975,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ttYU20sBXUYimLVFPmfVpjRc4o9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 650
+      }
+    ]
+  }
+}

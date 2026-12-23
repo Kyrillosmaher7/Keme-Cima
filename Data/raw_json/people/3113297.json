@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Khaled Bahgat",
+    "خالد بهجت",
+    "Khaled Ahmed Bahgat",
+    "خالد احمد بهجت"
+  ],
+  "biography": "مخرج وكاتب وممثل مصري، أخرج العديد من الأعمال الفنية، ومن أبرز أفلامه (الحب والرعب، امرأة للأسف، ابتسامة من نهر الدموع)، ومن مسلسلاته (ملفات سرية، رياح الشرق، هارون الرشيد).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3113297,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "خالد بهجت",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2004,
+  "profile_path": "/vLmuChgchMZufTxz2vVbHX114p.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "khaledahmedbahgat",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 561,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vLmuChgchMZufTxz2vVbHX114p.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 374
+      }
+    ]
+  }
+}

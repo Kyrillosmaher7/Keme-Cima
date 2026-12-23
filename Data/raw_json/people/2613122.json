@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Mohamed Gamal Al Adl",
+    "محمد جمال العدل"
+  ],
+  "biography": "مخرج مصري. متخرج من معهد السينما قسم إخراج عام 2008، عمل كمساعد مخرج في خمسة أفلام وست مسلسلات، وكان من أبرز المخرجين الذين تعاون معهم المخرج علي إدريس وجمال عبدالحميد والسوري محمد عزيزية ومجدي أبوعميرة، وحصل على جائزة لجنة التحكيم بمهرجان الإسكندرية السينمائي الدولي عن مشروع تخرجه فيلم (دستور يا سيدة). وهو من أسرة فنية، حيث إن والده هو المنتج جمال العدل، وأعمامه الكاتب مدحت العدل والفنان سامي العدل.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2613122,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "محمد جمال العدل",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3959,
+  "profile_path": "/v1NprlkyWEedbCZJzG8lUZQlXSY.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mando.eladl.7",
+    "instagram_id": "mando_el_adl",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/v1NprlkyWEedbCZJzG8lUZQlXSY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

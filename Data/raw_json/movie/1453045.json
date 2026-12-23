@@ -1,0 +1,134 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1453045,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "صولو",
+  "overview": "",
+  "popularity": 0.6126,
+  "poster_path": "/wU1iWiGcPcyISe0ClpHjRp8UAfj.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2009-03-24",
+  "revenue": 0,
+  "runtime": 7,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "صولو",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3149310,
+        "known_for_department": "Directing",
+        "name": "Yara Abou Haidar",
+        "original_name": "Yara Abou Haidar",
+        "popularity": 0.3837,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "69113446c00d8cc228ce8b51",
+        "order": 0
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1350969,
+        "known_for_department": "Acting",
+        "name": "ليلى سامي",
+        "original_name": "ليلى سامي",
+        "popularity": 0.4753,
+        "profile_path": "/3mNiGg774gzrCB5ubQoSnv0lodF.jpg",
+        "credit_id": "67e03b69c0b4387a6ec72707",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1350969,
+        "known_for_department": "Acting",
+        "name": "ليلى سامي",
+        "original_name": "ليلى سامي",
+        "popularity": 0.4753,
+        "profile_path": "/3mNiGg774gzrCB5ubQoSnv0lodF.jpg",
+        "credit_id": "6911346cbdfe22a7d8874fc7",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3149310,
+        "known_for_department": "Directing",
+        "name": "Yara Abou Haidar",
+        "original_name": "Yara Abou Haidar",
+        "popularity": 0.3837,
+        "profile_path": null,
+        "credit_id": "691134809913d3c4f987519f",
+        "department": "Writing",
+        "job": "Screenplay"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1452,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wU1iWiGcPcyISe0ClpHjRp8UAfj.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 968
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1456,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/av12zZSnsAQGAcH6Y8KhE6oFljM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 971
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

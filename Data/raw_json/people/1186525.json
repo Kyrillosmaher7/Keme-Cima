@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سيد رجب"
+  ],
+  "biography": "ممثل و كاتب مصري. بدأ مشواره المهني مسرحيًا حيث عمل لسنوات طويلة في مجال المسرح التجريبي و الحر. قدم العروض المسرحية داخل و خارج مصر، لكن علاقته مع السينما بدأت بفيلم (إبراهيم الأبيض) في عام 2009، ثم فيلم (الشوق) في عام 2011 الذي كتبه و شارك في تمثيله.",
+  "birthday": "1950-11-16",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "http://www.creativearabtalent.com/en/talent/40/sayed-ragab",
+  "id": 1186525,
+  "imdb_id": "nm3048472",
+  "known_for_department": "Acting",
+  "name": "سيد رجب",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6666,
+  "profile_path": "/r6zPbQX4Rj4Y1ynk5Ym4kfdYBpq.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3048472",
+    "tvrage_id": null,
+    "wikidata_id": "Q16121452",
+    "facebook_id": "SayedRagaabOfficial",
+    "instagram_id": "sayed_ragab_official",
+    "tiktok_id": null,
+    "twitter_id": "",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/r6zPbQX4Rj4Y1ynk5Ym4kfdYBpq.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qy4P2ReM4wRgLhN105drWpZU6ja.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 533
+      }
+    ]
+  }
+}

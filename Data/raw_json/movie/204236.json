@@ -1,0 +1,372 @@
+{
+  "adult": false,
+  "backdrop_path": "/3cOphMy43hU0B8FCQv9xTBJ2Ua0.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 10749,
+      "name": "رومنسية"
+    }
+  ],
+  "homepage": "",
+  "id": 204236,
+  "imdb_id": "tt7089978",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "جيم أوفر",
+  "overview": "تدور أحداث الفيلم حول المذيعة المتسلطة \"يسرا\" والتي تهتم فقط بجمالها ومظهرها الخارجي، لكن بعد فترة تترك عملها من أجل ابنها الذي يصر على زواجه من حبيبته \"مي عز الدين\"، ومن هنا يبدأ صراع بين مي ويسرا في إطار هزلي شيق.",
+  "popularity": 0.6357,
+  "poster_path": "/imBtzly8KAwgznPdLW0VrlFe89G.jpg",
+  "production_companies": [
+    {
+      "id": 15203,
+      "logo_path": "/iqIpFggX40Yj7iZCeTgkcXupfrd.png",
+      "name": "Al-Sibki Film Production and Distribution",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2012-06-15",
+  "revenue": 975018,
+  "runtime": 96,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "جيم أوفر",
+  "video": false,
+  "vote_average": 2.9,
+  "vote_count": 10,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 130206,
+        "known_for_department": "Acting",
+        "name": "يسرا",
+        "original_name": "يسرا",
+        "popularity": 0.9624,
+        "profile_path": "/8t6l70q7XT8Mv1hQSFqHqqnVSgX.jpg",
+        "cast_id": 4,
+        "character": "Leqaa",
+        "credit_id": "52fe4cefc3a368484e1cdbf1",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1162523,
+        "known_for_department": "Acting",
+        "name": "مي عز الدين",
+        "original_name": "مي عز الدين",
+        "popularity": 0.8648,
+        "profile_path": "/wY9iQnLrJTwlTu8Nz4lAk3H5d8l.jpg",
+        "cast_id": 5,
+        "character": "Nada",
+        "credit_id": "52fe4cefc3a368484e1cdbf5",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 129487,
+        "known_for_department": "Acting",
+        "name": "عزت أبو عوف",
+        "original_name": "عزت أبو عوف",
+        "popularity": 0.7541,
+        "profile_path": "/b4YIsca9urhYbAUWf1ftW440gcd.jpg",
+        "cast_id": 6,
+        "character": "Leqaa's husband",
+        "credit_id": "52fe4cefc3a368484e1cdbf9",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226091,
+        "known_for_department": "Production",
+        "name": "محمد السبكي",
+        "original_name": "Mohamed El Sobky",
+        "popularity": 0.4737,
+        "profile_path": "/9KG5fi6jXlb0J5CmOY1lIISqEzu.jpg",
+        "cast_id": 7,
+        "character": "Guest of honour",
+        "credit_id": "52fe4cefc3a368484e1cdbfd",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1162795,
+        "known_for_department": "Acting",
+        "name": "رضا حامد",
+        "original_name": "Reda Hamed",
+        "popularity": 0.5957,
+        "profile_path": "/6BmqDM4VfroYw5vqSu4UaNSyCms.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "52fe4cefc3a368484e1cdc01",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1186540,
+        "known_for_department": "Acting",
+        "name": "أمل رزق",
+        "original_name": "أمل رزق",
+        "popularity": 0.8723,
+        "profile_path": "/o7bZsJuwtaerQrIxgnciAiNZzVA.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "52fe4cefc3a368484e1cdc09",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1165727,
+        "known_for_department": "Acting",
+        "name": "إيمان السيد",
+        "original_name": "إيمان السيد",
+        "popularity": 0.4243,
+        "profile_path": "/3ZBU4Aj2owkabyG3pR2oBUB0sy7.jpg",
+        "cast_id": 11,
+        "character": "Wafaa",
+        "credit_id": "52fe4cefc3a368484e1cdc0d",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2332304,
+        "known_for_department": "Acting",
+        "name": "محمد نور",
+        "original_name": "Mohamed Nour",
+        "popularity": 0.4269,
+        "profile_path": "/c9pZra68U3TXbmDYKuJ3kfQDztQ.jpg",
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "60607aa21f98d100537b4262",
+        "order": 7
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3028221,
+        "known_for_department": "Writing",
+        "name": "Mostafa Ammar",
+        "original_name": "Mostafa Ammar",
+        "popularity": 0.1511,
+        "profile_path": null,
+        "credit_id": "60607b34b7b69d00753e6a3e",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3028220,
+        "known_for_department": "Writing",
+        "name": "Mohammad Al.Quoashty",
+        "original_name": "Mohammad Al.Quoashty",
+        "popularity": 0.0868,
+        "profile_path": null,
+        "credit_id": "60607b0d6f6a99002861424d",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 129494,
+        "known_for_department": "Directing",
+        "name": "أحمد البدري",
+        "original_name": "Ahmed ElBadry",
+        "popularity": 0.5681,
+        "profile_path": "/gr9T3It2D7hyUFVC4hF604hdz7K.jpg",
+        "credit_id": "52fe4cefc3a368484e1cdbe1",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3032217,
+        "known_for_department": "Editing",
+        "name": "معتز الكاتب",
+        "original_name": "Moataz El Kateb",
+        "popularity": 0.1615,
+        "profile_path": "/aMOTgWgLotvEWCU7DqAlx6BZzUq.jpg",
+        "credit_id": "66ccc49242ed5934732d7869",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3577590,
+        "known_for_department": "Sound",
+        "name": "محمود طلعت",
+        "original_name": "Mahmoud Talaat",
+        "popularity": 0.1531,
+        "profile_path": "/v8LE3nw3semAJrc2cpCk8dzqJRV.jpg",
+        "credit_id": "66ccc46a443289aa806eb360",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3572014,
+        "known_for_department": "Camera",
+        "name": "محسن أحمد",
+        "original_name": "Mohsen Ahmed",
+        "popularity": 0.1564,
+        "profile_path": "/A8IQbsRoqiF6WfZGk3Uu1Qo8T2.jpg",
+        "credit_id": "66ccc478e993b7cdf1c40d20",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226091,
+        "known_for_department": "Production",
+        "name": "محمد السبكي",
+        "original_name": "Mohamed El Sobky",
+        "popularity": 0.4737,
+        "profile_path": "/9KG5fi6jXlb0J5CmOY1lIISqEzu.jpg",
+        "credit_id": "5dc504236f8d950017c194d1",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3cOphMy43hU0B8FCQv9xTBJ2Ua0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/rYgaWnCMR61QpbCbWHYy1X89z1w.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zGXmgGgKe7uQjeFIrJ10S91HlvD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mR2xogFhIzJEBMNqaZdtkbrRiBJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 1.838,
+        "height": 538,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hdsnzzcz7HLpp1hCIRLdywISlPZ.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 989
+      },
+      {
+        "aspect_ratio": 0.889,
+        "height": 533,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/zU96eKUaicHQUJb9Wt3IP1zUq1H.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 474
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.7,
+        "height": 914,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/imBtzly8KAwgznPdLW0VrlFe89G.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zuQYOUqRnMmWFo3n7brALfS7ZSI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AaY6hcKOWZNF82FSphMwessKzP5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt7089978",
+    "wikidata_id": "Q12206699",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

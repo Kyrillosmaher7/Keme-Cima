@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "السيد أسامة",
+    "El Sayed Ossama"
+  ],
+  "biography": "ممثل مصري. درس الصحافة في أكاديمية الشروق وتخرج عام 2020. من أشهر أعماله المشاركة في مسلسل (خالد نور وولده نور خالد) 2024 ومسلسل (العتاولة 2) 2025 وفيلم (ريستارت) 2025.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4951613,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "السيد أسامة",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1356,
+  "profile_path": "/of413WWfd4WehTliU7NWKgn2Yxv.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1406,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/of413WWfd4WehTliU7NWKgn2Yxv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 937
+      }
+    ]
+  }
+}

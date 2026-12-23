@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Амос По"
+  ],
+  "biography": "",
+  "birthday": "1949-01-01",
+  "deathday": "2025-12-25",
+  "gender": 2,
+  "homepage": null,
+  "id": 44023,
+  "imdb_id": "nm0688096",
+  "known_for_department": "Directing",
+  "name": "Amos Poe",
+  "place_of_birth": "Tel Aviv-Yafo, Israel",
+  "popularity": 0.9615,
+  "profile_path": "/zQtuMaTItvH535CEBbeiaphjcK7.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0688096",
+    "tvrage_id": null,
+    "wikidata_id": "Q360675",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 593,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zQtuMaTItvH535CEBbeiaphjcK7.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 395
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 540,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bnHUyLOVWTIjdrHkIGjyXAUVj1B.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 360
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 592,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/n1gAqDDGxug8igJVqAyixccforH.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 395
+      }
+    ]
+  }
+}

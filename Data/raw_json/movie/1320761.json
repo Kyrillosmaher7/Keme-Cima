@@ -1,0 +1,227 @@
+{
+  "adult": false,
+  "backdrop_path": "/9eqhjgNVLYywGG6gwY8O2fa0QZ5.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 10402,
+      "name": "موسيقى"
+    }
+  ],
+  "homepage": "",
+  "id": 1320761,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "عيلة اتعملها بلوك",
+  "overview": "حيث المسرحية عن حياة أسرة مصرية عبر أزمنة مختلفة من تاريخ مصر الحديثة، تعرض في شكل كوميدي استعراضي غنائي",
+  "popularity": 0.7426,
+  "poster_path": "/bBDwdvb99VY8Jy58vCOYnY3277R.jpg",
+  "production_companies": [
+    {
+      "id": 234732,
+      "logo_path": null,
+      "name": "Actor's Studio Ensemble for Creativity",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2022-11-29",
+  "revenue": 0,
+  "runtime": 186,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "عيلة اتعملها بلوك",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260743,
+        "known_for_department": "Acting",
+        "name": "محمد صبحي",
+        "original_name": "محمد صبحي",
+        "popularity": 0.9123,
+        "profile_path": "/elWUufkz6FsANx773tzAo7dKUmD.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "66a10e3a49fec7422680cb47",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2701500,
+        "known_for_department": "Acting",
+        "name": "وفاء صادق",
+        "original_name": "وفاء صادق",
+        "popularity": 0.7035,
+        "profile_path": "/bqkQOwNK6WpJN94GBykv0OAjv4I.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "66a10e5ce72a2e874ba0a77d",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1446613,
+        "known_for_department": "Directing",
+        "name": "كمال عطية",
+        "original_name": "Kamal Attia",
+        "popularity": 0.3083,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "66a10e7b2aec7820cd09e256",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4617495,
+        "known_for_department": "Acting",
+        "name": "رحاب حسين",
+        "original_name": "Rehab Hussain",
+        "popularity": 0.3385,
+        "profile_path": "/tGap34k6rxb4JJqhamII6Cr15da.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "66a10e87ae9ad025680bebf7",
+        "order": 3
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4847272,
+        "known_for_department": "Crew",
+        "name": "جمال صبحي",
+        "original_name": "جمال صبحي",
+        "popularity": 0.1266,
+        "profile_path": null,
+        "credit_id": "66a10ff262144ceecf529d8e",
+        "department": "Crew",
+        "job": "Production Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260743,
+        "known_for_department": "Acting",
+        "name": "محمد صبحي",
+        "original_name": "محمد صبحي",
+        "popularity": 0.9123,
+        "profile_path": "/elWUufkz6FsANx773tzAo7dKUmD.jpg",
+        "credit_id": "66a110607736c3c2e65dae28",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5692826,
+        "known_for_department": "Writing",
+        "name": "Mustafa Shohaieb",
+        "original_name": "Mustafa Shohaieb",
+        "popularity": 0.122,
+        "profile_path": null,
+        "credit_id": "68c9ae81d7e46c3e620c14ea",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9eqhjgNVLYywGG6gwY8O2fa0QZ5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/a7RoC7FeSONemFtmfcKWvlprWtT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bBDwdvb99VY8Jy58vCOYnY3277R.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9rvOS4HTjOQnnLajqXPAwl8hyxr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mYcS1AzrjjBoTY3EhnBFowMQnAa.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

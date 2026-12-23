@@ -1,0 +1,67 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Magda Khairalla",
+    "Magda Khayrallah",
+    "Magda Khairallah",
+    "ماجدة خير الله"
+  ],
+  "biography": "درست الكاتبة والناقدة السينمائية ماجدة خيرالله في كلية العلوم، ثم التحقت بالمعهد العالي للسينما، بدأت حياتها العملية كصحفية وناقدة سينمائية ثم استكملت مشوارها الفني بالتأليف السينمائي والتلفزيوني، ومن أعمالها التلفزيونية (صباح الورد)، و(وجه القمر) وقدمت للشاشة الصغيرة أفلام منها (الخاتم)، (إنذار بالقتل) ومن المسلسلات الإذاعية (نداء الماضي)، يعمل والدها مستشارًا في القضاء المصري.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3156454,
+  "imdb_id": "nm0451540",
+  "known_for_department": "Writing",
+  "name": "ماجدة خير الله",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5316,
+  "profile_path": "/xLDzMO519pkJr36imKYw67EU8Ml.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0451540",
+    "tvrage_id": null,
+    "wikidata_id": "Q125493354",
+    "facebook_id": "magdakhiralla",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xLDzMO519pkJr36imKYw67EU8Ml.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zdRjz5xpZzrmOc8cu0LhXLKn9Ui.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aUJXEjpYxStdt0VG62GjNVyVm5o.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

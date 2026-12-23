@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Датари Тернер"
+  ],
+  "biography": "",
+  "birthday": "1979-04-02",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://www.datariturnerproductions.com/",
+  "id": 1241977,
+  "imdb_id": "nm1484310",
+  "known_for_department": "Production",
+  "name": "Datari Turner",
+  "place_of_birth": "Oakland, California, USA",
+  "popularity": 0.2989,
+  "profile_path": "/31RBcp9kRVKN9xpnQkmk2T6YGI1.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0gh7fkq",
+    "freebase_id": null,
+    "imdb_id": "nm1484310",
+    "tvrage_id": 24006,
+    "wikidata_id": "Q42294397",
+    "facebook_id": "DatariLTurner",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": "DatariTurner",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.668,
+        "height": 698,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/31RBcp9kRVKN9xpnQkmk2T6YGI1.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 466
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tI2zEJeT1yll7AuEsu6Kg1FCxtb.jpg",
+        "vote_average": 0.166,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

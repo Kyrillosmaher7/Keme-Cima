@@ -1,0 +1,97 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1587284,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "فردة جزمه",
+  "overview": "",
+  "popularity": 0.326,
+  "poster_path": null,
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2011-06-15",
+  "revenue": 0,
+  "runtime": 5,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "فردة جزمه",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2046112,
+        "known_for_department": "Directing",
+        "name": "Sarah Rozik",
+        "original_name": "Sarah Rozik",
+        "popularity": 0.3473,
+        "profile_path": null,
+        "credit_id": "6925a1f28b2b71636a26b968",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5838264,
+        "known_for_department": "Editing",
+        "name": "Ahmed Helmy",
+        "original_name": "Ahmed Helmy",
+        "popularity": 0.0899,
+        "profile_path": null,
+        "credit_id": "6925a27f8719ef65d730c7b4",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5838265,
+        "known_for_department": "Camera",
+        "name": "Ibrahim Ramdan",
+        "original_name": "Ibrahim Ramdan",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "6925a299a359fdf101c11a1c",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

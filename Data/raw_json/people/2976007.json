@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عمرو محمد علي"
+  ],
+  "biography": "ممثل مصري، بدأ مشواره الفني طفلًا صغيرًا في منتصف الثمانينات، شارك في العديد من الأعمال الفنية، ومن أهم أفلامه (سارق الفرح، مستر كاراتيه، العذراء والعقرب)، ومن مسلسلاته (حكايات مجنونة، حواء والتفاحة، ريا وسكينة).",
+  "birthday": "1975-09-15",
+  "deathday": "2026-08-17",
+  "gender": 2,
+  "homepage": null,
+  "id": 2976007,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "عمرو محمد علي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.823,
+  "profile_path": "/bBKhZx1oQpycOGhoshtMdKtel7y.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 541,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bBKhZx1oQpycOGhoshtMdKtel7y.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 361
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "وائل سامي",
+    "Wael Samy"
+  ],
+  "biography": "ممثل مصري، كانت بداية مسيرته الفنية من خلال الدراما التلفزيونية عام 2002 حيث شارك بمسلسل (بين شطين ومية)، لتتوالى بعدها أعماله والتي من أبرزها (مسجون ترانزيت، بلبل حيران، الوتر)",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 226840,
+  "imdb_id": "nm4500622",
+  "known_for_department": "Acting",
+  "name": "وائل سامي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3581,
+  "profile_path": "/hJZeL3cUxmr4j0zZrOMbVsdyaFV.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4500622",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "wael.sami.39",
+    "instagram_id": "wael6253",
+    "tiktok_id": "wael.samy.offciel",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hJZeL3cUxmr4j0zZrOMbVsdyaFV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "adult": false,
+  "backdrop_path": "/vUpWZuefeihbg7Ug9xnMyAIMamb.jpg",
+  "created_by": [],
+  "episode_run_time": [],
+  "first_air_date": "2016-06-06",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 76987,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2017-07-08",
+  "last_episode_to_air": {
+    "id": 7623718,
+    "name": "الحلقة 29",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2017-07-08",
+    "episode_number": 29,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 2,
+    "show_id": 76987,
+    "still_path": null
+  },
+  "name": "قضاة عظماء",
+  "next_episode_to_air": null,
+  "networks": [],
+  "number_of_episodes": 60,
+  "number_of_seasons": 2,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "قضاة عظماء",
+  "overview": "يتناول العمل السيرة الذاتية لعشرة قضاة في فترة حكم الدولة العباسية، الذين كان لهم بصمات قوية في التاريخ الإسلامي، ومحاولة طرح قضايا هامة لنماذج مسلمة والتي يحتذى بها في المنهج الإسلامي، بالإضافة إلى مناقشة القضايا المعاصرة التي ظهرت مؤخرا في المجتمعات العربية وأصبحت تهدد الاستقرار مثل قضايا القتل والتكفير.",
+  "popularity": 4.9643,
+  "poster_path": "/5G4uGF91JX1n9PKKYq17TO7g39A.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "seasons": [
+    {
+      "air_date": "2016-06-06",
+      "episode_count": 30,
+      "id": 425828,
+      "name": "قضاة عظماء ج1",
+      "overview": "يتناول العمل السيرة الذاتية لعشرة قضاة في فترة حكم الدولة العباسية، الذين كان لهم بصمات قوية في التاريخ الإسلامي، ومحاولة طرح قضايا هامة لنماذج مسلمة والتي يحتذى بها في المنهج الإسلامي، بالإضافة إلى مناقشة القضايا المعاصرة التي ظهرت مؤخرا في المجتمعات العربية وأصبحت تهدد الاستقرار مثل قضايا القتل والتكفير.",
+      "poster_path": "/rYnjwd43sF1jw5GpREg7xa7YL0r.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2017-07-01",
+      "episode_count": 30,
+      "id": 99111,
+      "name": "قضاة عظماء ج2",
+      "overview": "يتناول المسلسل السيرة الذاتية لعشرة قضاة خلال فترة حكم الدولة العباسية، والذين كان لهم بصمات قوية في التاريخ الإسلامي. فضلًا عن طرح قضايا هامة لنماذج مسلمة يحتذى بها في المنهج الإسلامي، مع مناقشة القضايا المعاصرة الحالية التي تهدد استقرار المجتمعات العربية مثل قضايا القتل والتكفير.",
+      "poster_path": "/6rLSczOf5Yt4MKQnbRTIB34KGYp.jpg",
+      "season_number": 2,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Miniseries",
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1258972,
+        "known_for_department": "Acting",
+        "name": "أحمد عبدالعزيز",
+        "original_name": "Ahmed Abdelaziz",
+        "popularity": 0.6366,
+        "profile_path": "/1WioRpCGUOqtE02t7Eutj4CNqIH.jpg",
+        "character": "القاضي ابن عين الدولة",
+        "credit_id": "67217dd347fe097c193f83e7",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223930,
+        "known_for_department": "Acting",
+        "name": "حسن يوسف",
+        "original_name": "Hassan Youssef",
+        "popularity": 0.6092,
+        "profile_path": "/jPtJpKZxfOH7Cj2AfxdvHpLMYMx.jpg",
+        "character": "قاضي القيروان",
+        "credit_id": "67217ddf18827a9329f16741",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2036437,
+        "known_for_department": "Acting",
+        "name": "سوزان نجم الدين",
+        "original_name": "سوزان نجم الدين",
+        "popularity": 1.1777,
+        "profile_path": "/aJFnbjNUZSW6lex5cTykY1vW0Di.jpg",
+        "character": "ثريا",
+        "credit_id": "67217de947fe097c193f83ed",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3988269,
+        "known_for_department": "Acting",
+        "name": "طارق الدسوقي",
+        "original_name": "Tariq Al Dussoki",
+        "popularity": 0.47,
+        "profile_path": "/iYFnZpJlNTD3yZvVRyXIX4LdCuM.jpg",
+        "character": "الملك الكامل",
+        "credit_id": "67217df3826fe5799cc4a040",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2517244,
+        "known_for_department": "Acting",
+        "name": "أشرف طلبة",
+        "original_name": "Ashraf Tulba",
+        "popularity": 0.3792,
+        "profile_path": "/pnpvza2ZZx4WVqATs8Ti8CfuOUn.jpg",
+        "character": "جوبيه / رستم",
+        "credit_id": "67217dfd18827a9329f16756",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3557705,
+        "known_for_department": "Acting",
+        "name": "حسام فارس",
+        "original_name": "Hossam Fares",
+        "popularity": 0.311,
+        "profile_path": "/soya65PYL1Ez0AUxQiRHhldNCGL.jpg",
+        "character": "جعفر",
+        "credit_id": "67217e06eeb0c5ef3b9b9d22",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164699,
+        "known_for_department": "Acting",
+        "name": "حسناء سيف الدين",
+        "original_name": "حسناء سيف الدين",
+        "popularity": 0.3131,
+        "profile_path": "/5hKn2mS5P9okLFirwCZIlOepXm5.jpg",
+        "character": "الأميرة عجيبة",
+        "credit_id": "67217e12eeb0c5ef3b9b9d27",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3965223,
+        "known_for_department": "Acting",
+        "name": "شريف عواد",
+        "original_name": "شريف عواد",
+        "popularity": 0.4966,
+        "profile_path": "/8hLXFrEcG5og93Rd3KWKpWzK98c.jpg",
+        "character": "صلاح الدين",
+        "credit_id": "67217e2f1601419f7361bfd0",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2536633,
+        "known_for_department": "Acting",
+        "name": "Kariman Mahdy",
+        "original_name": "Kariman Mahdy",
+        "popularity": 0.109,
+        "profile_path": null,
+        "character": "عبير",
+        "credit_id": "67217e45c3f65a93a44fdf73",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3216223,
+        "known_for_department": "Acting",
+        "name": "جلال العشري",
+        "original_name": "Galal ElAshry",
+        "popularity": 0.3587,
+        "profile_path": "/vxWmtm7jZuSWr8bkqWSaDIw6KFD.jpg",
+        "character": "عباس / مبروك",
+        "credit_id": "67217e52eeb0c5ef3b9b9d55",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2495473,
+        "known_for_department": "Acting",
+        "name": "لبنى ونس",
+        "original_name": "Lobna Wanas",
+        "popularity": 0.7152,
+        "profile_path": "/nG3TOOaWYsBpLEWjo12VrydCaMQ.jpg",
+        "character": "زوجة عباس",
+        "credit_id": "67217e5e1601419f7361bfee",
+        "order": 10
+      }
+    ],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vUpWZuefeihbg7Ug9xnMyAIMamb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.714,
+        "height": 896,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5G4uGF91JX1n9PKKYq17TO7g39A.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.714,
+        "height": 896,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/53JEv6hMuj9PTxXQ65G9XeacaAh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kh4cvyKqUnyXTB3weljaYT11iry.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.714,
+        "height": 896,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/39FoclDYeprDNEWPXAC7vCpHfZv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

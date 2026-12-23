@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "راجية محمود"
+  ],
+  "biography": "عارضة أزياء وممثلة من أب تركي وأم مصرية ولدت في مصر درست في الجامعة الامريكية والأكاديمية العربية للعلوم والتكنولوجيا والنقل البحري بدات مشوارها الفني عام 2018 شاركت مسلسل سرايا حمدين ومسلسل سوتس ومسلسل انا وهي.",
+  "birthday": "1988-06-17",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 5580599,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "راجية محمود",
+  "place_of_birth": "Egypt",
+  "popularity": 0.0989,
+  "profile_path": "/tvVK8IXcC1yhyGGF1i9IWYCn7So.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ragia.mahmoud.9",
+    "instagram_id": "rajiah_mahmoud",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tvVK8IXcC1yhyGGF1i9IWYCn7So.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

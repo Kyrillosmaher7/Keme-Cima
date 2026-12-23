@@ -1,0 +1,74 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Mohamed Shahin"
+  ],
+  "biography": "ممثل مصري من مواليد ١٣ فبراير ١٩٨٠. تخرج من كلية التجارة جامعة القاهرة حيث بدأ عمله الفني على مسرحها، وحصل على جائزة أفضل ممثل عدة مرات في المسابقات الجامعية.\n\nألتحق بورشة مركز الإبداع الفني تحت رئاسة المخرج (خالد جلال).\n\nكانت بداية ظهوره في السينما في فيلمي (حريم كريم)، و(حليم) في الأعوام ٢٠٠٥، ٢٠٠٦.\n\nلكن انطلاقته الحقيقية كانت مع مسلسل السيت كوم الشهير (تامر وشوقية) بمواسمه الأربعة.\n\nبعدها شكل ثنائياً مع الفنان أحمد مكي فشاركه في مسلسل (الكبير قوي) وأفلام (لاتراجع ولا استسلام)، و(سيما على بابا).\n\nفي رمضان ٢٠١٣ قدم مسلسلات درامية حققت نجاحاً واسعاً مثل: (نكدب لو قلنا مبحبش)، و(نيران صديقة).",
+  "birthday": "1980-02-13",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1033755,
+  "imdb_id": "nm4473471",
+  "known_for_department": "Acting",
+  "name": "محمد شاهين",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 1.1942,
+  "profile_path": "/6Qg3CvAQzWkANgz3gunfa1U9xta.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4473471",
+    "tvrage_id": null,
+    "wikidata_id": "Q12240600",
+    "facebook_id": "mohamed.shahin.1829",
+    "instagram_id": "chinozmo",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 570,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6Qg3CvAQzWkANgz3gunfa1U9xta.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 380
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1170,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yvtb7nS52zr26MJIg6IVDkxzNKF.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 780
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sKnkhdFKPa6u8NiNUZ3eICXqicX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1536,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AclxMLHG8qR5A6AnFF2lCFzs7wJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1024
+      }
+    ]
+  }
+}

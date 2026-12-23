@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "تامر إبراهيم"
+  ],
+  "biography": "",
+  "birthday": "1980-10-23",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1162368,
+  "imdb_id": "nm5481179",
+  "known_for_department": "Writing",
+  "name": "Tamer Ibrahim",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1909,
+  "profile_path": "/xJXj1n8JRSr2B0BMTIUcxerLfuA.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm5481179",
+    "tvrage_id": null,
+    "wikidata_id": "Q16127338",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xJXj1n8JRSr2B0BMTIUcxerLfuA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 933
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "تامر بسيوني"
+  ],
+  "biography": "مخرج مصري، من مواليد 28 يونيو عام 1972. ومن أشهر أعماله، فيلم يانا ياهو في عام 2011، ومسلسل هبة رجل الغراب ج1 في عام 2014، وفيلم فص ملح وداخ في عام 2014، وفيلم عيش حياتك في عام 2019، ومسلسل الميراث في عام 2020.",
+  "birthday": "1972-06-28",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2137564,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "تامر بسيوني",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2499,
+  "profile_path": "/yym6KxWQsCWihxFPUKLvnj4XbkY.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yym6KxWQsCWihxFPUKLvnj4XbkY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

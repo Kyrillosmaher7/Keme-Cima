@@ -1,0 +1,184 @@
+{
+  "adult": false,
+  "backdrop_path": "/7gpUJ0vMfoy81kCPyVl1AMZuR6Z.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 774273,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "بوودي الفرعون المصري",
+  "overview": "",
+  "popularity": 0.3096,
+  "poster_path": "/gKsdLFhd78kCYihbY4EtpPnp2q3.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2018-03-07",
+  "revenue": 0,
+  "runtime": 57,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    },
+    {
+      "english_name": "Japanese",
+      "iso_639_1": "ja",
+      "name": "日本語"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "بوودي الفرعون المصري",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3988080,
+        "known_for_department": "Acting",
+        "name": "Boody (Osunaarashi)",
+        "original_name": "Boody (Osunaarashi)",
+        "popularity": 0.1012,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "64271952c04429026b12ca49",
+        "order": 0
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3988082,
+        "known_for_department": "Camera",
+        "name": "Abdel Rahman Latif",
+        "original_name": "Abdel Rahman Latif",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "6427197ba3e4ba0095f25b2c",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3988083,
+        "known_for_department": "Production",
+        "name": "Sarah Riad",
+        "original_name": "Sarah Riad",
+        "popularity": 0.1251,
+        "profile_path": null,
+        "credit_id": "6427198201b1ca00b629969e",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3988083,
+        "known_for_department": "Production",
+        "name": "Sarah Riad",
+        "original_name": "Sarah Riad",
+        "popularity": 0.1251,
+        "profile_path": null,
+        "credit_id": "642719a88de0ae00d5f27942",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2576845,
+        "known_for_department": "Sound",
+        "name": "خالد الكمار",
+        "original_name": "خالد الكمار",
+        "popularity": 0.5867,
+        "profile_path": "/lrTSrOkvRbRbKKr2Ans1VU9WnW.jpg",
+        "credit_id": "642719b78a88b20113021536",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3988083,
+        "known_for_department": "Production",
+        "name": "Sarah Riad",
+        "original_name": "Sarah Riad",
+        "popularity": 0.1251,
+        "profile_path": null,
+        "credit_id": "642719938a88b200f46f1680",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3988083,
+        "known_for_department": "Production",
+        "name": "Sarah Riad",
+        "original_name": "Sarah Riad",
+        "popularity": 0.1251,
+        "profile_path": null,
+        "credit_id": "642719a18a88b200b6b55267",
+        "department": "Directing",
+        "job": "Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7gpUJ0vMfoy81kCPyVl1AMZuR6Z.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gKsdLFhd78kCYihbY4EtpPnp2q3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

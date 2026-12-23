@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سمر علام",
+    "Samar Allam"
+  ],
+  "biography": "ممثلة مصرية,\n\nمن أعمالها مسلسل “باب الخلق ومسلسل موجة حارة ومسلسل “مكان في القصر، ومسلسل قوت القلوب",
+  "birthday": "1988-09-04",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3170031,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "سمر علام",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2049,
+  "profile_path": "/68H8smeyElZYIsgbR9xUCFoGchf.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": "samarallam3",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/68H8smeyElZYIsgbR9xUCFoGchf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

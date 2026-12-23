@@ -1,0 +1,441 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [],
+  "homepage": "",
+  "id": 583976,
+  "imdb_id": "tt3407878",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "أوضة الفيران",
+  "overview": "تدور قصة الفيلم في الإسكندرية حيث نلتقي مع ست شخصياتٍ مختلفة، لكلٍ منهم مخاوفه الخاصة. الأول لم يستطع إظهار مشاعره الحقيقية تجاه والده وهو على فراش الموت، الثاني يخشى دومًا عبور الطريق كل يوم، الثالثة يحيطها القلق ليلة زفافها من مواجهة فكرة الزواج، الرابعة فتاةٌ صغيرةٌ تكتشف أسرار جدتها وهي تلهو بألعابها، الخامسة لم تعد قادرة على النوم مبكرًا منذ وفاة زوجها، السادسة تخشى ما قد يطرأ على حياتها بعد مع اقتراب موعد سفرها.",
+  "popularity": 1.1126,
+  "poster_path": "/1Kp8UOYJiMk2JHi8pT31iZ6q4fy.jpg",
+  "production_companies": [
+    {
+      "id": 73500,
+      "logo_path": "/b1Pe7NTyySln1vCT2iW6fJIrFQR.png",
+      "name": "Fig Leaf Studios",
+      "origin_country": "EG"
+    },
+    {
+      "id": 138043,
+      "logo_path": null,
+      "name": "Rufy's Films",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    },
+    {
+      "iso_3166_1": "AE",
+      "name": "United Arab Emirates"
+    }
+  ],
+  "release_date": "2015-09-09",
+  "revenue": 0,
+  "runtime": 85,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "أوضة الفيران",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1196486,
+        "known_for_department": "Acting",
+        "name": "حنان يوسف",
+        "original_name": "حنان يوسف",
+        "popularity": 0.5843,
+        "profile_path": "/3VwLYLFNDDLI26lWrxWEt5FXZfD.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "6399eefde263bb0080fb1101",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3960350,
+        "known_for_department": "Directing",
+        "name": "Islam Kamal",
+        "original_name": "Islam Kamal",
+        "popularity": 0.0972,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "6adb7067c48d18b031d67d08",
+        "order": 1
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2726928,
+        "known_for_department": "Directing",
+        "name": "Mayye Zayed",
+        "original_name": "Mayye Zayed",
+        "popularity": 0.0961,
+        "profile_path": "/wlRggRQX8RoCd9KafqrTAJiA7XF.jpg",
+        "credit_id": "6adb707457ed6f2ea4fe4921",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2726928,
+        "known_for_department": "Directing",
+        "name": "Mayye Zayed",
+        "original_name": "Mayye Zayed",
+        "popularity": 0.0961,
+        "profile_path": "/wlRggRQX8RoCd9KafqrTAJiA7XF.jpg",
+        "credit_id": "6adb70820885d2e8a3216888",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2726928,
+        "known_for_department": "Directing",
+        "name": "Mayye Zayed",
+        "original_name": "Mayye Zayed",
+        "popularity": 0.0961,
+        "profile_path": "/wlRggRQX8RoCd9KafqrTAJiA7XF.jpg",
+        "credit_id": "6adb708b129e63518451a3cb",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2726928,
+        "known_for_department": "Directing",
+        "name": "Mayye Zayed",
+        "original_name": "Mayye Zayed",
+        "popularity": 0.0961,
+        "profile_path": "/wlRggRQX8RoCd9KafqrTAJiA7XF.jpg",
+        "credit_id": "6adb70951abc25eb4151a538",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4449196,
+        "known_for_department": "Production",
+        "name": "Mark Lotfi",
+        "original_name": "Mark Lotfi",
+        "popularity": 0.2293,
+        "profile_path": null,
+        "credit_id": "6adb70a857ed6f2ea4fe4939",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1912720,
+        "known_for_department": "Production",
+        "name": "Mohamad El-Hadidi﻿﻿",
+        "original_name": "Mohamad El-Hadidi﻿﻿",
+        "popularity": 0.9522,
+        "profile_path": null,
+        "credit_id": "6adb70b2993f86511bd67d7c",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1912720,
+        "known_for_department": "Production",
+        "name": "Mohamad El-Hadidi﻿﻿",
+        "original_name": "Mohamad El-Hadidi﻿﻿",
+        "popularity": 0.9522,
+        "profile_path": null,
+        "credit_id": "6adb70bd19279a0a5f309f97",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1912720,
+        "known_for_department": "Production",
+        "name": "Mohamad El-Hadidi﻿﻿",
+        "original_name": "Mohamad El-Hadidi﻿﻿",
+        "popularity": 0.9522,
+        "profile_path": null,
+        "credit_id": "6adb70ce8135584fa4d67bf7",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2222574,
+        "known_for_department": "Directing",
+        "name": "Mohamed Zedan",
+        "original_name": "Mohamed Zedan",
+        "popularity": 0.4643,
+        "profile_path": null,
+        "credit_id": "6adb70ddc48d18b031d67d1e",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2222574,
+        "known_for_department": "Directing",
+        "name": "Mohamed Zedan",
+        "original_name": "Mohamed Zedan",
+        "popularity": 0.4643,
+        "profile_path": null,
+        "credit_id": "6adb70e549bccfa62a309ea2",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2222574,
+        "known_for_department": "Directing",
+        "name": "Mohamed Zedan",
+        "original_name": "Mohamed Zedan",
+        "popularity": 0.4643,
+        "profile_path": null,
+        "credit_id": "6adb70f324096980a72585c1",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2046878,
+        "known_for_department": "Editing",
+        "name": "Ahmed Magdy Morsy",
+        "original_name": "Ahmed Magdy Morsy",
+        "popularity": 0.2173,
+        "profile_path": null,
+        "credit_id": "6adb710496d14db2d851a4b0",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2046878,
+        "known_for_department": "Editing",
+        "name": "Ahmed Magdy Morsy",
+        "original_name": "Ahmed Magdy Morsy",
+        "popularity": 0.2173,
+        "profile_path": null,
+        "credit_id": "6adb71135c0b39dee051a5fe",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3950260,
+        "known_for_department": "Directing",
+        "name": "Hend Akef",
+        "original_name": "Hend Akef",
+        "popularity": 0.2491,
+        "profile_path": "/4Ec0pKfMoze57YcmT4QkrUv54Pu.jpg",
+        "credit_id": "6adb7128b1521049132167e5",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3950260,
+        "known_for_department": "Directing",
+        "name": "Hend Akef",
+        "original_name": "Hend Akef",
+        "popularity": 0.2491,
+        "profile_path": "/4Ec0pKfMoze57YcmT4QkrUv54Pu.jpg",
+        "credit_id": "6adb71354b723a5337309fe6",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3950260,
+        "known_for_department": "Directing",
+        "name": "Hend Akef",
+        "original_name": "Hend Akef",
+        "popularity": 0.2491,
+        "profile_path": "/4Ec0pKfMoze57YcmT4QkrUv54Pu.jpg",
+        "credit_id": "6adb71408135584fa4d67c04",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6570512,
+        "known_for_department": "Production",
+        "name": "Nermeen Salem",
+        "original_name": "Nermeen Salem",
+        "popularity": 0.3439,
+        "profile_path": null,
+        "credit_id": "6adb7150621b4f990e51a539",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6570512,
+        "known_for_department": "Production",
+        "name": "Nermeen Salem",
+        "original_name": "Nermeen Salem",
+        "popularity": 0.3439,
+        "profile_path": null,
+        "credit_id": "6adb715b71e947eb84fe48da",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6570512,
+        "known_for_department": "Production",
+        "name": "Nermeen Salem",
+        "original_name": "Nermeen Salem",
+        "popularity": 0.3439,
+        "profile_path": null,
+        "credit_id": "6adb71687a03524f49d67e82",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3960350,
+        "known_for_department": "Directing",
+        "name": "Islam Kamal",
+        "original_name": "Islam Kamal",
+        "popularity": 0.0972,
+        "profile_path": null,
+        "credit_id": "6adb7173f14dc603c02585b9",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3960350,
+        "known_for_department": "Directing",
+        "name": "Islam Kamal",
+        "original_name": "Islam Kamal",
+        "popularity": 0.0972,
+        "profile_path": null,
+        "credit_id": "6adb717d981c1ccce2b0e7c8",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1091948,
+        "known_for_department": "Sound",
+        "name": "Samir Nabil",
+        "original_name": "Samir Nabil",
+        "popularity": 0.0952,
+        "profile_path": null,
+        "credit_id": "6adb71898369caeb67216884",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1581095,
+        "known_for_department": "Visual Effects",
+        "name": "Tamer Nady",
+        "original_name": "Tamer Nady",
+        "popularity": 0.1145,
+        "profile_path": null,
+        "credit_id": "6adb719ca028255bb12583e1",
+        "department": "Editing",
+        "job": "Colorist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1912720,
+        "known_for_department": "Production",
+        "name": "Mohamad El-Hadidi﻿﻿",
+        "original_name": "Mohamad El-Hadidi﻿﻿",
+        "popularity": 0.9522,
+        "profile_path": null,
+        "credit_id": "6adb71ca8135584fa4d67c26",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2046878,
+        "known_for_department": "Editing",
+        "name": "Ahmed Magdy Morsy",
+        "original_name": "Ahmed Magdy Morsy",
+        "popularity": 0.2173,
+        "profile_path": null,
+        "credit_id": "6adb71d51abc25eb4151a54a",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1Kp8UOYJiMk2JHi8pT31iZ6q4fy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt3407878",
+    "wikidata_id": null,
+    "facebook_id": "TheMiceRoom",
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

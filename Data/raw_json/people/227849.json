@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "阿迪爾・胡賽恩"
+  ],
+  "biography": "",
+  "birthday": "1963-10-05",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 227849,
+  "imdb_id": "nm1300009",
+  "known_for_department": "Acting",
+  "name": "आदिल हुसैन",
+  "place_of_birth": "Goalpara, Assam, India",
+  "popularity": 2.2487,
+  "profile_path": "/eCWVa1pH7mmz0i9Q0l4VEKs7g6m.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1300009",
+    "tvrage_id": null,
+    "wikidata_id": "Q4682801",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eCWVa1pH7mmz0i9Q0l4VEKs7g6m.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 648,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mO1ZI8daGvlVT9ResomjTHiafyA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 432
+      }
+    ]
+  }
+}

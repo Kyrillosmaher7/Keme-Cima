@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Basma Nabil",
+    "بسمة نبيل"
+  ],
+  "biography": "ممثلة مصرية قدمت العديد من الأعمال التليفزيونية منها، مسلسل \"الحساب يجمع\" مع الفنانة يسرا، ومسلسل الاختيار 2، وهجمة مرتدة عام 2021، وكذلك مسلسل القمر آخر الدنيا، ولمس أكتاف مع ياسر جلال.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4831211,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "بسمة نبيل",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1221,
+  "profile_path": "/giyzeCSC4tU6m0WrFYhiBPJZkG.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "BasmaNabil",
+    "instagram_id": "Basmanabil",
+    "tiktok_id": null,
+    "twitter_id": "BasmaNabil",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/giyzeCSC4tU6m0WrFYhiBPJZkG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

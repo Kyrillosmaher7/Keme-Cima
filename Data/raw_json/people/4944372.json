@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "بسمة شوقي",
+    "Basmah Shawqi"
+  ],
+  "biography": "",
+  "birthday": "1985-11-03",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4944372,
+  "imdb_id": "nm10348078",
+  "known_for_department": "Acting",
+  "name": "Basmah Shawqy",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1003,
+  "profile_path": "/4fBBdSgoukvNnXgBd2cxlIc9oxN.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm10348078",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "bassma.shawky.7",
+    "instagram_id": "bassmashawkyofficial",
+    "tiktok_id": null,
+    "twitter_id": "BassmaShawkyy",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1290,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4fBBdSgoukvNnXgBd2cxlIc9oxN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 860
+      }
+    ]
+  }
+}

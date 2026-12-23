@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "مجدي السباعي"
+  ],
+  "biography": "ممثل مصري، قام بالاشتراك بالتمثيل في عدد من الأعمال الفنية، ومنها: فيلم القرموطي في أرض النار عام 2017، ومسلسل نجيب زاهي زركش، عام 2021.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3548253,
+  "imdb_id": "nm16763544",
+  "known_for_department": "Acting",
+  "name": "مجدي السباعي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6167,
+  "profile_path": "/dB9IuL2ZUFP4L62PUBeStYw16dP.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm16763544",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "1mag2",
+    "instagram_id": "magdyelsebay",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 499,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dB9IuL2ZUFP4L62PUBeStYw16dP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 333
+      }
+    ]
+  }
+}

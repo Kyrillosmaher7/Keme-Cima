@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "اسحق الياس"
+  ],
+  "biography": "",
+  "birthday": "1986-10-06",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2402751,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "Is'haq Elias",
+  "place_of_birth": "Jordan",
+  "popularity": 0.6681,
+  "profile_path": "/cxPbekGzIE1NNGOJdcxXHgk9POx.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1299,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cxPbekGzIE1NNGOJdcxXHgk9POx.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 866
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1228,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pIWlqadvOtiitCxzutOh5cvyvpQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 819
+      }
+    ]
+  }
+}

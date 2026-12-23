@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ياسر جلال"
+  ],
+  "biography": "ممثل مصري. حقق نجاحًا منذ نهاية تسعينيات القرن العشرين في التلفزيون ‏والسينما. تخرج من المعهد العالي للفنون المسرحية عام ١٩٩٠، وبعد تخرجه مباشرة عمل في مسرحية (رحمة وأمير الغابة)، وعقب أداء الخدمة العسكرية عمل في المسرح والتلفزيون. من الأعمال التي شارك بها (لن أعيش في جلباب أبي، الوعد الحق، نحن لا نزرع الشوك، أولاد حضرة الناظر، البطل، رحيم، ظل الرئيس).",
+  "birthday": "1969-04-16",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 230711,
+  "imdb_id": "nm1232442",
+  "known_for_department": "Acting",
+  "name": "ياسر جلال",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8455,
+  "profile_path": "/eKv8dyxnnBtUofwzq4VjuvwAoEq.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1232442",
+    "tvrage_id": null,
+    "wikidata_id": "Q12251514",
+    "facebook_id": "YasserGalalPage",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eKv8dyxnnBtUofwzq4VjuvwAoEq.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 525,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aQ8onv03PXkX02nksIubxHCznro.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 350
+      }
+    ]
+  }
+}

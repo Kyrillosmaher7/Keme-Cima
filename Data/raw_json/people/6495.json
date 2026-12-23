@@ -1,0 +1,72 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1957-10-15",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 6495,
+  "imdb_id": "nm0619762",
+  "known_for_department": "Directing",
+  "name": "ميرا ناير",
+  "place_of_birth": "Rourkela, Orissa, India",
+  "popularity": 1.1918,
+  "profile_path": "/AwpYt2FDZL7dN5HFE1XVJRjh9D4.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0kvsb",
+    "freebase_id": null,
+    "imdb_id": "nm0619762",
+    "tvrage_id": null,
+    "wikidata_id": "Q466320",
+    "facebook_id": "themiranair",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": "MiraPagliNair",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.665,
+        "height": 1024,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AwpYt2FDZL7dN5HFE1XVJRjh9D4.jpg",
+        "vote_average": 5.25,
+        "vote_count": 8,
+        "width": 681
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 661,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8FKFcThFjNfBOoNvdDQzp5FjtcZ.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 441
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 607,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/akMribCjVT9bSUGlrbS5hRPhUzc.jpg",
+        "vote_average": 1.714,
+        "vote_count": 7,
+        "width": 405
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 975,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pSO1TTB0Y9YWzEj2PNLwKOT6V4J.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 650
+      }
+    ]
+  }
+}

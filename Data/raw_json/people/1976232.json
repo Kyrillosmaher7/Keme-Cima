@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أمجد أبو العلاء",
+    "أمجد ابو العلاء",
+    "امجد ابو العلاء",
+    "امجد أبو العلاء"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1976232,
+  "imdb_id": "nm5617646",
+  "known_for_department": "Directing",
+  "name": "Amjad Abu Alala",
+  "place_of_birth": "United Arab Emirates",
+  "popularity": 0.3388,
+  "profile_path": "/sKyWayOqv1eWDGUKGfn8WKxlNa5.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm5617646",
+    "tvrage_id": null,
+    "wikidata_id": "Q79351454",
+    "facebook_id": null,
+    "instagram_id": "amjad.abu.ala",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sKyWayOqv1eWDGUKGfn8WKxlNa5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  }
+}

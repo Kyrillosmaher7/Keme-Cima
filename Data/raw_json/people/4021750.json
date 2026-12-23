@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "دعاء حكم"
+  ],
+  "biography": "ارضة أزياء ومغنية وممثلة مصرية.\n\nمن أعمالها الفنية فيلم أنا بضيع يا وديع (2011). ومسلسل ظل راجل من بطولة ياسر جلال.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4021750,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "دعاء حكم",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4025,
+  "profile_path": "/eDKXZNndbuai5u6BGk5wfLkefSS.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "doaa.hakam",
+    "instagram_id": "Doaahakam",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eDKXZNndbuai5u6BGk5wfLkefSS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/u7jmcbdtfxzAChuwRfL6qWyKh3J.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5XfD4nChbnprHulZCuWcUEn97L6.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

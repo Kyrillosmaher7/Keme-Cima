@@ -1,0 +1,363 @@
+{
+  "adult": false,
+  "backdrop_path": "/pprJ6jjEtuDaJNOm2hlJtHTwzq1.jpg",
+  "created_by": [],
+  "episode_run_time": [
+    41
+  ],
+  "first_air_date": "2014-05-05",
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 10751,
+      "name": "عائلي"
+    }
+  ],
+  "homepage": "",
+  "id": 96202,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2014-06-03",
+  "last_episode_to_air": {
+    "id": 4323888,
+    "name": "حاسس بمصيبة جايالي  ٢",
+    "overview": "يتم القبض على كل من أميرة وسامي بتهمة الخيانة، كما يتم القبض على رامي بتهمة التزوير، بعد أن أبلغ عنهم السائق منصور الذي يعمل كمخبر متخفي.",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2014-06-03",
+    "episode_number": 30,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 1,
+    "show_id": 96202,
+    "still_path": "/foYtqWmm9zNBrcmOyDDfToEe626.jpg"
+  },
+  "name": "إمبراطورية مين",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 1887,
+      "logo_path": "/flwsZsMjK3z94qpTL29HzFBdLiE.png",
+      "name": "MBC Drama",
+      "origin_country": "SA"
+    },
+    {
+      "id": 963,
+      "logo_path": "/oG6DMW1SajkvYpbMAZ9m2LZURYx.png",
+      "name": "MBC 1",
+      "origin_country": "AE"
+    },
+    {
+      "id": 2556,
+      "logo_path": "/j6RmGEhE1V9MktLAgBilxUPVfAa.png",
+      "name": "MBC 4",
+      "origin_country": "AE"
+    },
+    {
+      "id": 1054,
+      "logo_path": "/32tQMhkKVygMWt5C7WhW8c5fywN.png",
+      "name": "MBC MASR",
+      "origin_country": "EG"
+    },
+    {
+      "id": 6756,
+      "logo_path": "/z4eBrRsWNGzcJiZR7TGkO7QUfZF.png",
+      "name": "Nile Drama",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 30,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "إمبراطورية مين",
+  "overview": "تدور أحداث المسلسل حول عائلة مصرية مقيمة في الخارج، وفي يوم من الأيام، يستبد الحنين بكل من الأب والأم (محمد شاهين وهند صبري)، فيقرران العودة إلى مصر، ويوافق الأبناء على هذا القرار على مضض، وبعد العودة تواجه العائلة العديد من المواقف والمفارقات الكوميدية التي لم تكن لتخطر لهما على بال.",
+  "popularity": 3.7879,
+  "poster_path": "/fgt8UIm9UJOLpOiHm4T1pnaqo8P.jpg",
+  "production_companies": [
+    {
+      "id": 83907,
+      "logo_path": "/o1VZuOJzNf7ADEKpco9r3pVKjwL.png",
+      "name": "TVision",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2014-05-05",
+      "episode_count": 30,
+      "id": 137513,
+      "name": "الموسم 1",
+      "overview": "",
+      "poster_path": "/jKti8H4em5PQWWEpkhWiXlFY5qp.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Miniseries",
+  "vote_average": 6.5,
+  "vote_count": 2,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226438,
+        "known_for_department": "Acting",
+        "name": "هند صبري",
+        "original_name": "هند صبري",
+        "popularity": 1.3645,
+        "profile_path": "/o8Cn0nzoUpsA6d8dORsZJWGVTCB.jpg",
+        "character": "Amira",
+        "credit_id": "5de9df6327d9cc0017e9df91",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1033755,
+        "known_for_department": "Acting",
+        "name": "محمد شاهين",
+        "original_name": "محمد شاهين",
+        "popularity": 1.1942,
+        "profile_path": "/6Qg3CvAQzWkANgz3gunfa1U9xta.jpg",
+        "character": "",
+        "credit_id": "5de9df7d27d9cc0017e9dfad",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 129487,
+        "known_for_department": "Acting",
+        "name": "عزت أبو عوف",
+        "original_name": "عزت أبو عوف",
+        "popularity": 0.7541,
+        "profile_path": "/b4YIsca9urhYbAUWf1ftW440gcd.jpg",
+        "character": "",
+        "credit_id": "5de9df8c11386c0016597321",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1200160,
+        "known_for_department": "Acting",
+        "name": "محمد ممدوح",
+        "original_name": "محمد ممدوح",
+        "popularity": 0.8096,
+        "profile_path": "/wH6JHGej3ISZr1vQZxOGmlHHErH.jpg",
+        "character": "Ramy",
+        "credit_id": "5de9dfada313b80018953a98",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1075789,
+        "known_for_department": "Acting",
+        "name": "رزان جمال",
+        "original_name": "رزان جمال",
+        "popularity": 1.342,
+        "profile_path": "/nFFZGLhGera8UHImoKNMU63tSDP.jpg",
+        "character": "Karla",
+        "credit_id": "5de9dfc127d9cc0011e9d67f",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1326294,
+        "known_for_department": "Acting",
+        "name": "سلوى خطاب",
+        "original_name": "سلوى خطاب",
+        "popularity": 0.9319,
+        "profile_path": "/qKCsLls8qssuXi2I4njhlQ0lXA5.jpg",
+        "character": "",
+        "credit_id": "5de9dfd9a313b8001495537b",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2994094,
+        "known_for_department": "Acting",
+        "name": "بدرية طلبة",
+        "original_name": "بدرية طلبة",
+        "popularity": 0.5591,
+        "profile_path": "/xfdH8f5G9dnEeoYVEj60A6223BU.jpg",
+        "character": "Zeinab",
+        "credit_id": "62883a0f2495ab009cc037e3",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1320597,
+        "known_for_department": "Acting",
+        "name": "أحمد داش",
+        "original_name": "Ahmed Dash",
+        "popularity": 0.9003,
+        "profile_path": "/245ZMf36BbsVLX0rdgBA4FxUTnn.jpg",
+        "character": "",
+        "credit_id": "62883ca8d1a8930050df383a",
+        "order": 7
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1210051,
+        "known_for_department": "Directing",
+        "name": "مريم أبو عوف",
+        "original_name": "Mariam Abou Ouf",
+        "popularity": 0.3098,
+        "profile_path": "/cvDvs8rN260qQUmYHJJhXMatpxA.jpg",
+        "credit_id": "5de9e1ffa313b8001495562c",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 213354,
+        "known_for_department": "Sound",
+        "name": "تامر كروان",
+        "original_name": "Tamer Karawan",
+        "popularity": 0.2095,
+        "profile_path": "/6qPAXitsSWkSaLPWLJLjuFY0WZ9.jpg",
+        "credit_id": "62883d3dec455274c288ebc8",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1725917,
+        "known_for_department": "Camera",
+        "name": "عبد السلام موسى",
+        "original_name": "عبد السلام موسى",
+        "popularity": 0.1899,
+        "profile_path": null,
+        "credit_id": "62883d5b1a32481bd772143a",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3032217,
+        "known_for_department": "Editing",
+        "name": "معتز الكاتب",
+        "original_name": "Moataz El Kateb",
+        "popularity": 0.1615,
+        "profile_path": "/aMOTgWgLotvEWCU7DqAlx6BZzUq.jpg",
+        "credit_id": "62883d4b1a32481bd77213f0",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3391052,
+        "known_for_department": "Production",
+        "name": "طارق الجنايني",
+        "original_name": "Tarek El Ganainy",
+        "popularity": 0.2207,
+        "profile_path": "/ffzrMx05sQK063xlhafmq3DiDHH.jpg",
+        "credit_id": "62883cd67e403d009fcb8d6f",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226438,
+        "known_for_department": "Acting",
+        "name": "هند صبري",
+        "original_name": "هند صبري",
+        "popularity": 1.3645,
+        "profile_path": "/o8Cn0nzoUpsA6d8dORsZJWGVTCB.jpg",
+        "credit_id": "62883d2ee004a6006612a2bf",
+        "department": "Writing",
+        "job": "Idea"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2476329,
+        "known_for_department": "Writing",
+        "name": "غادة عبدالعال",
+        "original_name": "Ghada Abdel Aal",
+        "popularity": 0.8056,
+        "profile_path": "/35P0pTg5VW43B6yiTuAfgevyQOX.jpg",
+        "credit_id": "62883d251f3e600052ea0169",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pprJ6jjEtuDaJNOm2hlJtHTwzq1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fgt8UIm9UJOLpOiHm4T1pnaqo8P.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 333160,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

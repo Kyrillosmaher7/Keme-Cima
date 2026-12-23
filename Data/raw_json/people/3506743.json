@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد زيزو"
+  ],
+  "biography": "شارك بالتمثيل في مسلسل (ملحمة موسى، إنتاج عام 2021، من تأليف ناصر عبدالرحمن، وإخراج محمد سلامة.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3506743,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد زيزو",
+  "place_of_birth": "Egypt",
+  "popularity": 0.0843,
+  "profile_path": "/24pLnh2gz8OUvcPJiVkvtC7AS54.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "zizo.king.52",
+    "instagram_id": "mohamed.zizoo_official",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/24pLnh2gz8OUvcPJiVkvtC7AS54.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

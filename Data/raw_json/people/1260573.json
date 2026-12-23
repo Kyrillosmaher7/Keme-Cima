@@ -1,0 +1,88 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "مريم فخر الدين",
+    "Mariem Fakhr El Dine",
+    "Mariam Fakhr El Dine",
+    "Mariam Mohamed Fakhr El Din",
+    "Mariem Fakhr Eldin"
+  ],
+  "biography": "ممثلة مصرية، ولدت لأب مصري وأم مجرية في مدينة الفيوم عام 1933، تلقت تعليمًا أجنبيًا منذ الصغر حتى حازت على البكالوريا من المدرسة الألمانية.\n\nبدأت مشوارها نحو الفن بالمصادفة البحتة بعد أن فازت في مسابقة مجلة (إيماج) الفرنسية بلقب أجمل وجه، وتم استغلال ملامحها الأوروبية على نحو مثالي في السينما، وكان أول عمل سينمائي لها في عام 1951 وهو فيلم (ليلة غرام).\n\nغلب على معظم الأدوار التي قدمتها وخاصة في فترة الخمسينيات والستينيات الطابع الرومانسي الحالم، ومن هذه الأفلام: (رد قلبي، الأيدي الناعمة، حكاية حب، ملاك وشيطان).\n\nمع قدوم السبعينيات تنوعت أدوار مريم فخر الدين أكثر فأكثر، وهو ما تجلى في أفلام مثل (يا تحب يا تقب، قشر البندق، النوم في العسل).\n\nتوفيت يوم الاثنين 3 نوفمبر 2014 بعد صراع مرير مع المرض.",
+  "birthday": "1933-01-08",
+  "deathday": "2014-11-03",
+  "gender": 1,
+  "homepage": null,
+  "id": 1260573,
+  "imdb_id": "nm0265813",
+  "known_for_department": "Acting",
+  "name": "مريم فخر الدين",
+  "place_of_birth": "Al Fayoum, Egypt",
+  "popularity": 1.2689,
+  "profile_path": "/xrJVs2VO7HjOkYWpuKBtEI2mpuU.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/06419sv",
+    "freebase_id": "/en/mariam_fakhr_edddine",
+    "imdb_id": "nm0265813",
+    "tvrage_id": null,
+    "wikidata_id": "Q3293001",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.668,
+        "height": 707,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xrJVs2VO7HjOkYWpuKBtEI2mpuU.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 472
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/87wkAiOMRo420ZjOmq87KFQDiXC.jpg",
+        "vote_average": 1.75,
+        "vote_count": 1,
+        "width": 960
+      },
+      {
+        "aspect_ratio": 0.665,
+        "height": 854,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7gpRnq30k5Ioui24LbFTQ7qftuH.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 568
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hZv0BLV5d1VNff2C5VedsU1z02f.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 400
+      },
+      {
+        "aspect_ratio": 0.669,
+        "height": 468,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yjVJ77b4SdRh2vePB67kgMSfV6r.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 313
+      }
+    ]
+  }
+}

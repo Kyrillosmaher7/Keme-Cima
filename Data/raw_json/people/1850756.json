@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ليلى عربي",
+    "Leila Araby"
+  ],
+  "biography": "ممثلة أردنية، شاركت في عدة أعمال تليفزيونية بين مصر والأردن، من بينها (ملكة في المنفى، بيارق العربا، صاحب السعادة).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1850756,
+  "imdb_id": "nm4672269",
+  "known_for_department": "Acting",
+  "name": "ليلى عربي",
+  "place_of_birth": "Jordan",
+  "popularity": 0.3592,
+  "profile_path": "/mfoK0N9rNHT19ViI1trZXRB8IsC.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4672269",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "leila.arabi.1",
+    "instagram_id": "leilaarabi",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mfoK0N9rNHT19ViI1trZXRB8IsC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 400
+      }
+    ]
+  }
+}

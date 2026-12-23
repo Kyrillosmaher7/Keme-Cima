@@ -1,0 +1,250 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [],
+  "homepage": "",
+  "id": 171460,
+  "imdb_id": "",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "يا أنا يا هوه",
+  "overview": "هو فيلم كوميدي يحكي عن شاب صحفي الذي يقع في العديد من المشاكل بسبب إنفصال شخصيتة ويحاول أن يتغلب على الشخصية الشريرة الأخرى منه",
+  "popularity": 0.6472,
+  "poster_path": "/rGsCfBsNrOZXF0OgoqiVftmIhAJ.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2011-08-31",
+  "revenue": 0,
+  "runtime": 89,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "يا أنا يا هوه",
+  "video": false,
+  "vote_average": 1.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164342,
+        "known_for_department": "Acting",
+        "name": "نضال الشافعي",
+        "original_name": "Nedal Al Shafey",
+        "popularity": 1.4458,
+        "profile_path": "/8p85jHxtltLqMrerHvP1nHxJfZS.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "677060b95f1c4fa4736136bd",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 129497,
+        "known_for_department": "Acting",
+        "name": "لطفي لبيب",
+        "original_name": "لطفي لبيب",
+        "popularity": 1.127,
+        "profile_path": "/guGZ0Xv4csBj10ipPlQAgf0yq6o.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "677060ce1efc2434cf12ef60",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1162811,
+        "known_for_department": "Acting",
+        "name": "ليلى أحمد زاهر",
+        "original_name": "Layla Ahmed Zaher",
+        "popularity": 0.7877,
+        "profile_path": "/hkHnRrcu0mtpgysBaXyzGYxalQv.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "677060d95f1c4fa4736136d5",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3024566,
+        "known_for_department": "Acting",
+        "name": "Reem Al Baroudi",
+        "original_name": "Reem Al Baroudi",
+        "popularity": 0.6545,
+        "profile_path": null,
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "677060fe5f1c4fa4736136ee",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1326677,
+        "known_for_department": "Acting",
+        "name": "نرمين ماهر",
+        "original_name": "Nermin Maher",
+        "popularity": 0.4177,
+        "profile_path": "/uEs67igsrz7oZFITAvhBrcVLpWH.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "6770610acfe62644df12f54c",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 224914,
+        "known_for_department": "Acting",
+        "name": "يوسف داود",
+        "original_name": "يوسف داود",
+        "popularity": 1.1688,
+        "profile_path": "/uTz8sNPGcTMzwNaPdkTcsiDsQPo.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "6770612b5f1c4fa47361371a",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 571641,
+        "known_for_department": "Acting",
+        "name": "رجاء الجداوي",
+        "original_name": "Ragaa Al-Giddawy",
+        "popularity": 1.6762,
+        "profile_path": "/mgZFyKbzxEbT0PZbDSZ2Ue0rAXo.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "6770613777e2b6d478926c07",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 224915,
+        "known_for_department": "Acting",
+        "name": "عبدالله مشرف",
+        "original_name": "Abd Allah Meshref",
+        "popularity": 0.3733,
+        "profile_path": "/agbxF5mqQws2izKEnJz2zvaz4Rw.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "6770613ecfe62644df12f567",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4362868,
+        "known_for_department": "Acting",
+        "name": "Ramadan Khater",
+        "original_name": "Ramadan Khater",
+        "popularity": 0.175,
+        "profile_path": "/qqHPNeNwndebtn56alRqqQneyt3.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "6770614f7d1bc87de7615cf7",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3527036,
+        "known_for_department": "Acting",
+        "name": "وفاء السيد",
+        "original_name": "Wafaa Al Sayed",
+        "popularity": 0.2575,
+        "profile_path": "/4t4cchRI3ktcqnJWLmBm2OXILII.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "67706155cfe62644df12f573",
+        "order": 9
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5145959,
+        "known_for_department": "Production",
+        "name": "Ahmed Mahdy",
+        "original_name": "Ahmed Mahdy",
+        "popularity": 0.0906,
+        "profile_path": null,
+        "credit_id": "6770617d77e2b6d478926c30",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2137564,
+        "known_for_department": "Directing",
+        "name": "تامر بسيوني",
+        "original_name": "Tamer Bassiouni",
+        "popularity": 0.2499,
+        "profile_path": "/yym6KxWQsCWihxFPUKLvnj4XbkY.jpg",
+        "credit_id": "6770618acfe62644df12f5b1",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5145960,
+        "known_for_department": "Writing",
+        "name": "Ahmed Hegazy",
+        "original_name": "Ahmed Hegazy",
+        "popularity": 0.1087,
+        "profile_path": null,
+        "credit_id": "6770619e5f1c4fa473613763",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rGsCfBsNrOZXF0OgoqiVftmIhAJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "adult": false,
+  "backdrop_path": "/d5rjvv6J2VGgbNlSU2K7cmo8NhX.jpg",
+  "created_by": [],
+  "episode_run_time": [
+    30
+  ],
+  "first_air_date": "2022-04-02",
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "https://shahid.mbc.net/en/shows/Ramez-Movie-Star/show-938889",
+  "id": 196098,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2022-05-01",
+  "last_episode_to_air": {
+    "id": 3627425,
+    "name": "الحلقة 30",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2022-05-01",
+    "episode_number": 30,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 26,
+    "season_number": 1,
+    "show_id": 196098,
+    "still_path": null
+  },
+  "name": "رامز موفي ستار",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 3626,
+      "logo_path": "/fPku7XI2slnF3LDaL5Tmiajjmke.png",
+      "name": "MBC Shahid",
+      "origin_country": "SA"
+    }
+  ],
+  "number_of_episodes": 30,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "رامز موڤي ستار",
+  "overview": "يعودر امز جلال في علمل مقلب جديد مع النجم العالمي فاندام في مقلب فريد من نوعه مع ضيوفه.",
+  "popularity": 3.9013,
+  "poster_path": "/z1jRVJ3VBGMq5AnissCiVbVnOdJ.jpg",
+  "production_companies": [
+    {
+      "id": 269419,
+      "logo_path": "/zI9ygwm6TdO9eHL1h8xRNsT4sYN.png",
+      "name": "MBC Group",
+      "origin_country": "SA"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "SA",
+      "name": "Saudi Arabia"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": null,
+      "episode_count": 29,
+      "id": 333867,
+      "name": "العروض الخاصة",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 0,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2022-04-02",
+      "episode_count": 30,
+      "id": 285075,
+      "name": "Season 1",
+      "overview": "",
+      "poster_path": "/nLaxIGUGb3UqvD07FLcuWdeCNPx.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "رامز و فاندام ها يخلصو الكلام",
+  "type": "Scripted",
+  "vote_average": 5.7,
+  "vote_count": 9,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 128281,
+        "known_for_department": "Acting",
+        "name": "رامز جلال",
+        "original_name": "Ramez Galal",
+        "popularity": 0.6118,
+        "profile_path": "/AtDCtYZBTswr4OXJVwvZOhrPUbj.jpg",
+        "character": "",
+        "credit_id": "62431cdd706e5600481caba9",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15111,
+        "known_for_department": "Acting",
+        "name": "جان كلوث فان دام",
+        "original_name": "Jean-Claude Van Damme",
+        "popularity": 7.1032,
+        "profile_path": "/7DP3bm3MS0qa0L8tBLHGebbCu6H.jpg",
+        "character": "",
+        "credit_id": "626b703ecdbaff0065a2aa5e",
+        "order": 1
+      }
+    ],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/d5rjvv6J2VGgbNlSU2K7cmo8NhX.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/gamXrc96ym38dqIVKMjHQyBua67.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 810,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/cJOGNFV72AkmutfGeSONqLFjRzL.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1440
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 3.179,
+        "height": 106,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/5sOqx4sKhrrUnBvssAHKRvbeCoR.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 337
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jkwv8b1lJKtpdmt0yf3G3e3i0Nu.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/z1jRVJ3VBGMq5AnissCiVbVnOdJ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 667
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/b2SaibQ6WuthYyv2g13REQ8OLyq.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/e3DsHHoIjoEh2JOJWAFAINQSOkK.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 418268,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

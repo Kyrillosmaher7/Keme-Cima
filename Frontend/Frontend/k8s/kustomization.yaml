@@ -1,0 +1,13 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: keme-cima
+resources:
+  - namespace.yaml
+  - configmap.yaml
+  - deployment.yaml
+  - service.yaml
+  - ingress.yaml
+images:
+  - name: keme-cima
+    newName: YOUR_DOCKERHUB_USERNAME/keme-cima   # EDIT: <Docker Hub user>/<repository>
+    newTag: "1.6.1"                              # EDIT: the tag you pushed

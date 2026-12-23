@@ -1,0 +1,163 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1579355,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "مثلث الحب",
+  "overview": "",
+  "popularity": 0.7786,
+  "poster_path": "/lacVYq2kgGqCuWjgLJBih4swqN3.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2025-11-15",
+  "revenue": 0,
+  "runtime": 84,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "مثلث الحب",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3523281,
+        "known_for_department": "Directing",
+        "name": "Alaa Mahmoud",
+        "original_name": "Alaa Mahmoud",
+        "popularity": 0.2906,
+        "profile_path": null,
+        "credit_id": "69145afb6907a239e64c8f19",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3523281,
+        "known_for_department": "Directing",
+        "name": "Alaa Mahmoud",
+        "original_name": "Alaa Mahmoud",
+        "popularity": 0.2906,
+        "profile_path": null,
+        "credit_id": "69145b07ce9c1f48f79acf19",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5812156,
+        "known_for_department": "Production",
+        "name": "Mostafa Bahgat",
+        "original_name": "Mostafa Bahgat",
+        "popularity": 0.2075,
+        "profile_path": null,
+        "credit_id": "69145b0f47d1f03e92a0d41c",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5812156,
+        "known_for_department": "Production",
+        "name": "Mostafa Bahgat",
+        "original_name": "Mostafa Bahgat",
+        "popularity": 0.2075,
+        "profile_path": null,
+        "credit_id": "69145b18f125b88b5631bf20",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3523281,
+        "known_for_department": "Directing",
+        "name": "Alaa Mahmoud",
+        "original_name": "Alaa Mahmoud",
+        "popularity": 0.2906,
+        "profile_path": null,
+        "credit_id": "69145b222859dd97554c8f82",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 5047099,
+        "known_for_department": "Writing",
+        "name": "Alia Ibrahim",
+        "original_name": "Alia Ibrahim",
+        "popularity": 0.4407,
+        "profile_path": "/oV9QpqCjM0BMbYl5hPJjioLSLmy.jpg",
+        "credit_id": "69145b292b99e7c7694c8cb3",
+        "department": "Editing",
+        "job": "Editor"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1350,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/gzdXGENZyB5sAZuu1xH6kZW91Jx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 900
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1350,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/lacVYq2kgGqCuWjgLJBih4swqN3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 900
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

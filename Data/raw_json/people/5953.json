@@ -1,0 +1,86 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Adam Spiegel",
+    "Adam H. Spiegel",
+    "Adam Horwitz Spiege"
+  ],
+  "biography": "",
+  "birthday": "1969-10-22",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 5953,
+  "imdb_id": "nm0005069",
+  "known_for_department": "Directing",
+  "name": "سبايك جونز",
+  "place_of_birth": "Rockville, Maryland, USA",
+  "popularity": 1.9225,
+  "profile_path": "/x2QeqEXvi3QjgTybvZ4mmqUf4qO.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/06pk8",
+    "freebase_id": "/en/spike_jonze",
+    "imdb_id": "nm0005069",
+    "tvrage_id": 307307,
+    "wikidata_id": "Q259913",
+    "facebook_id": "TheSpikeJonze",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": "dailyspikejonze",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2700,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/x2QeqEXvi3QjgTybvZ4mmqUf4qO.jpg",
+        "vote_average": 5.778,
+        "vote_count": 9,
+        "width": 1800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 996,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dTrHwbZ4J7cRyIeQhoYFd0oXid3.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 664
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zZIR0EkWTzLDPpqCq6mXN3Ecetn.jpg",
+        "vote_average": 1.75,
+        "vote_count": 6,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 980,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9KhRGFPGFsauaLRqKoH8Eq9LrcK.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 654
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2m0WRzCR9jKfjTEIApNVBMvptwL.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1600
+      }
+    ]
+  }
+}

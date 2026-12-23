@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "로버트 킹"
+  ],
+  "biography": "",
+  "birthday": "1959-12-10",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1224549,
+  "imdb_id": "nm0455207",
+  "known_for_department": "Writing",
+  "name": "Robert King",
+  "place_of_birth": "USA",
+  "popularity": 1.038,
+  "profile_path": "/lr22rWOwn698mDWuNMxxPpExh73.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0jtkqn",
+    "freebase_id": null,
+    "imdb_id": "nm0455207",
+    "tvrage_id": null,
+    "wikidata_id": "Q7346363",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1654,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lr22rWOwn698mDWuNMxxPpExh73.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1103
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1102,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lj4iwcMzOkdFGwnPOePu141kzqo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 735
+      }
+    ]
+  }
+}

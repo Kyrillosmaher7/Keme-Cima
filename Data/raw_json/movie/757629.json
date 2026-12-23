@@ -1,0 +1,316 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "",
+  "id": 757629,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "شبر ونص",
+  "overview": "",
+  "popularity": 1.4646,
+  "poster_path": "/eFDl6NGz0j34m3fMfO0Aqc2RinB.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2004-02-01",
+  "revenue": 0,
+  "runtime": 85,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "شبر ونص",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 127765,
+        "known_for_department": "Acting",
+        "name": "حسن حسني",
+        "original_name": "حسن حسني",
+        "popularity": 1.1957,
+        "profile_path": "/vMG9Carh5bi18v5unk06aYvvKZw.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "6aaebd5e710c93c9bdf1bb6d",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226097,
+        "known_for_department": "Acting",
+        "name": "زيزي مصطفى",
+        "original_name": "زيزي مصطفى",
+        "popularity": 0.7593,
+        "profile_path": "/iOIwzGDMa4gwnr3IJJ3X8HUwa74.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "6aaebd67fbf3ff1fca045170",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1165686,
+        "known_for_department": "Acting",
+        "name": "شمس",
+        "original_name": "Shams",
+        "popularity": 0.468,
+        "profile_path": "/wQHVf77IMNg65jopIPf8h0tu1Ui.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "6aaebd735dc28e1881f1bb6f",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 224915,
+        "known_for_department": "Acting",
+        "name": "عبدالله مشرف",
+        "original_name": "Abd Allah Meshref",
+        "popularity": 0.3733,
+        "profile_path": "/agbxF5mqQws2izKEnJz2zvaz4Rw.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "6aaebd7b812bc9833d844002",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1534742,
+        "known_for_department": "Acting",
+        "name": "إنتصار",
+        "original_name": "إنتصار",
+        "popularity": 0.9504,
+        "profile_path": "/ljvthYcSu8we0v2CZ1511Dl5LUL.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "6aaebd87dff754e6af8d9a86",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2636588,
+        "known_for_department": "Writing",
+        "name": "عصمت خليل",
+        "original_name": "Esmat Khalil",
+        "popularity": 0.1256,
+        "profile_path": null,
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "6aaebd93797cae517ef1bb6d",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4490535,
+        "known_for_department": "Acting",
+        "name": "نبيل الهواري",
+        "original_name": "Nabil El Hawari",
+        "popularity": 0.527,
+        "profile_path": "/9LQsxyKnZyp886R1IAZUAkZ60G5.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "6aaebda09a329f8109844023",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2996387,
+        "known_for_department": "Acting",
+        "name": "ناجي سعد",
+        "original_name": "Nagy Saad",
+        "popularity": 0.9285,
+        "profile_path": "/4IsTeKQFAcLbszcSqU0d1xRDJX6.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "6aaebda83bf60935a4f09193",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165437,
+        "known_for_department": "Acting",
+        "name": "سيد الرومي",
+        "original_name": "Sayed El Romy",
+        "popularity": 0.8575,
+        "profile_path": "/7JwMnPhCDYG5pewMvNSPQCZg0Q5.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "6aaebdb7847c56b96649a8b1",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226098,
+        "known_for_department": "Acting",
+        "name": "سعيد طرابيك",
+        "original_name": "سعيد طرابيك",
+        "popularity": 0.6153,
+        "profile_path": "/4oFrjTGPqio4pOxmEDD1RBYLfwV.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "6aaebdbe17174befaaf09195",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3537986,
+        "known_for_department": "Acting",
+        "name": "Hussein Mamluk",
+        "original_name": "Hussein Mamluk",
+        "popularity": 0.1108,
+        "profile_path": "/1uxCkjUqZutn4VCYbdMEdG2rw9R.jpg",
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "6aaebdcca8f18a2774b9f374",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165685,
+        "known_for_department": "Acting",
+        "name": "علاء زينهم",
+        "original_name": "علاء زينهم",
+        "popularity": 0.9569,
+        "profile_path": "/amqsnj25sAAj951qY6CL35wpOyv.jpg",
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "6aaebdd46b19476dc0083b1a",
+        "order": 11
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5093264,
+        "known_for_department": "Directing",
+        "name": "Adel Yahya",
+        "original_name": "Adel Yahya",
+        "popularity": 0.9531,
+        "profile_path": null,
+        "credit_id": "6aaebdfac555395454dc2f75",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4894763,
+        "known_for_department": "Writing",
+        "name": "Nafea Abdel Hady",
+        "original_name": "Nafea Abdel Hady",
+        "popularity": 0.7534,
+        "profile_path": null,
+        "credit_id": "6aaebe0de9ba225245f67315",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6489991,
+        "known_for_department": "Writing",
+        "name": "Fouad Al Shandawili",
+        "original_name": "Fouad Al Shandawili",
+        "popularity": 0.7518,
+        "profile_path": null,
+        "credit_id": "6aaebe1af9e2d8f065844025",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6489992,
+        "known_for_department": "Production",
+        "name": "Nafea Abdullah",
+        "original_name": "Nafea Abdullah",
+        "popularity": 0.1441,
+        "profile_path": null,
+        "credit_id": "6aaebe4963f61f865d49a8b6",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 565283,
+        "known_for_department": "Camera",
+        "name": "سمير فرج",
+        "original_name": "Samir Farag",
+        "popularity": 0.1106,
+        "profile_path": "/Afo0snwMAF1AWYzywRRER9Mweuc.jpg",
+        "credit_id": "6aaebe5e40f9c1bbc293be04",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3577659,
+        "known_for_department": "Sound",
+        "name": "Hesham Gabr",
+        "original_name": "Hesham Gabr",
+        "popularity": 0.1108,
+        "profile_path": null,
+        "credit_id": "6aaebe6d816c6d9680045171",
+        "department": "Sound",
+        "job": "Music"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eFDl6NGz0j34m3fMfO0Aqc2RinB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

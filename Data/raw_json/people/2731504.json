@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عصام عبد الحميد"
+  ],
+  "biography": "مخرج مصري، عمل مخرجا مساعدا، في عدد من الأعمال منها : مسلسل خرم إبرة عام 2012، ومسلسل أهو ده اللي صار عام 2019.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2731504,
+  "imdb_id": "nm11386980",
+  "known_for_department": "Directing",
+  "name": "عصام عبدالحميد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4358,
+  "profile_path": "/9PPhUHEwiOfYXr7ciBYWPwbF4jc.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm11386980",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1400,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9PPhUHEwiOfYXr7ciBYWPwbF4jc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 933
+      }
+    ]
+  }
+}

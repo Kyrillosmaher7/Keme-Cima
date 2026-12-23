@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "مجدي حنفي",
+    "Majdi Hanafi"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3030274,
+  "imdb_id": "nm9708077",
+  "known_for_department": "Acting",
+  "name": "Majdi Hanafi",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1187,
+  "profile_path": "/7HCt54cYezIBqEzXWBIcf4P2NBk.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm9708077",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "magdy.hanafy.9809",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7HCt54cYezIBqEzXWBIcf4P2NBk.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

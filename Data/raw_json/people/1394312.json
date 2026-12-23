@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1983-01-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1394312,
+  "imdb_id": "nm5928945",
+  "known_for_department": "Acting",
+  "name": "Sami Nasser",
+  "place_of_birth": null,
+  "popularity": 0.5289,
+  "profile_path": "/dzFzAYwxVH5m6SggksBIsxRLKYV.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm5928945",
+    "tvrage_id": null,
+    "wikidata_id": "Q58307447",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dzFzAYwxVH5m6SggksBIsxRLKYV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

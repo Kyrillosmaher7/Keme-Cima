@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 62705,
+  "imdb_id": "nm1242185",
+  "known_for_department": "Sound",
+  "name": "H. Scott Salinas",
+  "place_of_birth": null,
+  "popularity": 0.4107,
+  "profile_path": "/2qo8ZKr3KSI1xkizNEnlQ4FNRlv.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1242185",
+    "tvrage_id": null,
+    "wikidata_id": "Q5628563",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2qo8ZKr3KSI1xkizNEnlQ4FNRlv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 400
+      }
+    ]
+  }
+}

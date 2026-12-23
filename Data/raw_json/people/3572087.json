@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "شوقي طنطاوي"
+  ],
+  "biography": "ممثل مصري بدأ مشواره الفني في منتصف الثمانينيات، وهو ممثل مسرحي وتليفزيوني وأحد أفراد فرقة الفنان محمد صبحي المسرحية، وفي مطلع الألفية الثانية عمل مساعدًا للإخراج في التليفزيون. أدى في المسرح والتليفزيون أدوارًا ثانوية تميل إلى الطابع الكوميدي ومن مسرحياته \"المهزوز\" و\"عائلة ونيس\"و\" ماما أمريكا\" و\"لعبة الست\". ومن المسلسلات التي شارك فيها \"القنفذ\" و\"ملح الارض\" و\"رجل غني فقير جدًا\". يمكن رؤيته في دور مطاوع في مسلسل يوميات ونيس بأجزاءه السبعة.",
+  "birthday": "1953-05-13",
+  "deathday": "2019-07-18",
+  "gender": 2,
+  "homepage": null,
+  "id": 3572087,
+  "imdb_id": "nm9725433",
+  "known_for_department": "Acting",
+  "name": "شوقي طنطاوي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5141,
+  "profile_path": "/1KP0jMmskYRBAP1Y5W0KnKmCdW1.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm9725433",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1KP0jMmskYRBAP1Y5W0KnKmCdW1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wXKhYanDSwphDUbyLf6YxaThj3Y.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9G3emRA3gXUR1tIKBiN6Wr9rihf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

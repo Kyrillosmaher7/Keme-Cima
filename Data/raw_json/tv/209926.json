@@ -1,0 +1,357 @@
+{
+  "adult": false,
+  "backdrop_path": "/mcmZ0WyyqohXIqlRQPjISMgGZCS.jpg",
+  "created_by": [],
+  "episode_run_time": [
+    42
+  ],
+  "first_air_date": "2002-11-06",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 209926,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2003-11-30",
+  "last_episode_to_air": {
+    "id": 5813099,
+    "name": "الحلقة 35",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2003-11-30",
+    "episode_number": 35,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 2,
+    "show_id": 209926,
+    "still_path": null
+  },
+  "name": "العصيان",
+  "next_episode_to_air": null,
+  "networks": [],
+  "number_of_episodes": 68,
+  "number_of_seasons": 2,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "العصيان",
+  "overview": "العصيان مسلسل بطولة محمود ياسين ويدور حول شخصية غنية وشهيرة بالغربية هي حامد الغرباوي ويدور حول صراع الأقارب على الميراث والتوريث و التعرض للإغراء المالي بين أفراد الأسرة الواحدة التي تجعل الابن يطمع في مال أبيه و يحجر عليه تحت إلحاح و ضغط من زوجته وهناك رأفت حفيد الغرباوي الذي يريد الزواج من سلوى التي ظهرت مؤخرا و تقول بأنها حفيده الغرباوي و لم تمت ولكن امه تريد زواجة من ناهد ابنة خاله.",
+  "popularity": 4.3598,
+  "poster_path": "/3X5FejHEI6IGsNKwI1YmgdZIW6l.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2002-11-06",
+      "episode_count": 33,
+      "id": 431852,
+      "name": "العصيان ج1",
+      "overview": "دراما إجتماعية، تناقش العلاقات الإنسانية المتداخلة بين أفراد الأسرة الواحدة وخاصة إذا ما تعرضوا لإغراء المال وهل يفسد نفوس البشر للدرجة التى تجعل الإبن يطمع فى مال أبيه ويطلب الحجر عليه تحت ضغط والحاح زوجته.",
+      "poster_path": null,
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2003-10-27",
+      "episode_count": 35,
+      "id": 308067,
+      "name": "العصيان ج2",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 2,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Miniseries",
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 129473,
+        "known_for_department": "Acting",
+        "name": "محمود ياسين",
+        "original_name": "محمود ياسين",
+        "popularity": 1.0254,
+        "profile_path": "/pGYBLZoB2F0jokdFY1Gob7uJmA5.jpg",
+        "character": "حامد الغرباوي",
+        "credit_id": "631c9d7bb234b90087a52e72",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164333,
+        "known_for_department": "Acting",
+        "name": "نهال عنبر",
+        "original_name": "Nehal Anbar",
+        "popularity": 0.4635,
+        "profile_path": "/c0QcVck8s805TagRQdTGyqBKl0.jpg",
+        "character": "",
+        "credit_id": "631c9de30bb076007b7916ce",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2780944,
+        "known_for_department": "Acting",
+        "name": "فادية عبدالغني",
+        "original_name": "Fadia Abdel Ghani",
+        "popularity": 0.7429,
+        "profile_path": "/l0RhNa9Ah9G6oY5awShufrso64r.jpg",
+        "character": "",
+        "credit_id": "631c9df067dcc90082819ffe",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164724,
+        "known_for_department": "Acting",
+        "name": "أحمد زاهر",
+        "original_name": "أحمد زاهر",
+        "popularity": 0.6659,
+        "profile_path": "/hbhHnt2G2FBFS3HNfwjGc0klL5O.jpg",
+        "character": "",
+        "credit_id": "631c9e0239549a007b7326f9",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2780944,
+        "known_for_department": "Acting",
+        "name": "فادية عبدالغني",
+        "original_name": "Fadia Abdel Ghani",
+        "popularity": 0.7429,
+        "profile_path": "/l0RhNa9Ah9G6oY5awShufrso64r.jpg",
+        "character": "أمال الغرباوي",
+        "credit_id": "67508bf26e101d94911a6810",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164724,
+        "known_for_department": "Acting",
+        "name": "أحمد زاهر",
+        "original_name": "أحمد زاهر",
+        "popularity": 0.6659,
+        "profile_path": "/hbhHnt2G2FBFS3HNfwjGc0klL5O.jpg",
+        "character": "رأفت عاصم الغرباوي",
+        "credit_id": "67508c00f08f95c65222cef1",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 225373,
+        "known_for_department": "Acting",
+        "name": "هادي الجيار",
+        "original_name": "هادي الجيار",
+        "popularity": 0.9068,
+        "profile_path": "/qoSt0Gd38XG4YX2UaC5VAJLk53e.jpg",
+        "character": "عثمان الغرباوي",
+        "credit_id": "67508c19656702a792ffc0d9",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164333,
+        "known_for_department": "Acting",
+        "name": "نهال عنبر",
+        "original_name": "Nehal Anbar",
+        "popularity": 0.4635,
+        "profile_path": "/c0QcVck8s805TagRQdTGyqBKl0.jpg",
+        "character": "الفت الحوتي",
+        "credit_id": "67508c29a93bdea8c250a891",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2534285,
+        "known_for_department": "Acting",
+        "name": "نبيل نور الدين",
+        "original_name": "Nabil Nour El Din",
+        "popularity": 0.8366,
+        "profile_path": "/xEAd4rMVzpfo5q1Or1Q99pQGYLY.jpg",
+        "character": "بهجت عبد ربه",
+        "credit_id": "67508c37f08f95c65222cf12",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2339378,
+        "known_for_department": "Acting",
+        "name": "داليا مصطفى",
+        "original_name": "Dalia Mostafa",
+        "popularity": 0.6226,
+        "profile_path": "/ceCw6VQVFTyFDjqlvkZnvix84E6.jpg",
+        "character": "سلوى عبد ربه",
+        "credit_id": "67508c43656702a792ffc106",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 128281,
+        "known_for_department": "Acting",
+        "name": "رامز جلال",
+        "original_name": "Ramez Galal",
+        "popularity": 0.6118,
+        "profile_path": "/AtDCtYZBTswr4OXJVwvZOhrPUbj.jpg",
+        "character": "حاتم عبد ربه",
+        "credit_id": "67508c57656702a792ffc10b",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1166613,
+        "known_for_department": "Acting",
+        "name": "Hisham Al Meleji",
+        "original_name": "Hisham Al Meleji",
+        "popularity": 0.5152,
+        "profile_path": "/gQZlZTKjR7El03ZrSPPVBGiHZ0F.jpg",
+        "character": "حامد عاصم الغرباوي",
+        "credit_id": "67508c7ecb1e120ccb5ddcc0",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 140923,
+        "known_for_department": "Acting",
+        "name": "إيناس النجار",
+        "original_name": "Inaas ElNaggar",
+        "popularity": 0.2379,
+        "profile_path": "/3e7ENmr3GzDb0xIIkCjxa4NceTa.jpg",
+        "character": "بثينة عاصم الغرباوي",
+        "credit_id": "67508c8ecb1e120ccb5ddcc9",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3111783,
+        "known_for_department": "Acting",
+        "name": "إسماعيل محمود",
+        "original_name": "Ismail Mahmoud",
+        "popularity": 0.3038,
+        "profile_path": "/rJ85LUciOTRH0de973WhxHLcaIv.jpg",
+        "character": "عاصم الغرباوي",
+        "credit_id": "675090da8012f93dbc69a822",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4098992,
+        "known_for_department": "Acting",
+        "name": "عفاف حمدي",
+        "original_name": "Afaf Hamdy",
+        "popularity": 0.8872,
+        "profile_path": "/sesak3F871dFWjiJzk0dEvdz3Ol.jpg",
+        "character": "زوجة عثمان الغرباوي",
+        "credit_id": "675090f88012f93dbc69a836",
+        "order": 17
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1446969,
+        "known_for_department": "Directing",
+        "name": "أحمد السبعاوي",
+        "original_name": "Ahmed El-Sabawy",
+        "popularity": 0.6996,
+        "profile_path": "/ySy3x1pFJwEKxMU1Pdc3hBCKYo2.jpg",
+        "credit_id": "67508cf85ace98ba46d47e36",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260520,
+        "known_for_department": "Creator",
+        "name": "سلامة حمودة",
+        "original_name": "Salama Hammouda",
+        "popularity": 0.0929,
+        "profile_path": null,
+        "credit_id": "675092855201f8c15f179611",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 900,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/oQ7GK4Vv9cfdPB68LKg8Tqg3f5d.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1600
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3X5FejHEI6IGsNKwI1YmgdZIW6l.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 424579,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

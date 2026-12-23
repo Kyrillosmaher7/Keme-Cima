@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سناء فؤاد"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4842582,
+  "imdb_id": "nm8194011",
+  "known_for_department": "Acting",
+  "name": "Sanaa Fouad",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2936,
+  "profile_path": "/wLgY5S7Sv4rIBV3Pq6zn32YIRvY.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm8194011",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "sanaa.fouad.606734",
+    "instagram_id": "sanaafouad6",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wLgY5S7Sv4rIBV3Pq6zn32YIRvY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/a2JxkuVGaKdpCYes3JUgPu3UTz9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/t28aCBVxBn419LnfMEVJxmsal7P.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": "http://www.niallbyrnecomposer.com/",
+  "id": 939646,
+  "imdb_id": "nm0004070",
+  "known_for_department": "Sound",
+  "name": "Niall Byrne",
+  "place_of_birth": "Dublin, Ireland",
+  "popularity": 0.34,
+  "profile_path": "/vesViweZ7my0uJl6qcDZ74KCBUC.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0004070",
+    "tvrage_id": null,
+    "wikidata_id": "Q117217735",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": "niallbyrne_",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 945,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vesViweZ7my0uJl6qcDZ74KCBUC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 630
+      }
+    ]
+  }
+}

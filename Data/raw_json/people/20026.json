@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "사미라 마흐말마프"
+  ],
+  "biography": "",
+  "birthday": "1980-02-15",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 20026,
+  "imdb_id": "nm0538533",
+  "known_for_department": "Directing",
+  "name": "Samira Makhmalbaf",
+  "place_of_birth": "Tehran, Iran",
+  "popularity": 0.4792,
+  "profile_path": "/A0gBIqxeSqvskpf2qcn7EDzmobc.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0538533",
+    "tvrage_id": null,
+    "wikidata_id": "Q432709",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 516,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/A0gBIqxeSqvskpf2qcn7EDzmobc.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 344
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nsnrt6MU7yBrDOjVJRIyWjaYzuG.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.665,
+        "height": 1052,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bHhIgX0P8S0zKfZ5QCTibSBEDOB.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 700
+      }
+    ]
+  }
+}

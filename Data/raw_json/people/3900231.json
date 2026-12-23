@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "مجدي إدريس"
+  ],
+  "biography": "ممثل مصري حاصل على ليسانس آداب ودبلوم دراسات عليا نقد فني من معهد فنون مسرحية. يعمل ممثلا وموظفا بالمسرح القومي. شارك في العديد من الأعمال التلفزيونية والسينمائية مثل (أحلام كو) و(المصير) و(حرث الدنيا) و(مبروك جالك قلق) و(حسن ومرقص).",
+  "birthday": "1969-08-10",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3900231,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "مجدي إدريس",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5979,
+  "profile_path": "/5wBKMF1g2KD8YQOL5Q0cwXJ6qWj.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 895,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5wBKMF1g2KD8YQOL5Q0cwXJ6qWj.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 597
+      }
+    ]
+  }
+}

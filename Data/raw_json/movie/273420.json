@@ -1,0 +1,253 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 273420,
+  "imdb_id": "",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "الهاربتان",
+  "overview": "تدور أحداث الفيلم حول فتاة من الإسكندرية تقرر السفر مع صديقتها إلي القاهرة بعدما راودهما حلم الشهرة والعمل في الوسط الفني، وبينما كانتا الفتاتان تعتقدان أن الجمال وحده هو بوابة العبور لأحلامهما، لكنهما تصطدمان في القاهرة بحقيقة أخري، وهي أن الموهبة وليس الجمال هو الطريق للفن، وبعد مرورهما بضائقة مالية وظروف صعبة تقرر أحداهما العودة إلي الإسكندرية، بينما تعمل الأخرى راقصة.",
+  "popularity": 1.5532,
+  "poster_path": "/a1lmsojZvzJFbZugOsh5AiH3uLH.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2013-12-11",
+  "revenue": 0,
+  "runtime": 95,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "الهاربتان",
+  "title": "الهاربتان",
+  "video": false,
+  "vote_average": 0.5,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1326676,
+        "known_for_department": "Acting",
+        "name": "ريم البارودي",
+        "original_name": "Reem ElBaroudy",
+        "popularity": 0.2493,
+        "profile_path": "/p15h77ySUCXfHouqgzpFg9CuhMO.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "538c035cc3a368713c0021c2",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1326677,
+        "known_for_department": "Acting",
+        "name": "نرمين ماهر",
+        "original_name": "Nermin Maher",
+        "popularity": 0.4177,
+        "profile_path": "/uEs67igsrz7oZFITAvhBrcVLpWH.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "538c037dc3a3687143002049",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1166620,
+        "known_for_department": "Acting",
+        "name": "نجوى فؤاد",
+        "original_name": "Nagwa Fouad",
+        "popularity": 0.7166,
+        "profile_path": "/8bE1pliDb7SmAiHm3AEMu79u25s.jpg",
+        "cast_id": 0,
+        "character": "",
+        "credit_id": "538c034cc3a36871460021b3",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 140837,
+        "known_for_department": "Acting",
+        "name": "راندا البحيري",
+        "original_name": "راندا البحيري",
+        "popularity": 0.2287,
+        "profile_path": "/9ZpESRYq72kF4CxX86TuSVBXBBo.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "538c036dc3a368714b002061",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1326678,
+        "known_for_department": "Acting",
+        "name": "سمير صبري",
+        "original_name": "سمير صبري",
+        "popularity": 0.949,
+        "profile_path": "/qNCXv1BxUdkSov7pOQmaFiWxCzX.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "538c038fc3a368713f00208f",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164338,
+        "known_for_department": "Acting",
+        "name": "هياتم",
+        "original_name": "Hayatem",
+        "popularity": 0.4026,
+        "profile_path": "/3N1VF6VybQrWeIT6XNqyyd1t7oB.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "63e8e499d388ae00b63a0e55",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3524138,
+        "known_for_department": "Acting",
+        "name": "Hisham Abdallah",
+        "original_name": "Hisham Abdallah",
+        "popularity": 0.3328,
+        "profile_path": null,
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "63e8e49e1277780081a3fd71",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3041030,
+        "known_for_department": "Acting",
+        "name": "محمد عبدالحافظ",
+        "original_name": "Mohamed Abdel Hafez",
+        "popularity": 1.466,
+        "profile_path": "/tA8t8dc21bu5IJGjX31yKpXxaku.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "63e8e4a99512e100e3d10649",
+        "order": 7
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3604356,
+        "known_for_department": "Directing",
+        "name": "أحمد النحاس",
+        "original_name": "Ahmed El Nahas",
+        "popularity": 0.6197,
+        "profile_path": "/aLlBfVUA2YLy5TJs6R2ngqHBJIn.jpg",
+        "credit_id": "63e8e4ce12777800895fa806",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3604356,
+        "known_for_department": "Directing",
+        "name": "أحمد النحاس",
+        "original_name": "Ahmed El Nahas",
+        "popularity": 0.6197,
+        "profile_path": "/aLlBfVUA2YLy5TJs6R2ngqHBJIn.jpg",
+        "credit_id": "63e8e4d6d388ae008698c0fc",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3917261,
+        "known_for_department": "Editing",
+        "name": "Mohamed El Nahhas",
+        "original_name": "Mohamed El Nahhas",
+        "popularity": 0.0834,
+        "profile_path": null,
+        "credit_id": "63e8e50cd388ae00d2b2e307",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223718,
+        "known_for_department": "Sound",
+        "name": "عمرو إسماعيل",
+        "original_name": "Amr Ismail",
+        "popularity": 0.3216,
+        "profile_path": "/mfvOMpnUBfNu2KWuwEB1gO9uekG.jpg",
+        "credit_id": "63e8e4e79512e100a97dc374",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2593968,
+        "known_for_department": "Acting",
+        "name": "سميحة أيوب",
+        "original_name": "سميحة أيوب",
+        "popularity": 0.3776,
+        "profile_path": "/v9UWzWFkewvX4ZRnYI7bXy0kII3.jpg",
+        "credit_id": "63e8e4f463aad2008f85ea16",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/a1lmsojZvzJFbZugOsh5AiH3uLH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

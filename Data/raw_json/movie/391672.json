@@ -1,0 +1,309 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 391672,
+  "imdb_id": "",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "البار",
+  "overview": "تدور أحداث الفيلم في أحد البارات حيث يتعرض لقصص أربع فتيات والمشاكل التى يتعرضن لها والخلافات التى تنشأ بينهن نتيجة اختلاف شخصية كل منهن وطريقة تفكيرها ورؤيتها للحياة عن الأخرى وتحكم (محمد أحمد ماهر) في حياة تلك الفتيات.",
+  "popularity": 1.1586,
+  "poster_path": "/oMZtSQ53ZYG6ViallocxrzWl8Bl.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2012-08-19",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "البار",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2565244,
+        "known_for_department": "Acting",
+        "name": "محمد أحمد ماهر",
+        "original_name": "Mohamed Ahmed Maher",
+        "popularity": 0.4832,
+        "profile_path": "/zcLAyiOifZohNEkxkmtGaimojwi.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "67881d8b94d95839f3ad0320",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5181587,
+        "known_for_department": "Acting",
+        "name": "Mahitab Salah El Din",
+        "original_name": "Mahitab Salah El Din",
+        "popularity": 0.7296,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "67881d9479cf13ee41ad0444",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3557751,
+        "known_for_department": "Acting",
+        "name": "مي فخري",
+        "original_name": "Mai Fakhry",
+        "popularity": 0.2882,
+        "profile_path": "/bPrxAWe7KM9r5TUW2d1jtqCI79R.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "67881d9f94d95839f3ad0326",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1165691,
+        "known_for_department": "Acting",
+        "name": "Mona Mamdouh",
+        "original_name": "Mona Mamdouh",
+        "popularity": 0.5803,
+        "profile_path": "/sb7YfcHVimTOzD8vKBk5wOvAVXW.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "67881da645f296f6011d1fef",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2536595,
+        "known_for_department": "Acting",
+        "name": "مي القاضي",
+        "original_name": "Mai Elkady",
+        "popularity": 0.3443,
+        "profile_path": "/3vJ9tqCgl0vztpJbzeN8o3nzstw.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "67881db188c55856d51d2175",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2245027,
+        "known_for_department": "Acting",
+        "name": "Roham Maher",
+        "original_name": "Roham Maher",
+        "popularity": 0.2323,
+        "profile_path": null,
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "67881dba79cf13ee41ad0480",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226886,
+        "known_for_department": "Acting",
+        "name": "علي الطيب",
+        "original_name": "Ali Al Tayeb",
+        "popularity": 0.6132,
+        "profile_path": "/l8aLvVPKqwYqj1QdTXRditfpVRn.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "67881dc679cf13ee41ad048a",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3543058,
+        "known_for_department": "Acting",
+        "name": "Reham Nabil",
+        "original_name": "Reham Nabil",
+        "popularity": 0.1376,
+        "profile_path": null,
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "67881dcd88c55856d51d21ad",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3172812,
+        "known_for_department": "Acting",
+        "name": "شريف صبحي",
+        "original_name": "Sherif Sobhi",
+        "popularity": 0.6715,
+        "profile_path": "/7ZWpV8opWJzTNZeNf3M5O24whlf.jpg",
+        "cast_id": 9,
+        "character": "",
+        "credit_id": "67881ddf88c55856d51d21c1",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3212339,
+        "known_for_department": "Acting",
+        "name": "كريم عبدالجواد",
+        "original_name": "Karim Abduljawwad",
+        "popularity": 0.2358,
+        "profile_path": "/spAJdvAFlrhEVxpKHmtdDhZvTVg.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "67881de694d95839f3ad035e",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2536627,
+        "known_for_department": "Acting",
+        "name": "أحمد بجة",
+        "original_name": "Ahmed Bagga",
+        "popularity": 0.1427,
+        "profile_path": "/7krMi6WJXggROG3QvBDBWtbs82s.jpg",
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "67881df555e49bed5e975ee2",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1965177,
+        "known_for_department": "Acting",
+        "name": "أحمد عبدالله محمود",
+        "original_name": "Ahmed Abdallah Mahmoud",
+        "popularity": 0.362,
+        "profile_path": "/n2xBVEhFimmgP92MrKNn7N9lNhu.jpg",
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "67881dfc55e49bed5e975ee5",
+        "order": 11
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164286,
+        "known_for_department": "Directing",
+        "name": "مازن الجبلي",
+        "original_name": "مازن الجبلي",
+        "popularity": 0.4789,
+        "profile_path": null,
+        "credit_id": "67881e141403701c991d2254",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4905606,
+        "known_for_department": "Writing",
+        "name": "Mostafa Salem",
+        "original_name": "Mostafa Salem",
+        "popularity": 0.3905,
+        "profile_path": null,
+        "credit_id": "67881e1f2ba9fb7c5ead0437",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5181612,
+        "known_for_department": "Sound",
+        "name": "Moataz Basyuni",
+        "original_name": "Moataz Basyuni",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "67881e2a55e49bed5e975efd",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5181635,
+        "known_for_department": "Art",
+        "name": "Bahaa Adnan",
+        "original_name": "Bahaa Adnan",
+        "popularity": 0.0843,
+        "profile_path": null,
+        "credit_id": "67881e3655e49bed5e975f0d",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5181637,
+        "known_for_department": "Camera",
+        "name": "Amr Sallam",
+        "original_name": "Amr Sallam",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "67881e4388c55856d51d21ed",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oMZtSQ53ZYG6ViallocxrzWl8Bl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

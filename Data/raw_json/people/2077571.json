@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "نجلاء يونس"
+  ],
+  "biography": "حاصلة على ليسانس الآداب قسم علوم المسرح ـ شعبة التمثيل والإخراج بجامعة حلوان لسنة 2001.\n\nحاصلة على دبلوم الرقص الحديث من صندوق التنمية الثقافية (تابع لوزارة الثقافة) 2005.\n\nحاصلة على دبلوم التمثيل من مركز الإبداع الفني (ورشة أ خالد جلال).\n\nعضوة باستوديو الممثل (أ/أحمد كمال)\n\nعضوة عاملة بنقابة المهن التمثيلية. وممثلة معتمدة بالإذاعة المصرية.\n\nمن أعمالها مسلسل أنا عشقت ومسرحية أمين وشركاه",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2077571,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "نجلاء يونس",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3789,
+  "profile_path": "/8coBgbQr1RNsUQjosrjQTEV5gmi.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "naglaa.younes",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": "nogayounes",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8coBgbQr1RNsUQjosrjQTEV5gmi.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xN8djnAcv16y2gWIxZvg2Dh1TFM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tfDriiy7O5rVYZ70UvDsyyGlOH7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

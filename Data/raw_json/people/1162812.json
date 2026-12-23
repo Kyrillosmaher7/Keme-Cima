@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ملك أحمد زاهر",
+    "ملك أحمد سمير زاهر"
+  ],
+  "biography": "ممثلة مصرية، من مواليد 1 يوليو عام 2002. وهى أبنة الفنان أحمد زاهر. بدأت التمثيل وهى طفلة، وكان أول ظهور لها في فيلم كابتن هيما في عام 2008، مع تامر حسني. ومن أشهر أعمالها، فيلم عمر وسلمى 2 في عام 2009، ومسلسل الحارة في عام 2010، ومسلسل القاصرات في عام 2013، ومسلسل نسل الأغراب في عام 2021.",
+  "birthday": "2002-07-01",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1162812,
+  "imdb_id": "nm10380625",
+  "known_for_department": "Acting",
+  "name": "ملك أحمد زاهر",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3417,
+  "profile_path": "/2wpsDLcUpwPxyLK7ggQk6TclyFp.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm10380625",
+    "tvrage_id": null,
+    "wikidata_id": "Q12244972",
+    "facebook_id": "MalakZaher.Official",
+    "instagram_id": "malak.ahmed.zaherr",
+    "tiktok_id": "malakahmedzaher",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 717,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2wpsDLcUpwPxyLK7ggQk6TclyFp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 478
+      }
+    ]
+  }
+}

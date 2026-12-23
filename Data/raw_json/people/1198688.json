@@ -1,0 +1,66 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Ahmed Hegazi",
+    "أحمد حجازي",
+    "أحمد عبدالهادى حجازى"
+  ],
+  "biography": "اسمه أحمد عبدالهادى حجازى لمع فى فيلم المومياء لشادى عبدالسلام\n\nمن أعماله:\n\nمسلسل رأفت الهجان ج1[1988] مسلسل ليالي الحلمية ج1[1987] فيلم المومياء[1969] مسلسل الضوء الشارد[1998] فيلم أحلام هند وكاميليا[1988]",
+  "birthday": "1935-06-18",
+  "deathday": "2002-06-15",
+  "gender": 2,
+  "homepage": null,
+  "id": 1198688,
+  "imdb_id": "nm0373686",
+  "known_for_department": "Acting",
+  "name": "أحمد حجازي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1529,
+  "profile_path": "/1y6Damwe7nFzmr8oHfhBoLpq586.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0373686",
+    "tvrage_id": null,
+    "wikidata_id": "Q3518043",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2560,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1y6Damwe7nFzmr8oHfhBoLpq586.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1707
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 504,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jMdl6ML9Niq8AvA0LGz9W7ffrpd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 336
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 460,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pkV4bHSqiKDZfA8Lwbvx27CWY28.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 307
+      }
+    ]
+  }
+}

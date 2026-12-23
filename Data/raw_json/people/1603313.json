@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "The Predator"
+  ],
+  "biography": "",
+  "birthday": "1986-09-05",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://www.francisngannou.com/",
+  "id": 1603313,
+  "imdb_id": "nm7791956",
+  "known_for_department": "Acting",
+  "name": "Francis Ngannou",
+  "place_of_birth": "Batié, Cameroon",
+  "popularity": 0.6989,
+  "profile_path": "/bqsMNyt9XDEGpfxEVHNN1zKyNch.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7791956",
+    "tvrage_id": null,
+    "wikidata_id": "Q23883298",
+    "facebook_id": "Francis-NGannou-1623144494593901",
+    "instagram_id": "francisngannou",
+    "tiktok_id": null,
+    "twitter_id": "francis_ngannou",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bqsMNyt9XDEGpfxEVHNN1zKyNch.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1536,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fUAHztJIXUW2iTkWLGJkJSY0JWU.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1025
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1358,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tO8nDOYxOGNZ8Se1jqb47KxZmgR.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 906
+      }
+    ]
+  }
+}

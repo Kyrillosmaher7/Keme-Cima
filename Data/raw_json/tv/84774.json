@@ -1,0 +1,427 @@
+{
+  "adult": false,
+  "backdrop_path": "/5KjR4YYrtyumNRrs4vRThuMwkdk.jpg",
+  "created_by": [
+    {
+      "id": 1305282,
+      "credit_id": "5fce0ac6dc8647003e18503d",
+      "name": "أسد فولادكار",
+      "original_name": "أسد فولادكار",
+      "gender": 2,
+      "profile_path": "/8CycPlaQYrd6VAeJ9asYIfJwb1w.jpg"
+    }
+  ],
+  "episode_run_time": [],
+  "first_air_date": "2006-09-24",
+  "genres": [
+    {
+      "id": 10751,
+      "name": "عائلي"
+    },
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "",
+  "id": 84774,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2016-06-16",
+  "last_episode_to_air": {
+    "id": 7674700,
+    "name": "الحلقة 35",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2016-06-16",
+    "episode_number": 35,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": 26,
+    "season_number": 10,
+    "show_id": 84774,
+    "still_path": null
+  },
+  "name": "راجل وست ستات",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 1054,
+      "logo_path": "/32tQMhkKVygMWt5C7WhW8c5fywN.png",
+      "name": "MBC MASR",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 334,
+  "number_of_seasons": 10,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "راجل و ٦ ستات",
+  "overview": "يواصل عادل (أشرف عبدالباقي) مواقفه اليومية المليئة بالكثير من المفارقات الكوميدية مع جميع افراد عائلته الذين يعيشون معه في نفس المنزل: زوجته، والدته، شقيقته، حماته، شقيقة زوجته، ابنته، بالاضافة إلى رمزي الذي يعمل معه في البازار الذي يملكه عادل.",
+  "popularity": 11.6891,
+  "poster_path": "/kp2DiPrglWFpqb4LqtEZIETuWcM.jpg",
+  "production_companies": [
+    {
+      "id": 123683,
+      "logo_path": "/1QSFD1IbildgNwzdi7S4P3qFX1A.png",
+      "name": "سكرين 2000",
+      "origin_country": "EG"
+    },
+    {
+      "id": 91310,
+      "logo_path": "/l1zncvBFqgVmA6XohN9o7rJxet8.png",
+      "name": "Cedars Art Production",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2006-09-24",
+      "episode_count": 30,
+      "id": 125789,
+      "name": "الموسم 1",
+      "overview": "تثبت حياة عادل المنزلية أنها مضطربة لأنه يعيش مع 6 نساء: زوجته وابنته وأمه وأخته وحماته وأخته. كما أنه يواجه صراعات في حياته المهنية، إذ أن معاناته مع رمزي، الموظف الغبي في السوق، لا تنتهي أبدًا.",
+      "poster_path": "/93oSWlql0Q3PCdoJZxVoaxjMLZ.jpg",
+      "season_number": 1,
+      "vote_average": 7.2
+    },
+    {
+      "air_date": "2007-05-03",
+      "episode_count": 30,
+      "id": 125784,
+      "name": "الموسم 2",
+      "overview": "مع اقتراب الذكرى السنوية التاسعة لزواج عادل ورانيا، يحلم الزوجان بامتلاك منزل خاص بهما بعيدًا عن أسرتهما، لكن كل خططهما لتحقيق حلمهما لا تفي بأي شيء، تاركين الأسرة لخوض مغامرات جديدة بشكل منفصل. حلقات متصلة.",
+      "poster_path": "/qZNT5iMKJcBX45XSRiTHLznPxKu.jpg",
+      "season_number": 2,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2008-09-01",
+      "episode_count": 34,
+      "id": 125785,
+      "name": "الموسم 3",
+      "overview": "يستمر صراع عادل مع النساء الست الذين يعيش معهم. بينما يحاول كل فرد من أفراد الأسرة شق طريقه الخاص، تؤدي كل محاولاتهم إلى نتائج غير متوقعة.",
+      "poster_path": "/r0omObfdHUYN1azjhtmWb8QLcMB.jpg",
+      "season_number": 3,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2009-05-07",
+      "episode_count": 34,
+      "id": 125786,
+      "name": "الموسم 4",
+      "overview": "تواجه العائلة عددًا من المواقف المضحكة حيث يحاول عادل الموازنة بين إدارة السوق والسيطرة على حياته الشخصية والنساء الذين يعيش معهم.",
+      "poster_path": "/cBMuaJC0Foknb3ruM1X7tv9ACXs.jpg",
+      "season_number": 4,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2009-08-22",
+      "episode_count": 34,
+      "id": 125787,
+      "name": "الموسم 5",
+      "overview": "يقدم هذا الموسم لمحة عن حياة رمزي ومشاريع عادل الجديدة التي تهدف إلى تحسين وضعه المالي، وكل ذلك يعرض الأسرة للعديد من المواقف المضحكة.",
+      "poster_path": "/uX89V0hoyq8VTSCt085DuGI58eN.jpg",
+      "season_number": 5,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2010-02-28",
+      "episode_count": 34,
+      "id": 125788,
+      "name": "الموسم 6",
+      "overview": "في أعقاب رحيل رمزي، يبدأ عادل فصلًا جديدًا في حياته بترك البازار وافتتاح مطعم فول وفلافل، كل ذلك على أمل تحسين وضعه المالي والسيطرة على حياته التي يتقاسمها مع ست نساء.",
+      "poster_path": "/k7LKTbEML1DZYka4vx7aMTqlFrU.jpg",
+      "season_number": 6,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2010-08-11",
+      "episode_count": 34,
+      "id": 125794,
+      "name": "الموسم 7",
+      "overview": "يستمر عادل في النضال من أجل البقاء على قيد الحياة في قطار الملاهي الذي يعيشه، بين سلوك زوجته رانيا المتقلب، وشراسة أخته سناء، وهيجان ابنته ياسمين، ومشاكل أخت زوجته نجلاء المراهقة، والصراع الدائم بين والدته ووالدته. حماته.",
+      "poster_path": "/bd8wMggM4hqtQO7D7eSXXyILl5c.jpg",
+      "season_number": 7,
+      "vote_average": 8.0
+    },
+    {
+      "air_date": "2011-07-31",
+      "episode_count": 34,
+      "id": 125795,
+      "name": "الموسم 8",
+      "overview": "تستمر معاناة عادل التي لا تنتهي في المنزل بسبب عيشه تحت سقف واحد مع ست نساء: زوجته وابنته وأخته وأخت زوجته وأمه وزوجته، مما يضعه في العديد من المواقف الكوميدية.",
+      "poster_path": "/dvwuR5q4PhBNuYCof4ZVCskGLQ5.jpg",
+      "season_number": 8,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2016-01-02",
+      "episode_count": 35,
+      "id": 125796,
+      "name": "الموسم 9",
+      "overview": "ويصدم عادل عندما يعود رمزي بعد غياب طويل. يمر الاثنان بالعديد من المواقف الكوميدية مع قريبات عادل، حيث يحاول عادل الموازنة بين حياته مع ست نساء وعمله مع رمزي في البازار.",
+      "poster_path": "/2d20DC6X7YHIajSAo2mUF5TSCbm.jpg",
+      "season_number": 9,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2016-05-01",
+      "episode_count": 35,
+      "id": 114042,
+      "name": "الموسم 10",
+      "overview": "وتستمر مغامرات عادل الكوميدية مع عائلته، بما في ذلك النساء الست الذين يعيش معهم، وابن عمه رمزي الذي يعمل معه في السوق الخاص به.",
+      "poster_path": "/yQOORiFp6N8rPvyO7uenVLUUyjN.jpg",
+      "season_number": 10,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 7.5,
+  "vote_count": 4,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1663014,
+        "known_for_department": "Acting",
+        "name": "أشرف عبدالباقي",
+        "original_name": "أشرف عبدالباقي",
+        "popularity": 0.7768,
+        "profile_path": "/5Kazsywa6e7bftoQcJEGXCLJHRZ.jpg",
+        "character": "Adel/Rawwash",
+        "credit_id": "5dc372da8d22fc00143cf36a",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1162372,
+        "known_for_department": "Acting",
+        "name": "لقاء الخميسي",
+        "original_name": "لقاء الخميسي",
+        "popularity": 0.7811,
+        "profile_path": "/tLtGPJHNnAvoFAaqOz4Q0Cf6CRy.jpg",
+        "character": "Rania",
+        "credit_id": "5e8b269ac4ad590015ff81ab",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2781236,
+        "known_for_department": "Acting",
+        "name": "نيفين محمد",
+        "original_name": "Niveen Mohamed",
+        "popularity": 0.1869,
+        "profile_path": null,
+        "character": "Naglaa",
+        "credit_id": "5f62a726069f0e0037a0a495",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164349,
+        "known_for_department": "Acting",
+        "name": "منة عرفة",
+        "original_name": "Menna Arafa",
+        "popularity": 0.4412,
+        "profile_path": "/hgPm7TthqrOE2PkwlWvZ8g93nUT.jpg",
+        "character": "Yasmin",
+        "credit_id": "5e8b26b2ffd44d00181ad932",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2746651,
+        "known_for_department": "Acting",
+        "name": "نهى لطفي",
+        "original_name": "Noha Lotfy",
+        "popularity": 0.6106,
+        "profile_path": "/cg5nY3Z9yRrIU5dYpPLEvOSraCq.jpg",
+        "character": "",
+        "credit_id": "5f41955d99d5c3003ab4b695",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 236348,
+        "known_for_department": "Acting",
+        "name": "مها أبو عوف",
+        "original_name": "Maha Abou Ouf",
+        "popularity": 0.6032,
+        "profile_path": "/y5BBlncr05G621ftcHnfbLse6l1.jpg",
+        "character": "Mageeda",
+        "credit_id": "5f62a77493388b0037603313",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226114,
+        "known_for_department": "Acting",
+        "name": "سامح حسين",
+        "original_name": "Sameh Hussein",
+        "popularity": 0.506,
+        "profile_path": "/9pvQYPlo9V1AGVEci5wu808RipM.jpg",
+        "character": "Ramzi",
+        "credit_id": "5f62a699ce5d8200369f8603",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226097,
+        "known_for_department": "Acting",
+        "name": "زيزي مصطفى",
+        "original_name": "زيزي مصطفى",
+        "popularity": 0.7593,
+        "profile_path": "/iOIwzGDMa4gwnr3IJJ3X8HUwa74.jpg",
+        "character": "Enaam",
+        "credit_id": "5f62a754d236e60034752ed0",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226098,
+        "known_for_department": "Acting",
+        "name": "سعيد طرابيك",
+        "original_name": "سعيد طرابيك",
+        "popularity": 0.6153,
+        "profile_path": "/4oFrjTGPqio4pOxmEDD1RBYLfwV.jpg",
+        "character": "Said",
+        "credit_id": "5f62a7ecdb154f003602ddbb",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1534742,
+        "known_for_department": "Acting",
+        "name": "إنتصار",
+        "original_name": "إنتصار",
+        "popularity": 0.9504,
+        "profile_path": "/ljvthYcSu8we0v2CZ1511Dl5LUL.jpg",
+        "character": "",
+        "credit_id": "63785962976e4800aadaf172",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4884370,
+        "known_for_department": "Acting",
+        "name": "حمدي الرملي",
+        "original_name": "Hamdy El Ramly",
+        "popularity": 0.6592,
+        "profile_path": "/kQWk1Grj6QH7eGkPIvPzmKA36uD.jpg",
+        "character": "ابو العيون",
+        "credit_id": "6730818b6be32e3055d3b1ef",
+        "order": 10
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1305282,
+        "known_for_department": "Directing",
+        "name": "أسد فولادكار",
+        "original_name": "أسد فولادكار",
+        "popularity": 0.4859,
+        "profile_path": "/8CycPlaQYrd6VAeJ9asYIfJwb1w.jpg",
+        "credit_id": "5fce1228a67254004078a713",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4706490,
+        "known_for_department": "Writing",
+        "name": "باسم حسين",
+        "original_name": "Bassem Hussein",
+        "popularity": 0.0978,
+        "profile_path": null,
+        "credit_id": "6a53fced280f5f7c57e6cadf",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5KjR4YYrtyumNRrs4vRThuMwkdk.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 4.229,
+        "height": 266,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/eMShVn8LvgT98gkdvXsjqn7AvxS.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1125
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/kp2DiPrglWFpqb4LqtEZIETuWcM.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt2239971",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 287586,
+    "tvrage_id": null,
+    "wikidata_id": "Q11042607",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

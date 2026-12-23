@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "다니스 타노비치"
+  ],
+  "biography": "",
+  "birthday": "1969-02-20",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 20028,
+  "imdb_id": "nm0849786",
+  "known_for_department": "Directing",
+  "name": "Danis Tanović",
+  "place_of_birth": " Zenica, Bosnia and Herzegovina, Yugoslavia (now Zenica, Bosnia and Herzegovina)",
+  "popularity": 0.6057,
+  "profile_path": "/76GowczFt5uHd9q80KH1BqYM3OY.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/03wyyk",
+    "freebase_id": null,
+    "imdb_id": "nm0849786",
+    "tvrage_id": null,
+    "wikidata_id": "Q313497",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/76GowczFt5uHd9q80KH1BqYM3OY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  }
+}

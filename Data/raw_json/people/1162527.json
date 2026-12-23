@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "خالد طلعت"
+  ],
+  "biography": "ممثل مصري، ومن أشهر أعماله، فيلم جاءنا البيان التالي في عام 2001، وفيلم الفرح في عام 2009، وفيلم اللمبي 8 جيجا في عام 2010،\n\nومسلسل بين السرايات في عام 2015، وفيلم أبو شنب في عام 2016.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1162527,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "خالد طلعت",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2175,
+  "profile_path": "/4sxcs8aXyRMB4ljbBEVLhhJDCWJ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ActorKhaledTalaat",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4sxcs8aXyRMB4ljbBEVLhhJDCWJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

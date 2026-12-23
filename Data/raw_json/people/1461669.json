@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Jean Pierre Mas"
+  ],
+  "biography": "",
+  "birthday": "1948-10-22",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1461669,
+  "imdb_id": "nm0556004",
+  "known_for_department": "Sound",
+  "name": "Jean-Pierre Mas",
+  "place_of_birth": "Ria-Sirach, France",
+  "popularity": 0.2421,
+  "profile_path": "/zx3HakacjDMu8DRVcpIvY5Bs24G.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0556004",
+    "tvrage_id": null,
+    "wikidata_id": "Q1685230",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 460,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zx3HakacjDMu8DRVcpIvY5Bs24G.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 307
+      }
+    ]
+  }
+}

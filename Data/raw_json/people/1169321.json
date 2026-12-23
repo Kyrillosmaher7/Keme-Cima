@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Mohamed El-Tagy",
+    "Mohamed ElTagy",
+    "Mohamed El Tagy"
+  ],
+  "biography": "ممثل مصري، عمل في المجال الفني منذ أواخر السبعينات، وذلك في عشرات الأدوار المساعدة بين السينما والتليفزيون والمسرح، لكن كانت أغلب مشاركاته تليفزيونية، ومن أهمها: (هو وهي، بوابة الحلواني، لا، الزيني بركات، أبو ضحكة جنان).",
+  "birthday": "1954-04-28",
+  "deathday": "2026-08-30",
+  "gender": 2,
+  "homepage": null,
+  "id": 1169321,
+  "imdb_id": "nm2669445",
+  "known_for_department": "Acting",
+  "name": "محمد التاجي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6372,
+  "profile_path": "/ohIrXTSigANdYVobCdYSTnJ1tkF.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm2669445",
+    "tvrage_id": null,
+    "wikidata_id": "Q56529236",
+    "facebook_id": "share",
+    "instagram_id": "eltagym",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ohIrXTSigANdYVobCdYSTnJ1tkF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

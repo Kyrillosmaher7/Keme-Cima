@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد علي"
+  ],
+  "biography": "ممثل مصري، شارك بالتمثيل في مسلسل البرنسيسة بيسة عام 2019، ومسرحية جوازة معفرتة عام 2021، ومسلسل فلانتينو عام 2020.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3335067,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد علي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1002,
+  "profile_path": "/myBdHxbafybPvlqQOR0Ejx22VD2.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ahmed.ali.actor",
+    "instagram_id": "ahmedaliiofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/myBdHxbafybPvlqQOR0Ejx22VD2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

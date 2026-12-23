@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أمينة خليل",
+    "Amina Khalil"
+  ],
+  "biography": "ممثلة مصرية ولدت في الولايات المتحدة الأمريكية، وعمها هو الموسيقار يحيى خليل. درست التمثيل في الجامعة الأمريكية التي تخرجت منها عام 2009، ثم سافرت إلى الولايات المتحدة حيث درست في مسرح لي ستراسبرغ ومعهد السينما هناك. شاركت في عدد من الأعمال التلفزيونية والسينمائية، فمن أعمالها في التلفزيون (طرف ثالث، شربات لوز، نكدب لو قلنا مبنحبش، جراند أوتيل)، وفي السينما شاركت في أفلام (عشم، خانة اليك).",
+  "birthday": "1988-10-26",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1470618,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أمينة خليل",
+  "place_of_birth": "USA",
+  "popularity": 1.1372,
+  "profile_path": "/eHJBpaypMN52VSIF84r5MgvC0Mr.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "AminaKhalilOfficial",
+    "instagram_id": "aminakhalilofficial",
+    "tiktok_id": null,
+    "twitter_id": "2aydamina",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2653,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eHJBpaypMN52VSIF84r5MgvC0Mr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1769
+      }
+    ]
+  }
+}

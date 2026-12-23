@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سماح أنور",
+    "Самах Анвар"
+  ],
+  "biography": "ممثلة ومخرجة مصرية. درست اللغة الفرنسية بكلية الآداب في جامعة القاهرة. اشتهرت بأدوار الحركة في السينما المصرية، ومن أشهر أفلامها (حالة تلبس، بنت مشاغبة جدًا). مثلت على المسرح والتلفزيون، ومن أعمالها التلفزيونية (ذئاب الجبل، الحساب، ونيس وأيامه)، ومن أعمالها المسرحية (راقصة قطاع عام، أولاد الشوارع). ابتعدت عن الشاشة لعدة سنوات بسبب حادث سيارة، ثم عادت للأضواء من خلال برنامج (تجربتي) في محطة فضائية عام 2002، وشاركت بعدها في عدة مسلسلات منها (أزهار، ونيس وأيامه، نظرية الجوافة).",
+  "birthday": "1965-04-22",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1350962,
+  "imdb_id": "nm1689300",
+  "known_for_department": "Acting",
+  "name": "سماح أنور",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.2867,
+  "profile_path": "/l8qoHeDrHdqYZz1wUDCfurbHMzF.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1689300",
+    "tvrage_id": null,
+    "wikidata_id": "Q7408463",
+    "facebook_id": "SamahAnwarEg",
+    "instagram_id": "samahanwarofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/l8qoHeDrHdqYZz1wUDCfurbHMzF.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/Agiu6wncuhfE9ThUsPCSQs7VFN5.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 300
+      }
+    ]
+  }
+}

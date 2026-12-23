@@ -1,0 +1,187 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "created_by": [],
+  "episode_run_time": [],
+  "first_air_date": "2015-06-18",
+  "genres": [
+    {
+      "id": 10762,
+      "name": "أطفال"
+    },
+    {
+      "id": 16,
+      "name": "رسوم متحركة"
+    }
+  ],
+  "homepage": "",
+  "id": 227180,
+  "in_production": false,
+  "languages": [],
+  "last_air_date": "2015-07-17",
+  "last_episode_to_air": {
+    "id": 6779413,
+    "name": "الحلقة 30",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2015-07-17",
+    "episode_number": 30,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 1,
+    "show_id": 227180,
+    "still_path": null
+  },
+  "name": "قصص الآيات في القرآن",
+  "next_episode_to_air": null,
+  "networks": [],
+  "number_of_episodes": 30,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "The Stories Behind the Verses of the Quran",
+  "overview": "الطفل (صفي الدين) حفيد القاضي أصبح ماهرا فى الرماية بالقوس والسهم ، وذات يوم يصيب حمامة زاجلة في قدمها رسالة ، يعاتبه جده القاضي على إيذاء الحمامة المسكينة ، ثم يكتشف الرسالة",
+  "popularity": 3.5822,
+  "poster_path": "/cvo2vjLXt2n1TRuqX4mOZM87DKY.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2015-06-18",
+      "episode_count": 30,
+      "id": 342435,
+      "name": "Season 1",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1157291,
+        "known_for_department": "Acting",
+        "name": "يحيى الفخراني",
+        "original_name": "يحيى الفخراني",
+        "popularity": 1.3556,
+        "profile_path": "/lzQT2AX0yDTe63eYMjFuTIUGf4X.jpg",
+        "character": "",
+        "credit_id": "646fdf49336e01014b622120",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 932081,
+        "known_for_department": "Acting",
+        "name": "ماجد الكدواني",
+        "original_name": "ماجد الكدواني",
+        "popularity": 1.025,
+        "profile_path": "/iBOBl5XrufQr67yqUU7YOUXoY54.jpg",
+        "character": "",
+        "credit_id": "646fdf5277070001367eb75a",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 140895,
+        "known_for_department": "Acting",
+        "name": "ريهام عبدالغفور",
+        "original_name": "ريهام عبدالغفور",
+        "popularity": 1.1643,
+        "profile_path": "/nLYYmE7KYZT4yVgr4dnoCRlFdfZ.jpg",
+        "character": "",
+        "credit_id": "646fdf5b336e0101097161b3",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 213343,
+        "known_for_department": "Acting",
+        "name": "سوسن بدر",
+        "original_name": "Sawsan Badr",
+        "popularity": 1.1892,
+        "profile_path": "/yHgnipZ0bDUjjdf1Pu9S7bEhcun.jpg",
+        "character": "",
+        "credit_id": "646fdf63c5ada50135837f0e",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226438,
+        "known_for_department": "Acting",
+        "name": "هند صبري",
+        "original_name": "هند صبري",
+        "popularity": 1.3645,
+        "profile_path": "/o8Cn0nzoUpsA6d8dORsZJWGVTCB.jpg",
+        "character": "",
+        "credit_id": "646fdf6c5437f501475eae64",
+        "order": 4
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3577590,
+        "known_for_department": "Sound",
+        "name": "محمود طلعت",
+        "original_name": "Mahmoud Talaat",
+        "popularity": 0.1531,
+        "profile_path": "/v8LE3nw3semAJrc2cpCk8dzqJRV.jpg",
+        "credit_id": "64a71a8d65c26c00eb2a2663",
+        "department": "Sound",
+        "job": "Music"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cvo2vjLXt2n1TRuqX4mOZM87DKY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

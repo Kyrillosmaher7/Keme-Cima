@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "لمياء الأمير"
+  ],
+  "biography": "ممثلة مصرية. بدأت حياتها الفنية مع بداية ثمانينات القرن العشرين، وكانت بدايتها من خلال المسرح حيث شاركت بمسرحية (عيلة محصلتش)، وتوالت بعدها أعمالها.",
+  "birthday": "1957-08-27",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3361659,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "لمياء الأمير",
+  "place_of_birth": "Egypt",
+  "popularity": 0.214,
+  "profile_path": "/50skW9L6EnPiKaERtrRlHfmPoyU.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": "lamyaaelamir",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.668,
+        "height": 584,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/50skW9L6EnPiKaERtrRlHfmPoyU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 390
+      }
+    ]
+  }
+}

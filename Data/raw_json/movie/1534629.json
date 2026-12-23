@@ -1,0 +1,166 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1534629,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "en",
+  "original_title": "Diaries: The Bookshelf",
+  "overview": "",
+  "popularity": 0.4975,
+  "poster_path": "/haaMFdkD118IUlQxr6mdZCZubLB.jpg",
+  "production_companies": [
+    {
+      "id": 252204,
+      "logo_path": null,
+      "name": "Rhacotis Film Studio",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2025-08-24",
+  "revenue": 0,
+  "runtime": 2,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Diaries: The Bookshelf",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4952883,
+        "known_for_department": "Directing",
+        "name": "Youssef Askar",
+        "original_name": "Youssef Askar",
+        "popularity": 0.3758,
+        "profile_path": "/jVcBalHdxa3jmD8pAmVGgvvxrmy.jpg",
+        "cast_id": 1,
+        "character": "Narrator",
+        "credit_id": "68aa09ddd92415a50da99c10",
+        "order": 0
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4952883,
+        "known_for_department": "Directing",
+        "name": "Youssef Askar",
+        "original_name": "Youssef Askar",
+        "popularity": 0.3758,
+        "profile_path": "/jVcBalHdxa3jmD8pAmVGgvvxrmy.jpg",
+        "credit_id": "68aa09f20217ddf7dc547e6a",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4952883,
+        "known_for_department": "Directing",
+        "name": "Youssef Askar",
+        "original_name": "Youssef Askar",
+        "popularity": 0.3758,
+        "profile_path": "/jVcBalHdxa3jmD8pAmVGgvvxrmy.jpg",
+        "credit_id": "68aa09fd9639cb5f1066fdeb",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4952883,
+        "known_for_department": "Directing",
+        "name": "Youssef Askar",
+        "original_name": "Youssef Askar",
+        "popularity": 0.3758,
+        "profile_path": "/jVcBalHdxa3jmD8pAmVGgvvxrmy.jpg",
+        "credit_id": "68aa0a08e8163640b3781a28",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/haaMFdkD118IUlQxr6mdZCZubLB.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/peDAO0MfvKagpZ2my5mQqrpzpsQ.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gGguRDAvBewBakCQ6bZMFlUI05M.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kXGl9GU3qoAFc4DVobfPwCFaIgZ.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

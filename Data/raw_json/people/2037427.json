@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "伊凡·阿特金森"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2037427,
+  "imdb_id": "nm6842463",
+  "known_for_department": "Writing",
+  "name": "إيفان أتكينسون",
+  "place_of_birth": "Durban, Natal, South Africa",
+  "popularity": 0.5891,
+  "profile_path": "/1s67aojq4gdlUTQHN0NPBxe6bNM.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6842463",
+    "tvrage_id": null,
+    "wikidata_id": "Q95098132",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1404,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1s67aojq4gdlUTQHN0NPBxe6bNM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 936
+      }
+    ]
+  }
+}

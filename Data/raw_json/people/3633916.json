@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "نصر حماد"
+  ],
+  "biography": "ممثل مصري، إشتهر بأدوار الكوميديا في معظم أفلام الثمانينيات وبداية التسعينيات، حيث شارك في العديد من الأعمال ما بين السينما والمسرح والتلفزيون، من أبرز أعماله (خمسة وخميسة، الطريق إلى مستشفى المجانين، الأب الشرعي)، إتجه في بداية الألفينات للعمل بالخليج وشارك في العديد من المسلسلات منها (عجيب غريب، زمان لول).",
+  "birthday": "1958-10-25",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3633916,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "نصر حماد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3918,
+  "profile_path": "/zCMzy6OC7OoEvwBAlCHRSPy9jwj.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 917,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zCMzy6OC7OoEvwBAlCHRSPy9jwj.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 611
+      }
+    ]
+  }
+}

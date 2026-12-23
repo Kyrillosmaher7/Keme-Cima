@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمود السيسي",
+    "محمود السيسى",
+    "Mahmoud Alsisi"
+  ],
+  "biography": "ممثل مصري، مواليد 25 سبتمبر 1990، تخرج في كلية الحقوق، شارك في مسلسل \"أنا وهي\" (2022) بطولة هناء الزاهد و احمد حاتم، ولعب دور رمزي.",
+  "birthday": "1990-09-25",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "http://www.mahmoudalsisi.com",
+  "id": 3521245,
+  "imdb_id": "nm12141867",
+  "known_for_department": "Acting",
+  "name": "محمود السيسي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1975,
+  "profile_path": "/2zjBbXhPrBGckjSt1XCP5icpNlF.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm12141867",
+    "tvrage_id": null,
+    "wikidata_id": "Q125201824",
+    "facebook_id": "MahmoudAlsisiOfficial",
+    "instagram_id": "mahmoudalsisiofficial",
+    "tiktok_id": "mahmoudalsisiofficial",
+    "twitter_id": "MahmoudAlsisii",
+    "youtube_id": "MahmoudAlsisiOfficial"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2zjBbXhPrBGckjSt1XCP5icpNlF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

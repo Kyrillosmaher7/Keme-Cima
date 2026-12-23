@@ -1,0 +1,66 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "مي كساب",
+    "Mai Kassab",
+    "May Kassab"
+  ],
+  "biography": "مغنية وممثلة مصرية. ولدت في مدينة طنطا، ودرست الموسيقى في كلية التربية الموسيقية، ومنها بدأ مشوارها الفني. حصلت على البطولة المطلقة في المسلسل الكوميدي الناجح (تامر وشوقية) أمام أحمد الفيشاوي، الأمر الذي جعلها وجهاً معروفاً وفتح أمامها أبواب الأعمال الدرامية والسينما، فشاركت في عدة أفلام أشهرها (كباريه، الفرح، بوبوس) وغيرها. تزوجت من المغني الشعبي محمد صلاح المعروف باسم (أوكّا)، وانجبا ابنة هي (فريدة). شاركت في العديد من المسلسلات ضمنها (اللعبة).",
+  "birthday": "1981-12-08",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 226350,
+  "imdb_id": "nm4742979",
+  "known_for_department": "Acting",
+  "name": "مي كساب",
+  "place_of_birth": "Tanta, Egypt",
+  "popularity": 0.5657,
+  "profile_path": "/n8CUAduiVrIKHAlCmyFKCpVwTwE.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4742979",
+    "tvrage_id": null,
+    "wikidata_id": "Q4164823",
+    "facebook_id": "MaiKassab",
+    "instagram_id": "maikassab",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": "Maikassabofficial"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.665,
+        "height": 1623,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/n8CUAduiVrIKHAlCmyFKCpVwTwE.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 554,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hbazIBNbic1y4WhPDUV9HrIGVoD.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 370
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1619,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wbTl4aE8LvqRRdhJOdMkQv5RYPD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

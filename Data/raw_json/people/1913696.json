@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "حمدي الميرغني",
+    "حمدي أحمد الميرغني",
+    "بو سنه جنان"
+  ],
+  "biography": "ممثل مصري. تخرج من كلية الحقوق جامعة عين شمس، ثم حصل على ماجستير في القانون. كانت بداية مسيرته التمثيلية من خلال المشاركة بمسرح (تياترو مصر) عام ٢٠١٣، ثم شارك بعدها في سيت كوم (أنا وبابا وماما) عام ٢٠١٤.",
+  "birthday": "1988-04-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1913696,
+  "imdb_id": "nm7599088",
+  "known_for_department": "Acting",
+  "name": "حمدي الميرغني",
+  "place_of_birth": "Suez, Egypt",
+  "popularity": 1.0362,
+  "profile_path": "/sJg1gQuFiGJ2dU7QabKlEpe1rGC.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm7599088",
+    "tvrage_id": null,
+    "wikidata_id": "Q22931475",
+    "facebook_id": "MarghanyOfficial1",
+    "instagram_id": "hamdymarghany",
+    "tiktok_id": null,
+    "twitter_id": "HamdyActor",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 576,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sJg1gQuFiGJ2dU7QabKlEpe1rGC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 384
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mjukpjp3WDSoB2w7x3IiS67YcjL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

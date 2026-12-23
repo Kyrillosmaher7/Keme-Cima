@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1977-04-18",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2475629,
+  "imdb_id": "nm3004782",
+  "known_for_department": "Production",
+  "name": "Gianluca Chakra",
+  "place_of_birth": "Rome, Italy",
+  "popularity": 0.1945,
+  "profile_path": "/dJJHSS9oYjpMWyFovnOKWz79M5E.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3004782",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dJJHSS9oYjpMWyFovnOKWz79M5E.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      }
+    ]
+  }
+}

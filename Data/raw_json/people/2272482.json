@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ستيفاني صليبا"
+  ],
+  "biography": "ستيفاني صليبا إعلامية وممثلة لبنانية، وُلدت في 14 يونيو 1987 في بلدة مزيارة شمال لبنان. درست حقوق التأمين في جامعة بيروت العربية، قبل أن تتجه إلى مجال الإعلام والفنون.\n\nبدأت مسيرتها المهنية عام 2013 بتقديم برنامج «أغاني أغاني» على شاشة إم تي في اللبنانية، ثم دخلت عالم التمثيل عام 2016 من خلال مسلسل «مثل القمر».\n\nوسّعت نشاطها الفني بالمشاركة في الدراما السورية، حيث ظهرت في الجزء الرابع من مسلسل «صرخة روح» عام 2016، ومسلسل «شبابيك» عام 2017. وفي عام 2018، خاضت أولى تجاربها في الدراما المصرية من خلال مسلسل «فوق السحاب»، الذي جسدت فيه شخصية «تاليا» الناطقة باللغة الروسية.",
+  "birthday": "1987-06-14",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2272482,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "ستيفاني صليبا",
+  "place_of_birth": "Miziara, Lebanon",
+  "popularity": 0.3931,
+  "profile_path": "/j8UKzbgqL9ifsgjtOmt2r7YSIbC.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j8UKzbgqL9ifsgjtOmt2r7YSIbC.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j5fzNwegFjBZC3MrsyK7xUD4iRt.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 640
+      }
+    ]
+  }
+}

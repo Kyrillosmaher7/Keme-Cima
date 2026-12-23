@@ -1,0 +1,48 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Tarek El Ibiary",
+    "Tarek El-Ebiary",
+    "Tarek El-Ibiary",
+    "Tarek Elebiary",
+    "Tarek Elibiary"
+  ],
+  "biography": "ممثل مصري، ولد في مدينة القاهرة في عام 1986، تخرج من قسم المسرح بالجامعة الأمريكية بالقاهرة، وبدأ التمثيل للسينما في عام 2008 من خلال فيلم (رمضان مبروك أبو العلمين حمودة)، ثم شارك بعدها في عدة مسلسلات تليفزيونية، منها: (الأدهم، أبو ضحكة جنان، عايزة أتجوز، أحلى أيام، شمس)",
+  "birthday": "1986-03-23",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1164915,
+  "imdb_id": "nm4857652",
+  "known_for_department": "Acting",
+  "name": "طارق الإبياري",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.7624,
+  "profile_path": "/taB8S1Md1zoUJCJV0IBrRJTbh4t.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4857652",
+    "tvrage_id": null,
+    "wikidata_id": "Q12220704",
+    "facebook_id": "504204306",
+    "instagram_id": "tarekelebiary",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/taB8S1Md1zoUJCJV0IBrRJTbh4t.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

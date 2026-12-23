@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Mohamed Samir Jalal Sabri",
+    "Muhammad Sameer Galaal Sabry",
+    "Samir Sabri"
+  ],
+  "biography": "ولد في مدينة اﻹسكندرية في عام 1936، وتخرج في فيكتوريا كوليدج. يعد فنانا شاملا فهو ممثل ومطرب ومذيع مصري، قدم برنامج (ما يطلبه المستمعون) باللغة الإنجليزية، كما قدم عدة برامج في التليفزيون المصري تمتعت بشعبية كبيرة، منها (هذا المساء) و(كان زمان) و(النادي الدولي)..\n\nقدم في السينما عشرات الأفلام منها: (جحيم تحت الماء، الجلسة سرية، علاقات مشبوهة)، كما قام بتأسيس شركة إنتاج سينمائية. تفرغ في السنوات الأخيرة للعمل في المسلسلات التليفزيونية، منها (ملكة في المنفى، حضرة المتهم أبي، نظرية الجوافة). ترأس نادي ليونز نيل.",
+  "birthday": "1936-12-27",
+  "deathday": "2022-05-20",
+  "gender": 2,
+  "homepage": null,
+  "id": 1326678,
+  "imdb_id": "nm0754908",
+  "known_for_department": "Acting",
+  "name": "سمير صبري",
+  "place_of_birth": "Alexandria, Egypt",
+  "popularity": 0.949,
+  "profile_path": "/qNCXv1BxUdkSov7pOQmaFiWxCzX.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0754908",
+    "tvrage_id": null,
+    "wikidata_id": "Q12216883",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qNCXv1BxUdkSov7pOQmaFiWxCzX.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 635,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gAjrv7cfwP3tDp3P0E3DFSc0NEh.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 423
+      }
+    ]
+  }
+}

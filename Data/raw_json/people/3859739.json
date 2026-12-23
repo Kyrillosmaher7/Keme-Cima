@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "إنجي شرف",
+    "Enji Sharaf"
+  ],
+  "biography": "ممثلة مصرية. تخرجت من قسم إدارة الأعمال في جامعة سيتي الأمريكية. كانت بدايتها العمل في الإعلانات لمدة عام حتى قدمت بعض الأعمال في السينما والتلفزيون منذ عام 1990، مثل مسلسل (الركين)، و(عمارة يعقوبيان)، و(نساء في الغربية)، و (حدائق الشيطان)، و(العندليب)، و (ريا وسكينة)، وبعض الأفلام مثل (الشرف)، و(فتاة من اسرائيل).",
+  "birthday": "1978-11-24",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3859739,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "إنجي شرف",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2923,
+  "profile_path": "/xC05hdOdxyp4pSpQZmRRwJVLdpI.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "joujy.sharaf.1",
+    "instagram_id": "engysharaf_official",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xC05hdOdxyp4pSpQZmRRwJVLdpI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Helmy Fouda",
+    "حلمي فودة"
+  ],
+  "biography": "ممثل مسرحي مصري, قدم العديد من الأدوار الصغيرة إلى أن تم اختياره لتقديم شخصية صلاح الدين الايوبى في مسلسل يحمل نفس الاسم، وشارك في عدة أعمال منها: طاقة نور و وضع أمني",
+  "birthday": "1958-11-08",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3900230,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "حلمي فودة",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4472,
+  "profile_path": "/9yOUhHS3d5oITbmXvWuTLN3FGOe.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "helmy.fouda",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9yOUhHS3d5oITbmXvWuTLN3FGOe.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

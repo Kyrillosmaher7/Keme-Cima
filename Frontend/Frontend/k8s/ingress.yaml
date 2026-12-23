@@ -1,0 +1,24 @@
+# Exposes the app on your domain. Requires an ingress controller (ingressClassName below) and, for HTTPS,
+# cert-manager (or create the TLS secret yourself). Remove this file from kustomization.yaml to use a LoadBalancer instead.
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: keme-cima
+  annotations:
+    # cert-manager.io/cluster-issuer: letsencrypt-prod
+    nginx.ingress.kubernetes.io/proxy-body-size: "2m"
+spec:
+  ingressClassName: nginx
+  tls:
+    - hosts: [keme-cima.example.com]      # EDIT: your domain
+      secretName: keme-cima-tls
+  rules:
+    - host: keme-cima.example.com         # EDIT: your domain
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: keme-cima
+                port: { name: http }

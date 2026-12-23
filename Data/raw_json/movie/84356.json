@@ -1,0 +1,226 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 84356,
+  "imdb_id": "tt2133383",
+  "origin_country": [
+    "DK",
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "½ Revolution",
+  "overview": "",
+  "popularity": 1.2698,
+  "poster_path": "/ddhb37G57pe0oxcErfQ69zRTufG.jpg",
+  "production_companies": [
+    {
+      "id": 256942,
+      "logo_path": null,
+      "name": "Globus ApS",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "DK",
+      "name": "Denmark"
+    }
+  ],
+  "release_date": "2011-12-07",
+  "revenue": 0,
+  "runtime": 72,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "½ Revolution",
+  "video": false,
+  "vote_average": 7.5,
+  "vote_count": 4,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3132784,
+        "known_for_department": "Acting",
+        "name": "Karim El Hakim",
+        "original_name": "Karim El Hakim",
+        "popularity": 0.6347,
+        "profile_path": "/2K3iP4pm6RFZ29kQxjXZQl40hCF.jpg",
+        "credit_id": "67dc546c35089114526b9d25",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141879,
+        "known_for_department": "Acting",
+        "name": "Omar Shargawi",
+        "original_name": "Omar Shargawi",
+        "popularity": 0.3205,
+        "profile_path": "/j5Xnyp7BMJC5kJTtsoAmkkN4xhp.jpg",
+        "credit_id": "67dc547e843a9503366b9c74",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141879,
+        "known_for_department": "Acting",
+        "name": "Omar Shargawi",
+        "original_name": "Omar Shargawi",
+        "popularity": 0.3205,
+        "profile_path": "/j5Xnyp7BMJC5kJTtsoAmkkN4xhp.jpg",
+        "credit_id": "67dc549e927d39deb3f2c3ec",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3132784,
+        "known_for_department": "Acting",
+        "name": "Karim El Hakim",
+        "original_name": "Karim El Hakim",
+        "popularity": 0.6347,
+        "profile_path": "/2K3iP4pm6RFZ29kQxjXZQl40hCF.jpg",
+        "credit_id": "67dc54adc20fb5a418af1fab",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1691420,
+        "known_for_department": "Sound",
+        "name": "Anders Christensen",
+        "original_name": "Anders Christensen",
+        "popularity": 0.59,
+        "profile_path": null,
+        "credit_id": "67dc54c7b70f603e21af206f",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141879,
+        "known_for_department": "Acting",
+        "name": "Omar Shargawi",
+        "original_name": "Omar Shargawi",
+        "popularity": 0.3205,
+        "profile_path": "/j5Xnyp7BMJC5kJTtsoAmkkN4xhp.jpg",
+        "credit_id": "67dc54de35089114526b9d64",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3132784,
+        "known_for_department": "Acting",
+        "name": "Karim El Hakim",
+        "original_name": "Karim El Hakim",
+        "popularity": 0.6347,
+        "profile_path": "/2K3iP4pm6RFZ29kQxjXZQl40hCF.jpg",
+        "credit_id": "67dc54f1c20fb5a418af1fc9",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1389732,
+        "known_for_department": "Editing",
+        "name": "Jeppe Bødskov",
+        "original_name": "Jeppe Bødskov",
+        "popularity": 0.2778,
+        "profile_path": "/dv6qaX1YbhjAGGOVX6AONjh20ep.jpg",
+        "credit_id": "67dc551d35089114526b9d78",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1310987,
+        "known_for_department": "Editing",
+        "name": "Thomas Papapetros",
+        "original_name": "Thomas Papapetros",
+        "popularity": 0.1779,
+        "profile_path": null,
+        "credit_id": "67dc5535927d39deb3f2c410",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1147777,
+        "known_for_department": "Editing",
+        "name": "Per Sandholt",
+        "original_name": "Per Sandholt",
+        "popularity": 0.2843,
+        "profile_path": "/rDgAFBfEUYhGsRnehqU5aKCVCPT.jpg",
+        "credit_id": "67dc555a927d39deb3f2c427",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 135961,
+        "known_for_department": "Sound",
+        "name": "Alex Pavlovic",
+        "original_name": "Alex Pavlovic",
+        "popularity": 0.5394,
+        "profile_path": null,
+        "credit_id": "67dc5573927d39deb3f2c433",
+        "department": "Sound",
+        "job": "Sound"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 818,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ddhb37G57pe0oxcErfQ69zRTufG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 545
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt2133383",
+    "wikidata_id": "Q20727869",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

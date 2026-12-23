@@ -1,0 +1,268 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 53,
+      "name": "إثارة"
+    },
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1101754,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "فخفخينو",
+  "overview": "",
+  "popularity": 0.493,
+  "poster_path": "/fBom5yd5gE4YgzjugJJy1rU2Mbf.jpg",
+  "production_companies": [
+    {
+      "id": 227479,
+      "logo_path": "/uxNPsLegKiG2tgafSShiRqcgMAO.png",
+      "name": "أفلام مصر العربية (واصف فايز)",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2009-09-20",
+  "revenue": 0,
+  "runtime": 97,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "فخفخينو",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1449525,
+        "known_for_department": "Acting",
+        "name": "يوسف شعبان",
+        "original_name": "Yousuf Shaaban",
+        "popularity": 0.5054,
+        "profile_path": "/svhdm3fdJKkJdG5tCSSYV6Mynju.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "6415dbfae9c0dc00ecc90336",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 236351,
+        "known_for_department": "Acting",
+        "name": "رانيا يوسف",
+        "original_name": "رانيا يوسف",
+        "popularity": 0.7772,
+        "profile_path": "/9cDjVg6P4EsBsIJClPWgPc8Gck9.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "6415dc030d5d8500e0e6168a",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3968049,
+        "known_for_department": "Acting",
+        "name": "Sherif Abdolmonem",
+        "original_name": "Sherif Abdolmonem",
+        "popularity": 0.1283,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "6415dc105690b500d400c2d6",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2529415,
+        "known_for_department": "Acting",
+        "name": "أحمد التهامي",
+        "original_name": "Ahmed El Tohami",
+        "popularity": 0.3101,
+        "profile_path": "/jOz7cX1kM82ej0UmhJICF2283ab.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "6415dc166a22270085efa700",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2055262,
+        "known_for_department": "Acting",
+        "name": "نور قدري",
+        "original_name": "نور قدري",
+        "popularity": 0.712,
+        "profile_path": "/mhUfVbHy4YHx72T9ZUD0wCLG4qU.jpg",
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "6415dc2b310325007c09aa27",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1162789,
+        "known_for_department": "Acting",
+        "name": "مصطفى هريدي",
+        "original_name": "مصطفى هريدي",
+        "popularity": 0.5914,
+        "profile_path": "/zOy00dPLslOi7yxQAXKfZhKNora.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "6415dc3d6a222700e9752ad5",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165685,
+        "known_for_department": "Acting",
+        "name": "علاء زينهم",
+        "original_name": "علاء زينهم",
+        "popularity": 0.9569,
+        "profile_path": "/amqsnj25sAAj951qY6CL35wpOyv.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "6415dc42e9c0dc00ecc90350",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1753085,
+        "known_for_department": "Acting",
+        "name": "ياسمين جمال",
+        "original_name": "Yasmine Gamal",
+        "popularity": 0.2825,
+        "profile_path": "/soWf59SuzPkUaZcL04fKzP5392w.jpg",
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "6a4c2d4a4c239da5978ef7e5",
+        "order": 7
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3422013,
+        "known_for_department": "Editing",
+        "name": "سلوى بكير",
+        "original_name": "Salwa Bakir",
+        "popularity": 0.113,
+        "profile_path": "/wUyK7TZ9U6B2OHeE9EfS5Dys69s.jpg",
+        "credit_id": "6415dc60310325008efc8b76",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2070980,
+        "known_for_department": "Sound",
+        "name": "هاني شنودة",
+        "original_name": "Hany Shenouda",
+        "popularity": 0.2023,
+        "profile_path": "/1MIp1X5JfUPcpzfbZI0hAcu0AyS.jpg",
+        "credit_id": "6415dc805690b50084dfdb86",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2384167,
+        "known_for_department": "Directing",
+        "name": "إبراهيم عفيفي",
+        "original_name": "إبراهيم عفيفي",
+        "popularity": 0.15,
+        "profile_path": "/xl00tQ480f8obhxV35OfUFrRpuO.jpg",
+        "credit_id": "6415dc8a310325008efc8b8c",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3968050,
+        "known_for_department": "Writing",
+        "name": "Ahmed Abdulsalam",
+        "original_name": "Ahmed Abdulsalam",
+        "popularity": 0.1169,
+        "profile_path": null,
+        "credit_id": "6415dcac0d5d8500f2d68080",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2616064,
+        "known_for_department": "Camera",
+        "name": "سعيد شيمي",
+        "original_name": "Saeed Shimi",
+        "popularity": 0.194,
+        "profile_path": "/8H2YfEDHA7ILM1njMATyrZQ1QNb.jpg",
+        "credit_id": "6415dcb95690b500bb0130e9",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1618,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fBom5yd5gE4YgzjugJJy1rU2Mbf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

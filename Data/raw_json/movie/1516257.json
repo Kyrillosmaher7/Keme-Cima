@@ -1,0 +1,349 @@
+{
+  "adult": false,
+  "backdrop_path": "/uLpBYoDN7N1kF10Jvy87D0ygGX6.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 80,
+      "name": "جريمة"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1516257,
+  "imdb_id": "tt41519865",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "سفاح التجمع",
+  "overview": "في إطار الجريمة والإثارة، يتناول الفيلم قصة قاتل متسلسل يُدعى كريم، نشأ وحيدًا يبحث عن ذاته، فوجد ضالته في عصيان عائلته، وبعد سنوات يقيم علاقة مع فتاة جميلة ويبدأ سلسلة جرائم قتل لعدد من النساء.",
+  "popularity": 0.5969,
+  "poster_path": "/zAyBZWHF9oW6kLaT92QGBETrPqw.jpg",
+  "production_companies": [
+    {
+      "id": 15203,
+      "logo_path": "/iqIpFggX40Yj7iZCeTgkcXupfrd.png",
+      "name": "Al-Sibki Film Production and Distribution",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2026-04-23",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "سفاح التجمع",
+  "video": false,
+  "vote_average": 5.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226080,
+        "known_for_department": "Acting",
+        "name": "أحمد الفيشاوي",
+        "original_name": "Ahmed Al Fishawy",
+        "popularity": 1.0128,
+        "profile_path": "/4bmLaXHBRZi6Sn6XE1eCAM6KDs0.jpg",
+        "cast_id": 1,
+        "character": "Karim Selim",
+        "credit_id": "687d3d09b45b3fa48516a033",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1843353,
+        "known_for_department": "Acting",
+        "name": "صابرين",
+        "original_name": "Sabrien",
+        "popularity": 0.4941,
+        "profile_path": "/x9BU8T80Z6se9PnE5q32HPJimhy.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "688fa5fce0342ba883b7f266",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 5218450,
+        "known_for_department": "Acting",
+        "name": "فاتن سعيد",
+        "original_name": "Faten Saeed",
+        "popularity": 0.4086,
+        "profile_path": "/6zQENl1Orq2OU8GrI4k7NOhzCb3.jpg",
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "69ae12eccf8a569cb0dd2f15",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1797818,
+        "known_for_department": "Acting",
+        "name": "سينتيا خليفة",
+        "original_name": "سينتيا خليفة",
+        "popularity": 0.9532,
+        "profile_path": "/aLBfy6uALtLvvxWKaO9lRLrQLXn.jpg",
+        "cast_id": 7,
+        "character": "",
+        "credit_id": "68a0be689f918b6df361bcf5",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4541309,
+        "known_for_department": "Acting",
+        "name": "جاسيكا حسام الدين",
+        "original_name": "Jassica Hosam El Din",
+        "popularity": 0.9099,
+        "profile_path": "/znQy16z016Z8yrDtY7HNoVvq7SX.jpg",
+        "cast_id": 15,
+        "character": "",
+        "credit_id": "69ae13014b3fad1b7fc1e2d8",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3524488,
+        "known_for_department": "Acting",
+        "name": "آية سليم",
+        "original_name": "Aya Selim",
+        "popularity": 0.3765,
+        "profile_path": "/yc781xJDP2fT2TWgLdYljMqK0Vd.jpg",
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "68a0beeea8e01c7c8a86f981",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3964943,
+        "known_for_department": "Acting",
+        "name": "مريم الجندي",
+        "original_name": "Mariam El Gendy",
+        "popularity": 0.6006,
+        "profile_path": "/zTVLSYAuZ5G14Ml3TYZ5TdkBfex.jpg",
+        "cast_id": 10,
+        "character": "",
+        "credit_id": "68a0bedb6dbdf9d78386fb1b",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1534742,
+        "known_for_department": "Acting",
+        "name": "إنتصار",
+        "original_name": "إنتصار",
+        "popularity": 0.9504,
+        "profile_path": "/ljvthYcSu8we0v2CZ1511Dl5LUL.jpg",
+        "cast_id": 8,
+        "character": "",
+        "credit_id": "68a0bebb82293c7d1561bbff",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2963473,
+        "known_for_department": "Acting",
+        "name": "غفران محمد",
+        "original_name": "Ghofran Mohamed",
+        "popularity": 0.1316,
+        "profile_path": "/gTlOJCJM9EUNzqASbjdCfROg8jF.jpg",
+        "cast_id": 12,
+        "character": "",
+        "credit_id": "68a0befbd1fd6bffb602cd38",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2812381,
+        "known_for_department": "Acting",
+        "name": "نور محمود",
+        "original_name": "Nour Mahmoud",
+        "popularity": 0.5616,
+        "profile_path": "/elAQjszaNcY1XNZbDLMEkePiZh4.jpg",
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "68a0bf07297fe034ab18c665",
+        "order": 9
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2124041,
+        "known_for_department": "Production",
+        "name": "أحمد السبكي",
+        "original_name": "أحمد السبكي",
+        "popularity": 0.2492,
+        "profile_path": "/zzgHhqeDI9K2KyAUhXNitHqVFvv.jpg",
+        "credit_id": "687d3e306bf9cee73a55cdb6",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3012145,
+        "known_for_department": "Writing",
+        "name": "Mohamed Salah AlAzab",
+        "original_name": "Mohamed Salah AlAzab",
+        "popularity": 0.2629,
+        "profile_path": "/dSYRCH0YrfQuW1h7HWKI3pciC0f.jpg",
+        "credit_id": "69b034d662837a64defcc940",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3012145,
+        "known_for_department": "Writing",
+        "name": "Mohamed Salah AlAzab",
+        "original_name": "Mohamed Salah AlAzab",
+        "popularity": 0.2629,
+        "profile_path": "/dSYRCH0YrfQuW1h7HWKI3pciC0f.jpg",
+        "credit_id": "69b034e3012303b270fcc91a",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5095582,
+        "known_for_department": "Sound",
+        "name": "Al Nabulsi",
+        "original_name": "Al Nabulsi",
+        "popularity": 0.1357,
+        "profile_path": "/wbN4BjPv9oobqCzK3JjWvI7jXXE.jpg",
+        "credit_id": "69b30448353df220134efee7",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3889221,
+        "known_for_department": "Editing",
+        "name": "عمرو عاصم",
+        "original_name": "عمرو عاصم",
+        "popularity": 0.3287,
+        "profile_path": null,
+        "credit_id": "69b3045901f86b31dfa77108",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3071178,
+        "known_for_department": "Camera",
+        "name": "نزار شاكر",
+        "original_name": "Nezar Shaker",
+        "popularity": 0.1204,
+        "profile_path": "/f2EellxmchUO1e8RoPkoPwq1wbh.jpg",
+        "credit_id": "69b3046cc5b5b242529d61ff",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5131959,
+        "known_for_department": "Art",
+        "name": "Mohamed Mostafa",
+        "original_name": "Mohamed Mostafa",
+        "popularity": 0.1062,
+        "profile_path": "/y5s7H0O4qZVRCNQt3FIR4TqFSjl.jpg",
+        "credit_id": "69b304a0a8c4acf5d5d43e2f",
+        "department": "Art",
+        "job": "Art Direction"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uLpBYoDN7N1kF10Jvy87D0ygGX6.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/zAyBZWHF9oW6kLaT92QGBETrPqw.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/wVTqHyONPAZTgD8OFejzG38X3cv.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/cBo6XK3ikM7WEAJx2YapBf2Iro5.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt41519865",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

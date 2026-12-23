@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "قاسم ملحو"
+  ],
+  "biography": "ممثل سوري، ولد في حلب عام ١٩٦٨. بعد نيله شهادة الثانوية، توجه إلى دمشق والتحق بالمعهد العالي للفنون المسرحية واستقر بالعاصمة منذ دخوله المعهد سنة ١٩٨٨، فتخرج في المعهد بقسم التمثيل في عام ١٩٩٣. بدأ حياته الفنية في الدوبلاج الرسوم المتحركة و المسرح، وكانت انطلاقته الحقيقية في مسلسل تل الرماد (١٩٩٧)، ثم شارك في العديد من المسرحيات والمسلسلات",
+  "birthday": "1968-04-05",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4007573,
+  "imdb_id": "nm1734852",
+  "known_for_department": "Acting",
+  "name": "قاسم ملحو",
+  "place_of_birth": "Syria",
+  "popularity": 0.5775,
+  "profile_path": "/39kVTSQIO9eqT1EoXYHVNsuMoCb.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1734852",
+    "tvrage_id": null,
+    "wikidata_id": "Q7267007",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/39kVTSQIO9eqT1EoXYHVNsuMoCb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

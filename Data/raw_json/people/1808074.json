@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Basel Khayat",
+    "Bassel Khaiat"
+  ],
+  "biography": "",
+  "birthday": "1977-08-29",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "http://www.creativearabtalent.com/en/talent/68/bassel-khayyat",
+  "id": 1808074,
+  "imdb_id": "nm1593477",
+  "known_for_department": "Acting",
+  "name": "باسل خياط",
+  "place_of_birth": "Syria",
+  "popularity": 1.2109,
+  "profile_path": "/3e5iMDJTQdzy4tyCyRulPEAY0Ml.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1593477",
+    "tvrage_id": null,
+    "wikidata_id": "Q12195724",
+    "facebook_id": null,
+    "instagram_id": "basselkhaiatofficial",
+    "tiktok_id": null,
+    "twitter_id": "Basselkhayyat",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3e5iMDJTQdzy4tyCyRulPEAY0Ml.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  }
+}

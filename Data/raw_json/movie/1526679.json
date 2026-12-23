@@ -1,0 +1,155 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1526679,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "قناوي",
+  "overview": "",
+  "popularity": 0.345,
+  "poster_path": "/7qI2CUMtYXspgD7I60MVyrN68L.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2022-07-29",
+  "revenue": 0,
+  "runtime": 4,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "قناوي",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5929291,
+        "known_for_department": "Acting",
+        "name": "Mohamed Abd El Sabour",
+        "original_name": "Mohamed Abd El Sabour",
+        "popularity": 0.1918,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "6961b40a20171fecf53d5e16",
+        "order": 0
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4274067,
+        "known_for_department": "Directing",
+        "name": "مروان طارق",
+        "original_name": "مروان طارق",
+        "popularity": 0.2035,
+        "profile_path": "/7gKj3Qr3u5GY9CVSb4onKHjt6ty.jpg",
+        "credit_id": "6894c600bca1e77e01922367",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5929292,
+        "known_for_department": "Camera",
+        "name": "Osama El-malhy",
+        "original_name": "Osama El-malhy",
+        "popularity": 0.0906,
+        "profile_path": null,
+        "credit_id": "6961b41d90866e59ec3d6931",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5929293,
+        "known_for_department": "Editing",
+        "name": "Mohamed hafez",
+        "original_name": "Mohamed hafez",
+        "popularity": 0.0843,
+        "profile_path": null,
+        "credit_id": "6961b4382f456c204a1715e7",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5929294,
+        "known_for_department": "Editing",
+        "name": "Magic",
+        "original_name": "Magic",
+        "popularity": 0.0809,
+        "profile_path": null,
+        "credit_id": "6961b47d9d38df87cf364529",
+        "department": "Editing",
+        "job": "Colorist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5929296,
+        "known_for_department": "Sound",
+        "name": "Sulisizer",
+        "original_name": "Sulisizer",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "6961b5185ffdd245f4bd2a82",
+        "department": "Sound",
+        "job": "Sound"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1600,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7qI2CUMtYXspgD7I60MVyrN68L.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1067
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سلمى الديب"
+  ],
+  "biography": "ممثلةمصرية ولدت 1993 هي خريجة المعهد العالي للفنون المسرحية لعام 2008 قسم تمثيل وإخراج، قدمت بعض الأعمال الشهيرة منها ستائر الخوف، وقبل الربيع،\n\nومن أعمالها كفر دلهاب وكوفيد 25 ومسلسل وضع أمني",
+  "birthday": "1993-01-01",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2495465,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "سلمى الديب",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1193,
+  "profile_path": "/vzdDWrZt3A9qmTThqCL8rwDDrhK.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "salma.eldeeb1",
+    "instagram_id": "eldeebsalma",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vzdDWrZt3A9qmTThqCL8rwDDrhK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

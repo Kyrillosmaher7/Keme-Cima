@@ -1,0 +1,72 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1946-04-21",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 9888,
+  "imdb_id": "nm0219136",
+  "known_for_department": "Directing",
+  "name": "Claire Denis",
+  "place_of_birth": "Paris, France",
+  "popularity": 0.6228,
+  "profile_path": "/zKR7pmegNQDjWqeWv7JNvHqJ2l5.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0219136",
+    "tvrage_id": null,
+    "wikidata_id": "Q238315",
+    "facebook_id": null,
+    "instagram_id": "clairedenis6",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 2001,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zKR7pmegNQDjWqeWv7JNvHqJ2l5.jpg",
+        "vote_average": 8.034,
+        "vote_count": 5,
+        "width": 1333
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 521,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/GAQ2QlfhskTqXzgLMfPOTlPEbu.jpg",
+        "vote_average": 3.954,
+        "vote_count": 12,
+        "width": 347
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 726,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/a5E4A0tIeOriuud2rTO0dJVw5RZ.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 484
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9k3V9GBMUba6MHkGMxKr6yZ0VaA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1067
+      }
+    ]
+  }
+}

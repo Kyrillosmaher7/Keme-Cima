@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "کلود للوش"
+  ],
+  "biography": "",
+  "birthday": "1937-10-30",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 16862,
+  "imdb_id": "nm0500988",
+  "known_for_department": "Directing",
+  "name": "Claude Lelouch",
+  "place_of_birth": "Paris, France",
+  "popularity": 0.8228,
+  "profile_path": "/d7s7Ifc2JS0Hzm31YAgVtK5vuKc.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/03qhvy",
+    "freebase_id": "/en/claude_lelouch",
+    "imdb_id": "nm0500988",
+    "tvrage_id": 120476,
+    "wikidata_id": "Q295093",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1860,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/d7s7Ifc2JS0Hzm31YAgVtK5vuKc.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1240
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yGkKejxPnsTtfHSR5HjYKW1XuE.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 960
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2048,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4RwTnppP6sjVEj7JH0vsOgoiKsA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1365
+      }
+    ]
+  }
+}

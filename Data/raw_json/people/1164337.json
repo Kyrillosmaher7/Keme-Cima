@@ -1,0 +1,106 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Muhammad Ramadhan",
+    "محمد رمضان",
+    "محمدرمضان"
+  ],
+  "biography": "ممثل مصري. بدأ التمثيل في مسرح المدرسة،\n\nأشاد به النجم العالمي عمر الشريف. بدأ حياته بأدوار صغيرة في عدد من المسلسلات مثل مسلسل (السندريلا)، إلى أن قدم دورًا متميزًا في فيلم (احكي يا شهرزاد) مع المخرج يسري نصر الله، بعدها أصبح من نجوم الصف الأول، خصوصًا بعد أن قام ببطولة مجموعة من الأفلام من إنتاج السبكي جعلته نجمًا جماهيريًا، وحققت أفلامه تلك إيرادات عالية وكان أهمها أفلام (الألماني، عبده موتة، قلب الأسد، واحد صعيدي، شد أجزاء)، وامتد نجاحه للتلفزيون من خلال المسلسلات التي تصدى لبطولتها مثل (ابن حلال، اﻷسطورة).",
+  "birthday": "1988-05-23",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "http://ramadanofficial.com",
+  "id": 1164337,
+  "imdb_id": "nm3993748",
+  "known_for_department": "Acting",
+  "name": "محمد رمضان",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8005,
+  "profile_path": "/2UlMUlVJqW59dvXQ0NOQPPnlPWc.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3993748",
+    "tvrage_id": null,
+    "wikidata_id": "Q12240515",
+    "facebook_id": "Ramadan",
+    "instagram_id": "MohamedRamadanws",
+    "tiktok_id": null,
+    "twitter_id": "Mohamed_Ramadan",
+    "youtube_id": "MRamadanOfficial"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 550,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2UlMUlVJqW59dvXQ0NOQPPnlPWc.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 367
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1619,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kbGkIR3pGj7bLlYko1AOKzLrjRI.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1619,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/37BdGtzHKVRYCDTezYPXnRbndFq.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AmJTNgyOR3g7yeTiqGHHzM6R881.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/96uWcMFKxkao6AXcr2XmWBcpLP0.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 681,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tCHJdgPAcgOHuaHKBR4KWEPCmIT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 454
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 595,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/r1MhDR8SFybpEiOk9X7PdCWnmWs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 397
+      }
+    ]
+  }
+}

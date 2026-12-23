@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمود عامر",
+    "Mahmoud Amer"
+  ],
+  "biography": "ولد فى مدينة الإسماعيلية, وهاجر منها بعد العدوان للشرقية. حاصل على بكالوريوس الخدمة الاجتماعية, وأيضًا على بكالوريوس الفنون المسرحية قسم تمثيل واخراج عام 1983. متزوج من الفنانه (لاشينة لاشين) ووالد المطربة الناشئة (أميرة عامر).",
+  "birthday": "1958-10-28",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4585463,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمود عامر",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5286,
+  "profile_path": "/9eE6uWwfXT20ECrlVXtPrmYD10S.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "amergroub",
+    "instagram_id": "amergroub",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9eE6uWwfXT20ECrlVXtPrmYD10S.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

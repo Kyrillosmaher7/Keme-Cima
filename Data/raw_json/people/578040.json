@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد أبو داوود",
+    "Mohamed Abo Dawood",
+    "Mohammed Abo Dawood"
+  ],
+  "biography": "ممثل تليفزيوني ومخرج مسرحي مصري، ولد في عام 1944، شارك بالتمثيل في العديد من الأعمال التليفزيونية، منها: (رجل غني فقير جدًا، الملك فاروق، أم كلثوم، نسر الشرق، يا رجال العالم اتحدوا، باب الخلق)، كما أخرج للمسرح مسرحيات (عفريت لكل مواطن، تزوير في أوراق عاطفية، مولد سيدي المرعب)",
+  "birthday": "1944-11-10",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 578040,
+  "imdb_id": "nm4207238",
+  "known_for_department": "Acting",
+  "name": "محمد أبو داود",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8133,
+  "profile_path": "/x4DDTfsclsgHdGUA39a3OniHLxr.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4207238",
+    "tvrage_id": null,
+    "wikidata_id": "Q12239501",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/x4DDTfsclsgHdGUA39a3OniHLxr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

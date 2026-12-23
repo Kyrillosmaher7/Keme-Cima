@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "احمد مختار",
+    "أحمد مختار"
+  ],
+  "biography": "مذيع وممثل مصري، حصل على درجة البكالوريوس في التجارة ، وعمل مذيعًا فى القناة الأولى بالتليفزيون المصري بعد تقدمه لاختبار المذيعين وسفره إلى العاصمة البريطانية لندن، حيث قدم برامج (مطبات على الهوا، سيمر شو، أماني وأغاني)، كما شارك كممثل للمرة الأولى في المسرح القومي، باﻹضافة لعمله فيما بعد في عدة أفلام سينمائية، منها: (مرسيدس، المصير، العاصفة، دم الغزال، إبراهيم الأبيض).",
+  "birthday": "1958-05-18",
+  "deathday": null,
+  "gender": 0,
+  "homepage": null,
+  "id": 1753600,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد مختار",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1386,
+  "profile_path": "/pNL8n9WSLqhKmgP9svND6YRYBQx.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ahmed.mokhtar.9461799",
+    "instagram_id": "ahmedmokhtarr",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pNL8n9WSLqhKmgP9svND6YRYBQx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

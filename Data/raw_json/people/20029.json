@@ -1,0 +1,31 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1972-03-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 20029,
+  "imdb_id": "nm1241814",
+  "known_for_department": "Production",
+  "name": "Nicolas Mauvernay",
+  "place_of_birth": null,
+  "popularity": 0.7778,
+  "profile_path": null,
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1241814",
+    "tvrage_id": null,
+    "wikidata_id": "Q65116436",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": []
+  }
+}

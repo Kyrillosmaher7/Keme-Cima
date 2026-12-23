@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "فرح يوسف",
+    "Farah Youssef"
+  ],
+  "biography": "مثلة مصرية، من مواليد 11 نوفمبر عام 1982، بمحافظة الإسكندرية، بدأت التمثيل وهي في سن التاسعة من عمرها ببعض الأفلام المستقلة.\n\nكانت بدايتها الحقيقية في فيلم (الماجيك) مع مجموعة من الوجوه الجديدة، واستطاعت في وقت قصير أن تقدم أعمال ناجحة، ثم شاركت في (بلد البنات)، وشاركت في عدة أعمال تلفزيونية منها مسلسل (الليل وأخره)، ودورها المميز في (نابليون والمحروسة).",
+  "birthday": "1982-11-11",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1199502,
+  "imdb_id": "nm3066428",
+  "known_for_department": "Acting",
+  "name": "فرح يوسف",
+  "place_of_birth": "Alexandria, Egypt",
+  "popularity": 0.8306,
+  "profile_path": "/iNaQHOawxcNlbv7Vd7gcbXFsXva.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3066428",
+    "tvrage_id": null,
+    "wikidata_id": "Q16126821",
+    "facebook_id": "farah.youssef.3950",
+    "instagram_id": "farahyoussefofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1248,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iNaQHOawxcNlbv7Vd7gcbXFsXva.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 832
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xGtSr6EytGkQas7xIo8g48Ko6Yz.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Ahmed Abdel  Wahab",
+    "أحمد عبدالوهاب"
+  ],
+  "biography": "مؤلف وممثل، كانت بدايته في مسرح جامعة كلية التجارة ثم التحق بورش التمثيل في مسارح الدولة حتى انضم إلى الدفعة الثالثة لمركز الإبداع الفني ورشة خالد جلال. شارك خلالها كممثل في العديد من المسرحيات منها (كوميديا مكبث) و(طقوس الإشارات والتحولات) كما قام بتأليف أفلام قصيرة منها فيلم (الباب) الذي حصل على عدة جوائز منها المركز الأول وأفضل سيناريو في مهرجان (مشروع أفلام ٤٨ ساعة) وفيلم (المشهد الأخير) الذي شارك في مهرجان عنابة للفيلم المتوسطي بالجزائر ومهرجان زاوية للأفلام القصيرة وملتقى رؤية لسينما الشباب ومهرجان شنيت الدولي الذي حصل الفيلم فيه على تنويه خاص من لجنة التحكيم.\n\nقدم عبد الوهاب نفسه كممثل ومؤلف في برامج (مايصحش كده) لعمرو راضي، (ده كلام) لسالي شاهين، (أخر الليل) لهشام منصور وقام بالمشاركة في كتابة مسلسلات (شاش في قطن) و(عزمي وأشجان) والموسم الخامس والسادس من مسرح مصر\n\nقام بالمشاركة في التمثيل في أعمال (يا عدوي في قلب الحدث)، (إسماعيل يس)، (تفاحة أدم)، (أنا عشقت)، (أرض النعام)، (فكرة بمليون جنية).",
+  "birthday": "1989-03-19",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3552454,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد عبدالوهاب",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8862,
+  "profile_path": "/sX232SEv0Q0l4Qt8il5x4BsmhjJ.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ahmed.abdelwahab.96780",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sX232SEv0Q0l4Qt8il5x4BsmhjJ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sMT4vm5kspip1myZ9PCTUBE9PI1.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tJDhWanPjvo3e7vgnCw8BMjwSE4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Samir El Hakim",
+    "سمير الحكيم"
+  ],
+  "biography": "",
+  "birthday": "1973-11-24",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "http://www.agence-wojooh.com/details/samir.elhakim",
+  "id": 2364045,
+  "imdb_id": "nm3816263",
+  "known_for_department": "Acting",
+  "name": "سمير الحكيم",
+  "place_of_birth": null,
+  "popularity": 0.2638,
+  "profile_path": "/xwzvURynWRscstLKsiXita5xes8.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3816263",
+    "tvrage_id": null,
+    "wikidata_id": "Q136654208",
+    "facebook_id": "samir.elhakim.1",
+    "instagram_id": "samir.elhakim.1",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.668,
+        "height": 675,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xwzvURynWRscstLKsiXita5xes8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 451
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1435,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eDo0YeNvKSjEmJxMDkxF7Hi7Zkc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 957
+      }
+    ]
+  }
+}

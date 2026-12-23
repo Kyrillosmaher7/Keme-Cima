@@ -1,0 +1,66 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Asser Yassine",
+    "Asser Yassin ",
+    "آسر ياسين"
+  ],
+  "biography": "ممثل مصري، ولد في مدينة القاهرة في عام 1981، ودرس الهندسة الميكانيكية في الجامعة الأمريكية بالقاهرة، وتخرج من الجامعة في عام 2008، وبعد اختياره للمشاركة في بطولة إحدى المسرحيات خلال فترة الدراسة الجامعية، قرر أن يواصل السعي نحو العمل اﻹحترافي في مجال التمثيل، وبدأ ببطولة عدد من الأفلام القصيرة كان من أهمها فيلم (بيت من لحم) للمخرج رامي عبدالجبار، كما اقتحم مجال الدراما التليفزيونية من خلال مسلسل (قلب حبيبة) مع الفنانة سهير البابلي والذي أكسبه دفعة كبيرة للأمام، كما استطاع أن يحوز على شهرة أكبر من خلال السينما، ومن أهم أفلامه: (زي النهاردة، الوعد، رسائل البحر، فرش وغطا، أسوار القمر).",
+  "birthday": "1981-02-25",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1033756,
+  "imdb_id": "nm3193878",
+  "known_for_department": "Acting",
+  "name": "آسر ياسين",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 1.2891,
+  "profile_path": "/olUkZr3b6wcKCiU7Kmdoxd9CZiw.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3193878",
+    "tvrage_id": null,
+    "wikidata_id": "Q20090166",
+    "facebook_id": "asseryassinofficial",
+    "instagram_id": "asser_yassin",
+    "tiktok_id": null,
+    "twitter_id": "AsserYassin",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2048,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/olUkZr3b6wcKCiU7Kmdoxd9CZiw.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1365
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dl0eGfgMRXtSC062GbCxanZ75Qh.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eCZoFeJFBCxut7DDFkIwzSPEHQv.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 800
+      }
+    ]
+  }
+}

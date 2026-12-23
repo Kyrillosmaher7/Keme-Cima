@@ -1,0 +1,491 @@
+{
+  "adult": false,
+  "backdrop_path": "/1H4c29pZ2CgbHIXapeEQsbnpstv.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 28,
+      "name": "حركة"
+    },
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "",
+  "id": 181561,
+  "imdb_id": "tt1040037",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "اسد وأربع قطط",
+  "overview": "تدور الأحداث حول النقيب شبل ضرغام الذي يكلف بعملية تأمين حفل كبير بأحد الفنادق يحيه أعضاء فريق الفوركاتس ، وأثناء الحفل تحدث جريمة قتل ويكون الشاهد الوحيد علي هذه الجريمة هو هذا الفريق ، فيقوم شبل بإصطحاب أعضاء الفريق للحياة في منزل عمه بمنطقة إمبابة ومنهنا تحدث العديد من المواقف الكوميدية",
+  "popularity": 0.631,
+  "poster_path": "/u5rkWpxAgF4pAhYyVYdrIMn4JpC.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2007-10-10",
+  "revenue": 0,
+  "runtime": 90,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "اسد وأربع قطط",
+  "video": false,
+  "vote_average": 5.0,
+  "vote_count": 15,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 236344,
+        "known_for_department": "Acting",
+        "name": "هاني رمزي",
+        "original_name": "Hani Ramzy",
+        "popularity": 0.7736,
+        "profile_path": "/r0RMbUmnBuRbwLLFat60eBFq4B4.jpg",
+        "cast_id": 4,
+        "character": "شبل ضرغام",
+        "credit_id": "52fe4c6b9251416c75119dfb",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164409,
+        "known_for_department": "Acting",
+        "name": "Raya Shmai",
+        "original_name": "Raya Shmai",
+        "popularity": 0.1103,
+        "profile_path": null,
+        "cast_id": 5,
+        "character": "نفسها - عضوة فور كاتس",
+        "credit_id": "52fe4c6b9251416c75119dff",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164410,
+        "known_for_department": "Acting",
+        "name": "Eliana Abi Daher",
+        "original_name": "Eliana Abi Daher",
+        "popularity": 0.1081,
+        "profile_path": null,
+        "cast_id": 6,
+        "character": "نفسها - عضوة فور كاتس",
+        "credit_id": "52fe4c6b9251416c75119e03",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164411,
+        "known_for_department": "Acting",
+        "name": "Maya Diab",
+        "original_name": "Maya Diab",
+        "popularity": 0.3546,
+        "profile_path": null,
+        "cast_id": 7,
+        "character": "نفسها - عضوة فور كاتس",
+        "credit_id": "52fe4c6b9251416c75119e07",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164412,
+        "known_for_department": "Acting",
+        "name": "Allen Aorvlian",
+        "original_name": "Allen Aorvlian",
+        "popularity": 0.0968,
+        "profile_path": null,
+        "cast_id": 8,
+        "character": "نفسها - عضوة فور كاتس",
+        "credit_id": "52fe4c6b9251416c75119e0b",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 127765,
+        "known_for_department": "Acting",
+        "name": "حسن حسني",
+        "original_name": "حسن حسني",
+        "popularity": 1.1957,
+        "profile_path": "/vMG9Carh5bi18v5unk06aYvvKZw.jpg",
+        "cast_id": 9,
+        "character": "رئيس شبل ضرغام",
+        "credit_id": "52fe4c6b9251416c75119e0f",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164413,
+        "known_for_department": "Acting",
+        "name": "محمد كريم",
+        "original_name": "Mohamed Karim",
+        "popularity": 1.1119,
+        "profile_path": "/oRPuk2qnUM9EV8shBJE7lKPv78R.jpg",
+        "cast_id": 10,
+        "character": "زميل شبل ضرغام في العمل",
+        "credit_id": "52fe4c6b9251416c75119e13",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 129497,
+        "known_for_department": "Acting",
+        "name": "لطفي لبيب",
+        "original_name": "لطفي لبيب",
+        "popularity": 1.127,
+        "profile_path": "/guGZ0Xv4csBj10ipPlQAgf0yq6o.jpg",
+        "cast_id": 11,
+        "character": "عم شبل ضرغام",
+        "credit_id": "52fe4c6b9251416c75119e17",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 227022,
+        "known_for_department": "Acting",
+        "name": "هناء الشوربجي",
+        "original_name": "Hanaa ElShorbagi",
+        "popularity": 0.3753,
+        "profile_path": "/8ROuHPttds8mdqEVRQEi6YbwWN6.jpg",
+        "cast_id": 12,
+        "character": "زوجة عم شبل ضرغام",
+        "credit_id": "52fe4c6b9251416c75119e1b",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226933,
+        "known_for_department": "Acting",
+        "name": "سليمان عيد",
+        "original_name": "سليمان عيد",
+        "popularity": 0.7813,
+        "profile_path": "/qz4Ok4BEYspiqoek6Jybu9dMO24.jpg",
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "52fe4c6b9251416c75119e1f",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3179772,
+        "known_for_department": "Acting",
+        "name": "يوسف حافظ",
+        "original_name": "يوسف حافظ",
+        "popularity": 0.4363,
+        "profile_path": "/zfEWr0tq15QZMNm4V0VBvQ4KaiB.jpg",
+        "cast_id": 15,
+        "character": "الصيدلى",
+        "credit_id": "61041b1c42d837005c44d055",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2541921,
+        "known_for_department": "Acting",
+        "name": "سحر كامل",
+        "original_name": "سحر كامل",
+        "popularity": 0.5294,
+        "profile_path": "/ed3OEcezVa5p2zA87IFweeGEHBi.jpg",
+        "cast_id": 17,
+        "character": "",
+        "credit_id": "6780259aa6778aa5b37b4685",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3027070,
+        "known_for_department": "Acting",
+        "name": "حسن عبدالفتاح",
+        "original_name": "Hassan Abdulfattah",
+        "popularity": 0.3049,
+        "profile_path": "/j2wxjDsZlM4Jgt4VAkcPab5qjPe.jpg",
+        "cast_id": 18,
+        "character": "",
+        "credit_id": "678025a2a6778aa5b37b468a",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3029518,
+        "known_for_department": "Acting",
+        "name": "سعيد الصالح",
+        "original_name": "Saeed Al Saleh",
+        "popularity": 0.9854,
+        "profile_path": "/cj9zsfDIW2PUQRo60HwBq5jhlpD.jpg",
+        "cast_id": 19,
+        "character": "",
+        "credit_id": "678025ad12667968854eb001",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2421216,
+        "known_for_department": "Acting",
+        "name": "فاطمة ناصر",
+        "original_name": "Fatma Nasser",
+        "popularity": 0.3584,
+        "profile_path": "/ApDvZpI2zh2e3oKccNDJoIglz8D.jpg",
+        "cast_id": 20,
+        "character": "",
+        "credit_id": "678025b5a6778aa5b37b46a0",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165448,
+        "known_for_department": "Acting",
+        "name": "Ahmed ElHalwany",
+        "original_name": "Ahmed ElHalwany",
+        "popularity": 0.3469,
+        "profile_path": "/o9QMJvZilcS96gzIjLdm39ACAlz.jpg",
+        "cast_id": 21,
+        "character": "",
+        "credit_id": "678025c67732209e17bb39ea",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1165435,
+        "known_for_department": "Acting",
+        "name": "أشرف فاروق",
+        "original_name": "Ashraf Farouq",
+        "popularity": 0.3423,
+        "profile_path": "/r7z7LK9BVlv7sNPVoMJlx2KoINK.jpg",
+        "cast_id": 22,
+        "character": "",
+        "credit_id": "678025ce7732209e17bb39ef",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3557723,
+        "known_for_department": "Acting",
+        "name": "Hussein Abo Hagag",
+        "original_name": "Hussein Abo Hagag",
+        "popularity": 0.3115,
+        "profile_path": null,
+        "cast_id": 23,
+        "character": "",
+        "credit_id": "678025d978cfcd77ed4e4c2d",
+        "order": 17
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 127773,
+        "known_for_department": "Writing",
+        "name": "Sameh Ser Al-Khetum",
+        "original_name": "Sameh Ser Al-Khetum",
+        "popularity": 0.2624,
+        "profile_path": null,
+        "credit_id": "52fe4c6b9251416c75119df1",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 127781,
+        "known_for_department": "Writing",
+        "name": "محمد نبوي",
+        "original_name": "Mohamed Nabawi",
+        "popularity": 0.1982,
+        "profile_path": "/nvQHMm7yh57SXAcE43v34aP86JM.jpg",
+        "credit_id": "52fe4c6b9251416c75119df7",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 230718,
+        "known_for_department": "Directing",
+        "name": "سامح عبدالعزيز",
+        "original_name": "Sameh Abdel Aziz",
+        "popularity": 0.7687,
+        "profile_path": "/795KIPxmofrNeMqEM6L8BuJFQod.jpg",
+        "credit_id": "5b35b0bb9251413c89023ac9",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3049859,
+        "known_for_department": "Production",
+        "name": "Ayman Shawky",
+        "original_name": "Ayman Shawky",
+        "popularity": 0.0913,
+        "profile_path": null,
+        "credit_id": "678025f312667968854eb027",
+        "department": "Production",
+        "job": "Production Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 128278,
+        "known_for_department": "Writing",
+        "name": "وليد يوسف",
+        "original_name": "وليد يوسف",
+        "popularity": 0.1761,
+        "profile_path": "/xzPxZkEDc9xND0ZKfjoT0mWDzFu.jpg",
+        "credit_id": "6780260aa6778aa5b37b46c2",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3547492,
+        "known_for_department": "Editing",
+        "name": "أحمد شحم",
+        "original_name": "Ahmed Shahm",
+        "popularity": 0.1549,
+        "profile_path": "/gSNR5uZvYauwdMXvyArMnpqTsdJ.jpg",
+        "credit_id": "678026153881c79419bb4aee",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5169340,
+        "known_for_department": "Art",
+        "name": "Tamer Ismail",
+        "original_name": "Tamer Ismail",
+        "popularity": 0.16,
+        "profile_path": null,
+        "credit_id": "67802628a6778aa5b37b46fa",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2886693,
+        "known_for_department": "Camera",
+        "name": "محمد شفيق",
+        "original_name": "محمد شفيق",
+        "popularity": 0.2015,
+        "profile_path": "/lRyqs0A2M4h0t3hrPuG2pDUSito.jpg",
+        "credit_id": "6780263aa6778aa5b37b470c",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1601390,
+        "known_for_department": "Acting",
+        "name": "Ghassan Rahbani",
+        "original_name": "Ghassan Rahbani",
+        "popularity": 0.0834,
+        "profile_path": null,
+        "credit_id": "6780265878cfcd77ed4e4c4d",
+        "department": "Sound",
+        "job": "Music"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1H4c29pZ2CgbHIXapeEQsbnpstv.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/9zFxy5IK0DlfNG2q1GLn0mZnKFH.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 0.756,
+        "height": 536,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/w1azBVh2M9JSSlZ1QnU2AWE6ZSc.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 405
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 825,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/u5rkWpxAgF4pAhYyVYdrIMn4JpC.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 550
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/feSvPp1CB2lb0VvENwM2RcOa4lY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt1040037",
+    "wikidata_id": "Q12179618",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1997-09-30",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4518415,
+  "imdb_id": "nm4327259",
+  "known_for_department": "Acting",
+  "name": "Nohad Nour",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.6439,
+  "profile_path": "/ueeaPzIznMyS1tBArQAfyvziPIY.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4327259",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "nohaddnour",
+    "instagram_id": "nohadnour",
+    "tiktok_id": "nohadnour",
+    "twitter_id": "nohadnour",
+    "youtube_id": "nohadnour"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2477,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ueeaPzIznMyS1tBArQAfyvziPIY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1651
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "مريم السكري"
+  ],
+  "biography": "ممثلة مصرية، كانت بدايتها من خلال سيت كوم (من غير مقص) عام 2007، لكن الشهرة أتتها بعام 2009 عندما شاركت في مسرحية (قهوة سادة)، لتتوالى أعمالها بعد ذلك والتي من أبرزها (عايزة أتجوز، عسل أسود)",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2587239,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "مريم السكري",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4099,
+  "profile_path": "/5ATcNyVay36hibp10G8Ns4f4rZn.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mariam.elsokkary",
+    "instagram_id": "mariam_elsokkary1",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5ATcNyVay36hibp10G8Ns4f4rZn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

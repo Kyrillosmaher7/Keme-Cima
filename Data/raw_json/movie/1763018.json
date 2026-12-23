@@ -1,0 +1,160 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1763018,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "El Tanbura - Capturing a Vanishing Spirit",
+  "overview": "",
+  "popularity": 0.5721,
+  "poster_path": "/kkHIcj0OtDotIblwRRBz91kfehB.jpg",
+  "production_companies": [
+    {
+      "id": 309543,
+      "logo_path": null,
+      "name": "Philippe L.Dib",
+      "origin_country": ""
+    },
+    {
+      "id": 309544,
+      "logo_path": null,
+      "name": "El Mastaba Center",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2006-10-11",
+  "revenue": 0,
+  "runtime": 51,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    },
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "El Tanbura - Capturing a Vanishing Spirit",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4447856,
+        "known_for_department": "Directing",
+        "name": "Zakaria Ibrahim",
+        "original_name": "Zakaria Ibrahim",
+        "popularity": 0.1746,
+        "profile_path": null,
+        "cast_id": 4,
+        "character": "Zakaria Ibrahim",
+        "credit_id": "6a9a3813bf7b26d65b28804a",
+        "order": 0
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1380915,
+        "known_for_department": "Directing",
+        "name": "Philippe Dib",
+        "original_name": "Philippe Dib",
+        "popularity": 0.271,
+        "profile_path": null,
+        "credit_id": "6a9a37a8cf08d690417bd3e1",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6455800,
+        "known_for_department": "Camera",
+        "name": "Claude Stemmelin",
+        "original_name": "Claude Stemmelin",
+        "popularity": 0.1428,
+        "profile_path": null,
+        "credit_id": "6a9a37cc8ebf00f1c3e53f49",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2849714,
+        "known_for_department": "Acting",
+        "name": "Karim Al-Hakim",
+        "original_name": "Karim Al-Hakim",
+        "popularity": 0.1626,
+        "profile_path": null,
+        "credit_id": "6a9a37e0652a802ce9e6e1cc",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6455801,
+        "known_for_department": "Editing",
+        "name": "Mamdouh ElKady",
+        "original_name": "Mamdouh ElKady",
+        "popularity": 0.1575,
+        "profile_path": null,
+        "credit_id": "6a9a38399889dfae38e6e1e4",
+        "department": "Editing",
+        "job": "Editor"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kkHIcj0OtDotIblwRRBz91kfehB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 720
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

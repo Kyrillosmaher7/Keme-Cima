@@ -1,0 +1,159 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1368989,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "en",
+  "original_title": "مكس الإسكندرية",
+  "overview": "",
+  "popularity": 0.5713,
+  "poster_path": "/syjSiKo6IFwUcIVo6vRLKbkjw2m.jpg",
+  "production_companies": [
+    {
+      "id": 246085,
+      "logo_path": null,
+      "name": "Askar Film Studio",
+      "origin_country": ""
+    },
+    {
+      "id": 252204,
+      "logo_path": null,
+      "name": "Rhacotis Film Studio",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [],
+  "release_date": "2024-10-12",
+  "revenue": 0,
+  "runtime": 2,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "مكس الإسكندرية",
+  "video": false,
+  "vote_average": 7.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4952883,
+        "known_for_department": "Directing",
+        "name": "Youssef Askar",
+        "original_name": "Youssef Askar",
+        "popularity": 0.3758,
+        "profile_path": "/jVcBalHdxa3jmD8pAmVGgvvxrmy.jpg",
+        "credit_id": "67070fec3abedc1d3b6a3a02",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4952883,
+        "known_for_department": "Directing",
+        "name": "Youssef Askar",
+        "original_name": "Youssef Askar",
+        "popularity": 0.3758,
+        "profile_path": "/jVcBalHdxa3jmD8pAmVGgvvxrmy.jpg",
+        "credit_id": "67070ffbcd43bcf291aa7c9a",
+        "department": "Crew",
+        "job": "Cinematography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4952883,
+        "known_for_department": "Directing",
+        "name": "Youssef Askar",
+        "original_name": "Youssef Askar",
+        "popularity": 0.3758,
+        "profile_path": "/jVcBalHdxa3jmD8pAmVGgvvxrmy.jpg",
+        "credit_id": "670710133abedc1d3b6a3a38",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4952883,
+        "known_for_department": "Directing",
+        "name": "Youssef Askar",
+        "original_name": "Youssef Askar",
+        "popularity": 0.3758,
+        "profile_path": "/jVcBalHdxa3jmD8pAmVGgvvxrmy.jpg",
+        "credit_id": "67096cdd5416802281a5cf37",
+        "department": "Sound",
+        "job": "Sound"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/syjSiKo6IFwUcIVo6vRLKbkjw2m.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mBcxbEdIgkjEBzDjEJdrnDxX9sY.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4sHaDNkH0gt62RgHRzVWcMKBf0n.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tX61X2OgFBrrmJMouRieLNBTBH7.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

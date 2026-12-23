@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سامر بشارات"
+  ],
+  "biography": "",
+  "birthday": "1996-01-14",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://www.zohar-agency.com/en/actor/%D7%A1%D7%90%D7%9E%D7%A8-%D7%91%D7%90%D7%A9%D7%A8%D7%AA/",
+  "id": 1187039,
+  "imdb_id": "nm5647582",
+  "known_for_department": "Acting",
+  "name": "سامر بشارات",
+  "place_of_birth": "Nazareth, Israel",
+  "popularity": 0.4946,
+  "profile_path": "/7lbALxM4kOFFu3OVezgTNP6sJqg.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm5647582",
+    "tvrage_id": null,
+    "wikidata_id": "Q50359669",
+    "facebook_id": null,
+    "instagram_id": "samerbisharat",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 603,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7lbALxM4kOFFu3OVezgTNP6sJqg.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 402
+      }
+    ]
+  }
+}

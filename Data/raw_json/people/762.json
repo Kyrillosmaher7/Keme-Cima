@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1977-10-10",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 762,
+  "imdb_id": "nm1846124",
+  "known_for_department": "Acting",
+  "name": "علي سليمان",
+  "place_of_birth": "Nazareth, Israel",
+  "popularity": 1.2957,
+  "profile_path": "/fG9V68oshqkuDSSRkLZdCci6z1Q.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1846124",
+    "tvrage_id": null,
+    "wikidata_id": "Q2836362",
+    "facebook_id": null,
+    "instagram_id": "alisuliman_official",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 558,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fG9V68oshqkuDSSRkLZdCci6z1Q.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 372
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1437,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/r3ttMoDhWFrKzQ5QJzfHCUPg1pW.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 958
+      }
+    ]
+  }
+}

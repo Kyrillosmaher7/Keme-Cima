@@ -1,0 +1,57 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "وفاء مكي",
+    "وفاء مكي سليمان",
+    "Wafaa Mekky",
+    "Wafaa Mekky Suleiman"
+  ],
+  "biography": "ممثلة مصرية، حاصلة على دبلوم تجارة، بدأت مسيرتها الفنية منذ الثمانينات من القرن العشرين بالمشاركة في عدة أعمال منها (بوابة المتولي، الريا البيضا)، لتشارك بعدها في العديد من الأعمال ما بين السينما والتلفزيون والمسرح، من أبرز أعمالها (لحم رخيص، ذئاب الجبل، القلب يخطيء أحيانا).",
+  "birthday": "1966-09-12",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1829589,
+  "imdb_id": "nm8208401",
+  "known_for_department": "Acting",
+  "name": "وفاء مكي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8773,
+  "profile_path": "/pMO6yAvQUB3hfSe0SNuWylFhAvA.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm8208401",
+    "tvrage_id": null,
+    "wikidata_id": "Q12251131",
+    "facebook_id": "profile.php",
+    "instagram_id": null,
+    "tiktok_id": "wafaamekky",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pMO6yAvQUB3hfSe0SNuWylFhAvA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rMDSU6pqxUuH8edpV5f5JaQlWL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

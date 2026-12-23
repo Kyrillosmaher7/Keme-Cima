@@ -1,0 +1,96 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "بسنت أحمد أبو باشا",
+    "بسنت أبو باشا",
+    "Passant Abu Basha"
+  ],
+  "biography": "ممثلة مصرية، ولدت 3 يوليو عام 1999 في القاهرة.\n\nبدات مشوارها عام 2014 وشاركت في مسلسل بابلو عام 2022.",
+  "birthday": "1999-07-03",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4571266,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "بسنت أبو باشا",
+  "place_of_birth": "Egypt",
+  "popularity": 0.7889,
+  "profile_path": "/aGnNUo11sgjPJDWsVAbkUiODgtX.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "passant.ahmed.754",
+    "instagram_id": "passant.abubasha",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aGnNUo11sgjPJDWsVAbkUiODgtX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tDFcjDJqFINGakzvPWCYlEgfPTL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/TM47hFk1lW6HY4tL46TStwPIAl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hMWqS2fNn4L83z5sdFxkF4QJKxZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mYAaalhxlcSzaJe1U9DOgeTEzCs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fFWfoCAuxJTVpVBY9LjYyMJSBGw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      }
+    ]
+  }
+}

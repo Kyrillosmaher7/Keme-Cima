@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1966-01-01",
+  "deathday": "2026-07-27",
+  "gender": 2,
+  "homepage": null,
+  "id": 78231,
+  "imdb_id": "nm0471406",
+  "known_for_department": "Acting",
+  "name": "Johannes Krisch",
+  "place_of_birth": "Vienna, Austria",
+  "popularity": 0.6375,
+  "profile_path": "/aFkyjPD8n1xGDFYUafeqMciWQyC.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/04sf8dy",
+    "freebase_id": "/en/johannes_krisch",
+    "imdb_id": "nm0471406",
+    "tvrage_id": 117802,
+    "wikidata_id": "Q1295281",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 999,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aFkyjPD8n1xGDFYUafeqMciWQyC.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 666
+      }
+    ]
+  }
+}

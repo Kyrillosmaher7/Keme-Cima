@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمد المولى"
+  ],
+  "biography": "ممثل مصري، شارك بالتمثيل في مسلسل في بيتنا روبوت عام 2021، وفيلم عروستي عام 2021، ومسلسل أنا وهي عام 2022.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3425195,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد المولى",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3335,
+  "profile_path": "/40UZUOMz7JHOEds6xRjy3R4Q47z.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "mohamed.moula.7",
+    "instagram_id": "mohamedmoula",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/40UZUOMz7JHOEds6xRjy3R4Q47z.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

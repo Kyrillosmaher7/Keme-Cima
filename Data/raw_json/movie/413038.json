@@ -1,0 +1,238 @@
+{
+  "adult": false,
+  "backdrop_path": "/hPKcjvIFUMtAtOK2SoWMwVKUD85.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [],
+  "homepage": "",
+  "id": 413038,
+  "imdb_id": "",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "جرسونيرة",
+  "overview": "في إطارٍ تشويقي مثير، تدور أحداث الفيلم في مكان واحد (شقة يطلق عليها صاحبها اسم الجرسونيرة)، وبين ثلاثة أشخاص فقط هم: رجل وزوجته (نضال الشافعي، وغادة عبدالرازق)، ولص (منذر رياحنة) ،يأتي إليهما بغرض السرقة، إلا أنه ومع توالي الأحداث نكتشف الكثير عن خلفيات هذه الشخصيات، ومن خلال ذلك يبعث الفيلم رسالة بأن الإنسان غير معصومٍ عن الخطأ، مهما كانت ثقافته والبيئة التي تربى فيها.",
+  "popularity": 1.8868,
+  "poster_path": "/rdjMbwbhrFk3T1lTvMBcaNiYDSJ.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2013-12-28",
+  "revenue": 0,
+  "runtime": 90,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Garconira",
+  "video": false,
+  "vote_average": 2.5,
+  "vote_count": 2,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164342,
+        "known_for_department": "Acting",
+        "name": "نضال الشافعي",
+        "original_name": "Nedal Al Shafey",
+        "popularity": 1.4458,
+        "profile_path": "/8p85jHxtltLqMrerHvP1nHxJfZS.jpg",
+        "cast_id": 0,
+        "character": "سامح عمران",
+        "credit_id": "5b6441abc3a36818990494e9",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226081,
+        "known_for_department": "Acting",
+        "name": "غادة عبدالرازق",
+        "original_name": "Ghada Abdel Razek",
+        "popularity": 1.6095,
+        "profile_path": "/57KpAr5jKo8updReZSqig12LycM.jpg",
+        "cast_id": 1,
+        "character": "ندى",
+        "credit_id": "5b6441bc0e0a267ef1051c97",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1544249,
+        "known_for_department": "Acting",
+        "name": "منذر رياحنة",
+        "original_name": "Munther Rayahneh",
+        "popularity": 0.4393,
+        "profile_path": "/gFcuGTwyqcGegvm7UGiqmty7kIc.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "66bfcebdbfd7eebb3b49e7de",
+        "order": 2
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 140997,
+        "known_for_department": "Directing",
+        "name": "Ehab Lamei",
+        "original_name": "Ehab Lamei",
+        "popularity": 0.5906,
+        "profile_path": null,
+        "credit_id": "678685292b1e40e83fbb1305",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4018597,
+        "known_for_department": "Production",
+        "name": "Hani William",
+        "original_name": "Hani William",
+        "popularity": 0.0836,
+        "profile_path": null,
+        "credit_id": "67868539136e157cf27b9bdd",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1369413,
+        "known_for_department": "Directing",
+        "name": "حاتم محمود",
+        "original_name": "Hazem Metwali",
+        "popularity": 0.4518,
+        "profile_path": null,
+        "credit_id": "6786854ffe294a0b474e7ad4",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2236570,
+        "known_for_department": "Production",
+        "name": "هاني جرجس فوزي",
+        "original_name": "Hani Gerges Fawzy",
+        "popularity": 0.6361,
+        "profile_path": "/dmSlRpJrPly8zBRIguMuGiVo5bK.jpg",
+        "credit_id": "67868575601acfe7bd4f84a2",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3945590,
+        "known_for_department": "Art",
+        "name": "رامي دراج",
+        "original_name": "رامي دراج",
+        "popularity": 0.1144,
+        "profile_path": null,
+        "credit_id": "6786859c94fc87ef487b6c6f",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1716277,
+        "known_for_department": "Camera",
+        "name": "سامح سليم",
+        "original_name": "سامح سليم",
+        "popularity": 0.3127,
+        "profile_path": null,
+        "credit_id": "678685a7ababbba040bba333",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5113752,
+        "known_for_department": "Editing",
+        "name": "Ghada Ezz El Din",
+        "original_name": "Ghada Ezz El Din",
+        "popularity": 0.2286,
+        "profile_path": null,
+        "credit_id": "678685b2136e157cf27b9c48",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5179198,
+        "known_for_department": "Sound",
+        "name": "Khaled El Bakry",
+        "original_name": "Khaled El Bakry",
+        "popularity": 0.1204,
+        "profile_path": null,
+        "credit_id": "678685c6601acfe7bd4f84f1",
+        "department": "Sound",
+        "job": "Music"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hPKcjvIFUMtAtOK2SoWMwVKUD85.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yGqVUvyCUP1CmIJEuzVD128b7Yd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rdjMbwbhrFk3T1lTvMBcaNiYDSJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "",
+    "wikidata_id": "Q20382595",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

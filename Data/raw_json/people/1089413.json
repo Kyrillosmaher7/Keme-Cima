@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1969-03-26",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1089413,
+  "imdb_id": "nm2448616",
+  "known_for_department": "Production",
+  "name": "Suroosh Alvi",
+  "place_of_birth": "Canada",
+  "popularity": 0.4714,
+  "profile_path": "/1XhiMexYQ1Kwo29beC4WKnXZS1N.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/03y8xl6",
+    "freebase_id": null,
+    "imdb_id": "nm2448616",
+    "tvrage_id": null,
+    "wikidata_id": "Q7646502",
+    "facebook_id": "suroosh.alvi",
+    "instagram_id": "surooshalvi",
+    "tiktok_id": null,
+    "twitter_id": "SurooshAlvi",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1XhiMexYQ1Kwo29beC4WKnXZS1N.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 960
+      }
+    ]
+  }
+}

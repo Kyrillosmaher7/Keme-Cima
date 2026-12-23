@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "رامي يس",
+    "رامي ياسين",
+    "رامى ياسين",
+    "Ramy Yasin"
+  ],
+  "biography": "",
+  "birthday": "1967-01-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1482587,
+  "imdb_id": "nm0998379",
+  "known_for_department": "Production",
+  "name": "Rami Yasin",
+  "place_of_birth": "Jordan",
+  "popularity": 0.3046,
+  "profile_path": "/hVaNY3tHSxGTWcxdaYuTW9tMEl7.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0998379",
+    "tvrage_id": null,
+    "wikidata_id": "Q25450028",
+    "facebook_id": null,
+    "instagram_id": "thisisramiyasin",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 897,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hVaNY3tHSxGTWcxdaYuTW9tMEl7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 597
+      }
+    ]
+  }
+}

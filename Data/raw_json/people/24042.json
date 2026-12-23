@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Mourad Zeguendi"
+  ],
+  "biography": "",
+  "birthday": "1980-10-30",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 24042,
+  "imdb_id": "nm0954238",
+  "known_for_department": "Acting",
+  "name": "Mourade Zeguendi",
+  "place_of_birth": null,
+  "popularity": 0.4362,
+  "profile_path": "/i7UVWA9yfQFzvqtkNbeWqQkejGW.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0jmxf60",
+    "freebase_id": null,
+    "imdb_id": "nm0954238",
+    "tvrage_id": null,
+    "wikidata_id": "Q922639",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.665,
+        "height": 460,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/i7UVWA9yfQFzvqtkNbeWqQkejGW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 306
+      }
+    ]
+  }
+}

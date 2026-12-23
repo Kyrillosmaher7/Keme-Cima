@@ -1,0 +1,31 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1117771,
+  "imdb_id": "nm1278433",
+  "known_for_department": "Acting",
+  "name": "Antoine Balabane",
+  "place_of_birth": null,
+  "popularity": 0.1653,
+  "profile_path": null,
+  "external_ids": {
+    "freebase_mid": "/m/0bfrq2b",
+    "freebase_id": "/en/antoine_balabane",
+    "imdb_id": "nm1278433",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": []
+  }
+}

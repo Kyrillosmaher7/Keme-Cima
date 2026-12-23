@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1979-12-14",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2288210,
+  "imdb_id": "nm0654213",
+  "known_for_department": "Acting",
+  "name": "مايكل أوين",
+  "place_of_birth": "Chester, Cheshire, England, UK",
+  "popularity": 0.2643,
+  "profile_path": "/ks4E0WZNOdCGpowLFVBdnxmw18u.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/01d3l_",
+    "freebase_id": null,
+    "imdb_id": "nm0654213",
+    "tvrage_id": null,
+    "wikidata_id": "Q128829",
+    "facebook_id": null,
+    "instagram_id": "themichaelowen",
+    "tiktok_id": null,
+    "twitter_id": "themichaelowen",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ks4E0WZNOdCGpowLFVBdnxmw18u.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 400
+      }
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [],
+  "homepage": "",
+  "id": 1107652,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "Battal min Al-Janub",
+  "overview": "طفل مسيحي تبنته عائلة مسلمة في (لبنان) فأصبح لاحقا أصوليا إسلاميا، وكان في الأصل من عائلة مسيحية مصرية (نجلاء فتحي، وأحمد خليل)، التي زارت (لبنان) إبان بداية الحرب عليها مع ابنها (عزيز) ويفاجئهم انفجار في سوق (سرسق) بفعل عبوة ناسفة، ويضيع الطفل، ويتصور ذووه أنه أصبح أشلاء بعد الانفجار، لكنه في الواقع لم يصب، بل ضاع، وأخذته عائلة مسلمة (كارمن لبس، وجوزيف بونصار) تربى في أحضانهما، وكبر تحت اسم عبد الله، وبعد أن اكتشف أن أصله مسيحي، وكان يقاتل مع الأصوليين الإسلاميين ضد المسيحيين، ثم قام بالعكس، قرر أن يلتحق بالمقاومة اللبنانية في الجنوب، وينفذ عمليات ضد العدو الإسرائيلي.",
+  "popularity": 2.0186,
+  "poster_path": "/3I8nav9iZbQSozPFa8Ts9E8n1HW.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2000-04-01",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "بطل من الجنوب (عزيز عيني)",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 129474,
+        "known_for_department": "Acting",
+        "name": "نجلاء فتحي",
+        "original_name": "Naglaa Fathy",
+        "popularity": 0.7038,
+        "profile_path": "/HqIv7RgX68U5VNteGAZ6t35Q6a.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "642890bd0f365500f1c211ad",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 225883,
+        "known_for_department": "Acting",
+        "name": "كارمن لبس",
+        "original_name": "Carmen Lebbos",
+        "popularity": 0.3447,
+        "profile_path": "/xlSu0KGAmXc0Kjznp5v226d7NeV.jpg",
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "642890ca01b1ca00777aa722",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 213794,
+        "known_for_department": "Acting",
+        "name": "أحمد خليل",
+        "original_name": "Ahmed Khalil",
+        "popularity": 0.6163,
+        "profile_path": "/fvDwkSDZq4u02TmUOWKcXM9p3Ge.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "642890d5960cde007712e59b",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1177252,
+        "known_for_department": "Acting",
+        "name": "Joseph Bou Nassar",
+        "original_name": "Joseph Bou Nassar",
+        "popularity": 0.899,
+        "profile_path": null,
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "642890e301b1ca00777aa73a",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3989784,
+        "known_for_department": "Acting",
+        "name": "دانيال مطر",
+        "original_name": "دانيال مطر",
+        "popularity": 0.4114,
+        "profile_path": null,
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "642890f80f365500d27a2da3",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3989785,
+        "known_for_department": "Acting",
+        "name": "رياض شرازي",
+        "original_name": "رياض شرازي",
+        "popularity": 0.5332,
+        "profile_path": null,
+        "cast_id": 6,
+        "character": "",
+        "credit_id": "642891048de0ae00f4c00100",
+        "order": 5
+      }
+    ],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3I8nav9iZbQSozPFa8Ts9E8n1HW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

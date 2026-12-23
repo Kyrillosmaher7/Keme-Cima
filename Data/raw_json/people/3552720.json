@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عمرو فريد"
+  ],
+  "biography": "",
+  "birthday": "1972-06-01",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3552720,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "Amr Farid",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1167,
+  "profile_path": "/2WiSw7qQzBLwRpSqtcpmgongbDf.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2WiSw7qQzBLwRpSqtcpmgongbDf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

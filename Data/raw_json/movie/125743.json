@@ -1,0 +1,149 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 125743,
+  "imdb_id": "tt0827502",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "البنات دول",
+  "overview": "",
+  "popularity": 0.5185,
+  "poster_path": null,
+  "production_companies": [
+    {
+      "id": 83891,
+      "logo_path": null,
+      "name": "Studio Misr",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2006-09-08",
+  "revenue": 0,
+  "runtime": 68,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "البنات دول",
+  "video": false,
+  "vote_average": 6.4,
+  "vote_count": 5,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1081582,
+        "known_for_department": "Directing",
+        "name": "Tahani Rached",
+        "original_name": "Tahani Rached",
+        "popularity": 0.2502,
+        "profile_path": "/qXPkbtXLRjaZqmaFTj2V7lYyFDE.jpg",
+        "credit_id": "52fe4acdc3a368484e167d97",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 213354,
+        "known_for_department": "Sound",
+        "name": "تامر كروان",
+        "original_name": "Tamer Karawan",
+        "popularity": 0.2095,
+        "profile_path": "/6qPAXitsSWkSaLPWLJLjuFY0WZ9.jpg",
+        "credit_id": "6577221f564ec700feb549bf",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1081582,
+        "known_for_department": "Directing",
+        "name": "Tahani Rached",
+        "original_name": "Tahani Rached",
+        "popularity": 0.2502,
+        "profile_path": "/qXPkbtXLRjaZqmaFTj2V7lYyFDE.jpg",
+        "credit_id": "664481b54cabdb42c5cf8d28",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1300044,
+        "known_for_department": "Camera",
+        "name": "نانسي عبدالفتاح",
+        "original_name": "Nancy Abdel-Fattah",
+        "popularity": 0.1667,
+        "profile_path": "/yEDlIaWu1gsNgAyB3F52Hu5Oho9.jpg",
+        "credit_id": "664481c1903ded84a83abe12",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3039258,
+        "known_for_department": "Editing",
+        "name": "Mona Rabie",
+        "original_name": "Mona Rabie",
+        "popularity": 0.1729,
+        "profile_path": "/i5xow8Q2tiuoRy2bzHtlbenllJO.jpg",
+        "credit_id": "664481e5dca0fa546582a545",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3521505,
+        "known_for_department": "Production",
+        "name": "Karim Gamal El-Din",
+        "original_name": "Karim Gamal El-Din",
+        "popularity": 0.1621,
+        "profile_path": null,
+        "credit_id": "664481f839a681446b77f4a1",
+        "department": "Production",
+        "job": "Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": "tt0827502",
+    "wikidata_id": "Q3049663",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد الشناوي",
+    "Ahmed El Shennai"
+  ],
+  "biography": "ممثل مصري.\n\nبدأ مسيرته الفنية فى نهاية الخمسينيات بأدوار مساعدة في السينما وفي السبعينيات اتجه للعمل بمسلسلات التليفزيون وأدى العديد من الأدوار\n\nمن أعماله التلفزيونية، مسلسل على هامش السيرة، ومسلسل لا يا ابنتي العزيزة.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 5028342,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد الشناوي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3852,
+  "profile_path": "/q9fOAKWg5yeMBAOkOcpM6khz9PI.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/q9fOAKWg5yeMBAOkOcpM6khz9PI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "يارا قاسم",
+    "يارة قاسم"
+  ],
+  "biography": "ممثلة سورية. تخرجت من المعهد العالي الفنون المسرحية في دمشق عام 2016. بدأت مشوارها الفني في عام 2017. اشتهرت في أعمال (أوركيديا) و(قارئة الفنجان) و(النحات) و(المنصة).",
+  "birthday": "1993-07-24",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3006928,
+  "imdb_id": "nm9654998",
+  "known_for_department": "Acting",
+  "name": "يارا قاسم",
+  "place_of_birth": "Syria",
+  "popularity": 0.6981,
+  "profile_path": "/lX8arUK6LdLNPPt89So148ib4AK.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm9654998",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "yara.kassem.8",
+    "instagram_id": "Yarakasemofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lX8arUK6LdLNPPt89So148ib4AK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

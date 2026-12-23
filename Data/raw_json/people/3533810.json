@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "طالب بالمعهد العالي للفنون المسرحية قسم التمثيل والإخراج ، عمل بالعديد من المسرحيات و حاصل على جائزة أفضل ممثل على مستوى جميع المعاهد المتخصصة في العالم عام ٢٠١٨ عن عرض دراما الشحاذين ، و عمل أيضاً في مسلسل أرض النفاق",
+  "birthday": "1995-10-23",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3533810,
+  "imdb_id": "nm13590081",
+  "known_for_department": "Acting",
+  "name": "مصطفى غريب",
+  "place_of_birth": "Egypt",
+  "popularity": 1.1284,
+  "profile_path": "/glzcFTExMpbS6Jnfwtmkv4x2hDR.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm13590081",
+    "tvrage_id": null,
+    "wikidata_id": "Q120232027",
+    "facebook_id": "mostafa.gharieb.5",
+    "instagram_id": "mostafa_gharieb1",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 783,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/glzcFTExMpbS6Jnfwtmkv4x2hDR.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 522
+      }
+    ]
+  }
+}

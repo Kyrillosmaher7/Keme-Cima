@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عمر شرقي"
+  ],
+  "biography": "ممثل مصري، مواليد 4 يونيو 1990، شارك بالتمثيل في عدة أعمال منها ديدو\n\nالكويسين\n\nكأنه إمبارح\n\nلمس أكتاف\n\nأبو عمر المصري",
+  "birthday": "1990-06-04",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3103527,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "عمر شرقي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3595,
+  "profile_path": "/nDgrAA5MhA93dBWUbGlnvNvlppd.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "osharky",
+    "instagram_id": "omarsharky",
+    "tiktok_id": "omarsharkyy",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nDgrAA5MhA93dBWUbGlnvNvlppd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

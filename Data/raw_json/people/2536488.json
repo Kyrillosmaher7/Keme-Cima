@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "داليدا أنستازيا",
+    "داليدا انستازيا",
+    "Dalida Anastazya"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2536488,
+  "imdb_id": "nm11922844",
+  "known_for_department": "Acting",
+  "name": "Daleda Anstazea",
+  "place_of_birth": "Russia",
+  "popularity": 0.146,
+  "profile_path": "/3pDM06o6sK6AWQwT49yiZQ3n8lp.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm11922844",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "DalidaAnastasia",
+    "instagram_id": "anastasiabiserova_official",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3pDM06o6sK6AWQwT49yiZQ3n8lp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bqtiogN1swXaGMcasH3iGyF6rhZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

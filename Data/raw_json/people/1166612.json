@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "مستورة",
+    "Mastorah"
+  ],
+  "biography": "ممثلة سودانية ولدت بمصر وبدأت نشاطها الفني في مصر في منتصف تسعينيات القرن العشرين وعملت بالسينما والتلفزيون. شاركت في أعمال (صعيدي في الجامعة الأمريكية) و(ولد و بنت) و(بنت بنوت).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1166612,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "مستورة",
+  "place_of_birth": "Sudan",
+  "popularity": 0.1159,
+  "profile_path": "/2AdBST2Z5Xte2L99vvDSO7CxjEL.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 771,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2AdBST2Z5Xte2L99vvDSO7CxjEL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 514
+      }
+    ]
+  }
+}

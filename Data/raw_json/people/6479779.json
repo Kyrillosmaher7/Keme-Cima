@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "نسرين يوسف أحمد رفعت",
+    "نسرين يوسف"
+  ],
+  "biography": "ظهرت فى مسلسل \"الصعلوك\" أمام الفنان خالد الصاوى أول مسلسل هو \"بدارة\" أمام الفنانة \"معالي زايد\" والفنان \"خالد زكي مسلسل \"خاتم سليمان قدمت في المسرح \" وداعا يا بهوات \" مع الفنان \" فاروق الفيشاوي \" والفنان \"عزت العلايلي \" على المسرح القومي وقدمت \" اعقل يا دكتور \" مع الفنان فاروق الفيشاوي و الفنان \" احمد راتب \" على مسرح الريحاني وقدمت عدد من العروض المسرحية على خشبة مسرحية مسرح أكاديمية الفنون ومسرح الهناجر .",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 6479779,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "نسرين يوسف",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.1258,
+  "profile_path": "/tAasGX9WMkgTZoiKqrCSXEmeaDk.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "NesreenYoussefOfficial",
+    "instagram_id": "nesreenyoussefofficial",
+    "tiktok_id": null,
+    "twitter_id": "nesreenyoussef",
+    "youtube_id": "UCIyEv7dzr4VIXk8qH0LFu5w"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tAasGX9WMkgTZoiKqrCSXEmeaDk.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/i4RUQRwHthPb9CS7aNq1W48okUy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

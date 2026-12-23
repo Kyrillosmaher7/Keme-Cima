@@ -1,0 +1,41 @@
+# KEME-CIMA on a single Ubuntu VM:  Caddy (HTTPS, ports 80/443)  ->  keme-cima (nginx: app + API proxy + rate limits)
+# Usage:  cp .env.example .env  (edit)  &&  docker compose up -d
+services:
+  web:
+    image: ${DOCKERHUB_USER:?set DOCKERHUB_USER in .env}/keme-cima:${TAG:-latest}
+    restart: unless-stopped
+    environment:
+      API_UPSTREAM: ${API_UPSTREAM:?set API_UPSTREAM in .env}
+      API_UPSTREAM_HOST: ${API_UPSTREAM_HOST:?set API_UPSTREAM_HOST in .env}
+      API_ASSET_REGEX: ${API_ASSET_REGEX:-^/(images|uploads|files)/}
+      API_RATE_LIMIT: ${API_RATE_LIMIT:-10r/s}
+      API_BURST: ${API_BURST:-30}
+      AUTH_RATE_LIMIT: ${AUTH_RATE_LIMIT:-30r/m}
+      AUTH_BURST: ${AUTH_BURST:-10}
+      TUT_RATE_LIMIT: ${TUT_RATE_LIMIT:-20r/m}
+      TUT_BURST: ${TUT_BURST:-5}
+      TRUSTED_PROXY_CIDR: 172.16.0.0/12      # Docker networks: Caddy's X-Forwarded-For carries the real visitor IP
+      VITE_FACEBOOK_APP_ID: ${VITE_FACEBOOK_APP_ID:-}
+    extra_hosts: ["host.docker.internal:host-gateway"]   # lets API_UPSTREAM point at an API running on this VM
+    expose: ["8080"]                                      # NOT published: only Caddy can reach it
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/healthz"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on: [web]
+    ports: ["80:80", "443:443"]
+    environment:
+      DOMAIN: ${DOMAIN:?set DOMAIN in .env}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data            # certificates live here
+      - caddy_config:/config
+
+volumes:
+  caddy_data:
+  caddy_config:

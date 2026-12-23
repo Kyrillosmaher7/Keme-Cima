@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1981-12-03",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2614565,
+  "imdb_id": "nm2300567",
+  "known_for_department": "Acting",
+  "name": "دافيد فيا",
+  "place_of_birth": "Langreo, Asturias, Spain",
+  "popularity": 1.6228,
+  "profile_path": "/5Sn42twMB0XOwLvIxZXLbKQgG4X.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/08zpzz",
+    "freebase_id": null,
+    "imdb_id": "nm2300567",
+    "tvrage_id": null,
+    "wikidata_id": "Q83006",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5Sn42twMB0XOwLvIxZXLbKQgG4X.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

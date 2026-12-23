@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "جيهان سلامة",
+    "جيهان سلامه"
+  ],
+  "biography": "ممثلة مصرية، ولدت في عام 1970، تخرجت من المعهد العالي للفنون المسرحية، وشاركت في عدة أعمال تليفزيونية وسينمائية منذ التسعينات، ففي السينما قدمت (لحم رخيص، ديسكو ديسكو، أرض أرض)، وفي التليفزيون شاركت في مسلسلات (بين شطين ومية، العندليب، آخر أيام الحب، الركين)",
+  "birthday": "1970-01-01",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 2679598,
+  "imdb_id": "nm4500536",
+  "known_for_department": "Acting",
+  "name": "جيهان سلامة",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3268,
+  "profile_path": "/eCguRW1dm2bKF6GwHNysDuX0jpq.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4500536",
+    "tvrage_id": null,
+    "wikidata_id": "Q108941546",
+    "facebook_id": "gehan.salamahii",
+    "instagram_id": "salamahgehan",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eCguRW1dm2bKF6GwHNysDuX0jpq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

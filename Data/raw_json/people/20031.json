@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Sam Bayer"
+  ],
+  "biography": "",
+  "birthday": "1965-02-17",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 20031,
+  "imdb_id": "nm1207904",
+  "known_for_department": "Directing",
+  "name": "Samuel Bayer",
+  "place_of_birth": "Syracuse, New York, USA ",
+  "popularity": 0.5779,
+  "profile_path": "/ncpeWtTLPq02uEYTXaxPNZAOmQh.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1207904",
+    "tvrage_id": null,
+    "wikidata_id": "Q512419",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2048,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ncpeWtTLPq02uEYTXaxPNZAOmQh.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1365
+      }
+    ]
+  }
+}

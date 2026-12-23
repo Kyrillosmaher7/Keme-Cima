@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سماء أحمد عبدالخالق"
+  ],
+  "biography": "مؤلفة مصرية، قامت بتأليف مسلسل هبة رجل الغراب ج4 عام 2017، وشاركت في ورشة سيناريو وحوار مسلسل لا تطفئ الشمس عام 2017.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3235169,
+  "imdb_id": null,
+  "known_for_department": "Writing",
+  "name": "سماء أحمد عبدالخالق",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8983,
+  "profile_path": "/c1QVen7uDoIh14GsanicC7fkjei.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "samaa.ahmed.7165",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/c1QVen7uDoIh14GsanicC7fkjei.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

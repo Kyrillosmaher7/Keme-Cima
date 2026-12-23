@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "يوسف العسال."
+  ],
+  "biography": "ممثل مصري، ولد في عام 1947، كان يعمل في إحدى شركات الطيران، حتى اختاره بعض المخرجين في منتصف السبعينيات لتجسيد دور الأجنبي لشكله ولمعرفته باللغتين الإنجليزية والفرنسية. ومن أبرز أعماله السينمائية (العمر لحظة) و(آخر الرجال المحترمين). في بداية الألفية الجديدة كثف من نشاطه التليفزيوني، حيث شارك في العديد من المسلسلات منها (الملك فاروق) و(أماكن في القلب) و(سرايا عابدين)، توفى في عام 2014 بعد اقتحام مجموعة من اللصوص لمنزله الكائن في منطقة مصر الجديدة وتعديهم عليه.",
+  "birthday": "1947-05-14",
+  "deathday": "2014-11-19",
+  "gender": 2,
+  "homepage": null,
+  "id": 4047660,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "يوسف العسال",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1585,
+  "profile_path": "/809AG1lQ7HSZ7ktZaYZGmbxDgEt.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 723,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/809AG1lQ7HSZ7ktZaYZGmbxDgEt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 482
+      }
+    ]
+  }
+}

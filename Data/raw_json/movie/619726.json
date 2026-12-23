@@ -1,0 +1,149 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [],
+  "homepage": "",
+  "id": 619726,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "عاوزين لعب",
+  "overview": "تدور أحداث الفيلم حول ثلاث أسر، كل أسرة مكونة من زوج وزوجة، تقرر السيدات الانضمام لجمعية تحرير المرأة ويناقشون من خلالها أن المرأة من الممكن أن تقوم بجميع الأعمال، ومنها لعب كرة القدم.",
+  "popularity": 1.3287,
+  "poster_path": "/5zRXCxRH9yrIuTRmkDDp5pmJLVC.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2002-01-01",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "عاوزين لعب",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2583879,
+        "known_for_department": "Acting",
+        "name": "أميرة نايف",
+        "original_name": "Amira Naif",
+        "popularity": 0.3598,
+        "profile_path": "/syWtTDHRX01gVJLIeL83ejWUTFJ.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "6a97dadc207522aaf7beaaba",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226873,
+        "known_for_department": "Acting",
+        "name": "خالد محمود",
+        "original_name": "Khaled Mahmoud",
+        "popularity": 0.7508,
+        "profile_path": "/oOUg4tF8D5aekTOXoYppeeLjqEN.jpg",
+        "cast_id": 2,
+        "character": "خالد",
+        "credit_id": "6a97dae779a53e9a5856fa77",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4675286,
+        "known_for_department": "Acting",
+        "name": "إيهاب شهاب",
+        "original_name": "Ehab Shehab",
+        "popularity": 0.5587,
+        "profile_path": "/cVgOlleQNLgIgY5JuI9mDdBYzxj.jpg",
+        "cast_id": 3,
+        "character": "حسين",
+        "credit_id": "6a97daf45e8c379cd3bd5923",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1163620,
+        "known_for_department": "Acting",
+        "name": "أحمد سعيد عبدالغني",
+        "original_name": "أحمد سعيد عبدالغني",
+        "popularity": 0.8551,
+        "profile_path": "/xNK32PrpCGpaIjjB3cjI9wNvnuW.jpg",
+        "cast_id": 4,
+        "character": "",
+        "credit_id": "6a97daff4572c1591fbeaca0",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3269651,
+        "known_for_department": "Acting",
+        "name": "جمال يوسف",
+        "original_name": "Gamal Youssef",
+        "popularity": 0.313,
+        "profile_path": "/ij2UT2xQkd3ijq81gOzy5GsX26g.jpg",
+        "cast_id": 5,
+        "character": "",
+        "credit_id": "6a97db0b79a53e9a5856fa7a",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 213363,
+        "known_for_department": "Acting",
+        "name": "علاء مرسي",
+        "original_name": "علاء مرسي",
+        "popularity": 0.7787,
+        "profile_path": "/wE5NLHpCy3iJa77wDbZmFKhoHsR.jpg",
+        "cast_id": 6,
+        "character": "نبيه",
+        "credit_id": "6a97db220a2234c023486a7a",
+        "order": 5
+      }
+    ],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5zRXCxRH9yrIuTRmkDDp5pmJLVC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

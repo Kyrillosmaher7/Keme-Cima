@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "خالد أنور"
+  ],
+  "biography": "ممثل مصري، من مواليد ٢٢ يوليو عام ١٩٩٥، بالقاهرة. ودرس في المعهد العالي للفنون المسرحية قسم التمثيل والإخراج. وشارك في، مسلسل هذا المساء في عام ٢٠١٧، ومسلسل عوالم خفية في عام ٢٠١٨، ومسلسل زودياك في عام ٢٠١٩، ومسلسل في كل أسبوع يوم جمعة في عام ٢٠٢٠.",
+  "birthday": "1995-07-22",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1940137,
+  "imdb_id": "nm6297300",
+  "known_for_department": "Acting",
+  "name": "خالد أنور",
+  "place_of_birth": "Egypt",
+  "popularity": 0.8729,
+  "profile_path": "/gNfZ1DSUfbYdRIXk5wL96t9nYoC.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6297300",
+    "tvrage_id": null,
+    "wikidata_id": "Q109298576",
+    "facebook_id": "khaledanwarr",
+    "instagram_id": "khaledanwarr",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 525,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gNfZ1DSUfbYdRIXk5wL96t9nYoC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 350
+      }
+    ]
+  }
+}

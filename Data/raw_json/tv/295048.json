@@ -1,0 +1,618 @@
+{
+  "adult": false,
+  "backdrop_path": "/9e9TPwUCfr5VA6pJhJPgRR1DCqF.jpg",
+  "created_by": [
+    {
+      "id": 5624286,
+      "credit_id": "689d098810ba8593fc5e45f5",
+      "name": "Mohammed Hijab",
+      "original_name": "Mohammed Hijab",
+      "gender": 0,
+      "profile_path": null
+    },
+    {
+      "id": 5624288,
+      "credit_id": "689d09a0dc9000477cb70fda",
+      "name": "Nesma Nabil",
+      "original_name": "Nesma Nabil",
+      "gender": 0,
+      "profile_path": null
+    },
+    {
+      "id": 4706638,
+      "credit_id": "689d09f1cf850f9a961a3a3d",
+      "name": "Hend Abdullah",
+      "original_name": "Hend Abdullah",
+      "gender": 0,
+      "profile_path": null
+    },
+    {
+      "id": 5624291,
+      "credit_id": "689d0a3838fb9471da5e469f",
+      "name": "Mohammed Al-Desouki Rushdi",
+      "original_name": "Mohammed Al-Desouki Rushdi",
+      "gender": 0,
+      "profile_path": null
+    }
+  ],
+  "episode_run_time": [
+    40
+  ],
+  "first_air_date": "2025-08-09",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 10765,
+      "name": "خيال علمي وفانتازيا"
+    }
+  ],
+  "homepage": "",
+  "id": 295048,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2025-09-24",
+  "last_episode_to_air": {
+    "id": 6350599,
+    "name": "نور مكسور - الحلقة 5",
+    "overview": "نور تنضم مع كريم وليلى لخطة للإيقاع برامي، لكن فلاش باك صادم يكشف أن كريم هو المعتدي الحقيقي عليها. تتصاعد المواجهات بينه ووالده، وأن ليلى اتفقت معه على ذلك لتستولى معه على أموال رامي.",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2025-09-24",
+    "episode_number": 35,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 33,
+    "season_number": 1,
+    "show_id": 295048,
+    "still_path": "/8Fe1lQJCqOeIZB5O6mbmOB6xMWo.jpg"
+  },
+  "name": "ما تراه ليس كما يبدو",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 3070,
+      "logo_path": "/8fKQ88EOJ6qmgaoPsPJv3isN9VC.png",
+      "name": "DMC",
+      "origin_country": "EG"
+    },
+    {
+      "id": 3626,
+      "logo_path": "/fPku7XI2slnF3LDaL5Tmiajjmke.png",
+      "name": "MBC Shahid",
+      "origin_country": "SA"
+    },
+    {
+      "id": 4786,
+      "logo_path": "/oVHXZFj2hVFqt0AJSKQJiM9JcSt.png",
+      "name": "WATCH iT!",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 35,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "ما تراه ليس كما يبدو",
+  "overview": "تدور الأحداث في إطار اجتماعي حول سبع حكاياتٍ منفصلة، تُقدم من خلالها نوعيات درامية متعددة ومتنوعة، تجمع بين الاجتماعي والتشويقي والإنساني. تتكون كل حكاية من خمس حلقات.",
+  "popularity": 3.3054,
+  "poster_path": "/53MAEv6mfAzlMqon4x3gidACoar.jpg",
+  "production_companies": [
+    {
+      "id": 253535,
+      "logo_path": "/rByp0q6S18Md3VDAxwahStRgMJZ.png",
+      "name": "K-media Production",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2025-08-09",
+      "episode_count": 35,
+      "id": 463397,
+      "name": "الموسم 1",
+      "overview": "تدور الأحداث في إطار اجتماعي حول سبع حكاياتٍ منفصلة، تُقدم من خلالها نوعيات درامية متعددة ومتنوعة، تجمع بين الاجتماعي والتشويقي والإنساني. تتكون كل حكاية من خمس حلقات.",
+      "poster_path": "/iCVutMN6rXnA47DmLTol4amOxJD.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Miniseries",
+  "vote_average": 5.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4619987,
+        "known_for_department": "Production",
+        "name": "كريم أبو ذكري",
+        "original_name": "Karim Abouzekri",
+        "popularity": 0.157,
+        "profile_path": "/vR8C2jur4OmPizqxoEPXKn1n23U.jpg",
+        "credit_id": "6862b9102b3d7e2ee23e3abd",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4024753,
+        "known_for_department": "Directing",
+        "name": "جمال خزيم",
+        "original_name": "Gamal Khoziem",
+        "popularity": 0.0926,
+        "profile_path": null,
+        "credit_id": "689d0be0b4679d43931a3837",
+        "department": "Art",
+        "job": "Decorator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3342987,
+        "known_for_department": "Writing",
+        "name": "محمود زهران",
+        "original_name": "Mahmoud Zahran",
+        "popularity": 0.2536,
+        "profile_path": "/aVcRuRfIrGPTU2giZZcwhKi3KJg.jpg",
+        "credit_id": "689d0c0683e4a8e3fc5d26bf",
+        "department": "Art",
+        "job": "Decorator"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9e9TPwUCfr5VA6pJhJPgRR1DCqF.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/oOWbTeBfvI8eZdEIkHrnLXv5iAC.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5rF31fw7W7tYDTIWVuW02v8idSh.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/bcs9BnQZ3PmOw4bxFwlcmszAG4G.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/f48LPVr43ZU4jszvo0Sy7x29Wc1.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/iq0J8vzc79kHFnwwgtCy9BmSvbE.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fATw37DP2PI5j4CnzibVTBW5sgO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tCNwmtJBryP7hb5yUnLMenQh79n.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/oVWU32YEY4oeN1SRS3uQ7lYKIWM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lLV3XmUzCJ1D7bE8vRnnK1q6Ex2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hedSdhthMkizYx983bJJTsOPTa5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9CaKrw3jodbm98RvlaQxFJkLQK4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/7SA8bZxEVGh2SaqbYvcBTYXRQOh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/x1Qmk8R05C3RyCjOcm39L2TcUfU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/fRuvZ20gu02ajhjk2YRmLkh51Gq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/9lMinC94hv7BZtUe0DO2v8lHJwj.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/9CY13S5jCjNL7sM30AYrXkKM7i4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xyRe4o1EMRsRtj7eQwl5Ej43hVC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/4CyaM6O39B6C8FXDEgnblPg7jtx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/yCMm9guZHOvSJ3bhD9z9y6Fonof.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 1.267,
+        "height": 465,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/8qaJSEJUkPyXJHCPezSIGsrfFCI.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 589
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/53MAEv6mfAzlMqon4x3gidACoar.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/d8P3ikhUgt9s9i0BgQzw1EWJ0De.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/91iD5RoKDfM9pyAtLWmSyEmNyMG.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1714,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/1JkyyhPIBqr9lcusTsDrq9QKD9c.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1143
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/mga12H74kFfPj0uopnIkEf0Ifq9.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/2vvto4a7IEJAVq70yMHyBQH6k9g.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.7,
+        "height": 1714,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/fbsaJ49WnHjlHLwKfeAQ38YYyUK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jZHi7aVExdkgwdntuqYIlKY5xpT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/lYHPy3pneRJE6FSSEeddjaESclE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.7,
+        "height": 1714,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/6HPFfdTW8bfHsgbRuS3txPNeggP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/aAYkXd7wMKPTZSMjwqRcMHvdXC7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vMBj5AJEN6f4bAbVscoLY3PMXZp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.7,
+        "height": 1714,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/12XJZN4SsjvEMcu5G3ztL7ZF7F3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/rEOP7RxCh2PTFiDZxrjJfXCPt1y.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vzCfipwUmmGTCjRyjNEk3ktUUcz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.7,
+        "height": 1714,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bwImsJBo9jCIe4u67rrNdV85Uer.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aQdPtrdpDdfMlgdQVqgsOUkKEUc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.7,
+        "height": 1714,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7COCa0mVD0RaNxABXbu1pQEn2G8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nCuqwz1Z0IWq6Cpjd6FYiMF4RLo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AoAoHzMnU65UxsFUsxInPNGzneB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt37844450",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 466358,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

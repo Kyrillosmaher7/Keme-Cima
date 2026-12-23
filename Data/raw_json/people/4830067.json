@@ -1,0 +1,74 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عزة سعيد"
+  ],
+  "biography": "ممثلة مصرية.\n\nالتحقت بمعهد الفنون المسرحية.\n\nوبدأت مشوارها الفني مع محمد النجار الذي رشحها لدور في فيلم 'صعيدي رايح جاي' بطولة هاني رمزي ثم لفيلم 'ميدو مشاكل'·\n\nلها أعمال كثيرة منها: مسلسل 'البنات'، ومسلسل 'عمرو بن العاص'.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4830067,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "عزة سعيد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1522,
+  "profile_path": "/rvPL8bPXb2BvTns5sOc0j62wtqe.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rvPL8bPXb2BvTns5sOc0j62wtqe.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rT7jhWP4o2fbzvU8xh7qlApAjRy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9pC0jaIh4PCt3N6DyrkUPW3TPj5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xOCvEyH7uahSfmmrrtZzEp637jV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

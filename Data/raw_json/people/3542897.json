@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "ممثل مصري، ولد في 28 أكتوبر 1989، شارك في عدد من الأعمال الفنية، نذكر منها، مسلسل صديق العمر عام 2014، ومسلسل السهام المارقة عام 2018، ومسلسل سلطانة المعز عام 2020 حيث قام بدور (سلام).",
+  "birthday": "1989-10-28",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3542897,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد ماجد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3939,
+  "profile_path": "/5gyyXeaAybTfO9pDQgV5clqqgIS.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "maged.ahmed.58",
+    "instagram_id": "ahmedmaged.official",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5gyyXeaAybTfO9pDQgV5clqqgIS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

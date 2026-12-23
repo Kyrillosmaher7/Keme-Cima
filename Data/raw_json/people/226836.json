@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ايمي سمير غانم",
+    "إيمي سمير غانم"
+  ],
+  "biography": "ممثلة مصرية. درست إدارة الأعمال في مودرن أكاديمي، لكنها اتجهت للتمثيل بعد إنهائها الدراسة، حيث بدأت التمثيل من خلال مشاركتها لوالدها في مسرحية (ترا لم لم)، ومنها انطلقت للعمل في السينما والتلفزيون، فقدمت في التلفزيون مسلسلات (لحظات حرجة 2، كابتن عفت، هبة رجل الغراب)، أما في السينما فشاركت في أفلام (إكس لارج، بلبل حيران، غش الزوجية).",
+  "birthday": "1987-03-31",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 226836,
+  "imdb_id": "nm4877851",
+  "known_for_department": "Acting",
+  "name": "إيمي سمير غانم",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.7324,
+  "profile_path": "/ugym5uaaNM0xeAOQBPe1LtLq7XD.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4877851",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": "amysamirghanem",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ugym5uaaNM0xeAOQBPe1LtLq7XD.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 618,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eFTuig4K3DH5qcd8o7TfN6KWard.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 413
+      }
+    ]
+  }
+}

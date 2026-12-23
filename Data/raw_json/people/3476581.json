@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1989-05-10",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3476581,
+  "imdb_id": "nm11397554",
+  "known_for_department": "Acting",
+  "name": "Mohamed Mohsen",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.5444,
+  "profile_path": "/wVLlFJPg8uhPhjVHcYdSfnIqjMA.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm11397554",
+    "tvrage_id": null,
+    "wikidata_id": "Q108670682",
+    "facebook_id": "MohamedMohsenOfficiall",
+    "instagram_id": "mohamedmohsenofficial_",
+    "tiktok_id": "mohamed.mohsen.official",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wVLlFJPg8uhPhjVHcYdSfnIqjMA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

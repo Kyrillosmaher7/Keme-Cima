@@ -1,0 +1,281 @@
+{
+  "adult": false,
+  "backdrop_path": "/kRu7UO6RljUIfPPJm6D5ujyNix0.jpg",
+  "belongs_to_collection": null,
+  "budget": 80000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1582992,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "اللي مايتسماش",
+  "overview": "",
+  "popularity": 0.7999,
+  "poster_path": "/o6fYVqWpH3OOJPtWVAkaNpdDC0p.jpg",
+  "production_companies": [
+    {
+      "id": 280770,
+      "logo_path": null,
+      "name": "Figleaf Studios",
+      "origin_country": ""
+    },
+    {
+      "id": 280771,
+      "logo_path": null,
+      "name": "A.A.Films",
+      "origin_country": ""
+    },
+    {
+      "id": 280772,
+      "logo_path": "/94Qjbf4Xn5n7fy0Te8my1hISKg7.png",
+      "name": "B-retta Film",
+      "origin_country": "SE"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2025-11-18",
+  "revenue": 0,
+  "runtime": 17,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "اللي مايتسماش",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5824381,
+        "known_for_department": "Acting",
+        "name": "Tia",
+        "original_name": "Tia",
+        "popularity": 0.0826,
+        "profile_path": null,
+        "cast_id": 1,
+        "character": "Jannah’s Character",
+        "credit_id": "691c35a59706c646295e02c6",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5824382,
+        "known_for_department": "Acting",
+        "name": "MARWA MUSTAFA",
+        "original_name": "MARWA MUSTAFA",
+        "popularity": 0.1202,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "Safy’s Character",
+        "credit_id": "691c35bc85053bfd195e0474",
+        "order": 1
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4210596,
+        "known_for_department": "Editing",
+        "name": "Minal Nabil",
+        "original_name": "Minal Nabil",
+        "popularity": 0.0843,
+        "profile_path": "/xBng6zVNbW1JkKp5dDgcPYYyjvK.jpg",
+        "credit_id": "691c35dd9706c646295e02ca",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5824384,
+        "known_for_department": "Production",
+        "name": "SAFEI ELDIN",
+        "original_name": "SAFEI ELDIN",
+        "popularity": 0.0836,
+        "profile_path": null,
+        "credit_id": "691c360d9706c646295e02d4",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5824385,
+        "known_for_department": "Production",
+        "name": "Baho Bakhash",
+        "original_name": "Baho Bakhash",
+        "popularity": 0.1477,
+        "profile_path": null,
+        "credit_id": "691c3623ace18460fe447050",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2465442,
+        "known_for_department": "Directing",
+        "name": "Mark Lotfy",
+        "original_name": "Mark Lotfy",
+        "popularity": 0.1471,
+        "profile_path": null,
+        "credit_id": "691c363b54e3f7adc3446f35",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1719425,
+        "known_for_department": "Writing",
+        "name": "أحمد عامر",
+        "original_name": "أحمد عامر",
+        "popularity": 0.5683,
+        "profile_path": "/DZYAGtpFvRdMIyxwZ7kHs23NFT.jpg",
+        "credit_id": "691c365401dc9bc32b81c6cb",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1574799,
+        "known_for_department": "Writing",
+        "name": "Islam Kamal",
+        "original_name": "Islam Kamal",
+        "popularity": 0.1601,
+        "profile_path": null,
+        "credit_id": "691c3684884349dd1981c5f8",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5824403,
+        "known_for_department": "Directing",
+        "name": "Abanoub Nabil",
+        "original_name": "Abanoub Nabil",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "691c37eb59963a83616d9884",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2338437,
+        "known_for_department": "Sound",
+        "name": "Michael Fawzy",
+        "original_name": "Michael Fawzy",
+        "popularity": 0.1317,
+        "profile_path": null,
+        "credit_id": "691c37fd1d8911ca60c7d447",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5824406,
+        "known_for_department": "Sound",
+        "name": "Mario Morcos",
+        "original_name": "Mario Morcos",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "691c3885ace18460fe447076",
+        "department": "Sound",
+        "job": "Music Arranger"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5824408,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Nardin Ehab",
+        "original_name": "Nardin Ehab",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "691c389e61a74647bf446f2c",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5001681,
+        "known_for_department": "Production",
+        "name": "Fady Gamal Atallah",
+        "original_name": "Fady Gamal Atallah",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "69641da850cde2cd64dc4605",
+        "department": "Production",
+        "job": "Co-Producer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kRu7UO6RljUIfPPJm6D5ujyNix0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/o6fYVqWpH3OOJPtWVAkaNpdDC0p.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/m8Kstn8dR8HkqpQXBMEd2o3QKKF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 720
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

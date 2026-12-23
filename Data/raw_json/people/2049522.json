@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1963-11-14",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2049522,
+  "imdb_id": "nm1671997",
+  "known_for_department": "Directing",
+  "name": "Ali Idris",
+  "place_of_birth": null,
+  "popularity": 0.2276,
+  "profile_path": "/o74E0XLIaycpcqLXpyFvmhu24pP.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1671997",
+    "tvrage_id": null,
+    "wikidata_id": "Q12227843",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.668,
+        "height": 599,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/o74E0XLIaycpcqLXpyFvmhu24pP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 400
+      }
+    ]
+  }
+}

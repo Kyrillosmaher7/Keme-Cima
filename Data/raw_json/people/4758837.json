@@ -1,0 +1,56 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "هايدي عبدالخالق",
+    "Heidi Abdulkhaliq",
+    "هايدى محمد عبد الخالق"
+  ],
+  "biography": "تخرجت من المعهد العالي للفنون المسرحية قسم التمثيل والأخراج\n\nحصلت على دبلوم الإخراج المسرحي\n\nشاركت في مسلسل يوميات زوجة مفروسة أوي 2",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4758837,
+  "imdb_id": "nm10074923",
+  "known_for_department": "Acting",
+  "name": "هايدي عبدالخالق",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4765,
+  "profile_path": "/c7k4HC8jUEnsTFYI3QSAq7QXfte.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm10074923",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "haidy.abdelkhalek.5",
+    "instagram_id": "haidy_abdelkhalek",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/c7k4HC8jUEnsTFYI3QSAq7QXfte.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/557FQqPXExSuPnbwhjj4TGekzPV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

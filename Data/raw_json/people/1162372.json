@@ -1,0 +1,66 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Lekaa Elkhamissi",
+    "لقاء الخميسي",
+    "لقاء عبدالملك عبدالرحمن الخميسي"
+  ],
+  "biography": "ممثلة مصرية. متخرجة من كلية التجارة، ثم التحقت بمعهد الفنون المسرحية وتخرجت منه، عملت بعد ذلك بالتدريس في جامعة ٦ أكتوبر. بدأت حياتها الفنية بالعمل في مجال الإعلانات، ثم عملت فى مسرحية (تحب تشوف مأساة)، وعملت في مسلسل (العطار والسبع بنات)، و(حارة الطبلاوي)، والسيت كوم (شباب أون لاين)، والمسلسل الإذاعي (جارة القمر) ومن أشهر أعمالها مسلسل (راجل وست ستات)، وكذلك العديد من الأفلام مثل (كذلك في الزمالك)، و(قلب جرئ)، و(حاحا وتفاحة).",
+  "birthday": "1978-03-15",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1162372,
+  "imdb_id": "nm4898754",
+  "known_for_department": "Acting",
+  "name": "لقاء الخميسي",
+  "place_of_birth": null,
+  "popularity": 0.7811,
+  "profile_path": "/tLtGPJHNnAvoFAaqOz4Q0Cf6CRy.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4898754",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "Lekaa.Elkhamissi",
+    "instagram_id": "Lekaa.Elkhamissi",
+    "tiktok_id": "lekaaelkhamissi",
+    "twitter_id": "LekaaElkhamissy",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1365,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tLtGPJHNnAvoFAaqOz4Q0Cf6CRy.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 910
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ojgDnDHuwOzBFF3OX6DdyisVaYq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1313,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oCjpWiRZ7vtprFuwQDyyXX9NcO0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 875
+      }
+    ]
+  }
+}

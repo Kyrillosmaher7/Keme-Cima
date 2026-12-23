@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد نادر"
+  ],
+  "biography": "من مواليد مدينة الإسكندرية ١٩٨٦، تخرج من كلية الآداب جامعة الإسكندرية عام ٢٠٠٩، أخرج عدد من الأفلام الوثائقية منها (البحث عن رشدي) و (صيد الخريف في واحة الفيوم). في عام ٢٠١٧ أخرج فيلمه الروائي القصير الأول (ونس) وفاز بجائزة التانيت البرونزي بمهرجان قرطاج السينمائي وجائزة معهد العالم العربي بمهرجان السينما العربية في باريس.",
+  "birthday": "1986-05-06",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3773199,
+  "imdb_id": "nm6088296",
+  "known_for_department": "Directing",
+  "name": "أحمد نادر",
+  "place_of_birth": "Alexandrie - Egypt",
+  "popularity": 0.1711,
+  "profile_path": "/h6qfVQ3BWflGq1mEoPqP9GLmQDD.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm6088296",
+    "tvrage_id": null,
+    "wikidata_id": "Q55978619",
+    "facebook_id": "ahmed.nader.144",
+    "instagram_id": "ahmednaderofficial",
+    "tiktok_id": null,
+    "twitter_id": "ahmednader",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/h6qfVQ3BWflGq1mEoPqP9GLmQDD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 400
+      }
+    ]
+  }
+}

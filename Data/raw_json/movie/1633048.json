@@ -1,0 +1,164 @@
+{
+  "adult": false,
+  "backdrop_path": "/3a0HWm2hEdzSMl3s4LuojDBYjZn.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1633048,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "برايفت",
+  "overview": "",
+  "popularity": 0.6838,
+  "poster_path": "/1ODWvRTQBsXn32mZUBS8lgVIu2F.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2023-11-15",
+  "revenue": 0,
+  "runtime": 0,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "برايفت",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5930579,
+        "known_for_department": "Sound",
+        "name": "Manon ElGergawy",
+        "original_name": "Manon ElGergawy",
+        "popularity": 0.3778,
+        "profile_path": null,
+        "credit_id": "698bdd49a318e6be77d54060",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 5923109,
+        "known_for_department": "Camera",
+        "name": "Raghda Khairy",
+        "original_name": "Raghda Khairy",
+        "popularity": 0.1177,
+        "profile_path": "/RaeQZFxwv5AhHzg14XV5CzC5Rb.jpg",
+        "credit_id": "698bdd590f4cb98f2609c07b",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": true,
+        "gender": 1,
+        "id": 2077577,
+        "known_for_department": "Directing",
+        "name": "Maggie Morgan",
+        "original_name": "Maggie Morgan",
+        "popularity": 0.2233,
+        "profile_path": "/5Tn9u7yrIBv8nGwsOr2DiNAfP0j.jpg",
+        "credit_id": "698ca0516d7888e754f7b7cc",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6344375,
+        "known_for_department": "Camera",
+        "name": "Fathy Fawzy",
+        "original_name": "Fathy Fawzy",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "6a544296863b94e71d9bd682",
+        "department": "Camera",
+        "job": "Focus Puller"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6344376,
+        "known_for_department": "Lighting",
+        "name": "Keeta",
+        "original_name": "Keeta",
+        "popularity": 0.0956,
+        "profile_path": "/znPq09PEbkSohmAhpIL3OvTOfXy.jpg",
+        "credit_id": "6a56c93a5d4662f3e1c1ab68",
+        "department": "Lighting",
+        "job": "Gaffer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6344377,
+        "known_for_department": "Lighting",
+        "name": "Nonna",
+        "original_name": "Nonna",
+        "popularity": 0.1081,
+        "profile_path": "/842V9Poc4tLYfQAF9qaQQ4ZMCbV.jpg",
+        "credit_id": "6a56cc83f15aacee628c58e4",
+        "department": "Lighting",
+        "job": "Lighting Supervisor"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3a0HWm2hEdzSMl3s4LuojDBYjZn.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1ODWvRTQBsXn32mZUBS8lgVIu2F.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1997
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

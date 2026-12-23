@@ -1,0 +1,412 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 2893,
+  "genres": [
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "",
+  "id": 1714384,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "حمامة الطاير",
+  "overview": "",
+  "popularity": 0.7372,
+  "poster_path": "/dMPfqbkSf7eB9jWWsW6Jy7Tb7ro.jpg",
+  "production_companies": [
+    {
+      "id": 11574,
+      "logo_path": "/rgUiPgpxE7oKPFgU3GEirqAWEXx.png",
+      "name": "MISR International Films",
+      "origin_country": "EG"
+    },
+    {
+      "id": 301600,
+      "logo_path": null,
+      "name": "institut francais du egypt",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [],
+  "release_date": "2026-10-21",
+  "revenue": 0,
+  "runtime": 10,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "حمامة الطاير",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4060742,
+        "known_for_department": "Acting",
+        "name": "مروان العزب",
+        "original_name": "Marwan Alazab",
+        "popularity": 0.2509,
+        "profile_path": "/wlv7QFtQBRvFYgJSl5zTiERzR97.jpg",
+        "cast_id": 1,
+        "character": "Hamama",
+        "credit_id": "6a2e7d91c96559a101dbea23",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3852545,
+        "known_for_department": "Acting",
+        "name": "Fady Mohsen",
+        "original_name": "Fady Mohsen",
+        "popularity": 0.3269,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "Hossam",
+        "credit_id": "6a2e7dceabaddb307edbea64",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6284864,
+        "known_for_department": "Acting",
+        "name": "Ali Tefa",
+        "original_name": "Ali Tefa",
+        "popularity": 0.0895,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "Refaat",
+        "credit_id": "6a2e7dec0aecb2409e0c80a8",
+        "order": 2
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 5194541,
+        "known_for_department": "Directing",
+        "name": "Leila Mokhtar",
+        "original_name": "Leila Mokhtar",
+        "popularity": 0.261,
+        "profile_path": "/dcJCDp3efErZVdDwvCfnHPCvDX6.jpg",
+        "credit_id": "6a2e7e48508b85798dc1c019",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 5194541,
+        "known_for_department": "Directing",
+        "name": "Leila Mokhtar",
+        "original_name": "Leila Mokhtar",
+        "popularity": 0.261,
+        "profile_path": "/dcJCDp3efErZVdDwvCfnHPCvDX6.jpg",
+        "credit_id": "6a2e7e5d83d3b061ad00febf",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6284871,
+        "known_for_department": "Camera",
+        "name": "Bishoy Adel",
+        "original_name": "Bishoy Adel",
+        "popularity": 0.1033,
+        "profile_path": null,
+        "credit_id": "6a2e7e923d2c2c46c4e491a3",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 5194541,
+        "known_for_department": "Directing",
+        "name": "Leila Mokhtar",
+        "original_name": "Leila Mokhtar",
+        "popularity": 0.261,
+        "profile_path": "/dcJCDp3efErZVdDwvCfnHPCvDX6.jpg",
+        "credit_id": "6a2e7ecdaf232e965fdbea32",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6284873,
+        "known_for_department": "Production",
+        "name": "Mariam Wael",
+        "original_name": "Mariam Wael",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "6a2e7edd7a745502d900ff15",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6284876,
+        "known_for_department": "Camera",
+        "name": "George Michelle",
+        "original_name": "George Michelle",
+        "popularity": 0.0991,
+        "profile_path": null,
+        "credit_id": "6a2e7efa7a745502d900ff1e",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6284881,
+        "known_for_department": "Visual Effects",
+        "name": "Hossam Kandel",
+        "original_name": "Hossam Kandel",
+        "popularity": 0.0991,
+        "profile_path": null,
+        "credit_id": "6a2e7f51abaddb307edbea99",
+        "department": "Visual Effects",
+        "job": "Animation"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6284882,
+        "known_for_department": "Visual Effects",
+        "name": "Kenzy Shaaban",
+        "original_name": "Kenzy Shaaban",
+        "popularity": 0.105,
+        "profile_path": null,
+        "credit_id": "6a2e7f77bfacaf461400feed",
+        "department": "Visual Effects",
+        "job": "Animation"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6284887,
+        "known_for_department": "Editing",
+        "name": "karen Ehab",
+        "original_name": "karen Ehab",
+        "popularity": 0.1012,
+        "profile_path": null,
+        "credit_id": "6a2e7fc8abaddb307edbeaae",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6284890,
+        "known_for_department": "Editing",
+        "name": "Karen Ehab",
+        "original_name": "Karen Ehab",
+        "popularity": 0.1001,
+        "profile_path": null,
+        "credit_id": "6a2e7fdc2e87085c7cdbea48",
+        "department": "Editing",
+        "job": "Colorist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6284892,
+        "known_for_department": "Art",
+        "name": "Rasha Hakim",
+        "original_name": "Rasha Hakim",
+        "popularity": 0.1064,
+        "profile_path": null,
+        "credit_id": "6a2e7ff931bed55bbdc1bfd4",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6284894,
+        "known_for_department": "Sound",
+        "name": "Kero Nashaat",
+        "original_name": "Kero Nashaat",
+        "popularity": 0.096,
+        "profile_path": null,
+        "credit_id": "6a2e802d1a6aa118317a4cc3",
+        "department": "Sound",
+        "job": "Music Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4074476,
+        "known_for_department": "Sound",
+        "name": "Ahmed Gaber",
+        "original_name": "Ahmed Gaber",
+        "popularity": 0.1072,
+        "profile_path": null,
+        "credit_id": "6a2e807e2e87085c7cdbea50",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6284896,
+        "known_for_department": "Sound",
+        "name": "Yehya Rizk",
+        "original_name": "Yehya Rizk",
+        "popularity": 0.0991,
+        "profile_path": null,
+        "credit_id": "6a2e8093ac7e8d989a00fed9",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5427452,
+        "known_for_department": "Sound",
+        "name": "Andrew Mamdouh",
+        "original_name": "Andrew Mamdouh",
+        "popularity": 0.1754,
+        "profile_path": null,
+        "credit_id": "6a2e80bda9b5bf169b2c836d",
+        "department": "Sound",
+        "job": "Sound Engineer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5749451,
+        "known_for_department": "Directing",
+        "name": "Hossam Waleed",
+        "original_name": "Hossam Waleed",
+        "popularity": 0.1103,
+        "profile_path": "/womaHJ0hd5eX62kltH1kEu2cIii.jpg",
+        "credit_id": "6a2e80e1d7a6233a04319ecc",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6284904,
+        "known_for_department": "Directing",
+        "name": "Aya Warbi",
+        "original_name": "Aya Warbi",
+        "popularity": 0.1001,
+        "profile_path": null,
+        "credit_id": "6a2e8117da6d63a0bb7a4c14",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4023703,
+        "known_for_department": "Editing",
+        "name": "Gehad Alakhal",
+        "original_name": "Gehad Alakhal",
+        "popularity": 0.0836,
+        "profile_path": null,
+        "credit_id": "6a2e813315a657a2c7319e28",
+        "department": "Camera",
+        "job": "Clapper Loader"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6284906,
+        "known_for_department": "Art",
+        "name": "Mostafa Elabd",
+        "original_name": "Mostafa Elabd",
+        "popularity": 0.1022,
+        "profile_path": null,
+        "credit_id": "6a2e814caeaffd20ab319f03",
+        "department": "Art",
+        "job": "Assistant Art Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5517469,
+        "known_for_department": "Directing",
+        "name": "Alaa Dalash",
+        "original_name": "Alaa Dalash",
+        "popularity": 0.2955,
+        "profile_path": null,
+        "credit_id": "6a2e817d7a745502d900ff64",
+        "department": "Crew",
+        "job": "Thanks"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5517471,
+        "known_for_department": "Directing",
+        "name": "Mariam Milad",
+        "original_name": "Mariam Milad",
+        "popularity": 0.103,
+        "profile_path": null,
+        "credit_id": "6a2e8197aeaffd20ab319f07",
+        "department": "Crew",
+        "job": "Thanks"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6284908,
+        "known_for_department": "Crew",
+        "name": "Rola Ehab",
+        "original_name": "Rola Ehab",
+        "popularity": 0.1001,
+        "profile_path": null,
+        "credit_id": "6a2e81a8d44025683cc1c173",
+        "department": "Crew",
+        "job": "Thanks"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/dMPfqbkSf7eB9jWWsW6Jy7Tb7ro.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

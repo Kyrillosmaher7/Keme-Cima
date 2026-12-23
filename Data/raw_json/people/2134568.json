@@ -1,0 +1,48 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "مدحت تيخا",
+    "مدحت إسماعيل",
+    "مدحت اسماعيل",
+    "Medhat Tekha",
+    "Medhat Ismail"
+  ],
+  "biography": "بدأ الممثل الشاب مدحت اسماعيل الشهير بمدحت تيخا تم تكريمه من قبل مؤسسة الأهرام عن دوره (الشيخ سلام) بمسلسل شيخ العرب همام.",
+  "birthday": "1986-12-15",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2134568,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "مدحت إسماعيل",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2828,
+  "profile_path": "/vYn3SZ2eZm6onNCwqzemQiCDj6o.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "medhat.tekha",
+    "instagram_id": "medhattekha",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vYn3SZ2eZm6onNCwqzemQiCDj6o.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

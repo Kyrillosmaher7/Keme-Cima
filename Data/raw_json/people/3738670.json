@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "هاني إسماعيل"
+  ],
+  "biography": "مخرج مصري من مواليد محافظة الجيزة في 9 مارس.\n\nبدأ هاني إسماعيل مشواره المهني بعدة سهرات تليفزيونية لكن شهرته كمخرج جاءت مع مسلسل (الحساب) 1998، ثم الجزء الثالث من مسلسل (السيرة الهلالية) 2000.\n\nحقق مسلسله (سوق العصر) 2001 نجاحاً كبيراً عند عرضه لأول مرة.",
+  "birthday": null,
+  "deathday": "2021-03-26",
+  "gender": 2,
+  "homepage": null,
+  "id": 3738670,
+  "imdb_id": null,
+  "known_for_department": "Directing",
+  "name": "هاني إسماعيل",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1003,
+  "profile_path": "/zjcDIHn6gsfKaieJj3wi8Jkb6MN.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "hani.ismaeel2012",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zjcDIHn6gsfKaieJj3wi8Jkb6MN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

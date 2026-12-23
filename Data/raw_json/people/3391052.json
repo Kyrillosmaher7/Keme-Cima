@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "طارق الجنايني"
+  ],
+  "biography": "منتج المصري، بدأ دراسته فى الولايات المتحدة، ثم عاد إلى مصر لاستكمال دراسته في الجامعة الأمريكية، استهل حياته المهنية مع طارق نور الذي استفاد من خبرته كثيرًا، ثم بدأ عمله الخاص به ومنه قدم العديد من البرامج المتميزة والجديدة وكان من أشهرها (الشقة،والهرم،والتجربة ،والبطل)، كما قدم مسلسل السيت كوم (حرمت يا باباالجزء الأول والثانى) .",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3391052,
+  "imdb_id": null,
+  "known_for_department": "Production",
+  "name": "طارق الجنايني",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2207,
+  "profile_path": "/ffzrMx05sQK063xlhafmq3DiDHH.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "tarek.elganainy.7",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 565,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ffzrMx05sQK063xlhafmq3DiDHH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 377
+      }
+    ]
+  }
+}

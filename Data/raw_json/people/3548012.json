@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "ساندي مراد"
+  ],
+  "biography": "ساندي مراد، مطربة وممثلة مصرية.\n\nتخرجت في جامعة عين شمس تخصص صيدلة.\n\nالتحقت بورشة تدريبية تحمل إسم “ورينا موهبتك” مع الأستاذ مجدي الهواري، والأستاذ هشام سليمان، وغيرهم من الفنانين الكبار.\n\nشاركت في مسلسل “ 100 وش” وظهرت في مسلسل ”كوفيد 25″ بطولة الفنان يوسف الشريف.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3548012,
+  "imdb_id": "nm16171998",
+  "known_for_department": "Acting",
+  "name": "ساندي مراد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3208,
+  "profile_path": "/hycmrmTnJFliXWDS2vedE1kgutF.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm16171998",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "sandy.mourad.35175",
+    "instagram_id": "sandyy_mourad",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": "@SandyMourad"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hycmrmTnJFliXWDS2vedE1kgutF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

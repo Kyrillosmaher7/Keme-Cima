@@ -1,0 +1,48 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Tasneem Hany Matar",
+    "Tasneem Hany",
+    "تسنيم هاني",
+    "تسنيم هاني مطر",
+    "تسنيم مطر"
+  ],
+  "biography": "ممثلة مصرية ، مواليد 1998 م، في القاهرة مصر، لأب وأم مصريين تعمل في مجال التمثيل منذ الصغر شاركت مؤخرا في مسلسل \" موسى\" مع الفنان محمد رمضان.",
+  "birthday": "1998-02-06",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4609109,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "تسنيم هاني",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.156,
+  "profile_path": "/zoj0wTYQOelWxNnPZcRa2MLOIXD.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "monaa.mansour.75",
+    "instagram_id": "tasnnem_mattar",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zoj0wTYQOelWxNnPZcRa2MLOIXD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "رامي عصام"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://www.ramyessam.com/",
+  "id": 1266035,
+  "imdb_id": "nm4978310",
+  "known_for_department": "Acting",
+  "name": "Ramy Essam",
+  "place_of_birth": "El Mansoura, Egypt",
+  "popularity": 0.1761,
+  "profile_path": "/ctE9kzp8PCURr0aVwX2woCo37Ku.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4978310",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "RamyEssamOfficial",
+    "instagram_id": "ramyessamofficial",
+    "tiktok_id": null,
+    "twitter_id": "ramyessam",
+    "youtube_id": "ramyessam1"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ctE9kzp8PCURr0aVwX2woCo37Ku.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 707,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j9kD0D9bnqRIWcO49HUBzELaQ5N.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 471
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dT1I8tSrqcZWA3ysCRHv6fFwTgS.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jdrcdHQtUgHKG0PvRBlBv79vQK0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

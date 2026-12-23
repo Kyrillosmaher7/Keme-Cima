@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد سلطان"
+  ],
+  "biography": "ممثل مصري، من مواليد 23 يناير، حاصل على ليسانس حقوق، كما درس بالمعهد العالي للفنون المسرحية قسم التمثيل والإخراج، شارك في العديد من المسرحيات في المعهد ونال العديد من الجوائز ، لكن انطلاقته الفنية الفعلية جاءت من خلاله مشاركته ضمن فريق البرنامج الكوميدي (Saturday Night Live بالعربي)، وهو ما فتح له الباب للعمل في العديد من المسلسلات، منها: (ريح المدام، أبو العروسة، عزمي وأشجان، سوبر ميرو، فكرة بمليون جنيه).",
+  "birthday": "1999-01-23",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2536697,
+  "imdb_id": "nm10011061",
+  "known_for_department": "Acting",
+  "name": "أحمد سلطان",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2798,
+  "profile_path": "/ba25h3WqYXwMMD6pDTl2iCprVJo.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm10011061",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": "ahmedsoltaaan",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ba25h3WqYXwMMD6pDTl2iCprVJo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,484 @@
+{
+  "adult": false,
+  "backdrop_path": "/vUSqkoiS8BM6yCmBMSWxUq0wrXi.jpg",
+  "created_by": [
+    {
+      "id": 3235168,
+      "credit_id": "696ea20ee76a441b6baab438",
+      "name": "آدم عبدالغفار",
+      "original_name": "Adam Abdel Ghaffar",
+      "gender": 2,
+      "profile_path": "/juD5rRPNVyNWQXHqU9M3MesO6kc.jpg"
+    }
+  ],
+  "episode_run_time": [],
+  "first_air_date": "2026-04-24",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "https://play.yango.com/en/movies/film/c3f00fe028564ef5842dbe50f5d57e6b",
+  "id": 311859,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2026-05-22",
+  "last_episode_to_air": {
+    "id": 7208255,
+    "name": "ابن الديب",
+    "overview": "يأخذ خالد مكان الديب ويستطيع الوصول الي الشيخ نصر مهرب الآثار الذي قتل والده ويتم القبض عليه أثناء عملية تهريب ، نفس الوقت يقوم خالد بخدعة تجعله أمام الشرطة خارج البلاد في الوقت الذي يقوم فيه بقتل يوسف .",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2026-05-22",
+    "episode_number": 10,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": 41,
+    "season_number": 1,
+    "show_id": 311859,
+    "still_path": "/5r8x8m9PXnHQTMomebKPeI2v7oS.jpg"
+  },
+  "name": "الفرنساوي",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 7736,
+      "logo_path": "/5JzxPs4DCFboxyNRHeAwhbaFydN.png",
+      "name": "Yango Play",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 10,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "الفرنساوي",
+  "overview": "تدور أحداث المسلسل حول خالد مشير، المحامي الذكي والداهية الذي لا يؤمن بالعدالة المطلقة قدر إيمانه بقوة النص القانوني. يُعرف في الوسط القانوني بقدرته الفائقة على قلب الموازين، ليس بالبحث عن الحقيقة، ولكن عبر استغلال ثغرات القانون وتطويعها لصالح موكليه.",
+  "popularity": 3.2384,
+  "poster_path": "/eL2P6jEFYX2hIZ3gjRP2KV0jOf3.jpg",
+  "production_companies": [
+    {
+      "id": 260351,
+      "logo_path": "/qOhCYdGCOqcN8Se6GqqHhm5Wzpt.png",
+      "name": "Yango Play",
+      "origin_country": "AE"
+    },
+    {
+      "id": 263197,
+      "logo_path": "/xyKoxDlZ2oSFXD2TWh0ZCn1IL6F.png",
+      "name": "أفلام القاهرة",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2026-04-24",
+      "episode_count": 10,
+      "id": 496177,
+      "name": "الموسم 1",
+      "overview": "تدور أحداث المسلسل حول خالد مشير، المحامي الذكي والداهية الذي لا يؤمن بالعدالة المطلقة قدر إيمانه بقوة النص القانوني. يُعرف في الوسط القانوني بقدرته الفائقة على قلب الموازين، ليس بالبحث عن الحقيقة، ولكن عبر استغلال ثغرات القانون وتطويعها لصالح موكليه.",
+      "poster_path": "/2G5y55Yqa5oZCnXSjbGPbG3bdS9.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Miniseries",
+  "vote_average": 7.167,
+  "vote_count": 6,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226927,
+        "known_for_department": "Acting",
+        "name": "عمرو يوسف",
+        "original_name": "عمرو يوسف",
+        "popularity": 0.7928,
+        "profile_path": "/vYyvP5NHlVUNdKmUgX3e7X5sAW.jpg",
+        "character": "خالد مشير \"الفرنساوي\"",
+        "credit_id": "696ea2f47754e97c4f20daf0",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1724956,
+        "known_for_department": "Acting",
+        "name": "جمال سليمان",
+        "original_name": "جمال سليمان",
+        "popularity": 0.9692,
+        "profile_path": "/lc7zKY4FrYR652UkIuZTYXqesMG.jpg",
+        "character": "الديب",
+        "credit_id": "69841aa459776ecd7874aa02",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 936413,
+        "known_for_department": "Acting",
+        "name": "أحمد فؤاد سليم",
+        "original_name": "Ahmed Fouad Selim",
+        "popularity": 0.3566,
+        "profile_path": "/q1NbI2PzKHoF1AxCHgMju9we4qP.jpg",
+        "character": "سليمان شوكت",
+        "credit_id": "69ebd8218179458295dc78ce",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 213343,
+        "known_for_department": "Acting",
+        "name": "سوسن بدر",
+        "original_name": "Sawsan Badr",
+        "popularity": 1.1892,
+        "profile_path": "/yHgnipZ0bDUjjdf1Pu9S7bEhcun.jpg",
+        "character": "سندس",
+        "credit_id": "69841ac3a7a791841b999241",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3335710,
+        "known_for_department": "Acting",
+        "name": "إنجي كيوان",
+        "original_name": "Enjy Kiwan",
+        "popularity": 0.3448,
+        "profile_path": "/hsKB5rxwgJvZHGkrRXQiufwDfUQ.jpg",
+        "character": "مشيرة",
+        "credit_id": "69841adbb692c187d76e73c6",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 5278863,
+        "known_for_department": "Acting",
+        "name": "چنا الأشقر",
+        "original_name": "Jana al-Ashkar",
+        "popularity": 0.1695,
+        "profile_path": "/hpJidrgXE1WIIU0Yg3Lk9eQyLyp.jpg",
+        "character": "ملك",
+        "credit_id": "69e8e23881a4083ecf097dc2",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2380715,
+        "known_for_department": "Acting",
+        "name": "عائشة بن أحمد",
+        "original_name": "Aïcha Ben Ahmed",
+        "popularity": 0.9595,
+        "profile_path": "/jrViFEKQsMSELJd3yoqW6wbL9rB.jpg",
+        "character": "ليلى",
+        "credit_id": "69ebd81949d38c9361d484a1",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1230897,
+        "known_for_department": "Acting",
+        "name": "سامي الشيخ",
+        "original_name": "Sammy Sheik",
+        "popularity": 0.707,
+        "profile_path": "/gQ67uMJsn8V8iSdC3XXFd4LjoCm.jpg",
+        "character": "يوسف",
+        "credit_id": "69841ab32d69da521774a9fe",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1320598,
+        "known_for_department": "Acting",
+        "name": "بيومي فؤاد",
+        "original_name": "بيومي فؤاد",
+        "popularity": 1.5369,
+        "profile_path": "/79rD72T50i6tohSW9OLrahNExjP.jpg",
+        "character": "عدلي ثابت",
+        "credit_id": "69ebd80e5f057e4e78d48576",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3537683,
+        "known_for_department": "Sound",
+        "name": "أحمد بهاء",
+        "original_name": "أحمد بهاء",
+        "popularity": 0.2735,
+        "profile_path": "/4gkxyvjrmUAA7mrVmbq1vTkzPkH.jpg",
+        "character": "دومة",
+        "credit_id": "69841afedb12703a75912c71",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4749466,
+        "known_for_department": "Acting",
+        "name": "ميدو عبدالقادر",
+        "original_name": "ميدو عبدالقادر",
+        "popularity": 0.5118,
+        "profile_path": "/3u9ZfeMxx0o5Y5zvQ4KFxiHF6k9.jpg",
+        "character": "حامد الزيني",
+        "credit_id": "69fe919ff4af116400ed71e2",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164698,
+        "known_for_department": "Acting",
+        "name": "محمد ظاظا",
+        "original_name": "Mohamed Zaza",
+        "popularity": 0.1237,
+        "profile_path": "/i2y3YXNXw5vNzjeytIBg7xn39iv.jpg",
+        "character": "حافظ",
+        "credit_id": "69fe9234b73efd6899ae8832",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4988838,
+        "known_for_department": "Acting",
+        "name": "فارس الحداد",
+        "original_name": "Fares Haddad",
+        "popularity": 0.6375,
+        "profile_path": "/3U6Rt10oOwaRUNpdpyzL6ReFwmv.jpg",
+        "character": "",
+        "credit_id": "69fef239fc9d4b649b57206c",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4697834,
+        "known_for_department": "Acting",
+        "name": "زينب مراد",
+        "original_name": "زينب مراد",
+        "popularity": 0.0876,
+        "profile_path": "/iPPvvuOkevoutYpoxg97iQDzdYl.jpg",
+        "character": "غادة",
+        "credit_id": "69fef3f41e58db883479d446",
+        "order": 13
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3325431,
+        "known_for_department": "Production",
+        "name": "Wesam Seif Elislam",
+        "original_name": "Wesam Seif Elislam",
+        "popularity": 0.1152,
+        "profile_path": null,
+        "credit_id": "696ea2739abcd4249e68a868",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3235168,
+        "known_for_department": "Directing",
+        "name": "آدم عبدالغفار",
+        "original_name": "Adam Abdel Ghaffar",
+        "popularity": 0.4615,
+        "profile_path": "/juD5rRPNVyNWQXHqU9M3MesO6kc.jpg",
+        "credit_id": "6a158241345c61d81740e678",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3235168,
+        "known_for_department": "Directing",
+        "name": "آدم عبدالغفار",
+        "original_name": "Adam Abdel Ghaffar",
+        "popularity": 0.4615,
+        "profile_path": "/juD5rRPNVyNWQXHqU9M3MesO6kc.jpg",
+        "credit_id": "6a158251dc42013f0e7fd374",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 936370,
+        "known_for_department": "Editing",
+        "name": "Ahmed Hafez",
+        "original_name": "Ahmed Hafez",
+        "popularity": 0.2696,
+        "profile_path": "/48Kx7fBBrUDEJWaJtpZ6Z8Wze0T.jpg",
+        "credit_id": "6aaf3b4a30767a3a9df66943",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1780594,
+        "known_for_department": "Sound",
+        "name": "ليال وطفة",
+        "original_name": "Layal Watfeh",
+        "popularity": 0.3433,
+        "profile_path": "/fBjHIAgJSeF15cwAq3qMPn3w3LC.jpg",
+        "credit_id": "6ae8f50b16f354f399af5fb5",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4955721,
+        "known_for_department": "Sound",
+        "name": "Ahmad Mostafa Zaky",
+        "original_name": "Ahmad Mostafa Zaky",
+        "popularity": 0.2177,
+        "profile_path": null,
+        "credit_id": "6ae8f55c42ae59aed5ba30ee",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vUSqkoiS8BM6yCmBMSWxUq0wrXi.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gCGkwjs6VYGQHhBKefc8qhtn9L0.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1134,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yPNZNkXCoVTiPWJ1IgXludzRiiy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2016
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.191,
+        "height": 1300,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mThHX8vui5JNx8PdmdkV1Xs6lON.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2848
+      },
+      {
+        "aspect_ratio": 2.667,
+        "height": 357,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/457kVYUnMgLVSqou0VBIoHJxrOT.png",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 952
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/eL2P6jEFYX2hIZ3gjRP2KV0jOf3.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1506,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uMNYJgACWLsd4ZUytxyO1GFQHrO.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1004
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/14hKqLjJ9IV5AnccaG9O4I2MVSD.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/2G5y55Yqa5oZCnXSjbGPbG3bdS9.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt42416281",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 475075,
+    "tvrage_id": null,
+    "wikidata_id": "Q138794315",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

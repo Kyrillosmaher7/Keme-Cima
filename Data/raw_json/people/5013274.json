@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عبير مكاوي"
+  ],
+  "biography": "فنانة استعراضية، ولدت في 24 سبتمبر 1978، عملت بالعديد من المسلسلات والأفلام والمسرحيات، ومنها مسلسل ريا وسكينة عام 2005..",
+  "birthday": "1978-09-14",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 5013274,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "عبير مكاوي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4074,
+  "profile_path": "/8MLtuKwE6X4nZfvSWJzp9d9JvrC.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "profile.php",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8MLtuKwE6X4nZfvSWJzp9d9JvrC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "adult": false,
+  "backdrop_path": "/oSNo5ziNMz0v7vSD3z01Vev3E1Q.jpg",
+  "created_by": [],
+  "episode_run_time": [],
+  "first_air_date": "2014-09-01",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 70734,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2018-06-15",
+  "last_episode_to_air": {
+    "id": 1721750,
+    "name": "الحلقة 32",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2018-06-15",
+    "episode_number": 32,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": 52,
+    "season_number": 5,
+    "show_id": 70734,
+    "still_path": null
+  },
+  "name": "سلسال الدم",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 1054,
+      "logo_path": "/32tQMhkKVygMWt5C7WhW8c5fywN.png",
+      "name": "MBC MASR",
+      "origin_country": "EG"
+    },
+    {
+      "id": 3626,
+      "logo_path": "/fPku7XI2slnF3LDaL5Tmiajjmke.png",
+      "name": "MBC Shahid",
+      "origin_country": "SA"
+    }
+  ],
+  "number_of_episodes": 224,
+  "number_of_seasons": 5,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "سلسال الدم",
+  "overview": "في قلب صعيد مصر، تخوض \"ناصرة\" صراعًا مريرًا ضد العمدة الظالم \"هارون\" بعد مقتل زوجها ظلمًا. تتحول المواجهة إلى سلسلة من الثأر والمؤامرات التي تمتد لسنوات، حيث تتشابك الخيانة بالسلطة، ويصبح البقاء للأقوى في معركة لا تنتهي بين الحق والباطل.",
+  "popularity": 7.6088,
+  "poster_path": "/h4nN561cniZL7cs5pvXNhfYJjx9.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2014-09-01",
+      "episode_count": 43,
+      "id": 112909,
+      "name": "الموسم 1",
+      "overview": "",
+      "poster_path": "/qLAzqEtviNKe9LyMbAbshIgnrKZ.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2015-04-05",
+      "episode_count": 60,
+      "id": 112910,
+      "name": "الموسم 2",
+      "overview": "",
+      "poster_path": "/jhMp96ObAVnY66As8YGvMjR6RWE.jpg",
+      "season_number": 2,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2016-01-10",
+      "episode_count": 54,
+      "id": 112908,
+      "name": "الموسم 3",
+      "overview": "",
+      "poster_path": "/2ibpgqR6uyViHEuLNH5YooXdNIT.jpg",
+      "season_number": 3,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2017-03-01",
+      "episode_count": 35,
+      "id": 86219,
+      "name": "الموسم 4",
+      "overview": "",
+      "poster_path": "/4lOPRDVDETJFUUGgopUOheLub2O.jpg",
+      "season_number": 4,
+      "vote_average": 0.0
+    },
+    {
+      "air_date": "2018-05-15",
+      "episode_count": 32,
+      "id": 112907,
+      "name": "الموسم 5",
+      "overview": "",
+      "poster_path": "/26TopP4iuVMWxk6d5wVofjZDN27.jpg",
+      "season_number": 5,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 5.0,
+  "vote_count": 2,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 127764,
+        "known_for_department": "Acting",
+        "name": "عبلة كامل",
+        "original_name": "Abla Kamel",
+        "popularity": 0.6358,
+        "profile_path": "/wVFfL9ZEQx4LZ4AfVvx2K8ab80b.jpg",
+        "character": "Nasra",
+        "credit_id": "5cd804db92514175c2cdaf56",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2309937,
+        "known_for_department": "Acting",
+        "name": "رياض الخولي",
+        "original_name": "Ryad El Kholy",
+        "popularity": 1.2442,
+        "profile_path": "/wLxEujKCEvcACU1Vsc2Wa1vPC3Q.jpg",
+        "character": "Haroun",
+        "credit_id": "5cd805a60e0a26799ecb99cc",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 140892,
+        "known_for_department": "Acting",
+        "name": "علا غانم",
+        "original_name": "Ola Ghanem",
+        "popularity": 0.3175,
+        "profile_path": "/u5crUAuOlylo0yFq0dCzZyZv9Om.jpg",
+        "character": "Ekhlas",
+        "credit_id": "689f9d64e2bcfe30a04e9ec4",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1163620,
+        "known_for_department": "Acting",
+        "name": "أحمد سعيد عبدالغني",
+        "original_name": "أحمد سعيد عبدالغني",
+        "popularity": 0.8551,
+        "profile_path": "/xNK32PrpCGpaIjjB3cjI9wNvnuW.jpg",
+        "character": "Hemdan",
+        "credit_id": "689f9d797b41d20d384041f5",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2780944,
+        "known_for_department": "Acting",
+        "name": "فادية عبدالغني",
+        "original_name": "Fadia Abdel Ghani",
+        "popularity": 0.7429,
+        "profile_path": "/l0RhNa9Ah9G6oY5awShufrso64r.jpg",
+        "character": "Zahya",
+        "credit_id": "689f9d8e95095d42f4cd026d",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 140837,
+        "known_for_department": "Acting",
+        "name": "راندا البحيري",
+        "original_name": "راندا البحيري",
+        "popularity": 0.2287,
+        "profile_path": "/9ZpESRYq72kF4CxX86TuSVBXBBo.jpg",
+        "character": "Alia",
+        "credit_id": "689f9d9c11a8151e0d4b46de",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1162373,
+        "known_for_department": "Acting",
+        "name": "منة فضالي",
+        "original_name": "Menna Fadali",
+        "popularity": 0.7606,
+        "profile_path": "/a8OIUvT0f7lTQUrBNo6W2HBT4SD.jpg",
+        "character": "Haniya",
+        "credit_id": "689f9db879a372874c4b46c0",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164917,
+        "known_for_department": "Acting",
+        "name": "جمال إسماعيل",
+        "original_name": "Gamal Ismail",
+        "popularity": 0.6983,
+        "profile_path": "/wNvs1uFFum4cVnVvJzRNBheSZ9G.jpg",
+        "character": "Radwan",
+        "credit_id": "689f9dc895095d42f4cd0271",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4884366,
+        "known_for_department": "Acting",
+        "name": "ناني سعد الدين",
+        "original_name": "Nani Saad El Din",
+        "popularity": 0.8429,
+        "profile_path": "/3Com5CFgEVF9ZLZxNqcfvwhgfDq.jpg",
+        "character": "Umm Ragab",
+        "credit_id": "68d29f27a6c9b8821c74a46b",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1197254,
+        "known_for_department": "Acting",
+        "name": "أميرة هاني",
+        "original_name": "Amira Hany",
+        "popularity": 0.4109,
+        "profile_path": "/y2tKERXr6auVLS1QZbXqwGVagTW.jpg",
+        "character": "Rashida",
+        "credit_id": "6a9e46fd1dfb119bbe144034",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1326677,
+        "known_for_department": "Acting",
+        "name": "نرمين ماهر",
+        "original_name": "Nermin Maher",
+        "popularity": 0.4177,
+        "profile_path": "/uEs67igsrz7oZFITAvhBrcVLpWH.jpg",
+        "character": "Basma",
+        "credit_id": "6a9e472c4489eff80d5affd6",
+        "order": 11
+      }
+    ],
+    "crew": []
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/oSNo5ziNMz0v7vSD3z01Vev3E1Q.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/iZEspZj8KjhM9yKwf18fe5iPpQ1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/h4nN561cniZL7cs5pvXNhfYJjx9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt8540740",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 338329,
+    "tvrage_id": null,
+    "wikidata_id": "Q12216393",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

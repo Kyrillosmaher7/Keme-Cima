@@ -1,0 +1,75 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Yagoub Alfarhan",
+    "Yaacoub Alfarhan"
+  ],
+  "biography": "ممثل سعودي. بدأ حياته الفنية بالعمل بالمسرح، ومن أهم أعماله المسرحية (وجبة سريعة، سر الحياة، المحظوظ، السيمفونية الثانية، طرفة بن العبد، زهير بن أبي سلمى، حكاية لعبة)، كما شارك في عدة مسلسلات منها (بيني وبينك، أم الحالة، ملحق بنات، لعبة المرأة رجل).",
+  "birthday": "1984-12-08",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3248728,
+  "imdb_id": "nm9263047",
+  "known_for_department": "Acting",
+  "name": "يعقوب الفرحان",
+  "place_of_birth": "Saudi Arabia",
+  "popularity": 0.6646,
+  "profile_path": "/2ogmPgwzT7w2lD6cVJZRhjpp36P.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm9263047",
+    "tvrage_id": null,
+    "wikidata_id": "Q12251890",
+    "facebook_id": null,
+    "instagram_id": "yaqoub_alfarhan",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2ogmPgwzT7w2lD6cVJZRhjpp36P.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 949,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ii29JlJFF7j4DmwY9J05I4vBFP3.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 633
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5b1DXawVmNvvxI4zqRHfsx0LNTu.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1fDPsiYhnnsLjp5vqL4rRpSuEo7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

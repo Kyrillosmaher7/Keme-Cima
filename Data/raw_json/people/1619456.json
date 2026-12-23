@@ -1,0 +1,65 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "زياد بكري",
+    "זיאד בכרי"
+  ],
+  "biography": "مصور وممثل وكاتب سيناريو فلسطيني ، 27 مارس عام 1980 في حيفا نجل المخرج \" محمد بكري، وشقيق كلا من الممثليين صالح وآدم بكري.\n\nتخرج في عام 2001 من نيسان ناتيف ستوديو في تل أبيب. وفي عام 2004، عمل دورة تصوير فوتوغرافي.\n\nاشترك ممثلا في مسلسل The Bureau، والذي حقق له شهرة واسعة.",
+  "birthday": "1980-03-27",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1619456,
+  "imdb_id": "nm2865678",
+  "known_for_department": "Acting",
+  "name": "زياد بكري",
+  "place_of_birth": "Jaffa, Palestine",
+  "popularity": 1.3513,
+  "profile_path": "/9IM2kHo1Gr2kHtrIigFyyOHhP1r.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm2865678",
+    "tvrage_id": null,
+    "wikidata_id": "Q3575461",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9IM2kHo1Gr2kHtrIigFyyOHhP1r.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 544,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gQYJaIA3Zp1iPn0IqDlvGOpUrvO.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 363
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 930,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lAJXgm7YHKetA7vi5bMKNv8Io8U.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 620
+      }
+    ]
+  }
+}

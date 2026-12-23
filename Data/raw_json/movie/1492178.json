@@ -1,0 +1,120 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1492178,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "Nesma",
+  "overview": "",
+  "popularity": 1.811,
+  "poster_path": null,
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2025-07-22",
+  "revenue": 0,
+  "runtime": 11,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "Nesma",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5481253,
+        "known_for_department": "Acting",
+        "name": "Habiba Samy",
+        "original_name": "Habiba Samy",
+        "popularity": 0.596,
+        "profile_path": null,
+        "cast_id": 1,
+        "character": "Nesma",
+        "credit_id": "683f287f8d7bd34c48538cdf",
+        "order": 0
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5481255,
+        "known_for_department": "Directing",
+        "name": "Rahaf Ahmed Adel",
+        "original_name": "Rahaf Ahmed Adel",
+        "popularity": 0.7341,
+        "profile_path": null,
+        "credit_id": "683f2893dd68624f49ad8808",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2933617,
+        "known_for_department": "Directing",
+        "name": "Ali El Arabi",
+        "original_name": "Ali El Arabi",
+        "popularity": 0.6308,
+        "profile_path": "/3n4AcphWudPp5Y9A3SptS2FDjaH.jpg",
+        "credit_id": "683f28af053619a7adfdbc2c",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5481257,
+        "known_for_department": "Crew",
+        "name": "Kareem Mohamed",
+        "original_name": "Kareem Mohamed",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "683f28d3e47992c64afdbeaf",
+        "department": "Crew",
+        "job": "Cinematography"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 5047099,
+        "known_for_department": "Writing",
+        "name": "Alia Ibrahim",
+        "original_name": "Alia Ibrahim",
+        "popularity": 0.4407,
+        "profile_path": "/oV9QpqCjM0BMbYl5hPJjioLSLmy.jpg",
+        "credit_id": "683f28fcc8fa40b281f2c001",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

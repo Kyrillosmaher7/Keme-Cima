@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد حاتم"
+  ],
+  "biography": "ممثل مصري ولد في حي الدقي. درس علوم الإعلام لفترة قبل أن يلتحق بورشة د.محمد عبدالهادي لإعداد الممثل، والذي رشحه لأول بطولاته في فيلم أوقات فراغ والذي حاز على نجاح نقدي وجماهيري وقت عرضه. ثم شارك في بطولة عدد من الأفلام البارزة، منها الكنز بجزئيه الأول والثاني، الهرم الرابع، قصة حب والغسالة. وفي المسلسلات فرتيجو، ابن حلال، لدينا أقوال أخرى، فوق مستوى الشبهات، حكايتي، وحارة اليهود.",
+  "birthday": "1987-12-25",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1186672,
+  "imdb_id": "nm2668717",
+  "known_for_department": "Acting",
+  "name": "أحمد حاتم",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 1.0045,
+  "profile_path": "/r0flzTKg5jI8JlzVqvM5m32QGkU.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm2668717",
+    "tvrage_id": null,
+    "wikidata_id": "Q12178814",
+    "facebook_id": "Ahmedhatemomarofficial",
+    "instagram_id": "ahmedhatemomar",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 519,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/r0flzTKg5jI8JlzVqvM5m32QGkU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 346
+      }
+    ]
+  }
+}

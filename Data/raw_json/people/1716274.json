@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "هشام نزيه"
+  ],
+  "biography": "",
+  "birthday": "1972-10-23",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1716274,
+  "imdb_id": "nm1474413",
+  "known_for_department": "Sound",
+  "name": "هشام نزيه",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.4336,
+  "profile_path": "/y5kE1JD0skTzXUvmV90SaINUFd9.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1474413",
+    "tvrage_id": null,
+    "wikidata_id": "Q16125484",
+    "facebook_id": "HNofficialpage",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": "hishamnazih",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/y5kE1JD0skTzXUvmV90SaINUFd9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      }
+    ]
+  }
+}

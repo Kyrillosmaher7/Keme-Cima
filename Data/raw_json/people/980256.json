@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Μάκης Γατζής",
+    "Makis Gatzis"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://makisgaziscasting.com",
+  "id": 980256,
+  "imdb_id": "nm1164743",
+  "known_for_department": "Production",
+  "name": "Μάκης Γαζής",
+  "place_of_birth": null,
+  "popularity": 0.2919,
+  "profile_path": "/yWOyPWqprJVPlPzylt6yZEy7qs9.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1164743",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": "allaboutmakis",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yWOyPWqprJVPlPzylt6yZEy7qs9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1400
+      }
+    ]
+  }
+}

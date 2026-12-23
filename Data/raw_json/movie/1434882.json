@@ -1,0 +1,147 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 10749,
+      "name": "رومنسية"
+    }
+  ],
+  "homepage": "",
+  "id": 1434882,
+  "imdb_id": "tt26423913",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "فعل فاضح",
+  "overview": "",
+  "popularity": 0.6761,
+  "poster_path": "/zAnLX5F9Aqb4FeErrzF63IYynQs.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2023-05-19",
+  "revenue": 0,
+  "runtime": 30,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "فعل فاضح",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2523471,
+        "known_for_department": "Acting",
+        "name": "ثراء جبيل",
+        "original_name": "Tharaa Goubail",
+        "popularity": 0.5744,
+        "profile_path": "/ue4iMHRcDzw2jo5LkDEjE59SThD.jpg",
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "67b11908a524dd1d0a35bc59",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2186705,
+        "known_for_department": "Acting",
+        "name": "Ibrahim ElNaggary",
+        "original_name": "Ibrahim ElNaggary",
+        "popularity": 0.5077,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "",
+        "credit_id": "67b11912e5a6eebadf36440e",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3542859,
+        "known_for_department": "Acting",
+        "name": "Haagar ElSarrag",
+        "original_name": "Haagar ElSarrag",
+        "popularity": 1.0112,
+        "profile_path": "/wa8SkH1s3VDsBDCKT9NxWBGptoP.jpg",
+        "cast_id": 3,
+        "character": "",
+        "credit_id": "67b119a11f3841ee176c5886",
+        "order": 2
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3562435,
+        "known_for_department": "Writing",
+        "name": "خالد خلة",
+        "original_name": "Khaled Khella",
+        "popularity": 0.2355,
+        "profile_path": "/nwTZJLzDvZSbbqyZBBk2YhnAOIk.jpg",
+        "credit_id": "67b11a28ac088a41456c58d1",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3562435,
+        "known_for_department": "Writing",
+        "name": "خالد خلة",
+        "original_name": "Khaled Khella",
+        "popularity": 0.2355,
+        "profile_path": "/nwTZJLzDvZSbbqyZBBk2YhnAOIk.jpg",
+        "credit_id": "67b11a40ddbc64cc91363f15",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.707,
+        "height": 2245,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zAnLX5F9Aqb4FeErrzF63IYynQs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1587
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt26423913",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

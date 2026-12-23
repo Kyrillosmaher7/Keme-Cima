@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "سامح علاء"
+  ],
+  "biography": "مؤلف ومخرج مصري، قام بإخراج فيلم قصير بعنوان (خمستاشر)، عام 2017، وتأليف وإخراج فيلم (ستاشر)، عام 2020",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1898470,
+  "imdb_id": "nm4767014",
+  "known_for_department": "Directing",
+  "name": "سامح علاء",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5484,
+  "profile_path": "/eBmuN6SRFQtZV3624cjqJOnVwoh.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4767014",
+    "tvrage_id": null,
+    "wikidata_id": "Q101013513",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 943,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eBmuN6SRFQtZV3624cjqJOnVwoh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 629
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1390,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mw3m5xgs3yPDU75SweUt1VW4wyT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 927
+      }
+    ]
+  }
+}

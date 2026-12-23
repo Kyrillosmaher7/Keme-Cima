@@ -1,0 +1,82 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [],
+  "homepage": "",
+  "id": 1239951,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "المتحف القبطي",
+  "overview": "",
+  "popularity": 1.0494,
+  "poster_path": null,
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2006-01-01",
+  "revenue": 0,
+  "runtime": 12,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "المتحف القبطي",
+  "video": false,
+  "vote_average": 6.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5004,
+        "known_for_department": "Acting",
+        "name": "عمر الشريف",
+        "original_name": "Omar Sharif",
+        "popularity": 3.1168,
+        "profile_path": "/pnDxqehpEwmJhXdS3SMxKCfDuHD.jpg",
+        "cast_id": 2,
+        "character": "Narrator",
+        "credit_id": "65be505cfc6538017cea3c19",
+        "order": 0
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4516014,
+        "known_for_department": "Sound",
+        "name": "Mounir weseemy",
+        "original_name": "Mounir weseemy",
+        "popularity": 0.0868,
+        "profile_path": null,
+        "credit_id": "65be50d06c449c017c8d441b",
+        "department": "Sound",
+        "job": "Music Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

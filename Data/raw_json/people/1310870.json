@@ -1,0 +1,31 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1985-05-17",
+  "deathday": null,
+  "gender": 2,
+  "homepage": "https://marcinmalaszczak.com/",
+  "id": 1310870,
+  "imdb_id": "nm3355602",
+  "known_for_department": "Directing",
+  "name": "Marcin Malaszczak",
+  "place_of_birth": null,
+  "popularity": 0.1906,
+  "profile_path": null,
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3355602",
+    "tvrage_id": null,
+    "wikidata_id": "Q93485225",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": []
+  }
+}

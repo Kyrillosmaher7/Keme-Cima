@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أميرة هاني"
+  ],
+  "biography": "ممثلة مصرية، بدأت مشوارها الفني عام 2003، وهي لا تزال طالبة في المرحلة الثانوية من خلال مسلسل (العمة نور)، لتشارك بالعام التالي بمسلسل (محمود المصري)، ثم توقفت عن العمل لفترة حتى إنتهت من دراستها الجامعية، ثم إستأنفت نشاطها لتشارك في العديد من الأعمال ما بين السينما والتلفزيون، من أبرز أعمالها (ساعة ونص، ابن الأرندلي، كامب).",
+  "birthday": "1985-07-05",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1197254,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أميرة هاني",
+  "place_of_birth": "Egypt",
+  "popularity": 0.4109,
+  "profile_path": "/y2tKERXr6auVLS1QZbXqwGVagTW.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "amira.hany.5",
+    "instagram_id": "amirahanyofficial",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/y2tKERXr6auVLS1QZbXqwGVagTW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

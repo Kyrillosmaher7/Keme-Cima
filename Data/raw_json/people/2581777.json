@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "فكري صادق",
+    "فكرى صادق",
+    "Fekry Sadeq"
+  ],
+  "biography": "ممثل مصري، ولد بمحافظة القاهرة في عام 1945. تخرج في معهد الفنون المسرحية. كانت بدايته في فترة السبعينيات حيث شارك في العديد من الأعمال بين السينما و المسرح و التلفزيون منها فيلم (صور ممنوعة) في عام 1972 و مسرحية (أزواج بلا ماضي) في عام 1975. توالت أعماله بعد ذلك و من أبرزها (امرأتان و رجل، زمن عماد الدين، المرافعة).",
+  "birthday": "1945-01-09",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2581777,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "فكري صادق",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5712,
+  "profile_path": "/dCiZd4fBOuYNW50e1oOJwEm2IOt.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dCiZd4fBOuYNW50e1oOJwEm2IOt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

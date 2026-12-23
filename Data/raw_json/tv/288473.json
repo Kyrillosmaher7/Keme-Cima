@@ -1,0 +1,437 @@
+{
+  "adult": false,
+  "backdrop_path": "/r3xFLkIZbpy3aEIu5gTSrJQnl42.jpg",
+  "created_by": [
+    {
+      "id": 1033786,
+      "credit_id": "67f5b0abea80d851759919d5",
+      "name": "عمرو سلامة",
+      "original_name": "Amr Salama",
+      "gender": 2,
+      "profile_path": "/4mZnUMRObqnmEsycpvq1jyfBJIT.jpg"
+    },
+    {
+      "id": 1369198,
+      "credit_id": "67f5b0b2ddf9194387da1c2f",
+      "name": "محمود عزت",
+      "original_name": "محمود عزت",
+      "gender": 2,
+      "profile_path": "/h3KXqLAHdzE3wI21rxUtxL1luhv.jpg"
+    }
+  ],
+  "episode_run_time": [],
+  "first_air_date": "2025-02-01",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 80,
+      "name": "جريمة"
+    }
+  ],
+  "homepage": "",
+  "id": 288473,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2025-02-16",
+  "last_episode_to_air": {
+    "id": 6115134,
+    "name": "الحلقة 16",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2025-02-16",
+    "episode_number": 16,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": 34,
+    "season_number": 1,
+    "show_id": 288473,
+    "still_path": "/g8fccWcFlatSUO5QqSpAB4HRPLq.jpg"
+  },
+  "name": "ساعته وتاريخه ج2",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 3070,
+      "logo_path": "/8fKQ88EOJ6qmgaoPsPJv3isN9VC.png",
+      "name": "DMC",
+      "origin_country": "EG"
+    },
+    {
+      "id": 4786,
+      "logo_path": "/oVHXZFj2hVFqt0AJSKQJiM9JcSt.png",
+      "name": "WATCH iT!",
+      "origin_country": "EG"
+    }
+  ],
+  "number_of_episodes": 16,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "ساعته وتاريخه ج2",
+  "overview": "",
+  "popularity": 3.774,
+  "poster_path": "/1Ut9yEBPjXyPGPbLhaMCBxjIwFs.jpg",
+  "production_companies": [
+    {
+      "id": 132305,
+      "logo_path": "/pXbGWbeymSjQ19l8dZhT3c7v71l.png",
+      "name": "United Media Services",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2025-02-01",
+      "episode_count": 16,
+      "id": 450550,
+      "name": "الموسم 1",
+      "overview": "",
+      "poster_path": "/1Ut9yEBPjXyPGPbLhaMCBxjIwFs.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Miniseries",
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5093251,
+        "known_for_department": "Writing",
+        "name": "Bahaa Al Marri",
+        "original_name": "Bahaa Al Marri",
+        "popularity": 0.1132,
+        "profile_path": null,
+        "credit_id": "67f5b2988cfccf7bafd9ac9a",
+        "department": "Writing",
+        "job": "Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1369198,
+        "known_for_department": "Writing",
+        "name": "محمود عزت",
+        "original_name": "محمود عزت",
+        "popularity": 0.7256,
+        "profile_path": "/h3KXqLAHdzE3wI21rxUtxL1luhv.jpg",
+        "credit_id": "67f5b2afeddec28b03adf15a",
+        "department": "Writing",
+        "job": "Story Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5093230,
+        "known_for_department": "Production",
+        "name": "Ahmed Fayek",
+        "original_name": "Ahmed Fayek",
+        "popularity": 0.098,
+        "profile_path": null,
+        "credit_id": "67f5b2cf8cfccf7bafd9aca9",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5093268,
+        "known_for_department": "Production",
+        "name": "Alaa Wajdi",
+        "original_name": "Alaa Wajdi",
+        "popularity": 0.1632,
+        "profile_path": null,
+        "credit_id": "67f5b2e1ea80d85175991a1e",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5093231,
+        "known_for_department": "Production",
+        "name": "Abdallah Ghalwash",
+        "original_name": "Abdallah Ghalwash",
+        "popularity": 0.0848,
+        "profile_path": null,
+        "credit_id": "67f5b2f48cfccf7bafd9acc2",
+        "department": "Production",
+        "job": "General Manager"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5093271,
+        "known_for_department": "Production",
+        "name": "Muhammad Ashour",
+        "original_name": "Muhammad Ashour",
+        "popularity": 0.1193,
+        "profile_path": null,
+        "credit_id": "67f5b303ea80d85175991a2a",
+        "department": "Production",
+        "job": "Line Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5093269,
+        "known_for_department": "Production",
+        "name": "Yahya Taha",
+        "original_name": "Yahya Taha",
+        "popularity": 0.0875,
+        "profile_path": null,
+        "credit_id": "67f5b3167b43bdce20ada2a2",
+        "department": "Production",
+        "job": "Post Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5093243,
+        "known_for_department": "Production",
+        "name": "Muhammad Khairy",
+        "original_name": "Muhammad Khairy",
+        "popularity": 0.0914,
+        "profile_path": null,
+        "credit_id": "67f5b329eddec28b03adf16e",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5093245,
+        "known_for_department": "Production",
+        "name": "Muhammad Mahrous",
+        "original_name": "Muhammad Mahrous",
+        "popularity": 0.1042,
+        "profile_path": null,
+        "credit_id": "67f5b33d7b43bdce20ada2a8",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5093274,
+        "known_for_department": "Production",
+        "name": "Islam Atef",
+        "original_name": "Islam Atef",
+        "popularity": 0.0906,
+        "profile_path": null,
+        "credit_id": "67f5b357eddec28b03adf173",
+        "department": "Production",
+        "job": "Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2576845,
+        "known_for_department": "Sound",
+        "name": "خالد الكمار",
+        "original_name": "خالد الكمار",
+        "popularity": 0.5867,
+        "profile_path": "/lrTSrOkvRbRbKKr2Ans1VU9WnW.jpg",
+        "credit_id": "67f5b3b18cfccf7bafd9ad01",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5093279,
+        "known_for_department": "Sound",
+        "name": "Yassam Farhat",
+        "original_name": "Yassam Farhat",
+        "popularity": 0.1412,
+        "profile_path": null,
+        "credit_id": "67f5b3c3ddf9194387da1c83",
+        "department": "Sound",
+        "job": "Sound Engineer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5093276,
+        "known_for_department": "Editing",
+        "name": "Mahmoud Abu Hussein",
+        "original_name": "Mahmoud Abu Hussein",
+        "popularity": 0.0972,
+        "profile_path": null,
+        "credit_id": "67f5b409ea80d85175991a79",
+        "department": "Editing",
+        "job": "Colorist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2768315,
+        "known_for_department": "Editing",
+        "name": "Mohamed Mamdouh",
+        "original_name": "Mohamed Mamdouh",
+        "popularity": 0.3747,
+        "profile_path": null,
+        "credit_id": "67f5b4568cfccf7bafd9ad4f",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4710144,
+        "known_for_department": "Editing",
+        "name": "Yasmin Younes",
+        "original_name": "Yasmin Younes",
+        "popularity": 0.0861,
+        "profile_path": null,
+        "credit_id": "67f5b4c88cfccf7bafd9ad70",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2286764,
+        "known_for_department": "Sound",
+        "name": "Moustafa Shaaban",
+        "original_name": "Moustafa Shaaban",
+        "popularity": 0.1998,
+        "profile_path": null,
+        "credit_id": "67f5b4f28cfccf7bafd9ad8d",
+        "department": "Crew",
+        "job": "Mixing Engineer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5093284,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Laila Maged",
+        "original_name": "Laila Maged",
+        "popularity": 0.1054,
+        "profile_path": null,
+        "credit_id": "67f5b50a8cfccf7bafd9ad9f",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3028794,
+        "known_for_department": "Camera",
+        "name": "تيمور تيمور",
+        "original_name": "تيمور تيمور",
+        "popularity": 0.5406,
+        "profile_path": "/dsz6EiCm6EdL7XVJP8uACElpmbv.jpg",
+        "credit_id": "67f5b5ae7b43bdce20ada33a",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3469853,
+        "known_for_department": "Camera",
+        "name": "Omar Abou Doma",
+        "original_name": "Omar Abou Doma",
+        "popularity": 0.1167,
+        "profile_path": null,
+        "credit_id": "67f5b5e331c9f27299ad7e1c",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2186705,
+        "known_for_department": "Acting",
+        "name": "Ibrahim ElNaggary",
+        "original_name": "Ibrahim ElNaggary",
+        "popularity": 0.5077,
+        "profile_path": null,
+        "credit_id": "67f5b5f431c9f27299ad7e20",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5093275,
+        "known_for_department": "Art",
+        "name": "Sally Al-Shami",
+        "original_name": "Sally Al-Shami",
+        "popularity": 0.1371,
+        "profile_path": null,
+        "credit_id": "67f5b60d240e659968994557",
+        "department": "Art",
+        "job": "Interior Designer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/r3xFLkIZbpy3aEIu5gTSrJQnl42.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/1Ut9yEBPjXyPGPbLhaMCBxjIwFs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

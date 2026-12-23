@@ -1,0 +1,74 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عبلة كامل"
+  ],
+  "biography": "مثلة مصرية. تخرجت في كلية الآداب قسم مكتبات عام 1984. بدأت في مسرح الطليعة، وكان أول عمل لها المشاركة في مونو دراما (نوبة صحيان)، ثم عملت مع محمد صبحي فى مسرحية (وجهة نظر)، ومع لينين الرملي في مسرحيات عديدة منها (وجع دماغ، الحادثة). اكتسبت شهرة كبيرة من عملها في المسلسلات التلفزيونية مثل (ليالي الحلمية، لن أعيش في جلباب أبي، الشهد والدموع، هوانم جاردن سيتي). شاركت في السينما في أفلام (الوداع يا بونابرت، اليوم السادس، سيداتي آنساتي، قشر البندق)، كما شاركت في سينما الشباب في أفلام (اللمبي، كلم ماما، اللي بالي بالك، خالتي فرنسا).",
+  "birthday": "1960-09-17",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 127764,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "عبلة كامل",
+  "place_of_birth": "Al Beheira, Egypt",
+  "popularity": 0.6358,
+  "profile_path": "/wVFfL9ZEQx4LZ4AfVvx2K8ab80b.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wVFfL9ZEQx4LZ4AfVvx2K8ab80b.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.671,
+        "height": 1144,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mJJ677KAWSawj3Qlq2NyKb0pyZ2.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 768
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1U5F1zwJ4k82V0wWcqqcTj1iBID.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5Aa3Ee6NvA8XBfxYaqxuMijiA1S.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

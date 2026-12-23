@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "عمرو عابد"
+  ],
+  "biography": "ممثل ومخرج مصري، من مواليد عام 1984، شارك في العديد من الورش الفنية التدريبية، ومن أبرز أفلامه (أوقات فراغ، عائلة ميكي، فرش وغطا)، ومن المسلسلات التي شارك فيها (أبواب الخوف، مع سبق الإصرار، اسم مؤقت).",
+  "birthday": "1984-06-10",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1165445,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "عمرو عابد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3478,
+  "profile_path": "/lSy2j3JLZ2LBSJNPvgMe9udns9G.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "OfficialAmrAbed",
+    "instagram_id": "amrabedd",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 711,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lSy2j3JLZ2LBSJNPvgMe9udns9G.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 474
+      }
+    ]
+  }
+}

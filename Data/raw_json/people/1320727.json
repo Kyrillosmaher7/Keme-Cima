@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    " محمد ناير"
+  ],
+  "biography": "مؤلف مصري من مواليد 10 نوفمبر 1982 في روتردام بهولندا.\n\nتخرج في كلية (الصيدلة) جامعة (حلوان) عام 2005.\n\nبدأ حياته المهنية بفيلم (أعز أصحاب) 2009، بعدها توالت أعماله بأفلام (الوتر) 2010، و(إذاعة حب) 2011.\n\nكما قدم ناير عدة مسلسلات تليفزيونية، مثل: (المواطن إكس) 2011، (فيرتيجو) 2012، (سر علني) 2012، و(صديق العمر) 2012.",
+  "birthday": "1982-11-10",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1320727,
+  "imdb_id": "nm4417399",
+  "known_for_department": "Writing",
+  "name": "محمد ناير",
+  "place_of_birth": "Netherlands",
+  "popularity": 0.4141,
+  "profile_path": "/3zlM9JQzyveSnhGAGX3EX2NAd1D.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4417399",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3zlM9JQzyveSnhGAGX3EX2NAd1D.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ceIsXAV117FOMeBvbtVBmW01jJQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "علي عادل"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3012167,
+  "imdb_id": "nm5027769",
+  "known_for_department": "Camera",
+  "name": "على عادل",
+  "place_of_birth": null,
+  "popularity": 0.1017,
+  "profile_path": "/qmCZESakTQ0bvLJvXySLBF6uJpx.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm5027769",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ali.ali.9889",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qmCZESakTQ0bvLJvXySLBF6uJpx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

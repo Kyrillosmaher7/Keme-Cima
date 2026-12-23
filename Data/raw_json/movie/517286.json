@@ -1,0 +1,380 @@
+{
+  "adult": false,
+  "backdrop_path": "/2sb7Dy7wDqbYN5ADmAK78djMWMT.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 12,
+      "name": "مغامرة"
+    },
+    {
+      "id": 35,
+      "name": "كوميديا"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 517286,
+  "imdb_id": "tt6846432",
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "يوم الدين",
+  "overview": "رحلة على الطريق عن رجل يدعى بشاي في منتصف عمره، ترعرع داخل مُستعمرة للمصابين بالجُذام. وبعد وفاة زوجته المصابة هى اﻷخرى بالجذام، يغادر هذه المستعمرة وينطلق برفقة صديقه النوبي أوباما وحماره خلال رحلة عبر أنحاء (مصر) في محاولة لمعاودة الاتصال بعائلته من جديد بهدف الوصول إلى قريته في محافظة قنا.",
+  "popularity": 1.3158,
+  "poster_path": "/yoidXs9M9J1fmtrdTJMhzZFW9y6.jpg",
+  "production_companies": [
+    {
+      "id": 103193,
+      "logo_path": null,
+      "name": "Desert Highway Pictures",
+      "origin_country": ""
+    },
+    {
+      "id": 34320,
+      "logo_path": "/wiYuQiEr15YGdedQP1h9vzsGXVf.png",
+      "name": "Film Clinic",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "AT",
+      "name": "Austria"
+    },
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "release_date": "2018-11-21",
+  "revenue": 0,
+  "runtime": 97,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "يوم الدين",
+  "video": false,
+  "vote_average": 7.0,
+  "vote_count": 37,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2020128,
+        "known_for_department": "Acting",
+        "name": "Rady Gamal",
+        "original_name": "Rady Gamal",
+        "popularity": 0.1824,
+        "profile_path": null,
+        "cast_id": 1,
+        "character": "Beshay",
+        "credit_id": "5acc6408c3a3687e27024fa8",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1730643,
+        "known_for_department": "Acting",
+        "name": "Shahira Fahmy",
+        "original_name": "Shahira Fahmy",
+        "popularity": 0.4514,
+        "profile_path": "/5SrZjHmMJwrFGguqiffJ1GRLvtW.jpg",
+        "cast_id": 2,
+        "character": "Nurse",
+        "credit_id": "5acc64160e0a267f9700796d",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2046621,
+        "known_for_department": "Acting",
+        "name": "Ahmed Abdelhafiz",
+        "original_name": "Ahmed Abdelhafiz",
+        "popularity": 0.2338,
+        "profile_path": null,
+        "cast_id": 9,
+        "character": "Obama",
+        "credit_id": "5b01929d925141095c00b97d",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2046623,
+        "known_for_department": "Acting",
+        "name": "شهاب إبراهيم",
+        "original_name": "Shehab Ibrahim",
+        "popularity": 0.2783,
+        "profile_path": "/1BkZ25Q25BRmOzzaej5NeDArEzW.jpg",
+        "cast_id": 12,
+        "character": "Rayes",
+        "credit_id": "5b0192aec3a3686c7d008fa7",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1666468,
+        "known_for_department": "Acting",
+        "name": "محمد عبدالعظيم",
+        "original_name": "محمد عبدالعظيم",
+        "popularity": 0.5918,
+        "profile_path": "/p2IFBCAyvCeR4B0S7UXjgq2huo8.jpg",
+        "cast_id": 13,
+        "character": "Radwan",
+        "credit_id": "5e8bc7d5ad87f7001969b382",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2644509,
+        "known_for_department": "Acting",
+        "name": "Yasser El-Ayouti",
+        "original_name": "Yasser El-Ayouti",
+        "popularity": 0.2695,
+        "profile_path": null,
+        "cast_id": 14,
+        "character": "Hamed",
+        "credit_id": "5ec3859818b751001fc9d6a0",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2644510,
+        "known_for_department": "Acting",
+        "name": "Sayyid Battawi",
+        "original_name": "Sayyid Battawi",
+        "popularity": 0.4717,
+        "profile_path": null,
+        "cast_id": 15,
+        "character": "Mouth",
+        "credit_id": "5ec385cd18b7510020ca7309",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3150767,
+        "known_for_department": "Acting",
+        "name": "أسامة عبدالله",
+        "original_name": "أسامة عبدالله",
+        "popularity": 0.7015,
+        "profile_path": "/twlntiHPnUnob2jQTNQ0sa68rtr.jpg",
+        "cast_id": 16,
+        "character": "",
+        "credit_id": "639b4f46f9a3fb00890e3e0d",
+        "order": 7
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2020127,
+        "known_for_department": "Directing",
+        "name": "أبو بكر شوقي",
+        "original_name": "Abu Bakr Shawky",
+        "popularity": 0.3307,
+        "profile_path": "/4YYjD17aqCPIDIHiXfTBAo1YWmH.jpg",
+        "credit_id": "5acc63ea9251410c03006162",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2020127,
+        "known_for_department": "Directing",
+        "name": "أبو بكر شوقي",
+        "original_name": "Abu Bakr Shawky",
+        "popularity": 0.3307,
+        "profile_path": "/4YYjD17aqCPIDIHiXfTBAo1YWmH.jpg",
+        "credit_id": "5b0191fac3a3686c9900efee",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1451755,
+        "known_for_department": "Sound",
+        "name": "Omar Fadel",
+        "original_name": "Omar Fadel",
+        "popularity": 0.219,
+        "profile_path": "/n4XSM3TQMmCCWcV6RqVeMd8tIuP.jpg",
+        "credit_id": "5b01922c925141092300a0d4",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2046619,
+        "known_for_department": "Production",
+        "name": "Dina Emam",
+        "original_name": "Dina Emam",
+        "popularity": 0.1361,
+        "profile_path": "/pZodenWaDITyVGz6vYBfVvD5LgH.jpg",
+        "credit_id": "5b0192340e0a2623da00b415",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1117030,
+        "known_for_department": "Camera",
+        "name": "Federico Cesca",
+        "original_name": "Federico Cesca",
+        "popularity": 0.3367,
+        "profile_path": null,
+        "credit_id": "5b01923dc3a3686c9500d79d",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 930698,
+        "known_for_department": "Editing",
+        "name": "Erin Greenwell",
+        "original_name": "Erin Greenwell",
+        "popularity": 0.6897,
+        "profile_path": null,
+        "credit_id": "5b01926cc3a3686c86009e27",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2046620,
+        "known_for_department": "Art",
+        "name": "Shorouk El Attar",
+        "original_name": "Shorouk El Attar",
+        "popularity": 0.0836,
+        "profile_path": null,
+        "credit_id": "5b01927ec3a3686c8f0098d6",
+        "department": "Art",
+        "job": "Art Direction"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2sb7Dy7wDqbYN5ADmAK78djMWMT.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 873,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/w9dRloeSL9nJJAAl4IggWZDQVkC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1552
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.48,
+        "height": 542,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/untE9YVmoVXawptaAwf3KDFfWd9.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1344
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1395,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/i9v06DMMNDSG4EDcE3Y7RLGo1pD.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 930
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1395,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/yoidXs9M9J1fmtrdTJMhzZFW9y6.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 930
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vldXccYafSFzuUXTRlx8WeRhUUw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 666
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/s4gPUcBI6EYbzJJQbPHugahgIYB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/veuymcth1kMReKJHjgqX26KJ6xN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt6846432",
+    "wikidata_id": "Q51834948",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

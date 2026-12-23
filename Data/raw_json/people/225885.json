@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Diamand Bou Abboud",
+    "دياموند بو عبود",
+    "디아만 부 아부드",
+    "ديامان بو عبود"
+  ],
+  "biography": "فنانة لبنانية درست السينما والمسرح معا، وحاصلة على دبلوم الدراسات العليا في التمثيل والإخراج في بيروت وقدمت العديد من المسرحيات أغلبها مقتبس من مسرحيات للمؤلف المسرحي الروسي (أنطون تشيخوف) ومن أبرز مسرحياتها (شئ غريب) وقد كانت بدايتها السينمائية الحقيقية في فيلم (دخان بلا نار)، وشاركت في مسلسل (روبي) الذي لعبت فيه دور فتاة ثرية لكنها مصابة بشلل الأطفال.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 225885,
+  "imdb_id": "nm3612526",
+  "known_for_department": "Acting",
+  "name": "دياموند بو عبود",
+  "place_of_birth": "Beirut - Lebanon",
+  "popularity": 0.3075,
+  "profile_path": "/iLHD5hzoagihN8iMJWG7b13NyTE.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3612526",
+    "tvrage_id": null,
+    "wikidata_id": "Q58614533",
+    "facebook_id": "DiamandBouAbboud",
+    "instagram_id": "diamand_abou_abboud",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iLHD5hzoagihN8iMJWG7b13NyTE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  }
+}

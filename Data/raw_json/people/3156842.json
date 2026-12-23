@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "صفوة",
+    "صفية محمد إبراهيم الهواري"
+  ],
+  "biography": "ممثلة وراقصة شرقية مصرية، ولدت في عام 1968، وعملت لسنوات كراقصة شرقية، كما ظهرت في عدد من الأفلام كراقصة وليس كممثلة، ثم اعتزلت الرقص تمامًا لكي تتفرغ للتمثيل، من أفلامها: (أرض الخوف، جنة الشياطين، هى فوضى، دم الغزال)، ومن مسلسلاتها: (أوان الورد، زمن عماد الدين، بدون ذكر أسماء، السبع وصايا).",
+  "birthday": "1968-03-31",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3156842,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "صفوة",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5275,
+  "profile_path": "/o9q6PJmND52brl9yk0kxDshfJtl.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/o9q6PJmND52brl9yk0kxDshfJtl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 952,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/m2AikD2AKirGeshiI6rEwujS37u.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 634
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد التهامي",
+    "أحمد التهامى",
+    "احمد التهامي",
+    "احمد التهامى"
+  ],
+  "biography": "ممثل مصري، اشتهر بتقديمه لأدوار البلطجة، كانت بدايته في فيلم (دقي يا مزيكا)، ولكنه اشتهر بدوره في (التجربة الدنماركية)، و(الناظر)، ليظهر بعد ذلك في عدة أعمال درامية مثل (المرافعة)، و(فرقة ناجي عطالله).",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 2529415,
+  "imdb_id": "nm4093358",
+  "known_for_department": "Acting",
+  "name": "أحمد التهامي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3101,
+  "profile_path": "/jOz7cX1kM82ej0UmhJICF2283ab.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm4093358",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "share",
+    "instagram_id": "ahmedeltohamyofficial",
+    "tiktok_id": "ahmedeltohamy290",
+    "twitter_id": null,
+    "youtube_id": "@ahmedeltohamy-8465"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jOz7cX1kM82ej0UmhJICF2283ab.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

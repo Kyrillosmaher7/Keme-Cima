@@ -1,0 +1,273 @@
+{
+  "adult": false,
+  "backdrop_path": "/6300qDBHttguhsmfmLBsgGpyid1.jpg",
+  "belongs_to_collection": null,
+  "budget": 129,
+  "genres": [
+    {
+      "id": 10751,
+      "name": "عائلي"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    },
+    {
+      "id": 35,
+      "name": "كوميديا"
+    }
+  ],
+  "homepage": "",
+  "id": 513962,
+  "imdb_id": "tt2152210",
+  "origin_country": [
+    "EG",
+    "SY"
+  ],
+  "original_language": "ar",
+  "original_title": "الاباء الصغار",
+  "overview": "ودود عبد الرحمن أب لاربعة أطفال نورا ، جابر، معن، غزل، يحمل الشهادة الثانوية ويعمل مساعد في الشرطة ، وزوجتة رضية تعمل في فندق لكي تساعده على مواجهة أعباء الحياة ، تحلم رضية بأن يستكمل الاب تعليمه الجامعي حتى يترقى ، وبالفعل يلتحق الاب بالجامعة وعندما ينهي السنة الثالثة تموت الام أثر مرض خطير ، فينقطع راتب الام مما يضطر الاب لترك الجامعة والعمل كسائق تاكسي بالإضافة إلى عمله الاساسي ، يتألم الاطفال لتعب أبيهم ليل نهار من أجل لقمة العيش ، ويقررون فيما بينهم العمل بالإضافة إلى دراستهم لتغطية مورد الام الذي إنقطع بوفاتها وينجحون في جمع ثمن الكتب للاب ومصاريف الجامعة ، ودعما لمشروعهم يقرر الاطفال الاربعة الإقامة في غرفة واحدة وتأجير الثانية ، تستأجر هذه الغرفة أمل وهى فتاة قادمة من مصر في مهمة ثقافية تتعلق بحماية الاثار ، يكتشف الاب بالصدفة كل ما يجري حوله ويقبل العودة للجامعة لتحقيق حلم الام ووصيتها ، تنشأ علاقة صداقة شفافة بين الاب وأمل فيخشى الاطفال أن تحل محل والدتهم ويبذلون الجهد لمنع ذلك ، ويشعر الاب وأمل بهواجس الاطفال وتستطيع أمل أن تزيل هذه المخاوف وتبدأ معهم علاقة مليئة بالحب",
+  "popularity": 0.809,
+  "poster_path": "/hdPFjb5bglAvVauDZLuLnDATam6.jpg",
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "SY",
+      "name": "Syrian Arab Republic"
+    }
+  ],
+  "release_date": "2006-02-15",
+  "revenue": 0,
+  "runtime": 94,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "الاباء الصغار",
+  "video": false,
+  "vote_average": 6.3,
+  "vote_count": 3,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260539,
+        "known_for_department": "Acting",
+        "name": "دريد لحام",
+        "original_name": "دريد لحام",
+        "popularity": 0.8943,
+        "profile_path": "/l7PXITkqYpbrnldFxjt3WoggftZ.jpg",
+        "cast_id": 3,
+        "character": "Wadoud",
+        "credit_id": "5fae510601e4d10041551213",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 236354,
+        "known_for_department": "Acting",
+        "name": "حنان ترك",
+        "original_name": "Hanan Turk",
+        "popularity": 0.4664,
+        "profile_path": "/xwt3vXxlnn3ACC3pNAPVtffxYSP.jpg",
+        "cast_id": 2,
+        "character": "Amal",
+        "credit_id": "5df09f63688cd0001222e72e",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2916440,
+        "known_for_department": "Acting",
+        "name": "سلمى المصري",
+        "original_name": "سلمى المصري",
+        "popularity": 0.9149,
+        "profile_path": "/ufFKUEpHUoFRjhc71Tu5nF4omlc.jpg",
+        "cast_id": 4,
+        "character": "Radiya",
+        "credit_id": "61e9ffe0a0b6b500a7528a79",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3391234,
+        "known_for_department": "Acting",
+        "name": "Nour Jaber",
+        "original_name": "Nour Jaber",
+        "popularity": 0.2622,
+        "profile_path": null,
+        "cast_id": 5,
+        "character": "Nora",
+        "credit_id": "61ea000e9c97bd0069334c51",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3391246,
+        "known_for_department": "Acting",
+        "name": "Badr El Qeesy",
+        "original_name": "Badr El Qeesy",
+        "popularity": 0.3406,
+        "profile_path": null,
+        "cast_id": 10,
+        "character": "Jaber",
+        "credit_id": "61ea0371cd2046001b6173e4",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3391249,
+        "known_for_department": "Acting",
+        "name": "Baraa Tarqajy",
+        "original_name": "Baraa Tarqajy",
+        "popularity": 0.3286,
+        "profile_path": null,
+        "cast_id": 11,
+        "character": "Maan",
+        "credit_id": "61ea040c3faba0009607e242",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3391250,
+        "known_for_department": "Acting",
+        "name": "Loloa Al Qadery",
+        "original_name": "Loloa Al Qadery",
+        "popularity": 0.3,
+        "profile_path": null,
+        "cast_id": 12,
+        "character": "Ghazal",
+        "credit_id": "61ea0443d3719701180a76e7",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3442890,
+        "known_for_department": "Acting",
+        "name": "Abdel Qadir Al Manla",
+        "original_name": "Abdel Qadir Al Manla",
+        "popularity": 0.5649,
+        "profile_path": null,
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "621889b2afa1b0006cc45f05",
+        "order": 7
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3362732,
+        "known_for_department": "Production",
+        "name": "George Ghatas",
+        "original_name": "George Ghatas",
+        "popularity": 0.1039,
+        "profile_path": null,
+        "credit_id": "621889e5383df20044eea0b4",
+        "department": "Production",
+        "job": "Production Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3442891,
+        "known_for_department": "Production",
+        "name": "Maher Bilal",
+        "original_name": "Maher Bilal",
+        "popularity": 0.0843,
+        "profile_path": null,
+        "credit_id": "621889fe19ab590065ca3abb",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3107872,
+        "known_for_department": "Editing",
+        "name": "Maged Magdy",
+        "original_name": "Maged Magdy",
+        "popularity": 0.1355,
+        "profile_path": null,
+        "credit_id": "62188a1293388b004338300f",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260539,
+        "known_for_department": "Acting",
+        "name": "دريد لحام",
+        "original_name": "دريد لحام",
+        "popularity": 0.8943,
+        "profile_path": "/l7PXITkqYpbrnldFxjt3WoggftZ.jpg",
+        "credit_id": "61ea013cce5d82006a5e202f",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1260539,
+        "known_for_department": "Acting",
+        "name": "دريد لحام",
+        "original_name": "دريد لحام",
+        "popularity": 0.8943,
+        "profile_path": "/l7PXITkqYpbrnldFxjt3WoggftZ.jpg",
+        "credit_id": "61ea01abaa659e00e46e1ee4",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6300qDBHttguhsmfmLBsgGpyid1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.674,
+        "height": 950,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hdPFjb5bglAvVauDZLuLnDATam6.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt2152210",
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

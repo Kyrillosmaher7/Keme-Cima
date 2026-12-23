@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد عزت"
+  ],
+  "biography": "ممثل مصري، وأحد أشهر أطفال الدراما التلفزيونية الذي دخل عالم الفن عندما بلغ الخامسة من عمره وعمل بمجال التمثيل لمده تسعة سنوات قدم خلالها العديد من الأعمال الدرامية الناجحة التي جعلته محفوراً في أذهان المشاهدين إلي يومنا هذا والتي كان ابرزها بدور “خليل ” في مسلسل “الوسية” كما شارك في العديد من الأفلام والمسلسلات الناجحة ومنها:” الوجه الآخر ـ ليالي الحلمية ـ الوسية ـ ليلة القبض علي فاطمة ـ للحب أشياء أخري ـ لا إله إلا الله”.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 5198716,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد عزت",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2493,
+  "profile_path": "/18eIdZf1ORF2OWqvfsjdvJfYXPl.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "profile.php",
+    "instagram_id": "ahmedezzat.1",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 643,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/18eIdZf1ORF2OWqvfsjdvJfYXPl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 429
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+/* Centralized design tokens (RGB triplets so Tailwind alpha utilities work). Base palette from the KEME-CIMA brief. */
+:root, [data-theme='dark'] {
+  --bg: 16 29 42;            /* Deep Nile #101D2A */
+  --surface: 23 43 59;       /* Midnight Blue #172B3B */
+  --surface-2: 32 57 77;
+  --border: 58 82 102;
+  --fg: 244 235 221;         /* Papyrus #F4EBDD */
+  --muted: 163 172 178;
+  --gold: 198 161 91;        /* Ancient Gold #C6A15B */
+  --gold-soft: 168 139 83;   /* Muted Gold #A88B53 */
+  --turquoise: 62 143 136;   /* Egyptian Turquoise #3E8F88 */
+  --danger: 232 118 108;
+  --on-gold: 23 23 23;       /* Obsidian #171717 */
+  --scrim: 10 18 27;
+  color-scheme: dark;
+}
+[data-theme='light'] {
+  --bg: 244 235 221;         /* Papyrus */
+  --surface: 251 246 237;
+  --surface-2: 230 213 184;  /* Sandstone #E6D5B8 */
+  --border: 212 195 162;
+  --fg: 23 23 23;            /* Obsidian */
+  --muted: 92 88 80;
+  --gold: 136 102 34;
+  --gold-soft: 168 139 83;
+  --turquoise: 38 108 102;
+  --danger: 176 52 44;
+  --on-gold: 255 250 240;
+  --scrim: 244 235 221;
+  color-scheme: light;
+}
+:root {
+  --font-sans: 'Manrope', 'Cairo', system-ui, sans-serif;
+  --font-display: 'Manrope', 'Cairo', system-ui, sans-serif;
+}
+[dir='rtl'] {
+  --font-sans: 'Cairo', 'Manrope', system-ui, sans-serif;
+  --font-display: 'Cairo', 'Manrope', system-ui, sans-serif;
+}

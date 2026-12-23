@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1954-01-21",
+  "deathday": "2018-05-01",
+  "gender": 2,
+  "homepage": null,
+  "id": 20027,
+  "imdb_id": "nm0653458",
+  "known_for_department": "Directing",
+  "name": "Idrissa Ouedraogo",
+  "place_of_birth": "Banfora, Upper Volta [now Burkina Faso]",
+  "popularity": 0.3937,
+  "profile_path": "/p3qqjBuh1mzC1dgNoyPxS4bH3j.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm0653458",
+    "tvrage_id": null,
+    "wikidata_id": "Q113628",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/p3qqjBuh1mzC1dgNoyPxS4bH3j.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

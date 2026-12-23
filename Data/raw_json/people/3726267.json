@@ -1,0 +1,45 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد سعد",
+    "أحمد سعد علي سيد"
+  ],
+  "biography": "مطرب مصري، ولد في 21 أغسطس 1981، قام بتقديم أغاني العديد من الأفلام، مثل الشبح ودكان شحاتة. وهو شقيق الممثل عمرو سعد، كما شارك بالتمثيل في عدد من الأعمال الفنية ومنها: مسلسل احنا الطلبة عام 2011.",
+  "birthday": "1981-08-21",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3726267,
+  "imdb_id": null,
+  "known_for_department": "Sound",
+  "name": "أحمد سعد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5772,
+  "profile_path": "/nAaZ6l8oJSvKy3DFbc8C5X2ZKve.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "AhmedSaadOfficiial",
+    "instagram_id": "ahmedsaadofficial",
+    "tiktok_id": null,
+    "twitter_id": "AhmedSaadoffic",
+    "youtube_id": "UCBzJgJllSsZunDTD1ekAciA"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nAaZ6l8oJSvKy3DFbc8C5X2ZKve.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

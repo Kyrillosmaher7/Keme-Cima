@@ -1,0 +1,555 @@
+{
+  "adult": false,
+  "backdrop_path": "/cTIBkXTLm887tZO4b65PCWEbwMe.jpg",
+  "created_by": [
+    {
+      "id": 1897855,
+      "credit_id": "68508c22cbb5b4888e665a8f",
+      "name": "محمد سليمان عبدالمالك",
+      "original_name": "Mohamed Soliman Abdul Malek",
+      "gender": 2,
+      "profile_path": "/tyozjYtH3IZt5mk0UeduhMtTbwc.jpg"
+    }
+  ],
+  "episode_run_time": [],
+  "first_air_date": "2026-08-16",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "https://shahid.mbc.net/ar/player/episodes/%D8%A8%D9%86%D8%AC-%D9%83%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-1-%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9-1/id-49923667763403",
+  "id": 293993,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2026-09-02",
+  "last_episode_to_air": {
+    "id": 7697226,
+    "name": "الحلقة 15",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2026-09-02",
+    "episode_number": 15,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 40,
+    "season_number": 1,
+    "show_id": 293993,
+    "still_path": "/kL6UeuIaMF8Q9PICPT4AoZR4ado.jpg"
+  },
+  "name": "بنج كلي",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 3626,
+      "logo_path": "/fPku7XI2slnF3LDaL5Tmiajjmke.png",
+      "name": "MBC Shahid",
+      "origin_country": "SA"
+    }
+  ],
+  "number_of_episodes": 15,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "بنج كُلي",
+  "overview": "المسلسل يسلط الضوء على الصراعات والمعضلات اليومية التي تمر داخل المستشفيات، سواء كانت قضايا طبية، أخطاء، قرارات صعبة أو مواقف إنسانية مؤثرة تجمع بين التوتر والإثارة والدراما.",
+  "popularity": 3.5506,
+  "poster_path": "/9UQxEYzezejMAD02oYKopICX82q.jpg",
+  "production_companies": [
+    {
+      "id": 91407,
+      "logo_path": "/txMg1KrBWebQNJZGQcQPCtSboaa.png",
+      "name": "E producers",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2026-08-16",
+      "episode_count": 15,
+      "id": 461235,
+      "name": "الموسم 1",
+      "overview": "المسلسل يسلط الضوء على الصراعات والمعضلات اليومية التي تمر داخل المستشفيات، سواء كانت قضايا طبية، أخطاء، قرارات صعبة أو مواقف إنسانية مؤثرة تجمع بين التوتر والإثارة والدراما.",
+      "poster_path": "/glH222RkRdZ4pnPaBHYUWKAO2lq.jpg",
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Miniseries",
+  "vote_average": 7.5,
+  "vote_count": 2,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1963368,
+        "known_for_department": "Acting",
+        "name": "سلمى أبو ضيف",
+        "original_name": "Salma Abu Deif",
+        "popularity": 1.2513,
+        "profile_path": "/lCFxbfKTnWObrOjU5LdsIBJxXpx.jpg",
+        "character": "Doaa",
+        "credit_id": "68508e4625d4cc71650c5f86",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2304112,
+        "known_for_department": "Acting",
+        "name": "دياب",
+        "original_name": "Diab",
+        "popularity": 0.3268,
+        "profile_path": "/v9VuZM6XfztrsyhghMfVQR3Uu2s.jpg",
+        "character": "Azzazy",
+        "credit_id": "68508e4f184d515958441d36",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3500271,
+        "known_for_department": "Acting",
+        "name": "كمال أبو رية",
+        "original_name": "Kamal Abo Raya",
+        "popularity": 1.0408,
+        "profile_path": "/1EktBy2LmZjKaldAjBObiISq4D8.jpg",
+        "character": "Refa'at",
+        "credit_id": "6a738c17263decb3313ec19d",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164340,
+        "known_for_department": "Acting",
+        "name": "سلوى محمد علي",
+        "original_name": "سلوى محمد علي",
+        "popularity": 0.8988,
+        "profile_path": "/mIgBQ3gZeP4EX83zlN8f8ISs6Co.jpg",
+        "character": "Lorine",
+        "credit_id": "6a738c247a2cb5c3908afff9",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2487539,
+        "known_for_department": "Acting",
+        "name": "محسن محيي الدين",
+        "original_name": "Mohsen Mohey ElDein",
+        "popularity": 0.4782,
+        "profile_path": "/Ag3MfgvFud06jAG2jkPf5uCLGQz.jpg",
+        "character": "Dr. Fo'ad (Hospital manager)",
+        "credit_id": "6a738c51d5087fc4673ec01f",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1162369,
+        "known_for_department": "Acting",
+        "name": "علا رشدي",
+        "original_name": "علا رشدي",
+        "popularity": 0.8476,
+        "profile_path": "/hZ0HJjEDGKZkFgRs8yyDxnC9Q3f.jpg",
+        "character": "Dr. Omnia",
+        "credit_id": "6a738c10527ec809979c82a7",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1832145,
+        "known_for_department": "Acting",
+        "name": "محمد مهران",
+        "original_name": "Mohamed Mahran",
+        "popularity": 0.3885,
+        "profile_path": "/8lukPBGHaF6ulF2TMthd6av2tXG.jpg",
+        "character": "Dr. Hayman Abdelaziz",
+        "credit_id": "6a738c1d17d88af9f93337c7",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2495473,
+        "known_for_department": "Acting",
+        "name": "لبنى ونس",
+        "original_name": "Lobna Wanas",
+        "popularity": 0.7152,
+        "profile_path": "/nG3TOOaWYsBpLEWjo12VrydCaMQ.jpg",
+        "character": "Azazzy's mom",
+        "credit_id": "6a738c3dbf502436e79c82e7",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2477720,
+        "known_for_department": "Acting",
+        "name": "زهرة رامي",
+        "original_name": "Zahra Ramy",
+        "popularity": 0.1871,
+        "profile_path": "/nYL339M30Ik7qGnL0wKVshj9gFm.jpg",
+        "character": "Maysara",
+        "credit_id": "6a823d1f1eafb73b0272bde4",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3027707,
+        "known_for_department": "Acting",
+        "name": "أسامة أبو العطا",
+        "original_name": "Osama Abo EL Atta",
+        "popularity": 0.8691,
+        "profile_path": "/h14JF0hEvpSBUSETAZ0KkaitWwa.jpg",
+        "character": "Salah",
+        "credit_id": "6a823d44ec8a6f44a69579ba",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6416443,
+        "known_for_department": "Acting",
+        "name": "حسين حجاب",
+        "original_name": "Hussein Hejab",
+        "popularity": 0.1272,
+        "profile_path": null,
+        "character": "",
+        "credit_id": "6a823d9cc410b961b5ff684a",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4631637,
+        "known_for_department": "Acting",
+        "name": "ناندا محمد",
+        "original_name": "ناندا محمد",
+        "popularity": 0.4295,
+        "profile_path": "/tc0qRZiqRh2QGKFXa1IuSLJM5yL.jpg",
+        "character": "Nurse Nadia",
+        "credit_id": "6a738c4937581f1f163ec108",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6416458,
+        "known_for_department": "Acting",
+        "name": "أحمد السيسي",
+        "original_name": "Ahmed Al Sisy",
+        "popularity": 0.085,
+        "profile_path": "/5H8QSQNQP6kF6EcmfnOo6KFEIOI.jpg",
+        "character": "",
+        "credit_id": "6a823f73d35c43708b95796c",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3144915,
+        "known_for_department": "Acting",
+        "name": "خالد جواد",
+        "original_name": "خالد جواد",
+        "popularity": 0.1955,
+        "profile_path": "/eGG6V6Mkd1vVY7vA2yPLgYQcoJ5.jpg",
+        "character": "",
+        "credit_id": "6a823eeeaaae98b898901f60",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5273969,
+        "known_for_department": "Acting",
+        "name": "أحمد شاهين",
+        "original_name": "Ahmed Shahin",
+        "popularity": 0.0913,
+        "profile_path": "/dbbVUvKw30NP7B9xNn2fjLDrXAF.jpg",
+        "character": "",
+        "credit_id": "6a824072be11fa40b32b1d3d",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1186784,
+        "known_for_department": "Acting",
+        "name": "ضياء عبدالخالق",
+        "original_name": "Diaa Abdel Khaleq",
+        "popularity": 1.0516,
+        "profile_path": "/u9fJZgzoGujVj28YO9RqG5na7ju.jpg",
+        "character": "Medhat",
+        "credit_id": "6a8240a9d35c43708b957974",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3110018,
+        "known_for_department": "Acting",
+        "name": "أيمن عزب",
+        "original_name": "Ayman Azab",
+        "popularity": 0.8488,
+        "profile_path": "/s2yrA3VJq9fiMcfXLNCYkuS0Nvj.jpg",
+        "character": "",
+        "credit_id": "6a8240cc73a0e226ec4959b7",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3071292,
+        "known_for_department": "Acting",
+        "name": "ياسمين رحمي",
+        "original_name": "ياسمين رحمي",
+        "popularity": 0.6388,
+        "profile_path": "/dwCsAGyEhjWBvJTVHfqB9NdwJsj.jpg",
+        "character": "Dr. Elham",
+        "credit_id": "6a738c307a5874c65a39f1c8",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5148712,
+        "known_for_department": "Acting",
+        "name": "أحمد ميدان",
+        "original_name": "Ahmed Midan",
+        "popularity": 0.0983,
+        "profile_path": "/8dga8dJcgDHZ4Cpa4h8PvpB3Ooe.jpg",
+        "character": "Yehia",
+        "credit_id": "6a825c4d3c2e4998b4768da1",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4108584,
+        "known_for_department": "Acting",
+        "name": "خديجة أحمد",
+        "original_name": "Khadheeja Ahmed",
+        "popularity": 0.1474,
+        "profile_path": "/uWHmPitbxKDzZ2UT7p43l2cRCgH.jpg",
+        "character": "",
+        "credit_id": "6a825c5804722f8cea182ec1",
+        "order": 19
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1897855,
+        "known_for_department": "Writing",
+        "name": "محمد سليمان عبدالمالك",
+        "original_name": "Mohamed Soliman Abdul Malek",
+        "popularity": 0.8189,
+        "profile_path": "/tyozjYtH3IZt5mk0UeduhMtTbwc.jpg",
+        "credit_id": "68508cb27eb0cb22000c5f38",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1130954,
+        "known_for_department": "Directing",
+        "name": "نادين خان",
+        "original_name": "Nadine Khan",
+        "popularity": 0.3016,
+        "profile_path": "/z0aaQMIrK3gE7F9HBITMWXpB8Cw.jpg",
+        "credit_id": "68508cc5c932798d1d0c5f96",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3072774,
+        "known_for_department": "Production",
+        "name": "عبدالله أبو الفتوح",
+        "original_name": "Abdullah Abu Al Foutouh",
+        "popularity": 0.2416,
+        "profile_path": "/1pgfNbYvey90fxoF2uWkiBYb2bT.jpg",
+        "credit_id": "68508ce305d6e8aa5d377d9e",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4725703,
+        "known_for_department": "Production",
+        "name": "Mody Shahin",
+        "original_name": "Mody Shahin",
+        "popularity": 0.1531,
+        "profile_path": null,
+        "credit_id": "6a83147e77093df004496169",
+        "department": "Production",
+        "job": "Casting Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2576845,
+        "known_for_department": "Sound",
+        "name": "خالد الكمار",
+        "original_name": "خالد الكمار",
+        "popularity": 0.5867,
+        "profile_path": "/lrTSrOkvRbRbKKr2Ans1VU9WnW.jpg",
+        "credit_id": "6a8314a73bfe27f19f769333",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5025466,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Inas Abdullah",
+        "original_name": "Inas Abdullah",
+        "popularity": 0.1094,
+        "profile_path": null,
+        "credit_id": "6a8314c92bbfef2fed76937d",
+        "department": "Costume & Make-Up",
+        "job": "Costume Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3933967,
+        "known_for_department": "Art",
+        "name": "باسل حسام",
+        "original_name": "باسل حسام",
+        "popularity": 0.1686,
+        "profile_path": null,
+        "credit_id": "6a8314d9e932d90d40e0bb99",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3517529,
+        "known_for_department": "Editing",
+        "name": "Mohsen Abd El-wahab",
+        "original_name": "Mohsen Abd El-wahab",
+        "popularity": 0.2601,
+        "profile_path": null,
+        "credit_id": "6a8314ed92816153762b21a5",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4588276,
+        "known_for_department": "Camera",
+        "name": "Omar Hossam",
+        "original_name": "Omar Hossam",
+        "popularity": 0.117,
+        "profile_path": null,
+        "credit_id": "6a8314fc9d8581ef6087a128",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cTIBkXTLm887tZO4b65PCWEbwMe.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 3.117,
+        "height": 401,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/apc2v0sHBonftACn023CfKTYRq1.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1250
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/9UQxEYzezejMAD02oYKopICX82q.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1080,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/acx0FdOvHL43DgLfDGd1fI5gCQL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 729
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 2963,
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "file_path": "/7DReuY2UYGOcyyT6toJ34Fmqz4X.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt44166236",
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": 477470,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

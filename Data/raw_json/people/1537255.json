@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "محمود كامل"
+  ],
+  "biography": "مخرج مصري، ولد في محافظة الجيزة في عام 1975، تخرج في قسم الكيمياء بكلية العلوم في عام 1999، ثم التحق بقسم اﻹخراج بالمعهد العالي للسينما وتخرج في عام 2003 بدرجه امتياز، كما نال جائزة الدولة التشجيعية عن فيلم (المدام) الذى نال من خلاله منحة لدراسة فن الاخراج بأكاديمية الفنون بالعاصمة اﻹيطالية روما، وقضى هناك عام و نصف ثم عاد فى عام 2005، وأخرج أول فيلم روائي طويل (ميكانو) في عام 2009، كما أخرج أفلام (أدرينالين، عزبة آدم، حفلة منتصف الليل، خارج الخدمة).",
+  "birthday": "1975-09-21",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 1537255,
+  "imdb_id": "nm3854553",
+  "known_for_department": "Directing",
+  "name": "محمود كامل",
+  "place_of_birth": "Giza, Egypt",
+  "popularity": 0.5985,
+  "profile_path": "/d7NyauFsItvQsl7wuSgQyWjgQKd.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm3854553",
+    "tvrage_id": null,
+    "wikidata_id": "Q115079424",
+    "facebook_id": "mahmoud.kamel.5245",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/d7NyauFsItvQsl7wuSgQyWjgQKd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  }
+}

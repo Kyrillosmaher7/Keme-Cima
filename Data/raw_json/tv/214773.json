@@ -1,0 +1,491 @@
+{
+  "adult": false,
+  "backdrop_path": "/4okyWJgUGVQnJAxI2r8gQm22DUh.jpg",
+  "created_by": [],
+  "episode_run_time": [
+    35
+  ],
+  "first_air_date": "2014-06-29",
+  "genres": [
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "https://youtube.com/playlist?list=PLnPR6UFDqjs03aI8CjGbcnPnF8gBUJeW7&si=Bd06v-Kk9T-IK7yj",
+  "id": 214773,
+  "in_production": false,
+  "languages": [
+    "ar"
+  ],
+  "last_air_date": "2014-07-28",
+  "last_episode_to_air": {
+    "id": 5809485,
+    "name": "الحلقة 30",
+    "overview": "",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "air_date": "2014-07-28",
+    "episode_number": 30,
+    "episode_type": "standard",
+    "production_code": "",
+    "runtime": null,
+    "season_number": 1,
+    "show_id": 214773,
+    "still_path": null
+  },
+  "name": "شمس",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 247,
+      "logo_path": "/i9YpTodhXMOAYo0TZrP0UrHeunc.png",
+      "name": "YouTube",
+      "origin_country": ""
+    }
+  ],
+  "number_of_episodes": 30,
+  "number_of_seasons": 1,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_name": "شمس",
+  "overview": "",
+  "popularity": 3.8538,
+  "poster_path": "/7sd9J5M4BK8u7JpakOnxAp27Iyu.jpg",
+  "production_companies": [
+    {
+      "id": 224830,
+      "logo_path": "/vcpwELyhl1eGPb42apzRT3Eebvh.png",
+      "name": "كينج توت للإنتاج الإعلامي",
+      "origin_country": "EG"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2014-06-29",
+      "episode_count": 30,
+      "id": 317035,
+      "name": "الموسم 1",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 1,
+      "vote_average": 0.0
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Arabic",
+      "iso_639_1": "ar",
+      "name": "العربية"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Scripted",
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1039934,
+        "known_for_department": "Acting",
+        "name": "ليلى علوي",
+        "original_name": "ليلى علوي",
+        "popularity": 0.8423,
+        "profile_path": "/vX4NzKS2l0SR9z40hfXylXUxRoN.jpg",
+        "character": "شمس",
+        "credit_id": "637a5e7b336e0100b4fa5a49",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 105634,
+        "known_for_department": "Acting",
+        "name": "جميل راتب",
+        "original_name": "Gamil Ratib",
+        "popularity": 0.4939,
+        "profile_path": "/9ZNYtVH3LAq5UtGVnyPZvoKqlSp.jpg",
+        "character": "نور",
+        "credit_id": "637a5e931bf876009bbf4aac",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 226913,
+        "known_for_department": "Acting",
+        "name": "سميرة عبدالعزيز",
+        "original_name": "Samira Abdulaziz",
+        "popularity": 0.2902,
+        "profile_path": "/cmEucxcuYVZAdmYNgHlUxT3rhXT.jpg",
+        "character": "صباح",
+        "credit_id": "637a5eb1156cc7008218c686",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1165442,
+        "known_for_department": "Acting",
+        "name": "ملك قورة",
+        "original_name": "Malak Koura",
+        "popularity": 0.5333,
+        "profile_path": "/91gJosTupC3rk3A72MJ2vLrAZsy.jpg",
+        "character": "مريم",
+        "credit_id": "637a5ec71bf87600cd77ede3",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1164915,
+        "known_for_department": "Acting",
+        "name": "طارق الإبياري",
+        "original_name": "طارق الإبياري",
+        "popularity": 0.7624,
+        "profile_path": "/taB8S1Md1zoUJCJV0IBrRJTbh4t.jpg",
+        "character": "يحيى",
+        "credit_id": "637a5ee6336e0100b4fa5a68",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2085726,
+        "known_for_department": "Acting",
+        "name": "سهر الصايغ",
+        "original_name": "Sahar Al Sayegh",
+        "popularity": 1.002,
+        "profile_path": "/AlcaJiTiUyBlzSL7GRq2YzaSfjJ.jpg",
+        "character": "سلمى",
+        "credit_id": "637a5efd63aad200761f9377",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226440,
+        "known_for_department": "Acting",
+        "name": "هاني عادل",
+        "original_name": "هاني عادل",
+        "popularity": 0.6899,
+        "profile_path": "/zXqqM0ZbK5fcWD9d1VpqLtkx4sZ.jpg",
+        "character": "هشام",
+        "credit_id": "637a5f21fab3fa007ab73a3d",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2186705,
+        "known_for_department": "Acting",
+        "name": "Ibrahim ElNaggary",
+        "original_name": "Ibrahim ElNaggary",
+        "popularity": 0.5077,
+        "profile_path": null,
+        "character": "",
+        "credit_id": "672bc8065508209cf7ad2e97",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223949,
+        "known_for_department": "Directing",
+        "name": "سمير العصفوري",
+        "original_name": "Samir Al Asfory",
+        "popularity": 0.3052,
+        "profile_path": "/2VMrivaqctFVZdS7ZlWz8pxTwOf.jpg",
+        "character": "",
+        "credit_id": "672bc8275508209cf7ad2e9c",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1196486,
+        "known_for_department": "Acting",
+        "name": "حنان يوسف",
+        "original_name": "حنان يوسف",
+        "popularity": 0.5843,
+        "profile_path": "/3VwLYLFNDDLI26lWrxWEt5FXZfD.jpg",
+        "character": "",
+        "credit_id": "672bc83042bec49877807f07",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3218948,
+        "known_for_department": "Acting",
+        "name": "عبير منير",
+        "original_name": "عبير منير",
+        "popularity": 0.614,
+        "profile_path": "/vhsSpNm39r4VX7u7wzKpRNCHMEY.jpg",
+        "character": "",
+        "credit_id": "672bc83f42bec49877807f20",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2016448,
+        "known_for_department": "Acting",
+        "name": "يوسف إسماعيل",
+        "original_name": "Youssef Ismail",
+        "popularity": 0.1271,
+        "profile_path": "/2A5jeUnn3qRh9iGfMmbIyjEXJNO.jpg",
+        "character": "",
+        "credit_id": "672bc8475508209cf7ad2eb2",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1164340,
+        "known_for_department": "Acting",
+        "name": "سلوى محمد علي",
+        "original_name": "سلوى محمد علي",
+        "popularity": 0.8988,
+        "profile_path": "/mIgBQ3gZeP4EX83zlN8f8ISs6Co.jpg",
+        "character": "",
+        "credit_id": "672bc85aec5c6d529fc5620f",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1163073,
+        "known_for_department": "Acting",
+        "name": "صبري عبدالمنعم",
+        "original_name": "صبري عبد المنعم",
+        "popularity": 0.597,
+        "profile_path": "/mD3kaGX3ub0EzniUJmtiZ0D4cXA.jpg",
+        "character": "",
+        "credit_id": "672bc86242bec49877807f32",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3421981,
+        "known_for_department": "Acting",
+        "name": "أحمد فهيم",
+        "original_name": "أحمد فهيم",
+        "popularity": 0.7458,
+        "profile_path": "/578dhsFjpsbtgeuZ6UbLgI16omH.jpg",
+        "character": "",
+        "credit_id": "672bc87e898d18e69095dec0",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1186535,
+        "known_for_department": "Acting",
+        "name": "أحمد صفوت",
+        "original_name": "Ahmed Safwat",
+        "popularity": 0.5288,
+        "profile_path": "/bN6K3WqEP5wQkSEBUbGK7wkztzP.jpg",
+        "character": "",
+        "credit_id": "672bc88cec5c6d529fc56236",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2059006,
+        "known_for_department": "Acting",
+        "name": "عارفة عبدالرسول",
+        "original_name": "عارفة عبدالرسول",
+        "popularity": 0.8187,
+        "profile_path": "/3RZjDahSEjVwIOVJwhcvtSfxkLf.jpg",
+        "character": "",
+        "credit_id": "672bc89a898d18e69095deec",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4604490,
+        "known_for_department": "Acting",
+        "name": "وئام مجدي",
+        "original_name": "Weaam Magdy",
+        "popularity": 0.8585,
+        "profile_path": "/2A0pmsw1K0Tsxj7JP7upT2QpsMR.jpg",
+        "character": "",
+        "credit_id": "672bc8a9ec5c6d529fc56239",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4884366,
+        "known_for_department": "Acting",
+        "name": "ناني سعد الدين",
+        "original_name": "Nani Saad El Din",
+        "popularity": 0.8429,
+        "profile_path": "/3Com5CFgEVF9ZLZxNqcfvwhgfDq.jpg",
+        "character": "",
+        "credit_id": "68d2b98eddc148b09f7a5120",
+        "order": 18
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3582584,
+        "known_for_department": "Production",
+        "name": "Hesham Shaaban",
+        "original_name": "Hesham Shaaban",
+        "popularity": 0.1255,
+        "profile_path": null,
+        "credit_id": "672bc8ce898d18e69095df20",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1869416,
+        "known_for_department": "Sound",
+        "name": "خالد داغر",
+        "original_name": "خالد داغر",
+        "popularity": 0.1882,
+        "profile_path": null,
+        "credit_id": "672bc8e7d98bbc3977ad08a5",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3982188,
+        "known_for_department": "Acting",
+        "name": "Wael Jassar",
+        "original_name": "Wael Jassar",
+        "popularity": 0.5999,
+        "profile_path": null,
+        "credit_id": "672bc8f669b81e483731ee34",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1470058,
+        "known_for_department": "Directing",
+        "name": "Khaled El Hagar",
+        "original_name": "Khaled El Hagar",
+        "popularity": 0.2212,
+        "profile_path": "/zOHEszFGWHnyuOwDoXyCeJychrh.jpg",
+        "credit_id": "672bc928d98bbc3977ad08df",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3577558,
+        "known_for_department": "Writing",
+        "name": "علاء حسن",
+        "original_name": "Alaa Hassan",
+        "popularity": 0.3602,
+        "profile_path": "/14RM9NKKVQptMJdGPjbYxWxLr0F.jpg",
+        "credit_id": "672bc93242bec49877807fe9",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 140890,
+        "known_for_department": "Editing",
+        "name": "Manar Hosny",
+        "original_name": "Manar Hosny",
+        "popularity": 0.0914,
+        "profile_path": "/vWj7qnrHLdV7TQcPmsZvGWndoD3.jpg",
+        "credit_id": "672bc94142bec49877808010",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1470058,
+        "known_for_department": "Directing",
+        "name": "Khaled El Hagar",
+        "original_name": "Khaled El Hagar",
+        "popularity": 0.2212,
+        "profile_path": "/zOHEszFGWHnyuOwDoXyCeJychrh.jpg",
+        "credit_id": "672bc9b75508209cf7ad2f4c",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4604490,
+        "known_for_department": "Acting",
+        "name": "وئام مجدي",
+        "original_name": "Weaam Magdy",
+        "popularity": 0.8585,
+        "profile_path": "/2A0pmsw1K0Tsxj7JP7upT2QpsMR.jpg",
+        "credit_id": "672bf16b50e15e8f5a585a2c",
+        "department": "Directing",
+        "job": "Assistant Director"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4okyWJgUGVQnJAxI2r8gQm22DUh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.715,
+        "height": 895,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7sd9J5M4BK8u7JpakOnxAp27Iyu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "freebase_mid": null,
+    "freebase_id": null,
+    "tvdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

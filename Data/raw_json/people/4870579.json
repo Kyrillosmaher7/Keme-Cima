@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أمل أبو رجيلة"
+  ],
+  "biography": "ممثلة مصرية، كانت بداية مسيرتها الفنية عام 2010 من خلال المشاركة بسيت كوم (جوز ماما) وفيلم (ابن القنصل) عام 2010، لتتوالى بعدها أعمالها والتي من أبرزها (سجن النساء، الفيل الأزرق).",
+  "birthday": "1966-10-06",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4870579,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أمل أبو رجيلة",
+  "place_of_birth": "Egypt",
+  "popularity": 0.1229,
+  "profile_path": "/d9cjFo8kX5LAVj1EabXRTbC9BT0.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "amalrok",
+    "instagram_id": "amalrok",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/d9cjFo8kX5LAVj1EabXRTbC9BT0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

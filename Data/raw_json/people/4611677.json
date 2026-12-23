@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "چيدا منصور"
+  ],
+  "biography": "مثلة مصرية، شاركت بالتمثيل في عدد من الأعمال الفنية، ومنها: مسلسل / ليه لأ؟! 3 عام 2023.",
+  "birthday": "1999-06-06",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 4611677,
+  "imdb_id": "nm11205058",
+  "known_for_department": "Acting",
+  "name": "چيدا منصور",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3793,
+  "profile_path": "/59j944S2aqvf9vKt889q2ZSSuVT.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm11205058",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "goody.mansour.7",
+    "instagram_id": "jaydamansour",
+    "tiktok_id": "jaydamansour2",
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 640,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/59j944S2aqvf9vKt889q2ZSSuVT.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 427
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/x6IlG2RNDpzmTShfgjKaBwOkh1u.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 600
+      }
+    ]
+  }
+}

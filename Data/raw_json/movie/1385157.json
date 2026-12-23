@@ -1,0 +1,99 @@
+{
+  "adult": false,
+  "backdrop_path": null,
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    }
+  ],
+  "homepage": "",
+  "id": 1385157,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "الثورة خبر",
+  "overview": "",
+  "popularity": 0.3442,
+  "poster_path": null,
+  "production_companies": [],
+  "production_countries": [
+    {
+      "iso_3166_1": "EG",
+      "name": "Egypt"
+    }
+  ],
+  "release_date": "2012-02-02",
+  "revenue": 0,
+  "runtime": 64,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "الثورة خبر",
+  "video": false,
+  "vote_average": 0.0,
+  "vote_count": 0,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3147217,
+        "known_for_department": "Acting",
+        "name": "Bassam Mortada",
+        "original_name": "Bassam Mortada",
+        "popularity": 0.1564,
+        "profile_path": null,
+        "cast_id": 1,
+        "character": "",
+        "credit_id": "672fa3c849ad5afefc30226c",
+        "order": 0
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3147217,
+        "known_for_department": "Acting",
+        "name": "Bassam Mortada",
+        "original_name": "Bassam Mortada",
+        "popularity": 0.1564,
+        "profile_path": null,
+        "credit_id": "672fa3dbc31a5dcbb2148ae4",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3147217,
+        "known_for_department": "Acting",
+        "name": "Bassam Mortada",
+        "original_name": "Bassam Mortada",
+        "popularity": 0.1564,
+        "profile_path": null,
+        "credit_id": "672fa3f657b301f3c9319756",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [],
+    "logos": [],
+    "posters": []
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

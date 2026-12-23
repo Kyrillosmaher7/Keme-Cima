@@ -1,0 +1,42 @@
+{
+  "adult": false,
+  "also_known_as": [],
+  "biography": "",
+  "birthday": "1981-01-01",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1833098,
+  "imdb_id": "nm12311786",
+  "known_for_department": "Directing",
+  "name": "Asmae El Moudir",
+  "place_of_birth": "Salé, Morocco",
+  "popularity": 1.0338,
+  "profile_path": "/nIm7viKi0ZjrtoJ34D3dsnNhqN8.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm12311786",
+    "tvrage_id": null,
+    "wikidata_id": "Q109773385",
+    "facebook_id": "asmae.elmoudir.1",
+    "instagram_id": "asmae_el_moudir",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 533,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nIm7viKi0ZjrtoJ34D3dsnNhqN8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 355
+      }
+    ]
+  }
+}

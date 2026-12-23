@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Abigail E. Disney"
+  ],
+  "biography": "",
+  "birthday": "1960-01-24",
+  "deathday": null,
+  "gender": 1,
+  "homepage": "https://abigaildisney.com/",
+  "id": 117840,
+  "imdb_id": "nm2999307",
+  "known_for_department": "Production",
+  "name": "أبيجيل ديزني",
+  "place_of_birth": "Los Angeles, California, USA",
+  "popularity": 0.7548,
+  "profile_path": "/zLQd2EMHGOu13Y0CzYMw7xbckcT.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0czbsdh",
+    "freebase_id": null,
+    "imdb_id": "nm2999307",
+    "tvrage_id": null,
+    "wikidata_id": "Q4667675",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": "abigaildisney",
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zLQd2EMHGOu13Y0CzYMw7xbckcT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  }
+}

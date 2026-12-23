@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "كالابالا"
+  ],
+  "biography": "",
+  "birthday": null,
+  "deathday": null,
+  "gender": 0,
+  "homepage": null,
+  "id": 4736447,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "محمد عبدالفتاح",
+  "place_of_birth": null,
+  "popularity": 0.0848,
+  "profile_path": "/sWmOTgOSJBBzGgZNrq2ioQehgiP.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sWmOTgOSJBBzGgZNrq2ioQehgiP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      }
+    ]
+  }
+}

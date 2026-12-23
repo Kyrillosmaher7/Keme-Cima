@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Sayed Azmy",
+    "سيد عزمي"
+  ],
+  "biography": "ممثل مصري اشتهر منذ بداية الثمانينيات بأداء شخصية (بقلظ) في مسلسل للأطفال مع الإعلامية نجوى إبراهيم. اتخذت مسيرته التلفزيونية شكلًا مختلفًا وهامًا حين أصبح جزءًا أساسيًا في شراكة طويلة الأمد مع الكاتب الكبير أسامة أنور عكاشة في أغلب أعماله، حيث شارك في مسلسل الشهد والدموع، والراية البيضا، وأرابيسك، وزيزينيا، وحتى المصراوية الذي كان آخر الأعمال التي كتبها الراحل الكبير عكاشة، وبالطبع دور (الريس زكريا) في المسلسل الملحمي (ليالي الحلمية) الذي امتد عبر خمسة أجزاء.",
+  "birthday": "1935-08-03",
+  "deathday": "2011-11-02",
+  "gender": 2,
+  "homepage": null,
+  "id": 2692084,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "سيد عزمي",
+  "place_of_birth": "Egypt",
+  "popularity": 0.5703,
+  "profile_path": "/hWVDoDJaHfEBR6G833cXCvPsocj.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hWVDoDJaHfEBR6G833cXCvPsocj.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5rPtHf1vKF32pBmI2nApVFkwKHH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

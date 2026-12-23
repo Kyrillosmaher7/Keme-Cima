@@ -1,0 +1,44 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "وفاء السيد"
+  ],
+  "biography": "كوميديانة، درست في جامعة الإسكندرية قدمت العديد من الأعمال الفنية الكوميدية، اشهر ادوارها سفاجا فى فيلم خالتي فرنسا وشاركت في فيلم صعيدي في الجامعة الأمريكية.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 3527036,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "وفاء السيد",
+  "place_of_birth": "Egypt",
+  "popularity": 0.2575,
+  "profile_path": "/4t4cchRI3ktcqnJWLmBm2OXILII.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "wafaa.elsayd.official",
+    "instagram_id": "wafaa_el_sayed5",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 643,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4t4cchRI3ktcqnJWLmBm2OXILII.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 429
+      }
+    ]
+  }
+}

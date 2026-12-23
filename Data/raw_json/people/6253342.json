@@ -1,0 +1,64 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "وردشان مجدي"
+  ],
+  "biography": "مغنية وممثلة مصرية مواليد القاهرة\n\nبدأت حياتها الفنية من خلال أوركسترا وزارة الشباب والرياضة، وقامت بإحياء حفلات كثيرة، عام 2018، قررت التقديم في المعهد العالي للفنون المسرحية، وكانت قبلها تدرس بكلية الحقوق\n\nشاركت في مسلسل \"إلا أنا\" في حكاية \"بدون ضمان\" وشاركت في مسلسل “موسى",
+  "birthday": null,
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 6253342,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "وردشان مجدي",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.0924,
+  "profile_path": "/vMf8ORL4fLp8nXaoEz2sQWHLi6M.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "wardshanmagdyy",
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vMf8ORL4fLp8nXaoEz2sQWHLi6M.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ArYUZ7ZjFef7Du2D7geEUEek9Po.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/44Fn577Za4gGKWJb80V35ZWS1MA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      }
+    ]
+  }
+}

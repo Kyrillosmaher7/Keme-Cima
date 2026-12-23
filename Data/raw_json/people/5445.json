@@ -1,0 +1,55 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Zinédine Soualem",
+    "Zinedine Soulem"
+  ],
+  "biography": "",
+  "birthday": "1957-04-17",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 5445,
+  "imdb_id": "nm0815668",
+  "known_for_department": "Acting",
+  "name": "Zinedine Soualem",
+  "place_of_birth": "Thiers, Puy-de-Dôme, France",
+  "popularity": 0.7001,
+  "profile_path": "/feyQoQ89GDPnnmbeiiVFHkJvQtH.jpg",
+  "external_ids": {
+    "freebase_mid": "/m/0ktb55",
+    "freebase_id": null,
+    "imdb_id": "nm0815668",
+    "tvrage_id": 363995,
+    "wikidata_id": "Q204394",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/feyQoQ89GDPnnmbeiiVFHkJvQtH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tvaxWYXZGXmgc9RSAzZcSBkEeJ2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}

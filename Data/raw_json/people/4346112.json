@@ -1,0 +1,46 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد بحر",
+    "كزبرة",
+    "أحمد خالد خميس عبد الحميد"
+  ],
+  "biography": "مطرب شعبي وممثل مصري، شارك بالتمثيل في عدد من الأعمال الفنية، ومنها: مسلسل كوبرا عام 2024 في دور سيد سيكا، وفيلم الحريفة عام 2024 في دور أحمد حمدي حته.",
+  "birthday": null,
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 4346112,
+  "imdb_id": "nm15783053",
+  "known_for_department": "Acting",
+  "name": "أحمد بحر",
+  "place_of_birth": "Egypt",
+  "popularity": 0.6794,
+  "profile_path": "/8tt2R2c3Lj5hS6aRfXyjALGfOgP.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm15783053",
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "kozbara",
+    "instagram_id": "kozbaara",
+    "tiktok_id": "koozbra",
+    "twitter_id": null,
+    "youtube_id": "UCw-7iZPdmGG5vVYeNRwkFjQ"
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8tt2R2c3Lj5hS6aRfXyjALGfOgP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

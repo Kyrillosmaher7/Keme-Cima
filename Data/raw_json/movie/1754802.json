@@ -1,0 +1,183 @@
+{
+  "adult": false,
+  "backdrop_path": "/c5LttF7iI7yaECbndMPF9xSglG2.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 99,
+      "name": "وثائقي"
+    },
+    {
+      "id": 18,
+      "name": "دراما"
+    }
+  ],
+  "homepage": "",
+  "id": 1754802,
+  "imdb_id": null,
+  "origin_country": [
+    "EG"
+  ],
+  "original_language": "ar",
+  "original_title": "قاهرة حالم",
+  "overview": "",
+  "popularity": 0.2251,
+  "poster_path": "/2S8U5ZOR8cUifglivDBBTwQxJxn.jpg",
+  "production_companies": [],
+  "production_countries": [],
+  "release_date": "2026-08-22",
+  "revenue": 0,
+  "runtime": 6,
+  "softcore": false,
+  "spoken_languages": [],
+  "status": "Released",
+  "tagline": "",
+  "title": "قاهرة حالم",
+  "video": false,
+  "vote_average": 6.0,
+  "vote_count": 1,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6430974,
+        "known_for_department": "Acting",
+        "name": "Ahmed Al Ashry",
+        "original_name": "Ahmed Al Ashry",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "cast_id": 1,
+        "character": "Himself",
+        "credit_id": "6a8ad56b49bacb682b0944b9",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6430997,
+        "known_for_department": "Acting",
+        "name": "Abdelzaher",
+        "original_name": "Abdelzaher",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "cast_id": 7,
+        "character": "Himself",
+        "credit_id": "6a8ad837765454ccf658b855",
+        "order": 1
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6430977,
+        "known_for_department": "Directing",
+        "name": "Ezz Elawady",
+        "original_name": "Ezz Elawady",
+        "popularity": 0.0924,
+        "profile_path": "/2ti23TaDbx6EUrw1OeuSG7W4qSn.jpg",
+        "credit_id": "6a8ad58c5db024da26e04f6f",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6430980,
+        "known_for_department": "Camera",
+        "name": "Kenzy Ahmed",
+        "original_name": "Kenzy Ahmed",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "6a8ad5a2e14ef050c60d574f",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6430981,
+        "known_for_department": "Editing",
+        "name": "Jumana Nouman",
+        "original_name": "Jumana Nouman",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "6a8ad5b4d77ed4e95bd531cf",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6430982,
+        "known_for_department": "Sound",
+        "name": "Noor Elawady",
+        "original_name": "Noor Elawady",
+        "popularity": 0.0784,
+        "profile_path": null,
+        "credit_id": "6a8ad5cb9b403629ce58b808",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6430977,
+        "known_for_department": "Directing",
+        "name": "Ezz Elawady",
+        "original_name": "Ezz Elawady",
+        "popularity": 0.0924,
+        "profile_path": "/2ti23TaDbx6EUrw1OeuSG7W4qSn.jpg",
+        "credit_id": "6a8ad76f9a7ae6b6b9cfd7e5",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/c5LttF7iI7yaECbndMPF9xSglG2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1oMYQFOUbQZfXO8k79A1fWZmZKS.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "AE",
+        "iso_639_1": "ar",
+        "file_path": "/2S8U5ZOR8cUifglivDBBTwQxJxn.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": null,
+    "wikidata_id": null,
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  }
+}

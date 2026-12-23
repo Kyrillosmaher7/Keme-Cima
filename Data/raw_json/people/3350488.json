@@ -1,0 +1,54 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "أحمد الأزعر"
+  ],
+  "biography": "ممثل مصري مواليد عام 1992 في القاهرة بدا حياته خلال الإعلانات لينتقل بعدها إلى التمثيل والدراما\n\nأول أعماله كانت دور صغير في مسلسل \"أفراح القبة\" ومن ثم \"حكايات بنات ومسلسل \"سابع جار\"",
+  "birthday": "1992-11-26",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 3350488,
+  "imdb_id": null,
+  "known_for_department": "Acting",
+  "name": "أحمد الأزعر",
+  "place_of_birth": "Egypt",
+  "popularity": 0.3356,
+  "profile_path": "/lIJfiOtdrgmGNqeljhmPVbaU20H.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": null,
+    "tvrage_id": null,
+    "wikidata_id": null,
+    "facebook_id": "ahmed.azaar",
+    "instagram_id": "ahmedazaar",
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 792,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lIJfiOtdrgmGNqeljhmPVbaU20H.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 528
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8Wf2MqBzAeVHaTk3DMz1qqpSetv.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 600
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "فريدة سيف النصر",
+    "Farida Seif El Nasr"
+  ],
+  "biography": "ممثلة مصرية، ولدت في حي العجوزة بمدينة القاهرة، اكتشفها في بداياتها المخرج حسام الدين مصطفى، وأيضًا الفنان جورج سيدهم الذي ضمها لفرقة ثلاثي أضواء المسرح، ومن أهم أعمالها السينمائية: (مين فينا الحرامي، بديعة مصابني، أبناء الصمت، ديل السمكة). ومن أهم أعمالها التليفزيونية: (بدون ذكر أسماء، شيخ العرب همام، عفاريت السيالة، الرحايا).",
+  "birthday": "1959-05-08",
+  "deathday": null,
+  "gender": 1,
+  "homepage": null,
+  "id": 1165309,
+  "imdb_id": "nm1671208",
+  "known_for_department": "Acting",
+  "name": "فريدة سيف النصر",
+  "place_of_birth": "Cairo, Egypt",
+  "popularity": 0.714,
+  "profile_path": "/if6OaEDGIf1bX8Uau8v3ocLuqtC.jpg",
+  "external_ids": {
+    "freebase_mid": null,
+    "freebase_id": null,
+    "imdb_id": "nm1671208",
+    "tvrage_id": null,
+    "wikidata_id": "Q12230699",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/if6OaEDGIf1bX8Uau8v3ocLuqtC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/c0oKQi93K7YmBn2Zi3mY2F2Js7Y.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qhbxTq7NJLyuvKiJ0z9NRts5tsF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 450,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jGNR9bpZqUzqo61h593f6qaZG2L.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 300
+      }
+    ]
+  }
+}
